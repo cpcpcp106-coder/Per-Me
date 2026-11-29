@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-11-28T08:05:45.645344+00:00",
+  "date_utc": "2026-11-29T07:33:38.889283+00:00",
   "scope": {
-    "pages": 174,
-    "unique_external_urls": 1122,
-    "occurrences": 3029
+    "pages": 177,
+    "unique_external_urls": 1133,
+    "occurrences": 3061
   },
   "counts": {
-    "bloccato_o_riservato": 147,
-    "raggiungibile": 948,
-    "non_verificato_trasporto": 25,
-    "errore_http": 2
+    "raggiungibile": 955,
+    "non_verificato_trasporto": 23,
+    "bloccato_o_riservato": 146,
+    "errore_http": 9
   },
   "results": [
     {
@@ -430,6 +430,26 @@
       "final_url": "https://creafuturo.crea.gov.it/15290/",
       "pages": [
         "farine-quale-scegliere.html"
+      ]
+    },
+    {
+      "url": "https://cultura.gov.it/comunicato/26541",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/comunicato/26541",
+      "pages": [
+        "cultura-museo-gratis-accessibilita.html"
+      ]
+    },
+    {
+      "url": "https://cultura.gov.it/domenicalmuseo",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/domenicalmuseo",
+      "pages": [
+        "cultura-museo-gratis-accessibilita.html",
+        "cultura-museo-gratis-accessibilita.html",
+        "relazioni-cultura-tempo-libero.html"
       ]
     },
     {
@@ -1392,36 +1412,32 @@
     },
     {
       "url": "https://github.com/cpcpcp106-coder/Per-Me/blob/main/FONTI/CENSIMENTO-PATOLOGIE-DIABETE-TIPO-2-2026-10-15.md",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://github.com/cpcpcp106-coder/Per-Me/blob/main/FONTI/CENSIMENTO-PATOLOGIE-DIABETE-TIPO-2-2026-10-15.md",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "diabete-tipo-2.html"
       ]
     },
     {
       "url": "https://github.com/cpcpcp106-coder/Per-Me/blob/main/FONTI/QUADRO-TRASVERSALE-ANZIANI-DIABETE-CARDIOPATIA-REDDITO-CIBO-TUTELE-2026-10-15.md",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://github.com/cpcpcp106-coder/Per-Me/blob/main/FONTI/QUADRO-TRASVERSALE-ANZIANI-DIABETE-CARDIOPATIA-REDDITO-CIBO-TUTELE-2026-10-15.md",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "diabete-tipo-2.html"
       ]
     },
     {
       "url": "https://github.com/cpcpcp106-coder/Per-Me/blob/main/monitoraggio/audit-completamento-2026-10-15.md",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://github.com/cpcpcp106-coder/Per-Me/blob/main/monitoraggio/audit-completamento-2026-10-15.md",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "monitoraggio.html"
       ]
     },
     {
       "url": "https://github.com/cpcpcp106-coder/Per-Me/blob/main/monitoraggio/dossier-percorsi-prioritari-2026-11-27.md",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://github.com/cpcpcp106-coder/Per-Me/blob/main/monitoraggio/dossier-percorsi-prioritari-2026-11-27.md",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "monitoraggio.html"
       ]
@@ -2067,6 +2083,8 @@
         "contributi-colf-badanti-pagamenti-2026.html",
         "contributi-inps-estratto-conto-pensione-vicina.html",
         "controllare-cedolino-cassa-integrazione-solidarieta.html",
+        "cultura-biblioteca-prestito-gruppi.html",
+        "cultura-museo-gratis-accessibilita.html",
         "da-dove-cominciare.html",
         "dal-lordo-al-netto.html",
         "debiti-cartelle.html",
@@ -2171,6 +2189,7 @@
         "pizza-napoletana-con-licoli.html",
         "prova-lettori.html",
         "redditi-red-comunicazioni-obbligatorie-inps.html",
+        "relazioni-cultura-tempo-libero.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html",
         "ricetta-insalata-borlotti-riso-integrale-pomodori.html",
         "ricetta-merluzzo-patate-finocchio-limone.html",
@@ -2310,6 +2329,15 @@
       ]
     },
     {
+      "url": "https://musei.cultura.gov.it/progetti/piano-strategico-per-leliminazione-delle-barriere-architettoniche",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://musei.cultura.gov.it/progetti/piano-strategico-per-leliminazione-delle-barriere-architettoniche",
+      "pages": [
+        "cultura-museo-gratis-accessibilita.html"
+      ]
+    },
+    {
       "url": "https://mvr.bg/migration/en/legislation/citizens-of-eu",
       "status": "raggiungibile",
       "http": 200,
@@ -2322,7 +2350,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-367869448:1795853118000288",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S924804609:1795937582689305",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -2388,6 +2416,36 @@
       "pages": [
         "diabete-guida-12-neuropatie-periferiche-piede-sensibilita.html",
         "diabete-guida-12-neuropatie-periferiche-piede-sensibilita.html"
+      ]
+    },
+    {
+      "url": "https://opac.sbn.it/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://opac.sbn.it/",
+      "pages": [
+        "cultura-biblioteca-prestito-gruppi.html",
+        "cultura-biblioteca-prestito-gruppi.html"
+      ]
+    },
+    {
+      "url": "https://opac.sbn.it/biblioteche",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://opac.sbn.it/biblioteche",
+      "pages": [
+        "cultura-biblioteca-prestito-gruppi.html",
+        "cultura-biblioteca-prestito-gruppi.html",
+        "relazioni-cultura-tempo-libero.html"
+      ]
+    },
+    {
+      "url": "https://opac.sbn.it/it-IT/opac-del-sevizio-bibliotecario-nazionale",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://opac.sbn.it/it-IT/opac-del-sevizio-bibliotecario-nazionale",
+      "pages": [
+        "cultura-biblioteca-prestito-gruppi.html"
       ]
     },
     {
@@ -3355,6 +3413,8 @@
         "contributi-colf-badanti-pagamenti-2026.html",
         "contributi-inps-estratto-conto-pensione-vicina.html",
         "controllare-cedolino-cassa-integrazione-solidarieta.html",
+        "cultura-biblioteca-prestito-gruppi.html",
+        "cultura-museo-gratis-accessibilita.html",
         "da-dove-cominciare.html",
         "dal-lordo-al-netto.html",
         "debiti-cartelle.html",
@@ -3459,6 +3519,7 @@
         "pizza-napoletana-con-licoli.html",
         "prova-lettori.html",
         "redditi-red-comunicazioni-obbligatorie-inps.html",
+        "relazioni-cultura-tempo-libero.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html",
         "ricetta-insalata-borlotti-riso-integrale-pomodori.html",
         "ricetta-merluzzo-patate-finocchio-limone.html",
@@ -5285,6 +5346,24 @@
       ]
     },
     {
+      "url": "https://www.bibliotechecivichepadova.it/it/eventi-e-mostre/reading-letterari-gruppi-lettura",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bibliotechecivichepadova.it/it/eventi-e-mostre/reading-letterari-gruppi-lettura",
+      "pages": [
+        "cultura-biblioteca-prestito-gruppi.html"
+      ]
+    },
+    {
+      "url": "https://www.bibliotechecivichepadova.it/it/servizi/iscriviti-mlol",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bibliotechecivichepadova.it/it/servizi/iscriviti-mlol",
+      "pages": [
+        "cultura-biblioteca-prestito-gruppi.html"
+      ]
+    },
+    {
       "url": "https://www.bmj.com/content/364/bmj.l341",
       "status": "bloccato_o_riservato",
       "http": 403,
@@ -6375,6 +6454,10 @@
         "contributi-inps-estratto-conto-pensione-vicina.html",
         "contributi-inps-estratto-conto-pensione-vicina.html",
         "controllare-cedolino-cassa-integrazione-solidarieta.html",
+        "cultura-biblioteca-prestito-gruppi.html",
+        "cultura-biblioteca-prestito-gruppi.html",
+        "cultura-museo-gratis-accessibilita.html",
+        "cultura-museo-gratis-accessibilita.html",
         "da-dove-cominciare.html",
         "da-dove-cominciare.html",
         "dal-lordo-al-netto.html",
@@ -6525,6 +6608,8 @@
         "prova-lettori.html",
         "redditi-red-comunicazioni-obbligatorie-inps.html",
         "redditi-red-comunicazioni-obbligatorie-inps.html",
+        "relazioni-cultura-tempo-libero.html",
+        "relazioni-cultura-tempo-libero.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html",
         "ricetta-insalata-borlotti-riso-integrale-pomodori.html",
@@ -7056,6 +7141,15 @@
       "pages": [
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html",
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html"
+      ]
+    },
+    {
+      "url": "https://www.iccu.sbn.it/it/ILL-SBN/informativa-utenti/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.iccu.sbn.it/it/ILL-SBN/informativa-utenti/",
+      "pages": [
+        "cultura-biblioteca-prestito-gruppi.html"
       ]
     },
     {
@@ -8893,8 +8987,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -8926,6 +9021,8 @@
         "contributi-colf-badanti-pagamenti-2026.html",
         "contributi-inps-estratto-conto-pensione-vicina.html",
         "controllare-cedolino-cassa-integrazione-solidarieta.html",
+        "cultura-biblioteca-prestito-gruppi.html",
+        "cultura-museo-gratis-accessibilita.html",
         "da-dove-cominciare.html",
         "dal-lordo-al-netto.html",
         "debiti-cartelle.html",
@@ -9030,6 +9127,7 @@
         "pizza-napoletana-con-licoli.html",
         "prova-lettori.html",
         "redditi-red-comunicazioni-obbligatorie-inps.html",
+        "relazioni-cultura-tempo-libero.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html",
         "ricetta-insalata-borlotti-riso-integrale-pomodori.html",
         "ricetta-merluzzo-patate-finocchio-limone.html",
@@ -9547,6 +9645,16 @@
       "final_url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
+      ]
+    },
+    {
+      "url": "https://www.museiitaliani.it/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.museiitaliani.it/",
+      "pages": [
+        "cultura-museo-gratis-accessibilita.html",
+        "cultura-museo-gratis-accessibilita.html"
       ]
     },
     {
@@ -10378,8 +10486,9 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art546",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art546",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html"
       ]
@@ -10929,8 +11038,9 @@
     },
     {
       "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/salute-sociale/interventi-socio-sanitari/FOGLIA30/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/salute-sociale/interventi-socio-sanitari/FOGLIA30/",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html",
         "caregiver-familiari-fvg-contributi.html"
@@ -11616,9 +11726,8 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html"
@@ -11626,18 +11735,16 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
     },
     {
       "url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html",
@@ -11701,6 +11808,15 @@
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
+      ]
+    },
+    {
+      "url": "https://www.uffizi.it/avvisi/informazioni-accessibilita-musei",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.uffizi.it/avvisi/informazioni-accessibilita-musei",
+      "pages": [
+        "cultura-museo-gratis-accessibilita.html"
       ]
     },
     {

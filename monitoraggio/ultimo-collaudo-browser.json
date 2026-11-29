@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-28T08:02:54.994Z",
+  "checked_at_utc": "2026-11-29T07:30:33.879Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 165,
+        "count": 168,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 165,
+        "checked": 168,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 165,
+        "checked": 168,
         "failed": [],
         "errors": []
       }
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "154 pagine salvate per la lettura offline · controllo online 28 nov, 08:04.",
+        "status": "157 pagine salvate per la lettura offline · controllo online 29 nov, 07:31.",
         "stored": {
-          "guides": 154,
-          "updated": "2026-11-28T08:04:04.728Z",
-          "bytes": 3081178,
+          "guides": 157,
+          "updated": "2026-11-29T07:31:37.179Z",
+          "bytes": 3094515,
           "includesNew09": true
         }
       }
@@ -177,7 +177,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 154
+        "count": 157
       }
     },
     {
@@ -495,7 +495,7 @@
     {
       "page": "contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html",
       "violations": [],
-      "passes": 17,
+      "passes": 16,
       "incomplete": 0
     },
     {
@@ -514,6 +514,18 @@
       "page": "controllare-cedolino-cassa-integrazione-solidarieta.html",
       "violations": [],
       "passes": 28,
+      "incomplete": 2
+    },
+    {
+      "page": "cultura-biblioteca-prestito-gruppi.html",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 2
+    },
+    {
+      "page": "cultura-museo-gratis-accessibilita.html",
+      "violations": [],
+      "passes": 26,
       "incomplete": 2
     },
     {
@@ -1138,6 +1150,12 @@
       "page": "redditi-red-comunicazioni-obbligatorie-inps.html",
       "violations": [],
       "passes": 29,
+      "incomplete": 2
+    },
+    {
+      "page": "relazioni-cultura-tempo-libero.html",
+      "violations": [],
+      "passes": 26,
       "incomplete": 2
     },
     {
