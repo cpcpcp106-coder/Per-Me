@@ -1,0 +1,171 @@
+{
+  "verificato_il_utc": "2026-11-29T07:31:24.815Z",
+  "http_200": [
+    "https://cpcpcp106-coder.github.io/Per-Me/relazioni-cultura-tempo-libero.html",
+    "https://cpcpcp106-coder.github.io/Per-Me/cultura-biblioteca-prestito-gruppi.html",
+    "https://cpcpcp106-coder.github.io/Per-Me/cultura-museo-gratis-accessibilita.html",
+    "https://cpcpcp106-coder.github.io/Per-Me/",
+    "https://cpcpcp106-coder.github.io/Per-Me/app/",
+    "https://cpcpcp106-coder.github.io/Per-Me/app/catalogo-guide.js?v=10",
+    "https://cpcpcp106-coder.github.io/Per-Me/app/sw.js",
+    "https://cpcpcp106-coder.github.io/Per-Me/assets/cultura-biblioteca-originale.webp",
+    "https://cpcpcp106-coder.github.io/Per-Me/assets/cultura-museo-originale.webp",
+    "https://cpcpcp106-coder.github.io/Per-Me/sitemap.xml",
+    "https://cpcpcp106-coder.github.io/Per-Me/sitemap.txt"
+  ],
+  "testo_uguale_al_candidato": [
+    "https://cpcpcp106-coder.github.io/Per-Me/relazioni-cultura-tempo-libero.html",
+    "https://cpcpcp106-coder.github.io/Per-Me/cultura-biblioteca-prestito-gruppi.html",
+    "https://cpcpcp106-coder.github.io/Per-Me/cultura-museo-gratis-accessibilita.html"
+  ],
+  "impronte_foto": {
+    "https://cpcpcp106-coder.github.io/Per-Me/assets/cultura-biblioteca-originale.webp": "08accb3329ee1e3536b37aa46f3250e31fd33159a9f54f80779e7e58799169ca",
+    "https://cpcpcp106-coder.github.io/Per-Me/assets/cultura-museo-originale.webp": "204f9eb8581d58dff21474210f8e07aaa4ff4d99714cbacd414a669f07f2af27"
+  },
+  "browser_mobile_390": [
+    {
+      "url": "https://cpcpcp106-coder.github.io/Per-Me/relazioni-cultura-tempo-libero.html",
+      "http": 200,
+      "titolo": "Relazioni, cultura e tempo libero",
+      "photo": "https://cpcpcp106-coder.github.io/Per-Me/assets/cultura-biblioteca-originale.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "Una donna porge un libro al banco di una biblioteca.",
+      "facebook": "https://www.facebook.com/PerMeGuide/",
+      "style": {
+        "height": 59.53125,
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(35, 68, 56)"
+      }
+    },
+    {
+      "url": "https://cpcpcp106-coder.github.io/Per-Me/cultura-biblioteca-prestito-gruppi.html",
+      "http": 200,
+      "titolo": "Biblioteca: come prendere un libro in prestito e trovare un gruppo di lettura",
+      "photo": "https://cpcpcp106-coder.github.io/Per-Me/assets/cultura-biblioteca-originale.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "Una donna porge un libro al banco di una biblioteca.",
+      "facebook": "https://www.facebook.com/PerMeGuide/",
+      "style": {
+        "height": 59.53125,
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(35, 68, 56)"
+      }
+    },
+    {
+      "url": "https://cpcpcp106-coder.github.io/Per-Me/cultura-museo-gratis-accessibilita.html",
+      "http": 200,
+      "titolo": "Musei gratis e visite accessibili: cosa controllare prima di andare",
+      "photo": "https://cpcpcp106-coder.github.io/Per-Me/assets/cultura-museo-originale.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "Due persone guardano un quadro, una seduta su una panca e l’altra in piedi.",
+      "facebook": "https://www.facebook.com/PerMeGuide/",
+      "style": {
+        "height": 59.53125,
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(35, 68, 56)"
+      }
+    }
+  ],
+  "sitemap_url_univoci": 173,
+  "ricerca_pubblica": [
+    "biblioteca prestito",
+    "musei gratis"
+  ],
+  "pr": 59,
+  "merge_sha": "0625599d4e741d19faa8638153966b4d6555498d",
+  "pages_sha": "75abcf3430878866c1669f9f1e895211a604b68f",
+  "pages_workflow": "https://github.com/cpcpcp106-coder/Per-Me/actions/runs/46238304527",
+  "controlli_pr_superati": 23,
+  "collaudi_locali": {
+    "verifiche_browser": 58,
+    "viewport_px": [
+      320,
+      390
+    ],
+    "testo_percentuale": 200,
+    "test_app": 19,
+    "guide_lette_offline": 2
+  },
+  "fonti_http": [
+    {
+      "url": "https://opac.sbn.it/biblioteche",
+      "fonte": "Servizio Bibliotecario Nazionale · Elenco delle biblioteche aderenti",
+      "http": 200,
+      "destinazione": "https://opac.sbn.it/biblioteche",
+      "error": ""
+    },
+    {
+      "url": "https://opac.sbn.it/",
+      "fonte": "Servizio Bibliotecario Nazionale · Ricerca nel catalogo pubblico",
+      "http": 200,
+      "destinazione": "https://opac.sbn.it/",
+      "error": ""
+    },
+    {
+      "url": "https://opac.sbn.it/it-IT/opac-del-sevizio-bibliotecario-nazionale",
+      "fonte": "Catalogo del Servizio Bibliotecario Nazionale · Come cercare e individuare le copie",
+      "http": 200,
+      "destinazione": "https://opac.sbn.it/it-IT/opac-del-sevizio-bibliotecario-nazionale",
+      "error": ""
+    },
+    {
+      "url": "https://www.iccu.sbn.it/it/ILL-SBN/informativa-utenti/",
+      "fonte": "Istituto Centrale per il Catalogo Unico · Condizioni del prestito interbibliotecario",
+      "http": 200,
+      "destinazione": "https://www.iccu.sbn.it/it/ILL-SBN/informativa-utenti/",
+      "error": ""
+    },
+    {
+      "url": "https://www.bibliotechecivichepadova.it/it/eventi-e-mostre/reading-letterari-gruppi-lettura",
+      "fonte": "Biblioteche civiche di Padova · Esempio locale di calendario e sedi dei gruppi",
+      "http": 200,
+      "destinazione": "https://www.bibliotechecivichepadova.it/it/eventi-e-mostre/reading-letterari-gruppi-lettura",
+      "error": ""
+    },
+    {
+      "url": "https://www.bibliotechecivichepadova.it/it/servizi/iscriviti-mlol",
+      "fonte": "Biblioteche civiche di Padova · Esempio locale di prestito digitale",
+      "http": 200,
+      "destinazione": "https://www.bibliotechecivichepadova.it/it/servizi/iscriviti-mlol",
+      "error": ""
+    },
+    {
+      "url": "https://cultura.gov.it/domenicalmuseo",
+      "fonte": "Ministero della Cultura · Domenica al Museo e luoghi aderenti",
+      "http": 200,
+      "destinazione": "https://cultura.gov.it/domenicalmuseo",
+      "error": ""
+    },
+    {
+      "url": "https://cultura.gov.it/comunicato/26541",
+      "fonte": "Ministero della Cultura · Piattaforma Musei Italiani",
+      "http": 200,
+      "destinazione": "https://cultura.gov.it/comunicato/26541",
+      "error": ""
+    },
+    {
+      "url": "https://www.museiitaliani.it/",
+      "fonte": "Musei Italiani · Portale ufficiale",
+      "http": 200,
+      "destinazione": "https://www.museiitaliani.it/",
+      "error": ""
+    },
+    {
+      "url": "https://musei.cultura.gov.it/progetti/piano-strategico-per-leliminazione-delle-barriere-architettoniche",
+      "fonte": "Direzione generale Musei · Accessibilità nei luoghi della cultura",
+      "http": 200,
+      "destinazione": "https://musei.cultura.gov.it/progetti/piano-strategico-per-leliminazione-delle-barriere-architettoniche",
+      "error": ""
+    },
+    {
+      "url": "https://www.uffizi.it/avvisi/informazioni-accessibilita-musei",
+      "fonte": "Gallerie degli Uffizi · Esempio di schede dei servizi di accessibilità",
+      "http": 200,
+      "destinazione": "https://www.uffizi.it/avvisi/informazioni-accessibilita-musei",
+      "error": ""
+    }
+  ]
+}

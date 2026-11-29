@@ -13,3 +13,11 @@ Indirizzi diretti:
 
 ## Collaudi
 Superati validazione delle tre pagine HTML5, layout, perimetro nazionale, struttura (4.305 collegamenti interni), audit editoriale, diritti immagini, Facebook, audit tecnico della sitemap (173 URL) e 19 test dell’app. Superate 58 verifiche Chromium sui viewport 320 e 390 px con testo al 200%, foto, contrasto, dimensioni del pulsante, ricerca e lettura offline di entrambe le guide dopo la prima sincronizzazione. Prove in browser con schermi simulati, senza telefono fisico.
+
+Le 11 fonti finali hanno risposto HTTP 200. Consultati il catalogo e le condizioni del prestito interbibliotecario dell’Istituto Centrale per il Catalogo Unico, le schede di biblioteche pubbliche sui gruppi e sul prestito digitale, le pagine ufficiali del Ministero della Cultura su visite gratuite, piattaforma Musei Italiani e accessibilità.
+
+## Pubblicazione verificata
+
+Unita la [PR #59](https://github.com/cpcpcp106-coder/Per-Me/pull/59) dopo 23 workflow riusciti. Il [deploy GitHub Pages](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/46238304527) ha pubblicato il commit `75abcf3`, che include il merge `0625599`.
+
+Il 29 novembre alle 08:31 ora italiana, rubrica, guide, immagini, homepage, app, catalogo, service worker e sitemap hanno risposto HTTP 200. I testi e le fotografie pubbliche coincidono con i file collaudati. Chromium a 390 px ha confermato il caricamento delle foto, i testi alternativi, la destinazione e il contrasto dei pulsanti Facebook. La ricerca pubblica restituisce entrambe le guide. Sitemap XML e TXT riportano gli stessi 173 URL univoci. [Esiti e indirizzi diretti](relazioni-cultura-verifica-pubblica-2026-11-29.json).
