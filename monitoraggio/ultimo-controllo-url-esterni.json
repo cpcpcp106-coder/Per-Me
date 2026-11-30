@@ -1,13 +1,13 @@
 {
-  "date_utc": "2026-11-30T08:10:47.533958+00:00",
+  "date_utc": "2026-11-30T08:29:17.866447+00:00",
   "scope": {
-    "pages": 177,
-    "unique_external_urls": 1134,
-    "occurrences": 3062
+    "pages": 180,
+    "unique_external_urls": 1142,
+    "occurrences": 3090
   },
   "counts": {
-    "bloccato_o_riservato": 147,
-    "raggiungibile": 963,
+    "bloccato_o_riservato": 146,
+    "raggiungibile": 972,
     "non_verificato_trasporto": 22,
     "errore_http": 2
   },
@@ -644,8 +644,9 @@
     },
     {
       "url": "https://disabilita.regione.fvg.it/it/schede/contributi_agevolazioni/fondo-caregiver",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://disabilita.regione.fvg.it/it/schede/contributi_agevolazioni/fondo-caregiver",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html",
         "caregiver-familiari-fvg-contributi.html"
@@ -1267,12 +1268,23 @@
       ]
     },
     {
+      "url": "https://europa.eu/youreurope/citizens/consumers/shopping/pricing-payments/index_it.htm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://europa.eu/youreurope/citizens/consumers/shopping/pricing-payments/index_it.htm",
+      "pages": [
+        "viaggi-costo-soggiorno-breve.html",
+        "viaggi-piccole-partenze.html"
+      ]
+    },
+    {
       "url": "https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_it.htm",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_it.htm",
       "pages": [
-        "acquisti-recesso-resi-rimborsi.html"
+        "acquisti-recesso-resi-rimborsi.html",
+        "viaggi-costo-soggiorno-breve.html"
       ]
     },
     {
@@ -1321,6 +1333,24 @@
       "pages": [
         "pensionati-estero-mete.html",
         "pensionati-estero-trasferimento.html"
+      ]
+    },
+    {
+      "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/rail/index_it.htm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/rail/index_it.htm",
+      "pages": [
+        "viaggi-treno-coincidenze-assistenza.html"
+      ]
+    },
+    {
+      "url": "https://europa.eu/youreurope/citizens/travel/transport-disability/reduced-mobility/index_it.htm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://europa.eu/youreurope/citizens/travel/transport-disability/reduced-mobility/index_it.htm",
+      "pages": [
+        "viaggi-treno-coincidenze-assistenza.html"
       ]
     },
     {
@@ -2232,7 +2262,10 @@
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html",
         "tutorial-smartphone.html",
-        "verbale-invalidita-civile-legge-104-come-leggerlo.html"
+        "verbale-invalidita-civile-legge-104-come-leggerlo.html",
+        "viaggi-costo-soggiorno-breve.html",
+        "viaggi-piccole-partenze.html",
+        "viaggi-treno-coincidenze-assistenza.html"
       ]
     },
     {
@@ -2318,17 +2351,17 @@
     },
     {
       "url": "https://lexview-int.regione.fvg.it/FontiNormative/xml/xmlLex.aspx?anno=2007&legge=0023&id=art34&fx=art",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://lexview-int.regione.fvg.it/FontiNormative/xml/xmlLex.aspx?anno=2007&legge=0023&id=art34&fx=art",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "agevolazioni-guida-03-trasporti-fvg.html"
       ]
     },
     {
       "url": "https://louisvillewaterhelp.zendesk.com/hc/en-us/articles/10319989459860-How-do-I-turn-off-the-water-in-my-home-if-I-have-a-major-leak",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://louisvillewaterhelp.zendesk.com/hc/en-us/articles/10319989459860-How-do-I-turn-off-the-water-in-my-home-if-I-have-a-major-leak",
       "pages": [
         "casa-perdita-acqua-rubinetti.html"
       ]
@@ -2364,7 +2397,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1077685010:1796026212622951",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S154157189:1796027312617239",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -2882,8 +2915,9 @@
     },
     {
       "url": "https://servizi.regione.fvg.it/portale/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://servizi.regione.fvg.it/portale/",
       "pages": [
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html",
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html"
@@ -3562,7 +3596,10 @@
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html",
         "tutorial-smartphone.html",
-        "verbale-invalidita-civile-legge-104-come-leggerlo.html"
+        "verbale-invalidita-civile-legge-104-come-leggerlo.html",
+        "viaggi-costo-soggiorno-breve.html",
+        "viaggi-piccole-partenze.html",
+        "viaggi-treno-coincidenze-assistenza.html"
       ]
     },
     {
@@ -5330,6 +5367,24 @@
       ]
     },
     {
+      "url": "https://www.autorita-trasporti.it/normativa/regolamento-ue-n-782-2021-diritti-e-obblighi-dei-passeggeri-nel-trasporto-ferroviario/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.autorita-trasporti.it/normativa/regolamento-ue-n-782-2021-diritti-e-obblighi-dei-passeggeri-nel-trasporto-ferroviario/",
+      "pages": [
+        "viaggi-treno-coincidenze-assistenza.html"
+      ]
+    },
+    {
+      "url": "https://www.autostrade.it/it/servizi-al-cliente/pedaggio/come-si-calcola-il-pedaggio",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.autostrade.it/it/servizi-al-cliente/pedaggio/come-si-calcola-il-pedaggio",
+      "pages": [
+        "viaggi-costo-soggiorno-breve.html"
+      ]
+    },
+    {
       "url": "https://www.bancaditalia.it/focus/cybersicurezza/truffe-cyber/",
       "status": "raggiungibile",
       "http": 200,
@@ -5647,7 +5702,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -6378,9 +6433,8 @@
     },
     {
       "url": "https://www.esur.org/esur-guidelines-2025/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.esur.org/esur-guidelines-2025/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-guida-04-esami-cardiologici-ecg-eco-holter.html",
         "salute-guida-04-esami-cardiologici-ecg-eco-holter.html"
@@ -6390,7 +6444,7 @@
       "url": "https://www.facebook.com/PerMeGuide",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/PerMeGuide",
+      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide",
       "pages": [
         "dieta-guida-01-modello-mediterraneo-diabete-evidenze.html",
         "dieta-guida-02-prevenzione-cardiovascolare-studi.html",
@@ -6669,7 +6723,13 @@
         "tutorial-smartphone.html",
         "tutorial-smartphone.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
-        "verbale-invalidita-civile-legge-104-come-leggerlo.html"
+        "verbale-invalidita-civile-legge-104-come-leggerlo.html",
+        "viaggi-costo-soggiorno-breve.html",
+        "viaggi-costo-soggiorno-breve.html",
+        "viaggi-piccole-partenze.html",
+        "viaggi-piccole-partenze.html",
+        "viaggi-treno-coincidenze-assistenza.html",
+        "viaggi-treno-coincidenze-assistenza.html"
       ]
     },
     {
@@ -9169,7 +9229,10 @@
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html",
         "tutorial-smartphone.html",
-        "verbale-invalidita-civile-legge-104-come-leggerlo.html"
+        "verbale-invalidita-civile-legge-104-come-leggerlo.html",
+        "viaggi-costo-soggiorno-breve.html",
+        "viaggi-piccole-partenze.html",
+        "viaggi-treno-coincidenze-assistenza.html"
       ]
     },
     {
@@ -10389,6 +10452,15 @@
       ]
     },
     {
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206!vig=",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206!vig=",
+      "pages": [
+        "viaggi-costo-soggiorno-breve.html"
+      ]
+    },
+    {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-09-14;148",
       "status": "raggiungibile",
       "http": 200,
@@ -11075,6 +11147,27 @@
       "final_url": "https://www.regione.umbria.it/link",
       "pages": [
         "dove-chiedere-aiuto.html"
+      ]
+    },
+    {
+      "url": "https://www.rfi.it/it/stazioni/pagine-stazioni/accessibilita/le-informazioni-sull-assistenza-delle-sale-blu-in-un-click.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.rfi.it/it/stazioni/pagine-stazioni/accessibilita/le-informazioni-sull-assistenza-delle-sale-blu-in-un-click.html",
+      "pages": [
+        "viaggi-piccole-partenze.html",
+        "viaggi-treno-coincidenze-assistenza.html",
+        "viaggi-treno-coincidenze-assistenza.html"
+      ]
+    },
+    {
+      "url": "https://www.rfi.it/it/stazioni/pagine-stazioni/servizi-di-qualita/informazioni-al-pubblico/monitor-arrivi-partenze-live.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.rfi.it/it/stazioni/pagine-stazioni/servizi-di-qualita/informazioni-al-pubblico/monitor-arrivi-partenze-live.html",
+      "pages": [
+        "viaggi-treno-coincidenze-assistenza.html",
+        "viaggi-treno-coincidenze-assistenza.html"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-30T08:07:45.325Z",
+  "checked_at_utc": "2026-11-30T08:25:59.535Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 168,
+        "count": 171,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 168,
+        "checked": 171,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 168,
+        "checked": 171,
         "failed": [],
         "errors": []
       }
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "157 pagine salvate per la lettura offline · controllo online 30 nov, 08:08.",
+        "status": "160 pagine salvate per la lettura offline · controllo online 30 nov, 08:27.",
         "stored": {
-          "guides": 157,
-          "updated": "2026-11-30T08:08:55.783Z",
-          "bytes": 3095358,
+          "guides": 160,
+          "updated": "2026-11-30T08:27:07.067Z",
+          "bytes": 3109172,
           "includesNew09": true
         }
       }
@@ -177,7 +177,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 157
+        "count": 160
       }
     },
     {
@@ -1336,6 +1336,24 @@
       "page": "verbale-invalidita-civile-legge-104-come-leggerlo.html",
       "violations": [],
       "passes": 29,
+      "incomplete": 2
+    },
+    {
+      "page": "viaggi-costo-soggiorno-breve.html",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 2
+    },
+    {
+      "page": "viaggi-piccole-partenze.html",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 2
+    },
+    {
+      "page": "viaggi-treno-coincidenze-assistenza.html",
+      "violations": [],
+      "passes": 26,
       "incomplete": 2
     },
     {
