@@ -1,16 +1,16 @@
 {
-  "date_utc": "2026-11-30T08:07:35+00:00",
+  "date_utc": "2026-11-30T08:25:16+00:00",
   "method": "HTMLParser su sorgente main + risoluzione locale; verifica solamente statica",
   "scope": {
-    "html_total": 177,
-    "editorial_pages": 173,
+    "html_total": 180,
+    "editorial_pages": 176,
     "technical_pages": 4,
     "guide_pages": 34
   },
   "links": {
-    "local_occurrences": 6393,
-    "external_occurrences": 3062,
-    "external_unique": 1134,
+    "local_occurrences": 6466,
+    "external_occurrences": 3090,
+    "external_unique": 1142,
     "actions": 15,
     "broken_local": [],
     "broken_anchors": []
@@ -189,7 +189,10 @@
       "tutor-ai-verifica-fonti-date.html",
       "tutor-ai.html",
       "tutorial-smartphone.html",
-      "verbale-invalidita-civile-legge-104-come-leggerlo.html"
+      "verbale-invalidita-civile-legge-104-come-leggerlo.html",
+      "viaggi-costo-soggiorno-breve.html",
+      "viaggi-piccole-partenze.html",
+      "viaggi-treno-coincidenze-assistenza.html"
     ],
     "sitemap_pages": [
       "acquisti-contratti.html",
@@ -364,7 +367,10 @@
       "tutor-ai-verifica-fonti-date.html",
       "tutor-ai.html",
       "tutorial-smartphone.html",
-      "verbale-invalidita-civile-legge-104-come-leggerlo.html"
+      "verbale-invalidita-civile-legge-104-come-leggerlo.html",
+      "viaggi-costo-soggiorno-breve.html",
+      "viaggi-piccole-partenze.html",
+      "viaggi-treno-coincidenze-assistenza.html"
     ],
     "missing_from_sitemap": [],
     "sitemap_not_indexable": []
@@ -392,7 +398,7 @@
       "./",
       "./index.html",
       "./app.css?v=15",
-      "./catalogo-guide.js?v=10",
+      "./catalogo-guide.js?v=11",
       "./main.js?v=21",
       "./manifest.webmanifest",
       "./icon-192.png",
@@ -658,7 +664,7 @@
       "h1": 1,
       "images": 1,
       "images_without_alt": 0,
-      "links_local": 28,
+      "links_local": 29,
       "links_external": 0,
       "missing_local": 0,
       "noindex": false,
@@ -2051,9 +2057,9 @@
       "file": "index.html",
       "title": "Guide gratuite su pensioni, INPS, lavoro e salute | Per Me",
       "h1": 1,
-      "images": 28,
+      "images": 29,
       "images_without_alt": 0,
-      "links_local": 119,
+      "links_local": 122,
       "links_external": 7,
       "missing_local": 0,
       "noindex": false,
@@ -3066,6 +3072,51 @@
       "description": true,
       "skip_link": true,
       "candidate_numeric_legal_mentions": 41
+    },
+    {
+      "file": "viaggi-costo-soggiorno-breve.html",
+      "title": "Quanto costa un viaggio breve? Confronta treno e auto porta a porta | Per Me",
+      "h1": 1,
+      "images": 2,
+      "images_without_alt": 0,
+      "links_local": 24,
+      "links_external": 9,
+      "missing_local": 0,
+      "noindex": false,
+      "canonical": true,
+      "description": true,
+      "skip_link": true,
+      "candidate_numeric_legal_mentions": 1
+    },
+    {
+      "file": "viaggi-piccole-partenze.html",
+      "title": "Viaggi e piccole partenze | Per Me",
+      "h1": 1,
+      "images": 2,
+      "images_without_alt": 0,
+      "links_local": 23,
+      "links_external": 7,
+      "missing_local": 0,
+      "noindex": false,
+      "canonical": true,
+      "description": true,
+      "skip_link": true,
+      "candidate_numeric_legal_mentions": 0
+    },
+    {
+      "file": "viaggi-treno-coincidenze-assistenza.html",
+      "title": "Viaggiare in treno: coincidenze, biglietti e assistenza in stazione | Per Me",
+      "h1": 1,
+      "images": 2,
+      "images_without_alt": 0,
+      "links_local": 22,
+      "links_external": 12,
+      "missing_local": 0,
+      "noindex": false,
+      "canonical": true,
+      "description": true,
+      "skip_link": true,
+      "candidate_numeric_legal_mentions": 0
     }
   ],
   "limits": [
