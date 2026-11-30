@@ -44,7 +44,10 @@ assert.ok(guide.includes('tplfvg.it/it/abbonamenti/disabilita/'),'Pagina TPL uff
 assert.ok(guide.includes('FOGLIA33/'),'Pagina regionale over 65 non presente');
 assert.ok(guide.includes('images.pexels.com/photos/15965909'),'Foto distinta assente');
 assert.ok(guide.includes('www.pexels.com/photo/men-and-woman-waiting-at-bus-stop-15965909/'),'Manca credito Pexels verificato');
-assert.ok(!guide.includes('35.340 euro'),'Soglia storica 2025 non va presentata nella guida 2026');
+assert.ok(guide.includes('Per il 2026 il limite è 35.340 euro')&&guide.includes('DGR 1638 del 13 novembre 2026')&&guide.includes('BUR FVG n. 47 del 25 novembre 2026'),'Soglia 2026 documentata da atto regionale aggiornato');
+assert.ok(guide.includes('18 euro senza accompagnatore, 36 euro con accompagnatore')&&guide.includes('entro dicembre 2026'),'Titoli ferroviari e termine documentati');
+assert.ok(guide.includes('servizi marittimi di linea dell’allegato E, previo accordo'),'Eccezione marittima specifica');
+assert.ok(!guide.includes('non riporta un importo numerico 2026 verificabile')&&!guide.includes('Il limite di reddito 2026 per invalidità non è stato accertato'),'Rimuovere le precedenti riserve sul dato ora documentato');
 assert.ok(!guide.includes('assets/debiti-guida-'),'Non riutilizzare foto Debiti');
 const links=[...guide.matchAll(/href="([^"]+)"/g)].map(x=>x[1]).filter(x=>/\.html/.test(x)&&!/^https?:/.test(x));
 for(const link of links)assert.ok(fs.existsSync(path.join(root,link.split('#')[0])),file+': link locale inesistente '+link);
