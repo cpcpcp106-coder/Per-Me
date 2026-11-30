@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-27T14:34:46+00:00",
+  "checked_at_utc": "2026-11-30T20:14:55+00:00",
   "note": "Le variazioni sono segnali da verificare manualmente; non aggiornare automaticamente gli articoli.",
   "fonti": [
     {
@@ -13,7 +13,7 @@
     {
       "id": "cigo",
       "rubrica": "Soldi e lavoro",
-      "status": "variata",
+      "status": "invariata",
       "http": 200,
       "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50599.cassa-integrazione-guadagni-ordinaria.html",
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50599.cassa-integrazione-guadagni-ordinaria.html"
@@ -21,7 +21,7 @@
     {
       "id": "fis",
       "rubrica": "Soldi e lavoro",
-      "status": "variata",
+      "status": "invariata",
       "http": 200,
       "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50262.fondo-d-integrazione-salariale-fis-.html",
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50262.fondo-d-integrazione-salariale-fis-.html"
@@ -77,7 +77,7 @@
     {
       "id": "priorita-inps-ricorsi",
       "rubrica": "Pensione e invalidità",
-      "status": "prima_verifica",
+      "status": "invariata",
       "http": 200,
       "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.ricorso-amministrativo-pensionistico-51189.ricorso-amministrativo-pensionistico.html",
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.ricorso-amministrativo-pensionistico-51189.ricorso-amministrativo-pensionistico.html"
@@ -85,7 +85,7 @@
     {
       "id": "priorita-inps-permessi",
       "rubrica": "Caregiver",
-      "status": "prima_verifica",
+      "status": "invariata",
       "http": 200,
       "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50098.indennit-per-permessi-fruiti-dai-lavoratori-per-assistere-familiari-disabili-in-situazione-di-gravit-o-fruiti-dai-lavoratori-disabili.html",
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50098.indennit-per-permessi-fruiti-dai-lavoratori-per-assistere-familiari-disabili-in-situazione-di-gravit-o-fruiti-dai-lavoratori-disabili.html"
@@ -93,7 +93,7 @@
     {
       "id": "priorita-inps-universale",
       "rubrica": "Caregiver",
-      "status": "prima_verifica",
+      "status": "invariata",
       "http": 200,
       "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.decreto-anziani-prestazione-universale.html",
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.decreto-anziani-prestazione-universale.html"
@@ -101,7 +101,7 @@
     {
       "id": "priorita-pngla-2026",
       "rubrica": "Salute e autonomia",
-      "status": "prima_verifica",
+      "status": "invariata",
       "http": 200,
       "url": "https://www.gazzettaufficiale.it/eli/gu/2026/08/24/195/so/32/sg/pdf",
       "final_url": "https://www.gazzettaufficiale.it/eli/gu/2026/08/24/195/so/32/sg/pdf"
@@ -109,7 +109,7 @@
     {
       "id": "priorita-gmail-allegati",
       "rubrica": "Digitale quotidiano",
-      "status": "prima_verifica",
+      "status": "variata",
       "http": 200,
       "url": "https://support.google.com/mail/answer/6584?co=GENIE.Platform%3DAndroid&hl=it",
       "final_url": "https://support.google.com/mail/answer/6584?co=GENIE.Platform%3DAndroid&hl=it"
@@ -117,13 +117,13 @@
     {
       "id": "priorita-samsung-file",
       "rubrica": "Digitale quotidiano",
-      "status": "prima_verifica",
+      "status": "variata",
       "http": 200,
       "url": "https://www.samsung.com/it/support/mobile-devices/how-to-find-and-manage-files-on-your-samsung-galaxy-device/",
       "final_url": "https://www.samsung.com/it/support/mobile-devices/how-to-find-and-manage-files-on-your-samsung-galaxy-device/"
     }
   ],
-  "pagine_controllate": 163,
+  "pagine_controllate": 172,
   "collegamenti_locali_problematici": [],
   "collegamenti_esterni": [
     {
@@ -168,9 +168,8 @@
     },
     {
       "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf"
+      "status": "da_verificare",
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://adanews.ada.org/ada-news/2026/september/first-ada-living-guideline-reaffirms-dental-exams-crucial-to-detecting-oral-cancer-early/",
@@ -192,9 +191,8 @@
     },
     {
       "url": "https://agriculture.ec.europa.eu/farming/crops/olive-oil_it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://agriculture.ec.europa.eu/farming/crops/olive-oil_it"
+      "status": "da_verificare",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://apptel.agenziaentrate.gov.it/RliWeb/",
@@ -327,6 +325,12 @@
       "final_url": "https://biblioteca.defensoria.gob.ec/bitstream/37000/3375/1/Reglamento%20Ley%20Org%C3%A1nica%20de%20Movilidad%20Humana.pdf"
     },
     {
+      "url": "https://bur.regione.fvg.it/arpebur/downloadPDF?doc=0&name=2026%2F11%2F25%2FBUR+47_noLEGAL.pdf#page=197",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://bur.regione.fvg.it/arpebur/downloadPDF?doc=0&name=2026%2F11%2F25%2FBUR+47_noLEGAL.pdf#page=197"
+    },
+    {
       "url": "https://ca-venezia.giustizia.it/it/patrocinio_civile.page",
       "status": "raggiungibile",
       "http": 200,
@@ -390,6 +394,16 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://creafuturo.crea.gov.it/15290/"
+    },
+    {
+      "url": "https://cultura.gov.it/comunicato/26541",
+      "status": "da_verificare",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://cultura.gov.it/domenicalmuseo",
+      "status": "da_verificare",
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://def.finanze.it/DocTribFrontend/executePrintArticolo.do?articolo=Articolo+283&codiceOrdinamento=0000000000002830000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BAD235697-1BA5-40CD-A0A5-05B8CDFE95B0%7D",
@@ -501,8 +515,9 @@
     },
     {
       "url": "https://disabilita.regione.fvg.it/it/schede/contributi_agevolazioni/trasportopubblico.html",
-      "status": "da_verificare",
-      "error": "The read operation timed out"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://disabilita.regione.fvg.it/it/schede/contributi_agevolazioni/trasportopubblico.html"
     },
     {
       "url": "https://doi.org/10.1002/dmrr.3644",
@@ -764,6 +779,12 @@
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313"
     },
     {
+      "url": "https://europa.eu/youreurope/citizens/consumers/shopping/pricing-payments/index_it.htm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://europa.eu/youreurope/citizens/consumers/shopping/pricing-payments/index_it.htm"
+    },
+    {
       "url": "https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_it.htm",
       "status": "raggiungibile",
       "http": 200,
@@ -798,6 +819,18 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://europa.eu/youreurope/citizens/residence/residence-rights/pensioners/index_it.htm"
+    },
+    {
+      "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/rail/index_it.htm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/rail/index_it.htm"
+    },
+    {
+      "url": "https://europa.eu/youreurope/citizens/travel/transport-disability/reduced-mobility/index_it.htm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://europa.eu/youreurope/citizens/travel/transport-disability/reduced-mobility/index_it.htm"
     },
     {
       "url": "https://europa.eu/youreurope/citizens/work/retire-abroad/state-pensions-abroad/index_it.htm",
@@ -1335,8 +1368,25 @@
     },
     {
       "url": "https://lexview-int.regione.fvg.it/FontiNormative/xml/xmlLex.aspx?anno=2007&legge=0023&id=art34&fx=art",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://lexview-int.regione.fvg.it/FontiNormative/xml/xmlLex.aspx?anno=2007&legge=0023&id=art34&fx=art"
+    },
+    {
+      "url": "https://louisvillewaterhelp.zendesk.com/hc/en-us/articles/10319989459860-How-do-I-turn-off-the-water-in-my-home-if-I-have-a-major-leak",
       "status": "da_verificare",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://media.rnib.org.uk/documents/Top_tips_for_Learning_Disabilities-ENVIRONMENT.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://media.rnib.org.uk/documents/Top_tips_for_Learning_Disabilities-ENVIRONMENT.pdf"
+    },
+    {
+      "url": "https://musei.cultura.gov.it/progetti/piano-strategico-per-leliminazione-delle-barriere-architettoniche",
+      "status": "da_verificare",
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://mvr.bg/migration/en/legislation/citizens-of-eu",
@@ -1348,7 +1398,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S104125029:1795790121507792"
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1405696816:1796069733926312"
     },
     {
       "url": "https://notifichedigitali.it/",
@@ -1384,6 +1434,24 @@
       "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/dmrr.3651",
       "status": "da_verificare",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://opac.sbn.it/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://opac.sbn.it/"
+    },
+    {
+      "url": "https://opac.sbn.it/biblioteche",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://opac.sbn.it/biblioteche"
+    },
+    {
+      "url": "https://opac.sbn.it/it-IT/opac-del-sevizio-bibliotecario-nazionale",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://opac.sbn.it/it-IT/opac-del-sevizio-bibliotecario-nazionale"
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/dupuytrens-disease/",
@@ -1979,9 +2047,8 @@
     },
     {
       "url": "https://www.aade.gr/egkyklioi-kai-apofaseis/1192-22-09-2026",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aade.gr/egkyklioi-kai-apofaseis/1192-22-09-2026"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.aaojournal.org/article/S0161-6420%2824%2900784-X/fulltext",
@@ -2011,6 +2078,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/05/09/15/00/2024-guideline-for-lower-extremity-pad"
+    },
+    {
+      "url": "https://www.acque.net/come-fare-per/faq-page/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.acque.net/come-fare-per/faq-page/"
     },
     {
       "url": "https://www.ada.org/resources/ada-library/oral-health-topics/oral-anticoagulant-and-antiplatelet-medications-and-dental-procedures",
@@ -2383,6 +2456,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.agid.gov.it/sites/agid/files/2024-07/Guida_dei_diritti_di_cittadinanza_digitale.pdf#page=18"
+    },
+    {
+      "url": "https://www.ags.vr.it/ciclo-integrato/perdite-occulte",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ags.vr.it/ciclo-integrato/perdite-occulte"
     },
     {
       "url": "https://www.aifa.gov.it/-/aggiornamento-scheda-multifarmaco-di-monitoraggio-semplificato-intravitreali-anti-vegf_eydenzelt",
@@ -2829,6 +2908,12 @@
       "final_url": "https://www.arbitrobancariofinanziario.it/presentare-ricorso/verifiche-preliminari/index.html"
     },
     {
+      "url": "https://www.arera.it/allegati/docs/15/655-15rqsii.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.arera.it/fileadmin/allegati/docs/15/655-15rqsii.pdf"
+    },
+    {
       "url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/26/123-26",
       "status": "raggiungibile",
       "http": 200,
@@ -2954,6 +3039,18 @@
       "final_url": "https://www.ausl.bologna.it/guida-ai-servizi/luoghi/16626/323423"
     },
     {
+      "url": "https://www.autorita-trasporti.it/normativa/regolamento-ue-n-782-2021-diritti-e-obblighi-dei-passeggeri-nel-trasporto-ferroviario/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.autorita-trasporti.it/normativa/regolamento-ue-n-782-2021-diritti-e-obblighi-dei-passeggeri-nel-trasporto-ferroviario/"
+    },
+    {
+      "url": "https://www.autostrade.it/it/servizi-al-cliente/pedaggio/come-si-calcola-il-pedaggio",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.autostrade.it/it/servizi-al-cliente/pedaggio/come-si-calcola-il-pedaggio"
+    },
+    {
       "url": "https://www.bancaditalia.it/focus/cybersicurezza/truffe-cyber/",
       "status": "raggiungibile",
       "http": 200,
@@ -2970,6 +3067,18 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.bancaditalia.it/servizi-cittadino/servizi/accesso-cr/faq-cr/faq-cr.html"
+    },
+    {
+      "url": "https://www.bibliotechecivichepadova.it/it/eventi-e-mostre/reading-letterari-gruppi-lettura",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bibliotechecivichepadova.it/it/eventi-e-mostre/reading-letterari-gruppi-lettura"
+    },
+    {
+      "url": "https://www.bibliotechecivichepadova.it/it/servizi/iscriviti-mlol",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bibliotechecivichepadova.it/it/servizi/iscriviti-mlol"
     },
     {
       "url": "https://www.bmj.com/content/364/bmj.l341",
@@ -2989,9 +3098,8 @@
     },
     {
       "url": "https://www.canada.ca/en/grain-commission/services/science/methods/methods-tests-wheat.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.canada.ca/en/grain-commission/services/science/methods/methods-tests-wheat.html"
+      "status": "da_verificare",
+      "error": "The read operation timed out"
     },
     {
       "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet",
@@ -3031,51 +3139,43 @@
     },
     {
       "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-hearing-loss.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-hearing-loss.html"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-immune-system.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-immune-system.html"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.cdc.gov/diabetes/healthy-eating/carb-counting-manage-blood-sugar.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.cdc.gov/diabetes/healthy-eating/carb-counting-manage-blood-sugar.html"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.cdc.gov/diabetes/living-with/managing-sick-days.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.cdc.gov/diabetes/living-with/managing-sick-days.html"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.cdc.gov/diabetes/signs-symptoms/diabetes-and-your-skin.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.cdc.gov/diabetes/signs-symptoms/diabetes-and-your-skin.html"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.cdc.gov/flu/highrisk/diabetes.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.cdc.gov/flu/highrisk/diabetes.html"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.celiachia.it/dieta-senza-glutine/gestire-dieta-senza-glutine/i-cereali-vietati/",
@@ -3348,8 +3448,9 @@
     },
     {
       "url": "https://www.ema.europa.eu/en/documents/medicine-qa/questions-answers-outcome-assessment-use-mounjaro-treatment-obstructive-sleep-apnoea_en.pdf",
-      "status": "da_verificare",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ema.europa.eu/en/documents/medicine-qa/questions-answers-outcome-assessment-use-mounjaro-treatment-obstructive-sleep-apnoea_en.pdf"
     },
     {
       "url": "https://www.ema.europa.eu/en/documents/prac-recommendation/prac-recommendations-signals-adopted-26-29-november-2018-prac-meeting_en.pdf",
@@ -3359,8 +3460,9 @@
     },
     {
       "url": "https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf",
-      "status": "da_verificare",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf"
     },
     {
       "url": "https://www.ema.europa.eu/en/documents/referral/metformin-article-31-referral-changes-product-information_en.pdf",
@@ -3379,8 +3481,9 @@
     },
     {
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/betmiga",
-      "status": "da_verificare",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/betmiga"
     },
     {
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evenity",
@@ -3424,9 +3527,8 @@
     },
     {
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wegovy",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wegovy"
+      "status": "da_verificare",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xiapex",
@@ -3460,9 +3562,8 @@
     },
     {
       "url": "https://www.ema.europa.eu/en/news/prac-concludes-eye-condition-naion-very-rare-side-effect-semaglutide-medicines-ozempic-rybelsus-wegovy",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.ema.europa.eu/en/news/prac-concludes-eye-condition-naion-very-rare-side-effect-semaglutide-medicines-ozempic-rybelsus-wegovy"
+      "status": "da_verificare",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://www.epicentro.iss.it/croniche/primo-studio-ita-masld",
@@ -3499,6 +3600,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.epicentro.iss.it/incidenti-domestici/rischi-cadute-anziani"
+    },
+    {
+      "url": "https://www.epicentro.iss.it/passi-argento/dati/cadute",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.epicentro.iss.it/passi-argento/dati/cadute"
     },
     {
       "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/atrial-fibrillation/",
@@ -3568,9 +3675,8 @@
     },
     {
       "url": "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know"
+      "status": "da_verificare",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://www.ferrovieudinecividale.it/tariffe-2020-udine-cividale-del-friuli/#toggle-id-2",
@@ -3596,9 +3702,8 @@
     },
     {
       "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.garanteprivacy.it/faq/fascicolo-sanitario",
@@ -3701,6 +3806,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.gazzettaufficiale.it/eli/id/1981/07/24/081U0388/sg"
+    },
+    {
+      "url": "https://www.gazzettaufficiale.it/eli/id/1998/02/18/098A1210/sg",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/id/1998/02/18/098A1210/sg"
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2001/05/22/001G0242/sg",
@@ -3806,9 +3917,8 @@
     },
     {
       "url": "https://www.gov.gr/en/services/1002241/eggraphe-se-prosopiko-iatro",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gov.gr/en/services/1002241/eggraphe-se-prosopiko-iatro"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.gov.pt/guias/residir-em-portugal",
@@ -3847,6 +3957,11 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.iarc.who.int/news-events/excess-adiposity-and-cancer-evaluating-a-preclinical-clinical-obesity-framework-for-risk-stratification/"
+    },
+    {
+      "url": "https://www.iccu.sbn.it/it/ILL-SBN/informativa-utenti/",
+      "status": "da_verificare",
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://www.idealista.it/sala-stampa/report-prezzo-immobile/affitto/puglia/bari-provincia/bari/",
@@ -4940,9 +5055,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle"
+      "status": "da_verificare",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://www.ireks-kompendium.com/en/flour-analysis/analysis-methods-for-testing-the-protein-quality/alveograph",
@@ -5216,18 +5330,21 @@
     },
     {
       "url": "https://www.mit.gov.it/documentazione/fondo-per-la-morosita-incolpevole",
-      "status": "da_verificare",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mit.gov.it/documentazione/fondo-per-la-morosita-incolpevole"
     },
     {
       "url": "https://www.mit.gov.it/temi/casa",
-      "status": "da_verificare",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mit.gov.it/temi/casa"
     },
     {
       "url": "https://www.mit.gov.it/urp-domande-frequenti",
-      "status": "da_verificare",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mit.gov.it/urp-domande-frequenti"
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
@@ -5252,6 +5369,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/"
+    },
+    {
+      "url": "https://www.museiitaliani.it/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.museiitaliani.it/"
     },
     {
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK481900/",
@@ -5306,6 +5429,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma/types-glaucoma"
+    },
+    {
+      "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/low-vision",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/low-vision"
     },
     {
       "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1800389",
@@ -5689,6 +5818,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art10"
+    },
+    {
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206!vig=",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206!vig="
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-09-14;148",
@@ -6084,6 +6219,24 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.regione.umbria.it/link"
+    },
+    {
+      "url": "https://www.rfi.it/it/stazioni/pagine-stazioni/accessibilita/le-informazioni-sull-assistenza-delle-sale-blu-in-un-click.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.rfi.it/it/stazioni/pagine-stazioni/accessibilita/le-informazioni-sull-assistenza-delle-sale-blu-in-un-click.html"
+    },
+    {
+      "url": "https://www.rfi.it/it/stazioni/pagine-stazioni/servizi-di-qualita/informazioni-al-pubblico/monitor-arrivi-partenze-live.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.rfi.it/it/stazioni/pagine-stazioni/servizi-di-qualita/informazioni-al-pubblico/monitor-arrivi-partenze-live.html"
+    },
+    {
+      "url": "https://www.rnib.org.uk/living-with-sight-loss/independent-living/cooking/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.rnib.org.uk/living-with-sight-loss/independent-living/cooking/"
     },
     {
       "url": "https://www.salute.gov.it/BancheDati/anagrafi/MCR",
@@ -6493,14 +6646,20 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
+      "status": "da_verificare",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www.uffizi.it/avvisi/informazioni-accessibilita-musei",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274"
+      "final_url": "https://www.uffizi.it/avvisi/informazioni-accessibilita-musei"
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "da_verificare",
-      "error": "Remote end closed connection without response"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students"
     },
     {
       "url": "https://www.uslsudest.toscana.it/come-fare-per/assistenza-sanitaria-estero-cittadini-italiani/assistenza-sanitaria-a-italiani-residenti-all-estero-in-occasione-di-temporanei-rientri-in-italia",
@@ -6519,6 +6678,16 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.viaggiaresicuri.it/find-country/country/TUN"
+    },
+    {
+      "url": "https://www.vigilfuoco.it/emergenza-115",
+      "status": "da_verificare",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www.vigilfuoco.it/servizi-ai-cittadini/sicurezza-nel-quotidiano/i-pericoli-dellambiente-naturale",
+      "status": "da_verificare",
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://www.who.int/en/news-room/fact-sheets/detail/healthy-diet",
@@ -6567,12 +6736,6 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www1.agenziaentrate.gov.it/web_app_entrate/agevolazioni_disabilita.html"
-    },
-    {
-      "url": "https://www1.agenziaentrate.gov.it/web_app_entrate/fisco_a_portata_di_click.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www1.agenziaentrate.gov.it/web_app_entrate/fisco_a_portata_di_click.html"
     }
   ]
 }
