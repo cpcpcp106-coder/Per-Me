@@ -13,6 +13,7 @@ window.PerMeCatalogo = (() => {
     ['fisco-semplice.html', 'Fisco semplice'],
     ['casa-autonomia-quotidiana.html', 'Casa e autonomia quotidiana'],
     ['relazioni-cultura-tempo-libero.html', 'Relazioni, cultura e tempo libero'],
+    ['viaggi-piccole-partenze.html', 'Viaggi e piccole partenze'],
     ['tutor-ai.html', 'Tutor AI essenziale'],
     ['diabete-tipo-2.html', 'Diabete tipo 2'],
     ['dieta-mediterranea-scientifica.html', 'Dieta mediterranea scientifica'],
