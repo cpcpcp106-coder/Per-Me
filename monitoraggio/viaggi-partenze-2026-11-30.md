@@ -13,3 +13,11 @@ Indirizzi diretti:
 
 ## Collaudi
 Superati validazione HTML5 delle tre pagine, layout, perimetro nazionale, struttura (4.371 collegamenti interni), audit editoriale, diritti immagini, componente Facebook, verifiche tecniche della sitemap (176 URL) e 19 test dell’app. Superate 58 verifiche Chromium nelle viewport 320 e 390 px, con testo al 200%, foto, contrasto e dimensioni del pulsante, ricerca e lettura offline dopo la sincronizzazione. Prove in browser con schermi simulati, senza telefono fisico.
+
+## Pubblicazione verificata
+
+Unita la [PR #60](https://github.com/cpcpcp106-coder/Per-Me/pull/60) dopo 23 workflow riusciti. Il [deploy GitHub Pages](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/46381548723) ha pubblicato il commit `6c85347`, che include il merge `d2b40b3`.
+
+Il 30 novembre alle 09:26 ora italiana, rubrica, guide, immagini, homepage, app, catalogo, service worker e sitemap hanno risposto HTTP 200. I testi e le fotografie pubbliche coincidono con i file collaudati. Chromium a 390 px ha confermato il caricamento delle foto, i testi alternativi, la destinazione e il contrasto dei pulsanti Facebook. La ricerca pubblica restituisce entrambe le guide. Sitemap XML e TXT riportano gli stessi 176 URL univoci. [Esiti e indirizzi diretti](viaggi-partenze-verifica-pubblica-2026-11-30.json).
+
+Con questa uscita tutte le sei rubriche del piano del 25 novembre risultano pubblicate e verificate.

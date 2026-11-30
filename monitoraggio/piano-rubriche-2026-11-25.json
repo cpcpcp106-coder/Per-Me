@@ -104,7 +104,7 @@
     {
       "nome": "Viaggi e piccole partenze",
       "data_obiettivo": "2026-11-30",
-      "stato": "candidato_al_collaudo",
+      "stato": "pubblicato_verificato",
       "path": "viaggi-piccole-partenze.html",
       "guide": [
         "viaggi-costo-soggiorno-breve.html",
@@ -115,16 +115,20 @@
         "https://cpcpcp106-coder.github.io/Per-Me/viaggi-costo-soggiorno-breve.html",
         "https://cpcpcp106-coder.github.io/Per-Me/viaggi-treno-coincidenze-assistenza.html"
       ],
-      "registro": "monitoraggio/viaggi-partenze-2026-11-30.md"
+      "registro": "monitoraggio/viaggi-partenze-2026-11-30.md",
+      "pr": 60,
+      "verificato_il_utc": "2026-11-30T08:26:17.943Z",
+      "evidenza_pubblica": "monitoraggio/viaggi-partenze-verifica-pubblica-2026-11-30.json"
     }
   ],
   "pianificazione": {
-    "stato": "attiva_verificata",
+    "stato": "completata",
     "dal": "2026-11-26",
     "al": "2026-11-30",
     "esecuzioni": 5,
     "frequenza": "giornaliera",
     "orario": "mattina, indicativamente ore 08:00 Europe/Rome",
-    "criterio": "Prima rubrica incompleta del piano; pubblicazione dopo controlli superati."
+    "criterio": "Prima rubrica incompleta del piano; pubblicazione dopo controlli superati.",
+    "completata_il": "2026-11-30"
   }
 }
