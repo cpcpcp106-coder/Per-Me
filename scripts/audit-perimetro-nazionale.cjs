@@ -19,7 +19,13 @@ assert.match(rubrica,/Schede regionali: soltanto Friuli Venezia Giulia/,'Manca d
 assert.match(rubrica,/<meta name="robots" content="index,follow"/,'Indice non indicizzabile');
 assert.match(about,/in tutta Italia/i,'Pagina progetto senza perimetro nazionale');
 for(const f of ['agevolazioni-guida-03-trasporti-fvg.html','agevolazioni-guida-04-esenzioni-ticket-fvg.html'])assert.match(get(f),/SOLO FRIULI VENEZIA GIULIA — SCHEDA REGIONALE/,'Scheda non marcata come locale: '+f);
-const exceptions=new Set(['agevolazioni-guida-04-esenzioni-ticket-fvg.html']);
+// Il confronto commerciale locale è separato dalle guide nazionali e marcato nel testo visibile.
+const confrontoLocale='spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html';
+const confrontoHtml=get(confrontoLocale);
+assert.match(confrontoHtml,/<p class="eyebrow">SOLO FRIULI VENEZIA GIULIA — CONFRONTO LOCALE<\/p>/,'Confronto prezzi privo di perimetro locale visibile');
+assert.match(confrontoHtml,/<h1>Spesa mediterranea: confronto offerte in Friuli Venezia Giulia<\/h1>/,'Titolo del confronto non territoriale');
+assert.match(confrontoHtml,/Questi prezzi non sono un listino nazionale/,'Manca limite del confronto locale');
+const exceptions=new Set(['agevolazioni-guida-04-esenzioni-ticket-fvg.html',confrontoLocale]);
 for(const file of htmlNames){
  const html=get(file);
  assert.ok(!/Io mi sono appoggiato|mi sono rivolto al CAF UIL|Patronato ITAL UIL|CAF UIL/i.test(html),file+': testo promozionale in una pagina pubblica');

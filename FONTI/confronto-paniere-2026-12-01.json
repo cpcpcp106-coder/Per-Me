@@ -1,0 +1,96 @@
+{
+  "versione": 1,
+  "rilevazione": "2026-12-01",
+  "ambito": "Confronto locale Friuli Venezia Giulia; prezzi non nazionali",
+  "base": {
+    "fonte": "paniere-mediterraneo-2026-11-20.json",
+    "blob_sha": "9d37d09650807ab17b5444fa1eafe894bdfdc8ee",
+    "prodotti": 22,
+    "persone": 2,
+    "giorni": 7,
+    "quantita_usate_eur": "115.19",
+    "confezioni_eur": "149.06"
+  },
+  "prodotti": [
+    {
+      "id": "pollo",
+      "prodotto": "Per Te petto di pollo crudo confezione risparmio",
+      "negozio": "Famila Tricesimo",
+      "prezzo_kg_eur": "7.90",
+      "quantita_usata_g": 600,
+      "peso_confezione_non_accertato": true,
+      "ipotesi_acquisto_g": 1000,
+      "residuo_ipotesi_g": 400,
+      "valido_dal": "2026-11-26",
+      "valido_al": "2026-12-09",
+      "fonte": "https://promo.famila.it/nord-est/punti-vendita/famila-di-tricesimo/promozioni/f25-56pv/prodotti/cod-002025168001-002025168001#P0bb052b2-71f6-4646-bc16-5f3d2ee33dc0"
+    },
+    {
+      "id": "sgombro",
+      "prodotto": "Delicius filetti al naturale",
+      "negozio": "Cicalia catalogo pubblico senza CAP",
+      "peso_netto_g": 125,
+      "peso_sgocciolato_g": 90,
+      "prezzo_scatola_eur": "3.79",
+      "scatole": 4,
+      "quantita_usata_sgocciolata_g": 340,
+      "residuo_sgocciolato_g": 20,
+      "fonte": "https://www.cicalia.com/it/pesce-carne-in-scatola/33013-delicius-sgombro-naturale-gr-125.html",
+      "fonte_peso_sgocciolato": "https://www.bennet.com/Categories/DISPENSA/PESCE-E-CARNE-IN-SCATOLA/SGOMBRI-E-SALMONE-IN-SCATOLA/FIL-SGOMBRO-NAT-DELIC-/p/P_2371508",
+      "fonte_porzione_originale": "https://www.riomare.it/prodotti/filetti-di-sgombro/filetti-di-sgombro-al-naturale/",
+      "disponibilita_cap_non_verificata": true
+    },
+    {
+      "id": "mele",
+      "prodotto": "Mele Fuji, cambio esplicito dalla varietà Golden",
+      "negozio": "DPiù Tarcento, via Matteotti 19",
+      "prezzo_kg_eur": "1.69",
+      "quantita_usata_g": 2100,
+      "ipotesi_acquisto_g": 2100,
+      "peso_acquistabile_non_accertato": true,
+      "valido_dal": "2026-11-30",
+      "valido_al": "2026-12-13",
+      "fonte": "https://dpiu.maxidi.it/punti-vendita/d-tarcento/promozioni/d-ap-27-natale-1-1/prodotti/cod-0858212-mele-fuji"
+    }
+  ],
+  "olio_facoltativo": {
+    "prodotto": "Terre Nostre EVO nuovo raccolto 100% italiano dichiarato",
+    "negozio": "Maxì Family, volantino di insegna; assortimento ad Attimis non accertato",
+    "confezione_ml": 750,
+    "prezzo_confezione_eur": "4.99",
+    "quantita_usata_ml": 280,
+    "residuo_ml": 470,
+    "valido_dal": "2026-11-19",
+    "valido_al": "2026-12-02",
+    "fonte": "https://www.maxisupermercati.it/wp-content/uploads/sites/2/flyers/pdf/1706753_VOL_FAMILY_MAXI_A624_200x280.pdf"
+  },
+  "calcoli_non_arrotondati": {
+    "old_consumed": "115.1937742857142857142857143",
+    "old_packages": "149.06",
+    "other_19_consumed": "71.7887742857142857142857143",
+    "other_19_packages": "102.01",
+    "new_fish_consumed_340g": "14.31777777777777777777777778",
+    "new_fish_bought_4_cans": "15.16",
+    "new_consumed_three_replacements": "94.39555206349206349206349208",
+    "theoretical_minimum_packages": "125.459",
+    "packages_assuming_1kg_chicken_2_1kg_apples": "128.619",
+    "packages_assuming_1kg_chicken_3kg_apples": "130.14",
+    "packages_with_optional_oil": "122.019",
+    "consumed_with_optional_oil": "89.76808539682539682539682541"
+  },
+  "totali_esposti": {
+    "quantita_usate_tre_sostituzioni_eur": "94.40",
+    "confezioni_ipotesi_1kg_pollo_2_1kg_mele_eur": "128.62",
+    "risparmio_confezioni_ipotesi_eur": "20.44",
+    "confezioni_ipotesi_1kg_pollo_3kg_mele_eur": "130.14",
+    "confezioni_ipotesi_con_evo_eur": "122.02",
+    "quantita_usate_con_evo_eur": "89.77"
+  },
+  "limiti": [
+    "Altri 19 prezzi mantenuti al 20 novembre; 18 se si applica anche EVO",
+    "Nessun acquisto",
+    "Nessuna disponibilità a scaffale o consegna al CAP verificata",
+    "Spese di viaggio, spedizione, energia e acqua escluse",
+    "Porzioni della base conservate; menù non validato clinicamente"
+  ]
+}
