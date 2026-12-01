@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-01T09:44:44.029Z",
+  "checked_at_utc": "2026-12-01T10:06:50.426Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 171,
+        "count": 172,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 171,
+        "checked": 172,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 171,
+        "checked": 172,
         "failed": [],
         "errors": []
       }
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "160 pagine salvate per la lettura offline · controllo online 1 dic, 09:45.",
+        "status": "161 pagine salvate per la lettura offline · controllo online 1 dic, 10:07.",
         "stored": {
-          "guides": 160,
-          "updated": "2026-12-01T09:45:52.530Z",
-          "bytes": 3116866,
+          "guides": 161,
+          "updated": "2026-12-01T10:07:52.902Z",
+          "bytes": 3129098,
           "includesNew09": true
         }
       }
@@ -177,7 +177,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 160
+        "count": 161
       }
     },
     {
@@ -1270,6 +1270,12 @@
       "page": "soldi-lavoro.html",
       "violations": [],
       "passes": 27,
+      "incomplete": 2
+    },
+    {
+      "page": "spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html",
+      "violations": [],
+      "passes": 26,
       "incomplete": 2
     },
     {
