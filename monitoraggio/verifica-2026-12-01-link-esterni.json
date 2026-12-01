@@ -1,0 +1,290 @@
+{
+  "checked_at": "2026-12-01T08:29:31.870364+00:00",
+  "tls_validation": true,
+  "results": [
+    {
+      "url": "https://cnas.ro/case-judetene/",
+      "http": 200,
+      "final_url": "https://cnas.ro/case-judetene/",
+      "content_type": "text/html; charset=UTF-8",
+      "x_robots_tag": null,
+      "bytes": 215960,
+      "sha256": "ac0b1415959d1b8275134c7ee63f9693641786146b939aefe5db3acfc4c3230e",
+      "pages": [
+        "pensionati-estero-mete.html"
+      ],
+      "previous_status": "errore_http",
+      "previous_http": 503
+    },
+    {
+      "url": "https://def.finanze.it/DocTribFrontend/executePrintArticolo.do?articolo=Articolo+283&codiceOrdinamento=0000000000002830000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BAD235697-1BA5-40CD-A0A5-05B8CDFE95B0%7D",
+      "http": 503,
+      "error": "HTTP Error 503: Service Unavailable",
+      "pages": [
+        "debiti-guida-08-sovraindebitamento.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://def.finanze.it/DocTribFrontend/getArticoloDetailFromResultList.do?FROM_SEARCH=true&codiceOrdinamento=0000000000005450000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BEA060E5A-203F-4E5E-A6FC-46C2B02F9B3F%7D&idAttoNormativo=%7B57BBB567-1573-4FC0-BD87-BE4D68CB1B5F%7D&numeroArticolo=Articolo+545",
+      "http": 503,
+      "error": "HTTP Error 503: Service Unavailable",
+      "pages": [
+        "debiti-guida-06-fermo-pignoramento.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&codiceOrdinamento=0000000000000670000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BAD235697-1BA5-40CD-A0A5-05B8CDFE95B0%7D",
+      "http": 503,
+      "error": "HTTP Error 503: Service Unavailable",
+      "pages": [
+        "debiti-guida-08-sovraindebitamento.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&codiceOrdinamento=0000000000000690000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BAD235697-1BA5-40CD-A0A5-05B8CDFE95B0%7D",
+      "http": 503,
+      "error": "HTTP Error 503: Service Unavailable",
+      "pages": [
+        "debiti-guida-08-sovraindebitamento.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&codiceOrdinamento=0000000000000740000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BAD235697-1BA5-40CD-A0A5-05B8CDFE95B0%7D",
+      "http": 503,
+      "error": "HTTP Error 503: Service Unavailable",
+      "pages": [
+        "debiti-guida-08-sovraindebitamento.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://def.giustiziatributaria.gov.it/DocTribFrontend/executePrintArticolo.do?articolo=Articolo+617&codiceOrdinamento=0000000000006170000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7B57BBB567-1573-4FC0-BD87-BE4D68CB1B5F%7D",
+      "http": 503,
+      "error": "HTTP Error 503: Service Unavailable",
+      "pages": [
+        "debiti-guida-06-fermo-pignoramento.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://def.giustiziatributaria.gov.it/DocTribFrontend/getArticoloDetailFromResultList.do?codiceOrdinamento=0000000000000549999900002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BE352EC5F-9B93-4D9B-9B29-A203419F29F5%7D&idAttoNormativo=%7B6EBD3529-A5B5-4438-82C1-3BC33F360844%7D",
+      "http": 503,
+      "error": "HTTP Error 503: Service Unavailable",
+      "pages": [
+        "acquisti-recesso-resi-rimborsi.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://def.giustiziatributaria.gov.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&articolo=Articolo+545&codiceOrdinamento=0000000000005450000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7B57BBB567-1573-4FC0-BD87-BE4D68CB1B5F%7D",
+      "http": 503,
+      "error": "HTTP Error 503: Service Unavailable",
+      "pages": [
+        "debiti-guida-06-fermo-pignoramento.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://def.giustiziatributaria.gov.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&articolo=Articolo+546&codiceOrdinamento=0000000000005460000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7B57BBB567-1573-4FC0-BD87-BE4D68CB1B5F%7D",
+      "http": 503,
+      "error": "HTTP Error 503: Service Unavailable",
+      "pages": [
+        "debiti-guida-06-fermo-pignoramento.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://def.giustiziatributaria.gov.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&articolo=Articolo+76&codiceOrdinamento=0000000000000760000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7B79FB509F-FF10-413B-9949-D26DACEF6AAE%7D",
+      "http": 503,
+      "error": "HTTP Error 503: Service Unavailable",
+      "pages": [
+        "agevolazioni-guida-07-patrocinio-spese-stato.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://lexview-int.regione.fvg.it/FontiNormative/xml/xmlLex.aspx?anno=2007&legge=0023&id=art34&fx=art",
+      "http": 200,
+      "final_url": "https://lexview-int.regione.fvg.it/FontiNormative/errore/500.aspx?aspxerrorpath=",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes": 55838,
+      "sha256": "56c8954bae891f1128d900f6e0c841c944d2c26b7758a9ec8ff2e3fd6bafdeb5",
+      "pages": [
+        "agevolazioni-guida-03-trasporti-fvg.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://www.canada.ca/en/grain-commission/services/science/methods/methods-tests-wheat.html",
+      "http": 200,
+      "final_url": "https://www.canada.ca/en/grain-commission/services/science/methods/methods-tests-wheat.html",
+      "content_type": "text/html;charset=utf-8",
+      "x_robots_tag": null,
+      "bytes": 56131,
+      "sha256": "c41df1f24166ee6dfe4540634f8119ffbf8a9b0ed12da9568653e780c6b74579",
+      "pages": [
+        "farine-quale-scegliere.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://www.esur.org/esur-guidelines-2025/",
+      "http": 200,
+      "final_url": "https://www.esur.org/esur-guidelines-2025/",
+      "content_type": "text/html; charset=UTF-8",
+      "x_robots_tag": null,
+      "bytes": 406707,
+      "sha256": "f4e98b452ca042d871f5a057f5e3c85005a05130c76d1b83638751561afbf5e1",
+      "pages": [
+        "salute-guida-04-esami-cardiologici-ecg-eco-holter.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know",
+      "http": 200,
+      "final_url": "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know",
+      "content_type": "text/html; charset=UTF-8",
+      "x_robots_tag": null,
+      "bytes": 36543,
+      "sha256": "6c6a320c9957eeb615d9f08dbf52a30c9b627ce6665b14621799468233459cf8",
+      "pages": [
+        "farine-quale-scegliere.html",
+        "tangzhong-autolisi-biga-poolish.html"
+      ],
+      "previous_status": "errore_http",
+      "previous_http": 404
+    },
+    {
+      "url": "https://www.issalute.it/index.php/la-salute-dalla-a-alla-z-menu/a/assistenza-a-familiari-con-disabilita-caregiver-familiari",
+      "http": 503,
+      "error": "HTTP Error 503: Service Unavailable",
+      "pages": [
+        "caregiver-familiari-anziani-disabilita-legge-104.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://www.issalute.it/index.php/la-salute-dalla-a-alla-z-menu/d/diabete-di-tipo-2?width=wide",
+      "http": 503,
+      "error": "HTTP Error 503: Service Unavailable",
+      "pages": [
+        "diabete-guida-01-cause-sintomi-diagnosi.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://www.mimit.gov.it/it/assistenza/domande-frequenti/le-garanzie-post-vendita-domande-frequenti-faq",
+      "http": 503,
+      "error": "HTTP Error 503: Service Unavailable",
+      "pages": [
+        "acquisti-contratti.html",
+        "acquisti-garanzia-prodotto-difettoso.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/diritti-del-consumatore/diritto-di-recesso",
+      "http": 503,
+      "error": "HTTP Error 503: Service Unavailable",
+      "pages": [
+        "acquisti-contratti.html",
+        "acquisti-recesso-resi-rimborsi.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://www.mit.gov.it/documentazione/fondo-per-la-morosita-incolpevole",
+      "http": 200,
+      "final_url": "https://www.mit.gov.it/documentazione/fondo-per-la-morosita-incolpevole",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes": 115096,
+      "sha256": "dfe4857ff0dc277c4cdd295553f72277a3f18e3eeecbba18c7199e24f03c1259",
+      "pages": [
+        "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://www.mit.gov.it/temi/casa",
+      "http": 200,
+      "final_url": "https://www.mit.gov.it/temi/casa",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes": 111009,
+      "sha256": "42c9a71df095a5b4069f96c9a3d1ff7286a37bbaff582125afa6b83aa1bd5f64",
+      "pages": [
+        "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://www.mit.gov.it/urp-domande-frequenti",
+      "http": 200,
+      "final_url": "https://www.mit.gov.it/urp-domande-frequenti",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "bytes": 239776,
+      "sha256": "c46a7c241248ab20bfe0930b56da14c0e124069bb50eb78c368fc2f36d3721ba",
+      "pages": [
+        "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://www.vigilfuoco.it/emergenza-115",
+      "http": 200,
+      "final_url": "https://www.vigilfuoco.it/emergenza-115",
+      "content_type": "text/html; charset=UTF-8",
+      "x_robots_tag": null,
+      "bytes": 57945,
+      "sha256": "f9946eb05b31d9dcba528e56fba5d438bcefbe7419caeb9e4debca363602ffa0",
+      "pages": [
+        "casa-autonomia-quotidiana.html",
+        "casa-perdita-acqua-rubinetti.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    },
+    {
+      "url": "https://www.vigilfuoco.it/servizi-ai-cittadini/sicurezza-nel-quotidiano/i-pericoli-dellambiente-naturale",
+      "http": 200,
+      "final_url": "https://www.vigilfuoco.it/servizi-ai-cittadini/sicurezza-nel-quotidiano/i-pericoli-dellambiente-naturale",
+      "content_type": "text/html; charset=UTF-8",
+      "x_robots_tag": null,
+      "bytes": 77080,
+      "sha256": "12b8fd421bd7476e0a422c19fbd30b95c6ba3bfb2024bfe5f3d50ff7121bd8ad",
+      "pages": [
+        "casa-perdita-acqua-rubinetti.html"
+      ],
+      "previous_status": "non_verificato_trasporto",
+      "previous_http": null
+    }
+  ]
+}
