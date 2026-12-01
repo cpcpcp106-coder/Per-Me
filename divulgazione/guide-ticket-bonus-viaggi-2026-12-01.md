@@ -1,12 +1,38 @@
 # Comunicazioni social Per Me · 1 dicembre 2026
 
-STATO: 12 bozze, nessuna pubblicazione o invio. Facebook esclusivamente come Pagina Per Me Guide; Instagram @permeguide; Pinterest @permeguide; WhatsApp sul CANALE Per Me. Nessuna programmazione automatica creata.
+STATO aggiornato il 1 dicembre 2026, verifica alle 01/12/2026, 11:05:11 (Europe/Rome): due approfondimenti pubblicati sul sito; 9 annunci pubblicati (3 Facebook, 3 Instagram, 3 Pinterest). I 3 messaggi del CANALE WhatsApp Per Me NON sono stati inviati: WhatsApp Web richiede il collegamento dell'account. Nessuna programmazione automatica creata e nessuna inserzione a pagamento.
 
-Consultati registri social 29/11 e annuncio viaggi 30/11. L’assenza di annunci successivi nei registri non prova che nessuno sia stato pubblicato. Prima di inviare ricontrollare i profili. Per gruppi Facebook verificare prima regole e precedenti: queste bozze sono per i profili del progetto.
+## Registro delle pubblicazioni eseguite
+
+Autorizzazione di Enrico in questa conversazione: «Pubblica tutto ora». Controllati i precedenti sui profili e nella libreria contenuti Meta prima degli invii.
+
+| Argomento | Facebook · Pagina Per Me | Instagram · @permeguide | Pinterest · @permeguide | Canale WhatsApp |
+|---|---|---|---|---|
+| Esenzioni ticket | [Pubblicato](https://www.facebook.com/PerMeGuide/posts/pfbid0CmTfQKXnvfGamHv4kt9w6pLG8fDpb5FbxUFHrTGYmXbPjdNA3XniVanGWFRGU2eyl) | [Pubblicato](https://www.instagram.com/p/DgZskAhQ-5k/?fbclid=IwY2xjawV7ertleHRuA2FlbQIxMABwZG9mA3NydGMGYXBwX2lkDzUxNDc3MTU2OTIyODA2MQABHxWacaMaK0_o1cDY6QHdOOWGWzDLdQN67RD1iBEkp1wCinv1xSGH5wyclqId_aem_B149TxxxqavP-UzZD_uyJg) | [Pubblicato](https://it.pinterest.com/pin/269441990205899443/) | NON INVIATO · account da collegare |
+| Bonus bollette e TARI | [Pubblicato](https://www.facebook.com/PerMeGuide/posts/pfbid038295rBgjUnRDu6oNVkRtkZQYVcuowEo3ZMwmVTJwAXcddZbCsRxKXGqsDD2PUS44l) | [Pubblicato](https://www.instagram.com/p/DgZszttwm5_/?fbclid=IwY2xjawV7eoxleHRuA2FlbQIxMABwZG9mA3NydGMGYXBwX2lkDzUxNDc3MTU2OTIyODA2MQABHzd9wcAtEun_I2miTIPVzPFeK5nvWIBAx2GPcA13BjeplH0tttkvzr2ge_Nj_aem_E3ZC9BlOLrOVB1U1dbP-gw) | [Pubblicato](https://it.pinterest.com/pin/269441990205899529/) | NON INVIATO · account da collegare |
+| Viaggi brevi | [Pubblicato](https://www.facebook.com/PerMeGuide/posts/pfbid02p2JuZrHkHVKtg2TQ5xgPg9tBiKm8PeMhiaMKmU3e9xnEbnRSTYuHg84Q6atdHbBzl) | [Pubblicato](https://www.instagram.com/p/DgZtq8nwqyn/?fbclid=IwY2xjawV7emVleHRuA2FlbQIxMABwZG9mA3NydGMGYXBwX2lkDzUxNDc3MTU2OTIyODA2MQABH9Q1NaNG_lF4dX3tUAX9DQqJYgM5fC4H_YwopzdiBBAFjggbAEygUE7OWOHy_aem_ATvxgb09iyUFL3dI6EJbuw) | [Pubblicato](https://it.pinterest.com/pin/269441990205899569/) | NON INVIATO · account da collegare |
+
+Conferme: tre invii Meta con esito «Il tuo post è stato pubblicato» e tre righe nella scheda Pubblicati, ciascuna con Facebook, Instagram e «Con cross-posting». ID Meta/Facebook: ticket 122104139012542978; bonus 122104139504542978; viaggi 122104140182542978. Anteprime rilette e collegamenti pubblici aperti. Per Instagram la verifica del contenuto si basa anche sull'anteprima autenticata Meta; la consultazione pubblica può mostrare un invito all'accesso.
+
+I tre Pin sono presenti nel profilo e sono stati aperti singolarmente: titolo, autore e destinazione corretti. Foto e testi alternativi inseriti in tutti gli invii. Per il Pin Viaggi selezionate le dichiarazioni immagine IA e persona generata; etichetta «AI modified» visibile. Nessun prodotto associato; suggerimenti di prodotti simili disattivati nei tre nuovi Pin.
+
+**Adattamento del testo Viaggi:** Meta ha mostrato «0 link rimanenti» e il comando Pubblica disabilitato. Il post Facebook rimanda al collegamento già presente nella sezione «In breve» della Pagina; Instagram al link in bio. Il testo effettivo è conservato qui sotto. Nessun annuncio duplicato durante le prove del modulo.
+
+### Pubblicazione delle due guide
+
+[PR #61](https://github.com/cpcpcp106-coder/Per-Me/pull/61) integrata, commit 4603e95987dcff9a9a5aa02946814e00f1b74561. [Deployment completato](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/46619453774). [Collaudo browser successivo al merge riuscito](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/46619422354).
+
+Verifica sul sito pubblico: HTTP 200 per entrambe le guide, nuove sezioni presenti, foto Pexels caricate nel browser con larghezza naturale 1400 pixel e collegamenti alla Pagina Facebook presenti. Le due guide Viaggi erano già pubblicate e non sono state duplicate.
+
+### WhatsApp: blocco ancora aperto
+
+I tre testi seguenti restano pronti per il CANALE Per Me. Nessun messaggio inviato e nessuna conferma di pubblicazione manuale attribuita a Enrico. WhatsApp Web mostra l'accesso tramite QR o numero di telefono. Riprendere dopo il collegamento dell'account, ricontrollando prima gli ultimi messaggi del canale.
+
+Storico iniziale: consultati i registri social del 29–30 novembre. Durante l'esecuzione sono stati ricontrollati i profili e la libreria contenuti Meta. Gli invii di questo registro riguardano i profili del progetto, non i gruppi Facebook.
 
 ## Ticket: ISEE, redditi e codici di esenzione
 
-Aggiornamento preparato. Annunci da usare dopo la pubblicazione e la verifica dell’approfondimento.
+Approfondimento pubblicato e verificato sul sito. Annunci Facebook, Instagram e Pinterest pubblicati; messaggio WhatsApp ancora non inviato.
 
 Foto: foto editoriale Pexels 4266930 già usata nella guida
 Testo alternativo: Una donna conversa con un professionista sanitario che consulta un tablet.
@@ -60,11 +86,11 @@ https://cpcpcp106-coder.github.io/Per-Me/agevolazioni-guida-04-esenzioni-ticket-
 
 Foto illustrativa: Cedric Fauntleroy / Pexels. Nessuna approvazione attribuita alle persone ritratte.
 
-Instagram: verificare che il link in bio conduca alla homepage prima di usare questa dicitura. Pinterest per Viaggi: dichiarare immagine IA e persone generate; mantenere destinazione corretta, senza prodotti associati.
+Verificato il collegamento alla homepage nel profilo Instagram. Destinazioni dei Pin controllate; dichiarazioni IA selezionate per Viaggi.
 
 ## Bonus bollette e TARI: i controlli di dicembre
 
-Aggiornamento preparato. Annunci da usare dopo la pubblicazione e la verifica dell’approfondimento.
+Approfondimento pubblicato e verificato sul sito. Annunci Facebook, Instagram e Pinterest pubblicati; messaggio WhatsApp ancora non inviato.
 
 Foto: foto editoriale Pexels 7545331 già usata nella guida
 Testo alternativo: Una donna anziana controlla documenti seduta al tavolo di casa.
@@ -116,11 +142,11 @@ https://cpcpcp106-coder.github.io/Per-Me/agevolazioni-guida-02-bonus-sociali.htm
 
 Foto illustrativa: SHVETS production / Pexels. Nessuna approvazione attribuita alla persona ritratta.
 
-Instagram: verificare che il link in bio conduca alla homepage prima di usare questa dicitura. Pinterest per Viaggi: dichiarare immagine IA e persone generate; mantenere destinazione corretta, senza prodotti associati.
+Verificato il collegamento alla homepage nel profilo Instagram. Destinazioni dei Pin controllate; dichiarazioni IA selezionate per Viaggi.
 
 ## Viaggi brevi: costi completi e treni con cambio
 
-Le due guide sono già pubblicate e ricontrollate. Testi preparati; nessun invio effettuato. Prima dell’invio ricontrollare eventuali annunci successivi ai registri disponibili.
+Le due guide sono già pubblicate e ricontrollate. Annunci Facebook, Instagram e Pinterest pubblicati; messaggio WhatsApp ancora non inviato.
 
 Foto: assets/viaggi-costi-originale.webp
 Testo alternativo: Due adulti preparano un viaggio al tavolo con una mappa e un quaderno.
@@ -132,7 +158,7 @@ Quanto costa davvero una piccola partenza? Il biglietto o il pieno sono solo una
 Su Per Me trovi due guide gratuite: una aiuta a confrontare treno e auto includendo trasferimenti, soggiorno e spese sul posto; l’altra spiega cosa controllare su coincidenze, biglietti e assistenza in stazione.
 
 L’esempio di spesa è inventato e serve a capire il calcolo: non è un’offerta di viaggio.
-https://cpcpcp106-coder.github.io/Per-Me/viaggi-piccole-partenze.html
+Apri il sito dal collegamento nella sezione «In breve» di questa Pagina e scegli «Viaggi e piccole partenze».
 
 Immagine illustrativa originale generata con intelligenza artificiale per Per Me.
 
@@ -145,7 +171,6 @@ Trasporto, trasferimenti, camera, pasti e spostamenti sul posto: la guida di Per
 Guide gratuite, con un esempio di budget inventato e fonti istituzionali.
 
 Apri Per Me dal link in bio → «Viaggi e piccole partenze».
-https://cpcpcp106-coder.github.io/Per-Me/viaggi-piccole-partenze.html
 
 #PerMeGuide #ViaggiBrevi #ViaggiareInTreno
 
@@ -174,5 +199,5 @@ https://cpcpcp106-coder.github.io/Per-Me/viaggi-piccole-partenze.html
 
 Immagine illustrativa originale generata con intelligenza artificiale per Per Me.
 
-Instagram: verificare che il link in bio conduca alla homepage prima di usare questa dicitura. Pinterest per Viaggi: dichiarare immagine IA e persone generate; mantenere destinazione corretta, senza prodotti associati.
+Verificato il collegamento alla homepage nel profilo Instagram. Destinazioni dei Pin controllate; dichiarazioni IA selezionate per Viaggi.
 
