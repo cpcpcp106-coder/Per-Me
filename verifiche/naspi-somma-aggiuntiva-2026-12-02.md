@@ -18,4 +18,12 @@ Superati controllo struttura e 4.395 collegamenti locali (171 pagine), controllo
 
 Destinazione: https://cpcpcp106-coder.github.io/Per-Me/lavoro-guida-11-naspi-domanda-scadenze.html#somma-aggiuntiva
 
-Verifica pubblica: in attesa di deployment. Nessun annuncio social inviato con questo aggiornamento della guida.
+Pubblicato e verificato il 2 dicembre 2026. La pagina pubblica restituisce HTTP 200 e mostra la nuova sezione, la data di aggiornamento, la foto caricata e il pulsante Facebook. Provato nel browser il collegamento iniziale alla sezione aggiornata.
+
+Commit di contenuto: https://github.com/cpcpcp106-coder/Per-Me/commit/9598ff4fe408c15ca7bc9faab3bdff2a8effd1fc
+
+Deployment completato: https://github.com/cpcpcp106-coder/Per-Me/actions/runs/46856015072
+
+Controlli automatici: 21 workflow già completati con successo, compresi audit editoriale, struttura, indicizzabilità e diritti immagini. Anche il passo «Test browser responsive, WCAG automatizzati, sincronizzazione e offline» del [collaudo browser](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/46855964635) è superato; al momento di questa annotazione prosegue la scansione generale di tutte le destinazioni esterne, distinta dalla verifica delle tre fonti INPS di questa integrazione già conclusa.
+
+Nessun annuncio social inviato con questo aggiornamento della guida.
