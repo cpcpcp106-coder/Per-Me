@@ -1,0 +1,37 @@
+{
+  "verificato_il": "2026-12-02",
+  "guida": "lavoro-guida-11-naspi-domanda-scadenze.html",
+  "ambito": "Integrazione editoriale sulla somma aggiuntiva non imponibile per il 2026; non revisione completa dei precedenti capitoli.",
+  "fonti": [
+    {
+      "url": "https://www.inps.it/",
+      "titolo": "Prestazioni non pensionistiche, somma aggiuntiva e servizio di rinuncia",
+      "riscontro": "Avviso INPS: termine di rinuncia prorogato al 9 dicembre 2026; richiamo a chi prevede reddito complessivo 2026 oltre 20.000 euro; pagamento dopo tale termine.",
+      "http": 200,
+      "nota": "Avviso temporaneo in pagina iniziale, verificato sul contenuto acquisito il 2 dicembre."
+    },
+    {
+      "url": "https://www.inps.it/content/inps-site/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.somma-non-imponibile-sulle-prestazioni-non-pensionistiche-indicazioni.html",
+      "riscontro": "Notizia INPS 10 novembre 2026, messaggio 3649: inclusione NASpI a tassazione ordinaria; riconoscimento automatico salvo rinuncia e condizioni; decorrenza delle somme maturate dal 1 gennaio 2026, anche per prestazioni cessate.",
+      "http": 200
+    },
+    {
+      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.trattamento-integrativo---rinuncia.html",
+      "riscontro": "Servizio Benefici Fiscali – Rinuncia: somma aggiuntiva per reddito complessivo fino a 20.000 euro; utilizzo dei dati disponibili INPS; recupero in dichiarazione se spettante dopo rinuncia.",
+      "http": 200
+    }
+  ],
+  "esempio": {
+    "classificazione": "IPOTESI DIDATTICA INVENTATA",
+    "stipendio_imponibile": 14000,
+    "naspi_imponibile": 8000,
+    "somma": 22000,
+    "condizioni": "Assenza di ulteriori redditi e rettifiche fiscali; nessuna valutazione individuale."
+  },
+  "foto": {
+    "file": "assets/lavoro-guida-11-naspi-domanda-scadenze-originale.webp",
+    "provenienza": "Generazione originale ChatGPT già documentata; nessun nuovo materiale di terzi",
+    "registro": "FONTI/immagini-completamento-guide-2026-11-10.json",
+    "verifica": "Foto esaminata; audit diritti immagini superato il 2 dicembre 2026."
+  }
+}
