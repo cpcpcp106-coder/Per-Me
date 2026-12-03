@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-03T12:40:39.704Z",
+  "checked_at_utc": "2026-12-03T18:01:25.942Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 172,
+        "count": 173,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 172,
+        "checked": 173,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 172,
+        "checked": 173,
         "failed": [],
         "errors": []
       }
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "161 pagine salvate per la lettura offline · controllo online 3 dic, 12:41.",
+        "status": "162 pagine salvate per la lettura offline · controllo online 3 dic, 18:02.",
         "stored": {
-          "guides": 161,
-          "updated": "2026-12-03T12:41:36.612Z",
-          "bytes": 3152279,
+          "guides": 162,
+          "updated": "2026-12-03T18:02:32.245Z",
+          "bytes": 3160478,
           "includesNew09": true
         }
       }
@@ -177,7 +177,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 161
+        "count": 162
       }
     },
     {
@@ -249,6 +249,121 @@
           390
         ]
       }
+    },
+    {
+      "name": "pensione_nucleo_calcoli",
+      "result": "PASS",
+      "details": {
+        "passed": 54,
+        "failed": 0,
+        "failures": []
+      }
+    },
+    {
+      "name": "pensione_tre_esempi",
+      "result": "PASS",
+      "details": "Risultati identici alla guida; 12 mesi di spese e pensione annua comprensiva delle mensilità."
+    },
+    {
+      "name": "pensione_modifica_ed_errori",
+      "result": "PASS",
+      "details": "Affitto modificato; campo vuoto sospende i risultati anche cambiando scenario; correzione torna al campo pertinente."
+    },
+    {
+      "name": "pensione_ipotesi_separate",
+      "result": "PASS",
+      "details": "Prestazioni da verificare escluse dal margine; riserva separata dai costi; cambio del netto annulla la dichiarazione di verifica."
+    },
+    {
+      "name": "pensione_copia_riaperta_offline",
+      "result": "PASS",
+      "details": {
+        "bytes": 470359,
+        "picturesEmbedded": 2,
+        "networkRequests": 0,
+        "mode": "File HTML realmente scaricato e riaperto in Chromium senza rete, con dati e immagini."
+      }
+    },
+    {
+      "name": "pensione_larghezza_320_testo_100",
+      "result": "PASS",
+      "details": {
+        "viewport": 320,
+        "document": 320
+      }
+    },
+    {
+      "name": "pensione_larghezza_390_testo_100",
+      "result": "PASS",
+      "details": {
+        "viewport": 390,
+        "document": 390
+      }
+    },
+    {
+      "name": "pensione_larghezza_768_testo_100",
+      "result": "PASS",
+      "details": {
+        "viewport": 768,
+        "document": 768
+      }
+    },
+    {
+      "name": "pensione_larghezza_1280_testo_100",
+      "result": "PASS",
+      "details": {
+        "viewport": 1280,
+        "document": 1280
+      }
+    },
+    {
+      "name": "pensione_larghezza_320_testo_200",
+      "result": "PASS",
+      "details": {
+        "viewport": 320,
+        "document": 320
+      }
+    },
+    {
+      "name": "pensione_larghezza_390_testo_200",
+      "result": "PASS",
+      "details": {
+        "viewport": 390,
+        "document": 390
+      }
+    },
+    {
+      "name": "pensione_foto_facebook_accessibilita",
+      "result": "PASS",
+      "details": {
+        "photoLoaded": true,
+        "facebookTargetHeight": 56.171875
+      }
+    },
+    {
+      "name": "pensione_percorso_da_index.html",
+      "result": "PASS",
+      "details": "http://127.0.0.1:8765/calcolatore-pensione-italia-estero.html"
+    },
+    {
+      "name": "pensione_percorso_da_modelli-e-strumenti.html",
+      "result": "PASS",
+      "details": "http://127.0.0.1:8765/calcolatore-pensione-italia-estero.html"
+    },
+    {
+      "name": "pensione_percorso_da_pensionati-estero.html",
+      "result": "PASS",
+      "details": "http://127.0.0.1:8765/calcolatore-pensione-italia-estero.html"
+    },
+    {
+      "name": "pensione_percorso_da_pensionati-estero-budget.html",
+      "result": "PASS",
+      "details": "http://127.0.0.1:8765/calcolatore-pensione-italia-estero.html"
+    },
+    {
+      "name": "pensione_javascript_senza_errori",
+      "result": "PASS",
+      "details": []
     },
     {
       "name": "published_home",
@@ -437,6 +552,12 @@
       "violations": [],
       "passes": 30,
       "incomplete": 2
+    },
+    {
+      "page": "calcolatore-pensione-italia-estero.html",
+      "violations": [],
+      "passes": 30,
+      "incomplete": 1
     },
     {
       "page": "caregiver-familiari-anziani-disabilita-legge-104.html",
@@ -1379,6 +1500,12 @@
       "violations": [],
       "passes": 30,
       "incomplete": 0
+    },
+    {
+      "page": "calcolatore-pensione-390",
+      "violations": [],
+      "passes": 30,
+      "incomplete": 1
     }
   ],
   "page_errors": [],

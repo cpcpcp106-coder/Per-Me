@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-03T12:44:01.929090+00:00",
+  "date_utc": "2026-12-03T18:04:28.433516+00:00",
   "scope": {
-    "pages": 181,
-    "unique_external_urls": 1155,
-    "occurrences": 3118
+    "pages": 182,
+    "unique_external_urls": 1156,
+    "occurrences": 3123
   },
   "counts": {
-    "raggiungibile": 984,
-    "non_verificato_trasporto": 21,
-    "bloccato_o_riservato": 147,
-    "errore_http": 3
+    "bloccato_o_riservato": 148,
+    "raggiungibile": 988,
+    "non_verificato_trasporto": 18,
+    "errore_http": 2
   },
   "results": [
     {
@@ -125,8 +125,9 @@
     },
     {
       "url": "https://agriculture.ec.europa.eu/farming/crops/olive-oil_it",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://agriculture.ec.europa.eu/farming/crops/olive-oil_it",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
         "dieta-mediterranea-scientifica.html"
@@ -353,8 +354,9 @@
     },
     {
       "url": "https://ca-venezia.giustizia.it/it/patrocinio_civile.page",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://ca-venezia.giustizia.it/it/patrocinio_civile.page",
       "pages": [
         "agevolazioni-guida-07-patrocinio-spese-stato.html"
       ]
@@ -414,8 +416,9 @@
     },
     {
       "url": "https://consfrancoforte.esteri.it/it/news/dal_consolato/2026/10/pagamento-delle-pensioni-inps-allestero-campagna-di-accertamento-dellesistenza-in-vita/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://consfrancoforte.esteri.it/it/news/dal_consolato/2026/10/pagamento-delle-pensioni-inps-allestero-campagna-di-accertamento-dellesistenza-in-vita/",
       "pages": [
         "pensionati-estero-trasferimento.html",
         "pensionati-estero.html"
@@ -423,8 +426,9 @@
     },
     {
       "url": "https://consfrancoforte.esteri.it/wp-content/uploads/2026/10/INPS2026_Messaggio-n.2825_Accertamento.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error [Errno 111] Connection refused>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://consfrancoforte.esteri.it/wp-content/uploads/2026/10/INPS2026_Messaggio-n.2825_Accertamento.pdf",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -478,7 +482,7 @@
     {
       "url": "https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&codiceOrdinamento=0000000000000670000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BAD235697-1BA5-40CD-A0A5-05B8CDFE95B0%7D",
       "status": "non_verificato_trasporto",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html",
@@ -515,7 +519,7 @@
     {
       "url": "https://def.giustiziatributaria.gov.it/DocTribFrontend/getArticoloDetailFromResultList.do?codiceOrdinamento=0000000000000549999900002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BE352EC5F-9B93-4D9B-9B29-A203419F29F5%7D&idAttoNormativo=%7B6EBD3529-A5B5-4438-82C1-3BC33F360844%7D",
       "status": "non_verificato_trasporto",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
       "pages": [
         "acquisti-recesso-resi-rimborsi.html"
       ]
@@ -640,8 +644,9 @@
     },
     {
       "url": "https://disabilita.regione.fvg.it/it/schede/contributi_agevolazioni/fondo-caregiver",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://disabilita.regione.fvg.it/it/schede/contributi_agevolazioni/fondo-caregiver",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html",
         "caregiver-familiari-fvg-contributi.html"
@@ -1493,6 +1498,15 @@
       ]
     },
     {
+      "url": "https://github.com/cpcpcp106-coder/Per-Me/blob/main/pensionati-estero-budget.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://github.com/cpcpcp106-coder/Per-Me/blob/main/pensionati-estero-budget.html",
+      "pages": [
+        "calcolatore-pensione-italia-estero.html"
+      ]
+    },
+    {
       "url": "https://github.com/cpcpcp106-coder/Per-Me/commits/main/",
       "status": "raggiungibile",
       "http": 200,
@@ -2130,6 +2144,7 @@
         "aoi-invalidita-civile-differenze.html",
         "assegno-ordinario-invalidita-requisiti-conferma.html",
         "bonus-mamme-2026-domanda-requisiti.html",
+        "calcolatore-pensione-italia-estero.html",
         "caregiver-familiari-anziani-disabilita-legge-104.html",
         "caregiver-familiari-fvg-contributi.html",
         "casa-autonomia-quotidiana.html",
@@ -2414,7 +2429,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-350299792:1796301795034715",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1694914885:1796321030455389",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3475,6 +3490,7 @@
         "aoi-invalidita-civile-differenze.html",
         "assegno-ordinario-invalidita-requisiti-conferma.html",
         "bonus-mamme-2026-domanda-requisiti.html",
+        "calcolatore-pensione-italia-estero.html",
         "caregiver-familiari-anziani-disabilita-legge-104.html",
         "caregiver-familiari-fvg-contributi.html",
         "casa-autonomia-quotidiana.html",
@@ -6483,7 +6499,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=5af8aeb3-b2a1-4cf1-80fc-2d5a2a292d52&ssb=53509298085&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=60d0b502-dcxq-4bdc-a5d5-e538c6871494&ssk=botmanager_support@radware.com&ssm=64393784959998841107720783451517&ssn=d9d2fc3cbfdabfda9e9592ec1e87abdb0e14e81d2ccd-e691-43d0-9e3efe&sso=d768529f-93fd565a6375bc24f52d42ea7e5775eb62855f39a799b766&ssp=83575514801796374067179635688371892&ssq=63898390181941456251801819909940497397486&ssr=MjAuMy4xODkuMjUx&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBlODFkMmNjZC1lNjkxLTQzZDAtOTI5Zi05M2ZkNTY1YTYzNzUxLTE3OTYzMDE4MTk5NDgwLTAwNTY4NTUxODI3MTU5YzkzZWYxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGUzYTg0NjkwLWFkY2ItNGQzNC1iOWZhLTEzMWViNWI1ZmY2YzEtMTc5NjMwMTgxOTk0ODAtMDEwYzM3YTk2M2U1NjhmZWZmMTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=714be7f3-34e8-4951-a3fb-933138a3ba55&ssb=50641263960&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=1aed834a-dcxq-4851-b27b-ab5fff13db5d&ssk=botmanager_support@radware.com&ssm=71255211281383127105349957008027&ssn=493d0a7d962bddb64da96878302cb9e7ed91617881ff-6a9a-48c9-ab8b48&sso=1d35cf70-4ea4b502445c4ab5ea2e2f0685a6c14b7f6a5e96b74cbbf9&ssp=94924899191796381613179632597851241&ssq=34603482104944787369121049415162351267947&ssr=NjguMTU0LjEyNi4yNDI=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMDRlZDFhMGUtNTRiMi00M2I0LTgwNzktY2NlMDNmYWIzZjY1MS0xNzk2MzIxMDQ5NDQwMC0wMTBjMWI0MzNhNmQzOWM4NzY5MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDYxNzg4MWZmLTZhOWEtNDhjOS1hZjcwLTRlYTRiNTAyNDQ1YzEtMTc5NjMyMTA0OTQ0MDAtMDA1NjE3ZDBlNDdiNDZjYTg5MTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -6557,6 +6573,7 @@
         "assegno-ordinario-invalidita-requisiti-conferma.html",
         "bonus-mamme-2026-domanda-requisiti.html",
         "bonus-mamme-2026-domanda-requisiti.html",
+        "calcolatore-pensione-italia-estero.html",
         "caregiver-familiari-anziani-disabilita-legge-104.html",
         "caregiver-familiari-anziani-disabilita-legge-104.html",
         "caregiver-familiari-fvg-contributi.html",
@@ -9133,9 +9150,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -9155,6 +9171,7 @@
         "aoi-invalidita-civile-differenze.html",
         "assegno-ordinario-invalidita-requisiti-conferma.html",
         "bonus-mamme-2026-domanda-requisiti.html",
+        "calcolatore-pensione-italia-estero.html",
         "caregiver-familiari-anziani-disabilita-legge-104.html",
         "caregiver-familiari-fvg-contributi.html",
         "casa-autonomia-quotidiana.html",
@@ -9339,9 +9356,8 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
@@ -9830,8 +9846,9 @@
     },
     {
       "url": "https://www.museiitaliani.it/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.museiitaliani.it/",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html"
@@ -12042,9 +12059,8 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
