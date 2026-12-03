@@ -265,3 +265,11 @@ Le esclusioni dei 79 gruppi della precedente campagna «Pensionati all’estero�
 ## Esito della ricognizione iniziale
 
 **Prima della successiva autorizzazione non erano state inviate nuove iscrizioni o comunicazioni.** L’esito di quella fase era l’elenco verificato e qualificato; la successiva esecuzione è riportata all’inizio di questo documento. Nessuna collaborazione, revisione indipendente o approvazione di Per Me attribuita ai gestori dei gruppi.
+
+## Completamento operativo su tutte le venti regioni
+
+Dopo «Completa» è stata svolta una verifica per ciascuna delle venti regioni, con riesame dei registri storici e delle condizioni correnti dei gruppi. Diciotto ulteriori adesioni della Pagina sono confermate. Diciassette nuovi annunci iniziano con il ringraziamento individuale: sedici pubblicati e uno in moderazione. La campagna della rubrica passa da 40 a 57 invii verificati. Per il nuovo annuncio risultano 19 regioni con almeno un post visibile e la Sicilia con invii a Catania e Palermo ancora in moderazione.
+
+L’ulteriore gruppo Annunci Palermo 💯 richiede cinque inviti nel questionario prima di partecipare: non effettuati; ringraziamento aperto. I dettagli, le nuove destinazioni, i collegamenti ai post, le esclusioni e il significato limitato della copertura regionale sono nel [registro delle venti regioni](copertura-facebook-20-regioni-2026-12-03.md). I conteggi precedenti nel documento descrivono le rispettive fasi storiche, non il risultato del completamento.
+
+Le condizioni dei gruppi non sono state aggirate con il profilo personale; nessuna spesa, invito a contatti, messaggio privato o nuovo account esterno.
