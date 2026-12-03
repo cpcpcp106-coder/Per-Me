@@ -49,3 +49,27 @@ Testo introduttivo degli altri:
 Il seguito presenta quattro pagine su pratiche, pensione, assistenza sanitaria, bilancio personale e domande da fare prima di scegliere una destinazione; precisa la data delle nuove sezioni e la natura didattica degli esempi, mantiene la distinzione dalle date storiche dei prezzi e include il link diretto. Origine IA e persone immaginarie dichiarate nel testo.
 
 Nessuna spesa, inserzione o pubblicazione sul profilo personale.
+
+## Aggiornamento verificato: 18 invii
+
+Ricognizione completata sui 126 gruppi: 90 pagine Informazioni/regole lette; 36 gruppi scartati già per il tema esplicito nel nome. Per questo annuncio sono stati individuati 47 gruppi idonei e 79 esclusi per regole o ambito. Dei 47, diciotto sono stati raggiunti e verificati: **5 annunci visibili, 13 in moderazione**. Gli altri invii sono ancora in corso.
+
+| Gruppo | Stato verificato | Collegamento di verifica |
+| --- | --- | --- |
+| PUBBLICITA’ TRENTINO | In moderazione, nuovo annuncio osservato | https://www.facebook.com/groups/PUBBLICITA.TRENTINO/my_pending_content |
+| Brescia, Verona e Mantova — Eventi e pubblicità | In moderazione, nuovo annuncio osservato | https://www.facebook.com/groups/3364004217156170/my_pending_content |
+| Lombardia Eventi, Pubblicità e Annunci | In moderazione, nuovo annuncio osservato | https://www.facebook.com/groups/1560093960721561/my_pending_content |
+| Catania Notizie Annunci | In moderazione, nuovo annuncio osservato | https://www.facebook.com/groups/catanianotizieannunci/my_pending_content/ |
+| Pensioni Ultime novità | In moderazione, messaggio esplicito sul nuovo post | https://www.facebook.com/groups/542316829446785/ |
+| Risparmiare a 360° | Pubblicato, osservato nel profilo della Pagina nel gruppo | https://www.facebook.com/groups/1511051245697011/user/61566289361135/ |
+| Blogger Italiani | In moderazione, nuovo annuncio osservato | https://www.facebook.com/groups/worldinblog/my_pending_content/ |
+| FORZA DEI CONSUMATORI | In moderazione, nuovo annuncio osservato | https://www.facebook.com/groups/490029181094105/my_pending_content/ |
+| GRUPPO TUTELA CONSUMATORI | In moderazione, nuovo annuncio osservato | https://www.facebook.com/groups/603454806699150/my_pending_content/ |
+| Questa è Brunico; compravendite, eventi, discussioni, info | In moderazione, messaggio esplicito sul nuovo post | https://www.facebook.com/groups/2100872140197478/user/61566289361135/ |
+| SEI DI LENDINARA SE... FREE! | In moderazione, nuovo annuncio osservato | https://www.facebook.com/groups/334205651670565/my_pending_content/ |
+| Sei di Maniago se... vuoi far pubblicità alla tua attività | In moderazione, nuovo annuncio osservato | https://www.facebook.com/groups/1772330809651855/my_pending_content/ |
+| Sei di Pergine se... | Pubblicato, osservato nel profilo della Pagina nel gruppo | https://www.facebook.com/groups/218467015023301/user/61566289361135/ |
+| Bressanone - Brixen News | In moderazione, nuovo annuncio osservato | https://www.facebook.com/groups/1525044207912984/my_pending_content/ |
+| SEI DI GRADISCA D’ISONZO SE... | Pubblicato, osservato nel profilo della Pagina nel gruppo | https://www.facebook.com/groups/661901623889373/user/61566289361135/ |
+
+I primi tre invii (Pensionati italiani all’estero, Fai conoscere il tuo blog e Blogger Community Italia) restano come nella tabella iniziale. Questo aggiornamento risolve le quattro visibilità prima non accertate. La coda di Gradisca contiene un vecchio post del 20 novembre; l’annuncio del 3 dicembre è invece visibile nel profilo della Pagina nel gruppo. Non dedurre la moderazione del nuovo annuncio dalla sola presenza di una vecchia coda.
