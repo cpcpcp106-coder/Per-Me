@@ -1,6 +1,6 @@
 # Pensionati all’estero — gruppi Facebook, 3 dicembre 2026
 
-**Lavoro in corso.** Autorizzazione di Enrico: «Pubblica la notifica su tutti i gruppi a cui iscritti». Operazioni esclusivamente come Pagina Per Me / PerMeGuide.
+**Sessione conclusa: 40 annunci inviati, 14 visibili e 26 in moderazione.** I motivi dei non invii sono documentati nello stato finale in fondo. Le sezioni intermedie conservano lo stato osservato durante il lavoro. Autorizzazione di Enrico: «Pubblica la notifica su tutti i gruppi a cui iscritti». Operazioni esclusivamente come Pagina Per Me / PerMeGuide.
 
 Rubrica: https://cpcpcp106-coder.github.io/Per-Me/pensionati-estero.html
 
@@ -100,3 +100,68 @@ Le otto copie del gruppo Vicenza e delle altre sette destinazioni del medesimo i
 Il selettore di cross-posting non esponeva Treviso e altri gruppi con partecipazione ancora in revisione. L’invio diretto come Pagina ha funzionato per Treviso, Rovereto e Cordenons, con conferma di moderazione e successivo limite dei contenuti pendenti. Non sono stati aggiunti altri post nei tre gruppi.
 
 **Lavoro ancora in corso:** rispetto ai 47 gruppi inizialmente classificati come idonei restano 17 invii da completare o riclassificare dopo i controlli correnti. Non si dichiarano raggiunti tutti i gruppi iscritti. Le nuove adesioni della ricerca nazionale sono documentate separatamente.
+
+## Stato finale della sessione: 40 invii verificati
+
+**40 annunci distinti inviati come Pagina Per Me: 14 visibili e 26 in moderazione.** Dei 14 visibili, 13 sono in gruppi pubblici e uno è visibile ai membri di Che futuro per le pensioni?, gruppo privato. Non si dichiarano 40 pubblicazioni già approvate.
+
+Gli ultimi dieci invii sono riportati sotto. Otto riguardano iscrizioni precedenti alla nuova ricerca e due i nuovi gruppi pensionistici A Tutela Della Nostra Pensione e Che futuro per le pensioni?. Si aggiungono ai trenta dell’aggiornamento precedente.
+
+| Gruppo | Stato verificato | Collegamento osservato |
+| --- | --- | --- |
+| Sei di Fiume Veneto se… | In moderazione; foto e testo alternativo verificati; limite dei pendenti raggiunto | https://www.facebook.com/groups/205541382986933/ |
+| Sei di Tricesimo | In moderazione; foto e testo alternativo verificati; limite dei pendenti raggiunto | https://www.facebook.com/groups/707566159297415/ |
+| Sei di Grado se | In moderazione; foto e testo alternativo verificati | https://www.facebook.com/groups/660928979482146/ |
+| Sei di Cervignano se… | In moderazione; foto e testo alternativo verificati | https://www.facebook.com/groups/1445749615656166/ |
+| Sei di Trieste se | In moderazione; foto e testo alternativo verificati | https://www.facebook.com/groups/668810678691450/ |
+| Sei di Padova | In moderazione; foto e testo alternativo verificati; limite dei pendenti raggiunto | https://www.facebook.com/groups/1982513635346652/ |
+| Tutelandoci – Gruppo Difesa Consumatori | In moderazione; foto e testo alternativo verificati | https://www.facebook.com/groups/tutelandoci/ |
+| Risparmiare in casa | In moderazione; foto e testo alternativo verificati | https://www.facebook.com/groups/407638995948890/ |
+| A Tutela Della Nostra Pensione | In moderazione; foto e testo alternativo verificati | https://www.facebook.com/groups/465263284492828/ |
+| Che futuro per le pensioni? | Pubblicato e visibile ai membri del gruppo privato; testo, foto, testo alternativo ed etichetta IA verificati nel post singolo | https://www.facebook.com/groups/661126025611628/posts/1709487030775517 |
+
+Prima degli ultimi quattro invii controllate entrambe le code, pubblicati e pendenti: nessun annuncio della rubrica del 3 dicembre presente. Nei primi due esistevano soltanto precedenti contenuti di novembre; A Tutela aveva il solo ringraziamento odierno pendente; Che futuro non aveva post della Pagina. Il grazie a Che futuro è un commento separato al benvenuto, non un doppione dell’annuncio. A Padova letta anche la descrizione completa: la regola consente proprie attività al massimo due volte a settimana; i contenuti precedenti controllati erano di novembre.
+
+Nei gruppi Fiume Veneto, Tricesimo e Padova il limite dei contenuti pendenti è comparso dopo l’accettazione dell’annuncio nella coda. Nessun ulteriore invio è stato tentato lì. Tutti e dieci i nuovi annunci mostrano la foto e la descrizione alternativa personalizzata. Il post di Che futuro è stato aperto nel dettaglio e mostra autore Per Me, etichetta Contenuti IA, link della rubrica e immagine, senza avviso di attesa.
+
+### Ulteriori non invii dopo controllo di ambito e regole
+
+| Gruppo | Riscontro corrente e motivo |
+| --- | --- |
+| [Catanzaro – News ed Eventi](https://www.facebook.com/groups/179853058692479/about) | Descrizione relativa a notizie ed eventi di Catanzaro e hinterland; annuncio nazionale della rubrica fuori ambito. |
+| [gradisca – immagini e pensieri](https://www.facebook.com/groups/80059638467/about) | Regola esplicita contro autopromozione e link irrilevanti; tema immagini e storie di Gradisca. |
+| [Sei di Gradisca se…](https://www.facebook.com/groups/203424689865265/about) | Regola esplicita contro promozione di sé/terzi e condivisioni da altre Pagine, salvo rare eccezioni non documentate qui. |
+| [SEI DI CREMONA SE…](https://www.facebook.com/groups/240514286130503/about) | Regola contro autopromozione e link irrilevanti; non acquisita deroga. |
+| [Sei di Cantù se…](https://www.facebook.com/groups/708243719216434/about) | Descrizione completa vieta ogni pubblicità e ammette eventi relativi a Cantù; non è un evento locale. |
+| [Sei di Como se…](https://www.facebook.com/groups/seidicomose/about) | Regola esplicita contro autopromozione e link irrilevanti. |
+| [Info Varese](https://www.facebook.com/groups/2654591528100903/about) | Descrizione completa dedicata allo scambio di informazioni pratiche di Varese e provincia; nessun legame locale concreto per questa rubrica. |
+| [Notizie ed eventi a Roma e Provincia](https://www.facebook.com/groups/animazioneroma/about) | Descrizione dedicata alle notizie e agli eventi del territorio. |
+| [Se sei di Merano, cosa non ti piace…](https://www.facebook.com/groups/1528915324007853/about) | Descrizione completa dedicata a proposte civiche, vivibilità e decisioni per Merano; annuncio generale fuori ambito. |
+| [Bolzano Città](https://www.facebook.com/groups/1030417283822699/about) | Descrizione completa richiede notizie/interessi riguardanti la città di Bolzano. |
+| [Malati di risparmio :p](https://www.facebook.com/groups/736317013177486/) | Tema del gruppo: offerte e risparmio sugli acquisti; l’annuncio generale della rubrica non è mirato. |
+
+Le descrizioni di Cantù, Varese e Merano sono state espanse e lette integralmente. Anche quelle di Risparmiare in casa e Tutelandoci sono state lette per intero prima dell’invio: la prima comprende esplicitamente pensioni ed economia domestica; la seconda diritti verso pubblica amministrazione e imprese. Le precedenti esclusioni di Verbania, Piacenza, Schio, Chioggia e Portogruaro restano valide.
+
+### Precedenti rifiuti o rimozioni: nessun nuovo annuncio generalista
+
+| Gruppo | Traccia storica verificata nei registri pertinenti |
+| --- | --- |
+| [Sei di Venezia](https://www.facebook.com/groups/329504684228070/) | Presentazione generale di Per Me rimossa il 25 ottobre; motivo non accertato. |
+| [Sei di Castelfranco Veneto Se… NUOVO](https://www.facebook.com/groups/750558145044466/) | Annuncio del 10 novembre rifiutato. |
+| [Se sei di Merano e dalla parte dei cittadini](https://www.facebook.com/groups/528338790632853/) | Annuncio generale rifiutato il 10 novembre. |
+| [Sei di Porcia se…](https://www.facebook.com/groups/532546586843604/) | Contenuto su menù/spesa rifiutato il 14 novembre. |
+| [Sei di Aviano se](https://www.facebook.com/groups/281797948641095/) | Annuncio del 10 novembre rifiutato; un diverso contenuto precedente visibile non prova un permesso generale. |
+| [Sei di Tolmezzo se…](https://www.facebook.com/groups/978374152248612/) | Guida e ringraziamento rimossi nei riscontri storici. |
+| [Sei del Friuli Collinare se…](https://www.facebook.com/groups/439729042875550/) | Guida e ringraziamento rifiutati nei riscontri storici. |
+
+Questi precedenti non sono presentati come un divieto permanente: manca un nuovo accordo o una diversa autorizzazione documentata del gruppo per l’annuncio generale. Non sono stati aggirati con invii equivalenti. Il riesame dei precedenti è stato svolto anche con l’agente dedicato ai registri della divulgazione.
+
+Attimis (774037479290384) e Monfalcone (1390428364551896) hanno divieti di autopromozione; le eccezioni per eventi non riguardano la rubrica. Bolzano Quotidiano (1750376068575885) non esponeva un compositore utilizzabile come Pagina: un precedente grazie via email non autorizza una promozione. Nessun nuovo invio a queste tre destinazioni.
+
+### Nuovi gruppi con vincoli specifici
+
+Nei nuovi gruppi Ricette dietetiche, HCP Italia, SPI Mantova e INVALIDITÀ E DIRITTI non è stato inviato questo annuncio generale: rispettivamente sono richieste ricette complete, le informazioni/promozioni sono riservate all’amministratore, il formato va concordato, oppure il materiale informativo è selezionato dallo staff. Le richieste a Alzheimer FVG e Portale Diabete restano in sospeso e non vengono conteggiate come iscrizioni accolte. Per le adesioni e i quattro ringraziamenti individuali si rimanda al [registro nazionale aggiornato](ricerca-gruppi-facebook-nazionale-2026-12-03.md).
+
+### Limiti del riepilogo
+
+Il numero iniziale di 47 idonei era una selezione preliminare: non è un obbligo di inviare a prescindere dalle regole correnti o dai rifiuti documentati. I conteggi e le indicazioni «in corso» nelle sezioni precedenti descrivono passaggi storici e sono superati da questo stato finale. I 40 invii sopra sono il risultato verificato; non sono tutti i gruppi di cui la Pagina fa parte. Nei gruppi esclusi per tema, regole, precedenti rifiuti o canale assente non è stato forzato l’invio. Nessuna spesa, messaggio privato o pubblicazione dal profilo personale.
