@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-02T10:00:03.764558+00:00",
+  "date_utc": "2026-12-03T12:44:01.929090+00:00",
   "scope": {
     "pages": 181,
-    "unique_external_urls": 1154,
-    "occurrences": 3112
+    "unique_external_urls": 1155,
+    "occurrences": 3118
   },
   "counts": {
-    "bloccato_o_riservato": 148,
-    "raggiungibile": 985,
-    "non_verificato_trasporto": 19,
-    "errore_http": 2
+    "raggiungibile": 984,
+    "non_verificato_trasporto": 21,
+    "bloccato_o_riservato": 147,
+    "errore_http": 3
   },
   "results": [
     {
@@ -125,9 +125,8 @@
     },
     {
       "url": "https://agriculture.ec.europa.eu/farming/crops/olive-oil_it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://agriculture.ec.europa.eu/farming/crops/olive-oil_it",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
         "dieta-mediterranea-scientifica.html"
@@ -354,9 +353,8 @@
     },
     {
       "url": "https://ca-venezia.giustizia.it/it/patrocinio_civile.page",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://ca-venezia.giustizia.it/it/patrocinio_civile.page",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
       "pages": [
         "agevolazioni-guida-07-patrocinio-spese-stato.html"
       ]
@@ -416,9 +414,8 @@
     },
     {
       "url": "https://consfrancoforte.esteri.it/it/news/dal_consolato/2026/10/pagamento-delle-pensioni-inps-allestero-campagna-di-accertamento-dellesistenza-in-vita/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://consfrancoforte.esteri.it/it/news/dal_consolato/2026/10/pagamento-delle-pensioni-inps-allestero-campagna-di-accertamento-dellesistenza-in-vita/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-trasferimento.html",
         "pensionati-estero.html"
@@ -426,9 +423,8 @@
     },
     {
       "url": "https://consfrancoforte.esteri.it/wp-content/uploads/2026/10/INPS2026_Messaggio-n.2825_Accertamento.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://consfrancoforte.esteri.it/wp-content/uploads/2026/10/INPS2026_Messaggio-n.2825_Accertamento.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error [Errno 111] Connection refused>",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -482,7 +478,7 @@
     {
       "url": "https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&codiceOrdinamento=0000000000000670000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BAD235697-1BA5-40CD-A0A5-05B8CDFE95B0%7D",
       "status": "non_verificato_trasporto",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html",
@@ -519,7 +515,7 @@
     {
       "url": "https://def.giustiziatributaria.gov.it/DocTribFrontend/getArticoloDetailFromResultList.do?codiceOrdinamento=0000000000000549999900002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BE352EC5F-9B93-4D9B-9B29-A203419F29F5%7D&idAttoNormativo=%7B6EBD3529-A5B5-4438-82C1-3BC33F360844%7D",
       "status": "non_verificato_trasporto",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>",
       "pages": [
         "acquisti-recesso-resi-rimborsi.html"
       ]
@@ -644,9 +640,8 @@
     },
     {
       "url": "https://disabilita.regione.fvg.it/it/schede/contributi_agevolazioni/fondo-caregiver",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://disabilita.regione.fvg.it/it/schede/contributi_agevolazioni/fondo-caregiver",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html",
         "caregiver-familiari-fvg-contributi.html"
@@ -1330,6 +1325,7 @@
       "final_url": "https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/index_it.htm",
       "pages": [
         "pensionati-estero-mete.html",
+        "pensionati-estero-mete.html",
         "pensionati-estero-trasferimento.html",
         "pensionati-estero.html"
       ]
@@ -1340,6 +1336,8 @@
       "http": 200,
       "final_url": "https://europa.eu/youreurope/citizens/residence/residence-rights/pensioners/index_it.htm",
       "pages": [
+        "pensionati-estero-mete.html",
+        "pensionati-estero-mete.html",
         "pensionati-estero-mete.html",
         "pensionati-estero-trasferimento.html"
       ]
@@ -2006,6 +2004,15 @@
       ]
     },
     {
+      "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/documents/d/guest/pf2_istruzioni_2026.pdf#page=56",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/documents/d/guest/pf2_istruzioni_2026.pdf#page=56",
+      "pages": [
+        "pensionati-estero-trasferimento.html"
+      ]
+    },
+    {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/quadro-c-lavoro-dipendente",
       "status": "raggiungibile",
       "http": 200,
@@ -2361,8 +2368,9 @@
     },
     {
       "url": "https://lexview-int.regione.fvg.it/FontiNormative/xml/xmlLex.aspx?anno=2007&legge=0023&id=art34&fx=art",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://lexview-int.regione.fvg.it/FontiNormative/xml/xmlLex.aspx?anno=2007&legge=0023&id=art34&fx=art",
       "pages": [
         "agevolazioni-guida-03-trasporti-fvg.html"
       ]
@@ -2406,7 +2414,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S606709447:1796205561370283",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-350299792:1796301795034715",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -6463,10 +6471,19 @@
       ]
     },
     {
+      "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
+      "pages": [
+        "pensionati-estero-trasferimento.html"
+      ]
+    },
+    {
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=5af8aeb3-b2a1-4cf1-80fc-2d5a2a292d52&ssb=53509298085&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=60d0b502-dcxq-4bdc-a5d5-e538c6871494&ssk=botmanager_support@radware.com&ssm=64393784959998841107720783451517&ssn=d9d2fc3cbfdabfda9e9592ec1e87abdb0e14e81d2ccd-e691-43d0-9e3efe&sso=d768529f-93fd565a6375bc24f52d42ea7e5775eb62855f39a799b766&ssp=83575514801796374067179635688371892&ssq=63898390181941456251801819909940497397486&ssr=MjAuMy4xODkuMjUx&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBlODFkMmNjZC1lNjkxLTQzZDAtOTI5Zi05M2ZkNTY1YTYzNzUxLTE3OTYzMDE4MTk5NDgwLTAwNTY4NTUxODI3MTU5YzkzZWYxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGUzYTg0NjkwLWFkY2ItNGQzNC1iOWZhLTEzMWViNWI1ZmY2YzEtMTc5NjMwMTgxOTk0ODAtMDEwYzM3YTk2M2U1NjhmZWZmMTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -7639,6 +7656,7 @@
       "pages": [
         "pensionati-estero-budget.html",
         "pensionati-estero-mete.html",
+        "pensionati-estero-mete.html",
         "pensionati-estero-trasferimento.html",
         "pensionati-estero.html"
       ]
@@ -8809,20 +8827,12 @@
       ]
     },
     {
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.06.al-via-la-campagna-redest-2026.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.06.al-via-la-campagna-redest-2026.html",
-      "pages": [
-        "pensionati-estero-trasferimento.html"
-      ]
-    },
-    {
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.06.redest-al-via-la-campagna-2026-relativa-ai-redditi-del-2025.html",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.06.redest-al-via-la-campagna-2026-relativa-ai-redditi-del-2025.html",
       "pages": [
+        "pensionati-estero-trasferimento.html",
         "redditi-red-comunicazioni-obbligatorie-inps.html"
       ]
     },
@@ -9123,8 +9133,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -9736,8 +9747,9 @@
     },
     {
       "url": "https://www.mimit.gov.it/it/assistenza/domande-frequenti/le-garanzie-post-vendita-domande-frequenti-faq",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mimit.gov.it/it/assistenza/domande-frequenti/le-garanzie-post-vendita-domande-frequenti-faq",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html"
@@ -9745,8 +9757,9 @@
     },
     {
       "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/diritti-del-consumatore/diritto-di-recesso",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/diritti-del-consumatore/diritto-di-recesso",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-recesso-resi-rimborsi.html"
@@ -9809,18 +9822,16 @@
     },
     {
       "url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
     },
     {
       "url": "https://www.museiitaliani.it/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.museiitaliani.it/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html"
@@ -12050,8 +12061,9 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
       "pages": [
         "tutor-ai.html"
       ]

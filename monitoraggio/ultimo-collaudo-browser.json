@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-02T09:56:22.180Z",
+  "checked_at_utc": "2026-12-03T12:40:39.704Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "161 pagine salvate per la lettura offline · controllo online 2 dic, 09:57.",
+        "status": "161 pagine salvate per la lettura offline · controllo online 3 dic, 12:41.",
         "stored": {
           "guides": 161,
-          "updated": "2026-12-02T09:57:38.795Z",
-          "bytes": 3134196,
+          "updated": "2026-12-03T12:41:36.612Z",
+          "bytes": 3152279,
           "includesNew09": true
         }
       }
@@ -1101,13 +1101,13 @@
     {
       "page": "pensionati-estero-budget.html",
       "violations": [],
-      "passes": 28,
+      "passes": 30,
       "incomplete": 2
     },
     {
       "page": "pensionati-estero-mete.html",
       "violations": [],
-      "passes": 28,
+      "passes": 30,
       "incomplete": 2
     },
     {
@@ -1119,7 +1119,7 @@
     {
       "page": "pensionati-estero.html",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 2
     },
     {
