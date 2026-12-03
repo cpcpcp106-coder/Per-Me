@@ -1,6 +1,47 @@
 # Per Me — Ricerca nazionale di nuovi gruppi Facebook, 3 dicembre 2026
 
-**Ricerca conclusa, nessuna nuova iscrizione o comunicazione inviata.**
+**Aggiornamento operativo del 3 dicembre 2026: inviate tutte le otto adesioni prioritarie come Pagina Per Me / PerMeGuide. Cinque iscrizioni confermate e tre richieste in attesa. Tre ringraziamenti individuali inviati, tutti in moderazione; due restano da inviare perché non è stato individuato un canale consentito.**
+
+## Esiti delle adesioni e dei ringraziamenti
+
+Autorizzazione successiva alla ricerca: Enrico ha chiesto «Convlufi da solo», interpretato nel contesto come completamento delle adesioni individuate e dei ringraziamenti consentiti. Identità verificata nel menu account: Pagina Per Me, ID 61566289361135; nessun uso del profilo personale.
+
+| Gruppo | Identificativo | Adesione verificata | Ringraziamento |
+| --- | --- | --- | --- |
+| [A Tutela Della Nostra Pensione](https://www.facebook.com/groups/465263284492828/about) | 465263284492828 | Iscrizione effettuata | Inviato una volta; avviso esplicito «Il tuo post è in sospeso» |
+| [Che futuro per le pensioni? «novità, dubbi, condivisioni»](https://www.facebook.com/groups/661126025611628/) | 661126025611628 | Richiesta in sospeso; «Annulla richiesta» | Da inviare dopo l’accettazione |
+| [Ricette dietetiche dal dimagrimento al mantenimento](https://www.facebook.com/groups/896473301098430/about) | 896473301098430 | Iscrizione effettuata; anche notifica di benvenuto | Non inviato: ammesse soltanto ricette light; nessun benvenuto recente pertinente trovato. Pagina amministratrice senza pulsante Messaggio visibile come Per Me |
+| [Spi Cgil Mantova](https://www.facebook.com/groups/spi.cgil.lega.mantova/about) | 121747631184268 | Iscrizione effettuata | Inviato una volta; avviso esplicito «Il tuo post è in sospeso» |
+| [Alzheimer e altre demenze FVG](https://www.facebook.com/groups/alzheimerfvg/) | 464639955407443; alias alzheimerfvg | Richiesta in sospeso; questionario inviato e salvato | Da inviare dopo l’accettazione |
+| [Portale Diabete](https://www.facebook.com/groups/50912214568) | 50912214568 | Richiesta in sospeso; «Annulla richiesta» | Da inviare dopo l’accettazione; link e materiali richiedono consenso degli amministratori |
+| [Home Care Premium Italia – Informazione, Diritti e Supporto](https://www.facebook.com/groups/homecarepremiumitaliainformazionedirittie/about) | 422829637825684 | Iscrizione effettuata | Non inviato: pubblicazioni informative/promozionali riservate all’amministratore; ricerca benvenuti senza risultati. Pagina amministratrice senza pulsante Messaggio visibile come Per Me |
+| [INVALIDITÀ E DIRITTI - PENSIONI](https://www.facebook.com/groups/invaliditaedirittipensioni) | 426881288361543; alias invaliditaedirittipensioni | Iscrizione effettuata, dopo richiesta inizialmente pendente | Inviato una volta; avviso esplicito «Il tuo post è in sospeso» |
+
+Le cinque iscrizioni sono provate dal comando «Iscrizione effettuata», non dal solo incremento dei membri. Le tre richieste in attesa sono state ricontrollate. Per Che futuro per le pensioni? e Portale Diabete non compariva un questionario residuo. In Alzheimer FVG la notifica ha richiesto risposte: selezionato «Altro» e presentato esclusivamente il progetto gratuito, senza qualifiche, condizioni sanitarie o residenza del curatore. La sezione «Le tue risposte precedenti» mostrava il testo salvato; chiuso il modulo, la scheda riportava soltanto la richiesta in sospeso e la futura notifica dell’esito.
+
+Prima dei tre ringraziamenti, la scheda Post della Pagina nei rispettivi gruppi riportava che Per Me non aveva ancora pubblicato niente. I testi sono stati ritrovati nella discussione con autore Per Me e avviso esplicito di attesa degli amministratori. **Nessuno dei tre è registrato come già pubblicamente visibile.** Il collegamento nel momento dell’invio rimandava alla discussione del gruppo: non è stato ricostruito un permalink mancante.
+
+### Testi dei tre ringraziamenti inviati
+
+**A Tutela Della Nostra Pensione**
+
+> Grazie agli amministratori di A Tutela Della Nostra Pensione per aver accolto la Pagina Per Me e a tutti i membri per l’ospitalità. Un saluto a tutti!
+
+**Spi Cgil Mantova**
+
+> Grazie agli amministratori di Spi Cgil Mantova per aver accolto la Pagina Per Me nel gruppo. Un saluto cordiale a tutte le pensionate e a tutti i pensionati della comunità.
+
+**INVALIDITÀ E DIRITTI - PENSIONI**
+
+> Grazie agli amministratori di INVALIDITÀ E DIRITTI - PENSIONI per aver accolto la Pagina Per Me. Un saluto cordiale a tutti i membri e grazie per lo spazio di confronto.
+
+### Voci che restano aperte
+
+Tre accettazioni dipendono dagli amministratori, tre ringraziamenti sono in moderazione e due ringraziamenti non hanno ancora un canale consentito individuato. La ricerca di benvenuti nei due gruppi non dimostra l’assenza assoluta di ogni canale; non sono stati pubblicati commenti fuori tema sotto ricette o post estranei, né un ringraziamento collettivo sostitutivo sulla nostra Pagina. Le limitazioni sui link restano valide anche dopo l’iscrizione. Nessuna presentazione promozionale, messaggio privato, invito, spesa o divulgazione di dati del curatore in questa fase.
+
+## Ricognizione iniziale, prima delle adesioni
+
+Le sezioni seguenti documentano lo stato osservato durante la ricerca precedente agli invii. Gli esiti delle adesioni sopra prevalgono sulle indicazioni iniziali «nessun invio».
 
 Richiesta: cercare con un agente specializzato gruppi Facebook in tutta Italia ai quali possa interessare Per Me. Progetto gratuito e non commerciale rivolto alle persone tra 50 e 70 anni e ai familiari.
 
@@ -10,13 +51,13 @@ Sono state controllate **34 nuove destinazioni** rispetto agli identificativi pr
 
 Un agente AI dedicato alla ricerca di comunità ha individuato 26 piste con collegamenti documentati da fonti pubbliche. Una, Cucina Casalinga Italiana (997113162028286), era già presente nel registro del 25 novembre: non è conteggiata fra le nuove destinazioni. Le altre 25 sono state aperte nella sessione attuale di Facebook.
 
-La ricerca interna Facebook «pensioni» ha fornito ulteriori risultati: nove destinazioni pertinenti sono state aperte e controllate. Esclusi dal seguito i risultati relativi a investimenti, pensioni per animali o comunità di sola socializzazione. Non sono state inviate richieste da questa ricerca.
+La ricerca interna Facebook «pensioni» ha fornito ulteriori risultati: nove destinazioni pertinenti sono state aperte e controllate. Esclusi dal seguito i risultati relativi a investimenti, pensioni per animali o comunità di sola socializzazione. Durante la ricognizione iniziale non sono state inviate richieste; le adesioni successive sono documentate sopra.
 
 Confrontati 30 registri di divulgazione nel repository, contenenti 350 identificativi o alias distinti. Nessuno dei 34 identificativi principali compare in quei registri. Controllate anche le equivalenze osservate SPI Mantova (121747631184268 / spi.cgil.lega.mantova), Home Care Premium (422829637825684 / homecarepremiumitaliainformazionedirittie) e Pensioni e Legge 104 (pensionielegge104 / 951005775373376). L’assenza dai registri non prova che nessuno abbia mai contattato il gruppo con altri canali.
 
 Identità della sessione verificata nel menu account: **Pagina Per Me / PerMeGuide**, ID 61566289361135. Non utilizzato il profilo personale. Per ogni destinazione raggiungibile sono state lette la scheda Informazioni e le regole esposte. Per i collegamenti non disponibili è stato registrato il messaggio effettivo, senza dedurre che il gruppo sia chiuso.
 
-Il comando «Iscriviti al gruppo» visibile alla Pagina non prova accettazione o permesso di pubblicare. Alcuni gruppi lo mostrano insieme al divieto esplicito di nuove Pagine: in quei casi prevale il divieto. Non è stato premuto per avviare adesioni.
+Il comando «Iscriviti al gruppo» visibile alla Pagina non prova accettazione o permesso di pubblicare. Alcuni gruppi lo mostrano insieme al divieto esplicito di nuove Pagine: in quei casi prevale il divieto. Durante la ricognizione iniziale non era stato premuto per avviare adesioni.
 
 ## Otto priorità
 
@@ -202,6 +243,6 @@ I conteggi mensili sono riportati come mostrati dalla scheda Facebook e servono 
 
 Le esclusioni dei 79 gruppi della precedente campagna «Pensionati all’estero» riguardavano quell’annuncio: non sono un’esclusione generale di tutte le guide di Per Me. Questa ricerca non modifica gli esiti di quella campagna: restano 18 invii verificati e 29 gruppi ammessi ancora da completare.
 
-## Esito operativo dell’incarico
+## Esito della ricognizione iniziale
 
-**Nessuna nuova iscrizione, post, commento, messaggio privato, invito o spesa.** L’esito concreto è l’elenco verificato e qualificato sopra. Nessuna collaborazione, revisione indipendente o approvazione di Per Me attribuita ai gestori dei gruppi.
+**Prima della successiva autorizzazione non erano state inviate nuove iscrizioni o comunicazioni.** L’esito di quella fase era l’elenco verificato e qualificato; la successiva esecuzione è riportata all’inizio di questo documento. Nessuna collaborazione, revisione indipendente o approvazione di Per Me attribuita ai gestori dei gruppi.
