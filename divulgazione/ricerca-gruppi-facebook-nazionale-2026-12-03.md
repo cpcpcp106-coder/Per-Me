@@ -1,6 +1,6 @@
 # Per Me — Ricerca nazionale di nuovi gruppi Facebook, 3 dicembre 2026
 
-**Aggiornamento operativo del 3 dicembre 2026: inviate tutte le otto adesioni prioritarie come Pagina Per Me / PerMeGuide. Cinque iscrizioni confermate e tre richieste in attesa. Tre ringraziamenti individuali inviati, tutti in moderazione; due restano da inviare perché non è stato individuato un canale consentito.**
+**Aggiornamento operativo del 3 dicembre 2026: inviate tutte le otto adesioni prioritarie come Pagina Per Me / PerMeGuide. Sei iscrizioni confermate e due richieste in attesa. Quattro ringraziamenti individuali inviati: due visibili e due in moderazione all’ultimo controllo; altri due restano da inviare perché non è stato individuato un canale consentito.**
 
 ## Esiti delle adesioni e dei ringraziamenti
 
@@ -9,19 +9,19 @@ Autorizzazione successiva alla ricerca: Enrico ha chiesto «Convlufi da solo», 
 | Gruppo | Identificativo | Adesione verificata | Ringraziamento |
 | --- | --- | --- | --- |
 | [A Tutela Della Nostra Pensione](https://www.facebook.com/groups/465263284492828/about) | 465263284492828 | Iscrizione effettuata | Inviato una volta; avviso esplicito «Il tuo post è in sospeso» |
-| [Che futuro per le pensioni? «novità, dubbi, condivisioni»](https://www.facebook.com/groups/661126025611628/) | 661126025611628 | Richiesta in sospeso; «Annulla richiesta» | Da inviare dopo l’accettazione |
+| [Che futuro per le pensioni? «novità, dubbi, condivisioni»](https://www.facebook.com/groups/661126025611628/) | 661126025611628 | Accettazione e benvenuto rivolto a Per Me verificati | Commento individuale pubblicato e verificato: https://www.facebook.com/groups/661126025611628/permalink/1709439180780302/?comment_id=1709472020777018 |
 | [Ricette dietetiche dal dimagrimento al mantenimento](https://www.facebook.com/groups/896473301098430/about) | 896473301098430 | Iscrizione effettuata; anche notifica di benvenuto | Non inviato: ammesse soltanto ricette light; nessun benvenuto recente pertinente trovato. Pagina amministratrice senza pulsante Messaggio visibile come Per Me |
 | [Spi Cgil Mantova](https://www.facebook.com/groups/spi.cgil.lega.mantova/about) | 121747631184268 | Iscrizione effettuata | Inviato una volta; avviso esplicito «Il tuo post è in sospeso» |
 | [Alzheimer e altre demenze FVG](https://www.facebook.com/groups/alzheimerfvg/) | 464639955407443; alias alzheimerfvg | Richiesta in sospeso; questionario inviato e salvato | Da inviare dopo l’accettazione |
 | [Portale Diabete](https://www.facebook.com/groups/50912214568) | 50912214568 | Richiesta in sospeso; «Annulla richiesta» | Da inviare dopo l’accettazione; link e materiali richiedono consenso degli amministratori |
 | [Home Care Premium Italia – Informazione, Diritti e Supporto](https://www.facebook.com/groups/homecarepremiumitaliainformazionedirittie/about) | 422829637825684 | Iscrizione effettuata | Non inviato: pubblicazioni informative/promozionali riservate all’amministratore; ricerca benvenuti senza risultati. Pagina amministratrice senza pulsante Messaggio visibile come Per Me |
-| [INVALIDITÀ E DIRITTI - PENSIONI](https://www.facebook.com/groups/invaliditaedirittipensioni) | 426881288361543; alias invaliditaedirittipensioni | Iscrizione effettuata, dopo richiesta inizialmente pendente | Inviato una volta; avviso esplicito «Il tuo post è in sospeso» |
+| [INVALIDITÀ E DIRITTI - PENSIONI](https://www.facebook.com/groups/invaliditaedirittipensioni) | 426881288361543; alias invaliditaedirittipensioni | Iscrizione effettuata, dopo richiesta inizialmente pendente | Approvato e ritrovato nel post singolo con autore Per Me: https://www.facebook.com/groups/invaliditaedirittipensioni/posts/1842581766791481/?notif_id=1796327581807866&notif_t=group_post_approved&ref=notif |
 
-Le cinque iscrizioni sono provate dal comando «Iscrizione effettuata», non dal solo incremento dei membri. Le tre richieste in attesa sono state ricontrollate. Per Che futuro per le pensioni? e Portale Diabete non compariva un questionario residuo. In Alzheimer FVG la notifica ha richiesto risposte: selezionato «Altro» e presentato esclusivamente il progetto gratuito, senza qualifiche, condizioni sanitarie o residenza del curatore. La sezione «Le tue risposte precedenti» mostrava il testo salvato; chiuso il modulo, la scheda riportava soltanto la richiesta in sospeso e la futura notifica dell’esito.
+Le prime cinque iscrizioni sono provate dal comando «Iscrizione effettuata», non dal solo incremento dei membri. Che futuro per le pensioni? è stato poi accettato: verificati la notifica e il benvenuto indirizzato a Per Me. Restano in sospeso Alzheimer FVG e Portale Diabete. Per Portale Diabete non compariva un questionario residuo. In Alzheimer FVG la notifica ha richiesto risposte: selezionato «Altro» e presentato esclusivamente il progetto gratuito, senza qualifiche, condizioni sanitarie o residenza del curatore. La sezione «Le tue risposte precedenti» mostrava il testo salvato; chiuso il modulo, la scheda riportava soltanto la richiesta in sospeso e la futura notifica dell’esito.
 
-Prima dei tre ringraziamenti, la scheda Post della Pagina nei rispettivi gruppi riportava che Per Me non aveva ancora pubblicato niente. I testi sono stati ritrovati nella discussione con autore Per Me e avviso esplicito di attesa degli amministratori. **Nessuno dei tre è registrato come già pubblicamente visibile.** Il collegamento nel momento dell’invio rimandava alla discussione del gruppo: non è stato ricostruito un permalink mancante.
+Prima dei tre ringraziamenti, la scheda Post della Pagina nei rispettivi gruppi riportava che Per Me non aveva ancora pubblicato niente. I testi sono stati ritrovati nella discussione con autore Per Me e avviso esplicito di attesa degli amministratori. **Al primo controllo tutti e tre erano in moderazione. Nel controllo successivo INVALIDITÀ E DIRITTI - PENSIONI è risultato approvato e visibile.** Il collegamento nel momento dell’invio rimandava alla discussione del gruppo: non è stato ricostruito un permalink mancante.
 
-### Testi dei tre ringraziamenti inviati
+### Testi dei quattro ringraziamenti inviati
 
 **A Tutela Della Nostra Pensione**
 
@@ -35,9 +35,15 @@ Prima dei tre ringraziamenti, la scheda Post della Pagina nei rispettivi gruppi 
 
 > Grazie agli amministratori di INVALIDITÀ E DIRITTI - PENSIONI per aver accolto la Pagina Per Me. Un saluto cordiale a tutti i membri e grazie per lo spazio di confronto.
 
+**Che futuro per le pensioni? «novità, dubbi, condivisioni»**
+
+> Grazie Mirko e grazie agli amministratori per aver accolto la Pagina Per Me. Un saluto cordiale a tutti e grazie per questo spazio di confronto sulle pensioni.
+
+Commento pubblicato sotto il benvenuto pertinente del gruppo e ritrovato con identificativo 1709472020777018. Prima dell’invio il benvenuto non aveva commenti; nessun doppione rilevato. Link diretto nella tabella.
+
 ### Voci che restano aperte
 
-Tre accettazioni dipendono dagli amministratori, tre ringraziamenti sono in moderazione e due ringraziamenti non hanno ancora un canale consentito individuato. La ricerca di benvenuti nei due gruppi non dimostra l’assenza assoluta di ogni canale; non sono stati pubblicati commenti fuori tema sotto ricette o post estranei, né un ringraziamento collettivo sostitutivo sulla nostra Pagina. Le limitazioni sui link restano valide anche dopo l’iscrizione. Nessuna presentazione promozionale, messaggio privato, invito, spesa o divulgazione di dati del curatore in questa fase.
+Due accettazioni dipendono dagli amministratori; A Tutela Della Nostra Pensione e Spi Cgil Mantova restano in moderazione all’ultimo controllo dei rispettivi grazie; altri due ringraziamenti non hanno ancora un canale consentito individuato. La ricerca di benvenuti nei due gruppi non dimostra l’assenza assoluta di ogni canale; non sono stati pubblicati commenti fuori tema sotto ricette o post estranei, né un ringraziamento collettivo sostitutivo sulla nostra Pagina. Le limitazioni sui link restano valide anche dopo l’iscrizione. Nessuna presentazione promozionale, messaggio privato, invito, spesa o divulgazione di dati del curatore in questa fase.
 
 ## Ricognizione iniziale, prima delle adesioni
 
