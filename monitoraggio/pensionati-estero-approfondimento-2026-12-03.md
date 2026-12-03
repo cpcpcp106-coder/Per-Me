@@ -29,4 +29,8 @@ Non effettuata una nuova rilevazione per tutte le 15 città; prezzi e affitti ma
 
 ## Pubblicazione
 
-Il rilascio e il confronto con le pagine pubbliche saranno registrati con i relativi esiti effettivi. Questa sezione non attribuisce in anticipo successo a un deployment o a un controllo non ancora eseguito.
+La [PR #63](https://github.com/cpcpcp106-coder/Per-Me/pull/63) è stata integrata nel commit `3b6385f3e7f4e9ba5a1a57adc3186efc29c99725` dopo il superamento di tutti i 19 workflow della proposta, compreso il [collaudo browser integrale](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/47107304167). Il [deployment completato](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/47107906852) pubblica il successivo commit automatico `4e8ac23c5e035c09709736f8ae325155dab825c5`, che conserva i contenuti.
+
+La [verifica pubblica](pensionati-estero-verifica-pubblica-2026-12-03.json), eseguita dopo il rilascio, conferma HTTP 200 e corrispondenza byte per byte delle quattro pagine HTML, delle quattro fotografie e della sitemap. Nuove sezioni e data visibili; canonical, immagine con testo alternativo e collegamento Facebook presenti.
+
+Nel ricontrollo HTTP diretto delle dieci fonti primarie, otto rispondono 200; il PDF delle Entrate restituisce 403 e la pagina consolare 503 a quel metodo automatizzato. Entrambi i contenuti erano stati aperti e letti con il lettore web durante la verifica fattuale: questi esiti non provano che le fonti siano inesistenti. Non sono stati sostituiti per il solo errore tecnico; rimangono i rimandi INPS equivalenti. Gli esiti sono conservati nella verifica pubblica.
