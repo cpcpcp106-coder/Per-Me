@@ -392,6 +392,7 @@ await page.reload({waitUntil:'domcontentloaded'});
 await page.waitForTimeout(800);
 record('app_back_online_after_offline',(await page.locator('h1').count())>=1,'App reopened after offline test');
 await mediterraneanMenuTest(browserInstance);
+await require('../scripts/collaudo-calcolatore-pensione.cjs')(browserInstance,URL,record,axeTest);
 
 const deployed=await context.newPage();
 for (const [label,remote,locator] of [
