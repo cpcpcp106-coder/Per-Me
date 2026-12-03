@@ -194,7 +194,7 @@ async function mediterraneanMenuTest(browser){
 async function start(){
 server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1'],{stdio:'ignore'});
 await new Promise(r=>setTimeout(r,1500));
-browserInstance=await chromium.launch({headless:true,args:['--no-sandbox']});
+browserInstance=await chromium.launch({headless:true,args:['--no-sandbox'],...(process.env.PERME_BROWSER_CHANNEL?{channel:process.env.PERME_BROWSER_CHANNEL}:{})});
 const context=await browserInstance.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2,serviceWorkers:'allow'});
 // I collaudi del sito pubblicato non sono visite di lettori.
 // Usa l'esclusione già riconosciuta da analytics.js prima di aprire le pagine.
