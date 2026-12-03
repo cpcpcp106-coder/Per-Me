@@ -221,7 +221,7 @@ const PerMeBudget = (() => {
       <p class="status-text">${classification}</p><p class="provisional">${s.verified?'Netti dichiarati verificati da te. Spese e risultato dipendono dalle ipotesi inserite.':'Netti da verificare per la destinazione: risultato provvisorio.'}</p>
       ${r.n.reserve===0?'<p class="status-text">Riserva impostata a zero: nessun fondo per imprevisti nella soglia all’avvio.</p>':''}
       ${r.n.pendingBenefits?`<p class="pending">Se fossero confermate anche le prestazioni in sospeso: ${money(r.pendingFirst)} nel primo anno e ${money(r.pendingLater)} negli anni successivi. Non sono incluse sopra.</p>`:''}${availability}
-      <button type="button" class="link-button no-print" data-edit="${i}" aria-label="Modifica ${escape(s.name)}">Modifica questo scenario</button></div></article>`;
+      <button type="button" class="link-button no-print" data-edit="${i}" aria-label="Modifica questo scenario: ${escape(s.name)}">Modifica questo scenario</button></div></article>`;
     }).join('');
     const row=(name,values,tag='td')=>`<tr><th scope="row">${name}</th>${values.map(v=>`<${tag}>${money(v)}</${tag}>`).join('')}</tr>`;
     const r=report.results;
