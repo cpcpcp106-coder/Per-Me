@@ -43,7 +43,20 @@ Commento pubblicato sotto il benvenuto pertinente del gruppo e ritrovato con ide
 
 ### Voci che restano aperte
 
-Due accettazioni dipendono dagli amministratori; A Tutela Della Nostra Pensione e Spi Cgil Mantova restano in moderazione all’ultimo controllo dei rispettivi grazie; altri due ringraziamenti non hanno ancora un canale consentito individuato. La ricerca di benvenuti nei due gruppi non dimostra l’assenza assoluta di ogni canale; non sono stati pubblicati commenti fuori tema sotto ricette o post estranei, né un ringraziamento collettivo sostitutivo sulla nostra Pagina. Le limitazioni sui link restano valide anche dopo l’iscrizione. Nessuna presentazione promozionale, messaggio privato, invito, spesa o divulgazione di dati del curatore in questa fase.
+Due accettazioni dipendono dagli amministratori; A Tutela Della Nostra Pensione e Spi Cgil Mantova restano in moderazione all’ultimo controllo dei rispettivi grazie; altri due ringraziamenti non hanno ancora un canale consentito individuato. La ricerca di benvenuti nei due gruppi non dimostra l’assenza assoluta di ogni canale; non sono stati pubblicati commenti fuori tema sotto ricette o post estranei, né un ringraziamento collettivo sostitutivo sulla nostra Pagina. Le limitazioni sui link restano valide anche dopo l’iscrizione. Nella fase delle adesioni e dei ringraziamenti non sono stati inviati messaggi privati, inviti o presentazioni promozionali. Le due segnalazioni successive della rubrica sono documentate nella sezione seguente. Nessuna spesa o divulgazione di dati del curatore.
+
+## Segnalazioni successive nei nuovi gruppi pensionistici
+
+Dopo l’accettazione e il ringraziamento individuale, controllati nuovamente descrizione/regole e i contenuti pubblicati e pendenti della Pagina. Inviato una sola volta l’annuncio della rubrica gratuita Pensionati all’estero del 3 dicembre, con foto originale, descrizione alternativa ed etichetta IA:
+
+| Gruppo | Esito dell’annuncio |
+| --- | --- |
+| [A Tutela Della Nostra Pensione](https://www.facebook.com/groups/465263284492828/) | In moderazione; foto, testo alternativo e avviso di attesa verificati |
+| [Che futuro per le pensioni?](https://www.facebook.com/groups/661126025611628/posts/1709487030775517) | Pubblicato, visibile ai membri del gruppo privato; testo, foto, descrizione alternativa ed etichetta IA ritrovati nel post singolo |
+
+La descrizione completa di Che futuro è stata letta dopo l’accettazione: confronto civile su previdenza, fisco, calcolo e scelte pensionistiche. Nessun annuncio generale negli altri quattro nuovi gruppi già accolti: ricette complete richieste nel gruppo di cucina, contenuti informativi/promozionali riservati all’amministratore HCP, formato da concordare per SPI, selezione dei materiali da parte dello staff di INVALIDITÀ E DIRITTI. Le due adesioni ancora pendenti non sono state trattate come accettate.
+
+I due annunci entrano nel totale di [40 invii verificati nei gruppi](pensionati-estero-gruppi-2026-12-03.md#stato-finale-della-sessione-40-invii-verificati). I ringraziamenti e gli annunci restano azioni distinte; nessun messaggio privato o spesa.
 
 ## Ricognizione iniziale, prima delle adesioni
 
