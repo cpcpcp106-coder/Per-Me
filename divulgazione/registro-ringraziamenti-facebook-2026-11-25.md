@@ -2,19 +2,20 @@
 
 ## Aggiornamento del 3 dicembre 2026 — nuovi gruppi della ricerca nazionale
 
-Completate otto richieste come Pagina Per Me / PerMeGuide: cinque iscrizioni confermate e tre richieste ancora in sospeso. I dettagli, i testi e le regole sono nel [registro della ricerca e delle adesioni del 3 dicembre](ricerca-gruppi-facebook-nazionale-2026-12-03.md#esiti-delle-adesioni-e-dei-ringraziamenti).
+Completate otto richieste come Pagina Per Me / PerMeGuide: sei iscrizioni confermate e due richieste ancora in sospeso. I dettagli, i testi e le regole sono nel [registro della ricerca e delle adesioni del 3 dicembre](ricerca-gruppi-facebook-nazionale-2026-12-03.md#esiti-delle-adesioni-e-dei-ringraziamenti).
 
 | Destinazione | Esito del ringraziamento verificato il 3 dicembre |
 | --- | --- |
 | [A Tutela Della Nostra Pensione](https://www.facebook.com/groups/465263284492828/about) | Inviato una volta come Pagina Per Me; avviso esplicito di attesa degli amministratori |
 | [Spi Cgil Mantova](https://www.facebook.com/groups/spi.cgil.lega.mantova/about) | Inviato una volta come Pagina Per Me; avviso esplicito di attesa degli amministratori |
-| [INVALIDITÀ E DIRITTI - PENSIONI](https://www.facebook.com/groups/invaliditaedirittipensioni) | Inviato una volta come Pagina Per Me; avviso esplicito di attesa degli amministratori |
+| [INVALIDITÀ E DIRITTI - PENSIONI](https://www.facebook.com/groups/invaliditaedirittipensioni/posts/1842581766791481/?notif_id=1796327581807866&notif_t=group_post_approved&ref=notif) | Approvato; autore Per Me e testo ritrovati nel post singolo dopo la notifica |
+| [Che futuro per le pensioni?](https://www.facebook.com/groups/661126025611628/permalink/1709439180780302/?comment_id=1709472020777018) | Accettazione verificata; commento individuale pubblicato sotto il benvenuto e ritrovato con identificativo 1709472020777018 |
 | [Ricette dietetiche dal dimagrimento al mantenimento](https://www.facebook.com/groups/896473301098430/about) | Iscrizione confermata; grazie ancora aperto: solo ricette light ammesse, nessun benvenuto recente pertinente trovato, Pagina amministratrice senza pulsante Messaggio visibile come Per Me |
 | [Home Care Premium Italia – Informazione, Diritti e Supporto](https://www.facebook.com/groups/homecarepremiumitaliainformazionedirittie/about) | Iscrizione confermata; grazie ancora aperto: contenuti informativi/promozionali riservati all’amministratore, nessun risultato nella ricerca benvenuti, Pagina amministratrice senza pulsante Messaggio visibile come Per Me |
 
-Tre ulteriori ringraziamenti saranno dovuti se verranno accolte le richieste a [Che futuro per le pensioni?](https://www.facebook.com/groups/661126025611628/), [Alzheimer e altre demenze FVG](https://www.facebook.com/groups/alzheimerfvg/) e [Portale Diabete](https://www.facebook.com/groups/50912214568). Non conteggiati come già accolti o ringraziati.
+Due ulteriori ringraziamenti saranno dovuti se verranno accolte le richieste a [Alzheimer e altre demenze FVG](https://www.facebook.com/groups/alzheimerfvg/) e [Portale Diabete](https://www.facebook.com/groups/50912214568). Non conteggiati come già accolti o ringraziati.
 
-Nessun nuovo grazie registrato come già pubblico, nessun collettivo sostitutivo, nessun commento sotto post estranei. Gli arretrati e i riscontri storici sotto conservano la data della rispettiva verifica; non sono stati tutti ricontrollati il 3 dicembre.
+Quattro grazie individuali inviati per le nuove adesioni: due visibili e due in moderazione all’ultimo controllo. Nessun collettivo sostitutivo e nessun commento sotto post estranei. Gli arretrati e i riscontri storici sotto conservano la data della rispettiva verifica; non sono stati tutti ricontrollati il 3 dicembre.
 
 ## Correzione richiesta: ringraziare individualmente
 
