@@ -73,3 +73,30 @@ Ricognizione completata sui 126 gruppi: 90 pagine Informazioni/regole lette; 36 
 | SEI DI GRADISCA D’ISONZO SE... | Pubblicato, osservato nel profilo della Pagina nel gruppo | https://www.facebook.com/groups/661901623889373/user/61566289361135/ |
 
 I primi tre invii (Pensionati italiani all’estero, Fai conoscere il tuo blog e Blogger Community Italia) restano come nella tabella iniziale. Questo aggiornamento risolve le quattro visibilità prima non accertate. La coda di Gradisca contiene un vecchio post del 20 novembre; l’annuncio del 3 dicembre è invece visibile nel profilo della Pagina nel gruppo. Non dedurre la moderazione del nuovo annuncio dalla sola presenza di una vecchia coda.
+
+## Aggiornamento successivo: 30 invii verificati
+
+**Totale attuale: 30 annunci inviati, 13 visibili e 17 in moderazione.** I dodici nuovi invii sotto si aggiungono ai diciotto precedenti; Bressanone è passato dalla moderazione alla pubblicazione. Il post di Bressanone è stato aperto e verificato con testo della rubrica e foto: https://www.facebook.com/groups/1525044207912984/posts/2799139913836734/?notif_id=1796322570825104&notif_t=group_post_approved&ref=notif
+
+| Nuova destinazione | Stato verificato | Riscontro |
+| --- | --- | --- |
+| SEI DI FELTRE SE. | In moderazione; invio agli amministratori confermato; condivisione della foto originale | https://www.facebook.com/groups/2789181347872705/ |
+| Sei di VICENZA..se | Pubblicato; foto e testo alternativo verificati | https://www.facebook.com/groups/249171865261162/posts/3617396815105300 |
+| SEI DI GORIZIA SE...UFFICIALE | Pubblicato; foto e testo alternativo verificati | https://www.facebook.com/groups/337594613319564/?multi_permalinks=2582057365539933&hoisted_section_header_type=recently_seen |
+| Sei di Latisana se… | Pubblicato; foto e testo alternativo verificati | https://www.facebook.com/groups/194235353242861/?multi_permalinks=1007309448602110&notif_id=1796329578247238&notif_t=group_crossposting_published&ref=notif |
+| sei di Codroipo..se.. | Pubblicato; foto e testo alternativo verificati | https://www.facebook.com/groups/351950071141097/?multi_permalinks=1130083493327747&notif_id=1796329563244320&notif_t=group_crossposting_published&ref=notif |
+| Sei di San Vito al Tagliamento se | Pubblicato; foto e testo alternativo verificati | https://www.facebook.com/groups/7124456447577342/?multi_permalinks=29942716625324667&notif_id=1796329556857710&notif_t=group_crossposting_published&ref=notif |
+| Sei di Palmanova se. | Pubblicato; foto e testo alternativo verificati | https://www.facebook.com/groups/973757904438832/?multi_permalinks=1450819483399336&notif_id=1796329545505009&notif_t=group_crossposting_published&ref=notif |
+| SEI DI VERONA SE........... | In moderazione; nuovo annuncio con foto e testo alternativo verificati nella coda | https://www.facebook.com/groups/703969749623851/my_pending_content |
+| Sei di PORDENONE se ... | Pubblicato; foto e testo alternativo verificati | https://www.facebook.com/groups/1264254296986255/?multi_permalinks=29385167657801542 |
+| Sei di Treviso Se... | In moderazione; foto e testo alternativo verificati; raggiunto limite dei contenuti pendenti | https://www.facebook.com/groups/1438561906377214/ |
+| SE TE SEI DE ROVERETO | In moderazione; foto e testo alternativo verificati; raggiunto limite dei contenuti pendenti | https://www.facebook.com/groups/1005490746141009/ |
+| sei di cordenons se.... | In moderazione; foto e testo alternativo verificati; raggiunto limite dei contenuti pendenti | https://www.facebook.com/groups/1102649866830980/ |
+
+Prima dei nuovi invii sono state lette le regole correnti e controllati i contenuti della Pagina. A Verona i tre post pendenti precedenti riguardavano WhatsApp, SR212 e il ringraziamento: nessuno era l’annuncio Pensionati all’estero del 3 dicembre. La successiva coda ne contiene quattro. Nessun reinvio del nuovo annuncio.
+
+Le otto copie del gruppo Vicenza e delle altre sette destinazioni del medesimo invio inizialmente non mostravano la foto caricata. La fotografia è stata aggiunta negli stessi post, senza cancellare o ripubblicare: presenza della foto e testo alternativo verificati, a Verona nella coda di moderazione. Usata una copia identica del JPEG originale con estensione .jpg; non è accertata con certezza la causa del mancato allegato iniziale. Origine IA dichiarata nel testo ed etichetta nativa attivata.
+
+Il selettore di cross-posting non esponeva Treviso e altri gruppi con partecipazione ancora in revisione. L’invio diretto come Pagina ha funzionato per Treviso, Rovereto e Cordenons, con conferma di moderazione e successivo limite dei contenuti pendenti. Non sono stati aggiunti altri post nei tre gruppi.
+
+**Lavoro ancora in corso:** rispetto ai 47 gruppi inizialmente classificati come idonei restano 17 invii da completare o riclassificare dopo i controlli correnti. Non si dichiarano raggiunti tutti i gruppi iscritti. Le nuove adesioni della ricerca nazionale sono documentate separatamente.
