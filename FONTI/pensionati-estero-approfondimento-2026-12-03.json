@@ -1,0 +1,96 @@
+{
+  "verificato_il": "2026-12-03",
+  "ambito": "Ampliamento operativo delle quattro pagine esistenti, senza nuovi preventivi delle 15 destinazioni",
+  "fonti": [
+    {
+      "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
+      "ente": "MAECI",
+      "riscontro": "Trasferimento effettivo della dimora abituale, richiesta AIRE entro 90 giorni; i 12 mesi non sono l'unico criterio. Distinta la permanenza realmente temporanea."
+    },
+    {
+      "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
+      "ente": "MAECI",
+      "riscontro": "Domanda completa, stato della pratica, conferma e integrazione documenti; elenco delle esclusioni per permanenza temporanea."
+    },
+    {
+      "url": "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.49937.normativa-fiscale-residenti-all-estero.html",
+      "ente": "INPS",
+      "riscontro": "Convenzione applicabile, gestione e quote della pensione, modulo EP-I con certificazione fiscale estera e originale per posta. Non usata la sezione storica sui criteri italiani di residenza fiscale per aggiornare il 2026."
+    },
+    {
+      "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/documents/d/guest/pf2_istruzioni_2026.pdf#page=56",
+      "ente": "Agenzia delle Entrate",
+      "riscontro": "Istruzioni Redditi PF 2026, periodo d'imposta 2025, parte non residenti: domanda di rimborso delle ritenute eccedenti la convenzione, termine di 48 mesi dalla ritenuta. Non è un termine per l'esito del rimborso."
+    },
+    {
+      "url": "https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/index_it.htm",
+      "ente": "Unione europea",
+      "riscontro": "Competenza sanitaria dei pensionati, registrazione S1, pensione del Paese di residenza che attribuisce diritto alle cure e differenze fra sistemi nazionali."
+    },
+    {
+      "url": "https://europa.eu/youreurope/citizens/residence/residence-rights/pensioners/index_it.htm",
+      "ente": "Unione europea",
+      "riscontro": "Soggiorno dei pensionati in altro Stato UE e verifiche su risorse e copertura sanitaria."
+    },
+    {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.06.redest-al-via-la-campagna-2026-relativa-ai-redditi-del-2025.html",
+      "ente": "INPS",
+      "riscontro": "Campagna RED/EST 2026 riferita ai redditi 2025; trasmissione tramite patronati e consolati. Individuato un indirizzo direttamente leggibile da usare nel riferimento della guida."
+    },
+    {
+      "url": "https://consfrancoforte.esteri.it/it/news/dal_consolato/2026/10/pagamento-delle-pensioni-inps-allestero-campagna-di-accertamento-dellesistenza-in-vita/",
+      "ente": "Consolato generale d'Italia a Francoforte / INPS",
+      "riscontro": "Destinatari ed esclusioni seconda fase 2026; attestazioni entro 18 gennaio 2027, con le conseguenze documentate nella guida esistente."
+    },
+    {
+      "url": "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.49854.prestazioni-inesportabili-.html",
+      "ente": "INPS",
+      "riscontro": "Prestazioni inesportabili nell'ambito dei regolamenti UE, integrazione AOI distinta dal trattamento base."
+    },
+    {
+      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-sociale-50184.assegno-sociale.html",
+      "ente": "INPS",
+      "riscontro": "Confermata la sospensione dell'assegno sociale per assenza oltre 29 giorni continuativi, dalla partenza."
+    }
+  ],
+  "metodo": "Fonti primarie aperte e lette; istruzioni operative originali distinte dalle condizioni di legge. Nessuna revisione professionale indipendente attribuita.",
+  "calcoli": [
+    {
+      "nome": "Media su 12 mesi",
+      "operazione": "1400*13/12",
+      "risultato_arrotondato": 1516.67
+    },
+    {
+      "nome": "Margine annuo con nuovo netto ipotetico",
+      "operazione": "17000-12960",
+      "risultato": 4040
+    },
+    {
+      "nome": "Primo anno",
+      "operazione": "17000-12960-1400",
+      "risultato": 2640
+    },
+    {
+      "nome": "Primo anno con maggiori spese",
+      "operazione": "17000-12960-2200-1400",
+      "risultato": 440
+    },
+    {
+      "nome": "Cambio meno favorevole del 10%, unità locali per euro",
+      "operazione": "600/0.9",
+      "risultato_arrotondato": 666.67
+    },
+    {
+      "nome": "Maggiori costi annui a cambio ipotetico",
+      "operazione": "(600/0.9-600)*12",
+      "risultato_arrotondato": 800
+    }
+  ],
+  "limiti": [
+    "Prezzi e affitti conservano le rilevazioni storiche del 16 novembre e i periodi originari; non attestati prezzi correnti di 15 città.",
+    "Non riverificati in questo incarico tutti i visti e regimi fiscali delle 15 schede.",
+    "Le simulazioni sono didattiche, non stime fiscali personali o previsioni dei cambi.",
+    "Quattro foto esistenti con provenienza individuale documentata nel registro immagini; nessuna nuova immagine.",
+    "Nessun invio email o pubblicazione social rientra in questo intervento."
+  ]
+}

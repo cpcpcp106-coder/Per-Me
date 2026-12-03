@@ -1,0 +1,155 @@
+{
+  "checked_at_utc": "2026-12-03T12:33:24.752Z",
+  "engine": "Chromium Linux via Playwright; smartphone emulato",
+  "pages": [
+    {
+      "file": "pensionati-estero.html",
+      "layouts": [
+        {
+          "width": 390,
+          "text_percent": 100,
+          "inner": 390,
+          "scroll": 390
+        },
+        {
+          "width": 320,
+          "text_percent": 100,
+          "inner": 320,
+          "scroll": 320
+        },
+        {
+          "width": 320,
+          "text_percent": 200,
+          "inner": 320,
+          "scroll": 320
+        }
+      ],
+      "photo": true,
+      "facebook": true,
+      "anchors": true,
+      "accessibility": {
+        "violations": [],
+        "incomplete": 2
+      }
+    },
+    {
+      "file": "pensionati-estero-trasferimento.html",
+      "layouts": [
+        {
+          "width": 390,
+          "text_percent": 100,
+          "inner": 390,
+          "scroll": 390
+        },
+        {
+          "width": 320,
+          "text_percent": 100,
+          "inner": 320,
+          "scroll": 320
+        },
+        {
+          "width": 320,
+          "text_percent": 200,
+          "inner": 320,
+          "scroll": 320
+        }
+      ],
+      "photo": true,
+      "facebook": true,
+      "anchors": true,
+      "accessibility": {
+        "violations": [],
+        "incomplete": 2
+      }
+    },
+    {
+      "file": "pensionati-estero-budget.html",
+      "layouts": [
+        {
+          "width": 390,
+          "text_percent": 100,
+          "inner": 390,
+          "scroll": 390
+        },
+        {
+          "width": 320,
+          "text_percent": 100,
+          "inner": 320,
+          "scroll": 320
+        },
+        {
+          "width": 320,
+          "text_percent": 200,
+          "inner": 320,
+          "scroll": 320
+        }
+      ],
+      "photo": true,
+      "facebook": true,
+      "anchors": true,
+      "accessibility": {
+        "violations": [],
+        "incomplete": 2
+      }
+    },
+    {
+      "file": "pensionati-estero-mete.html",
+      "layouts": [
+        {
+          "width": 390,
+          "text_percent": 100,
+          "inner": 390,
+          "scroll": 390
+        },
+        {
+          "width": 320,
+          "text_percent": 100,
+          "inner": 320,
+          "scroll": 320
+        },
+        {
+          "width": 320,
+          "text_percent": 200,
+          "inner": 320,
+          "scroll": 320
+        }
+      ],
+      "photo": true,
+      "facebook": true,
+      "anchors": true,
+      "accessibility": {
+        "violations": [],
+        "incomplete": 2
+      }
+    }
+  ],
+  "offline": [
+    {
+      "file": "pensionati-estero.html",
+      "updated_section": "quattro-risposte",
+      "readable": true
+    },
+    {
+      "file": "pensionati-estero-trasferimento.html",
+      "updated_section": "agenda-personale",
+      "readable": true
+    },
+    {
+      "file": "pensionati-estero-budget.html",
+      "updated_section": "netto-diverso",
+      "readable": true
+    },
+    {
+      "file": "pensionati-estero-mete.html",
+      "updated_section": "scheda-destinazione",
+      "readable": true
+    }
+  ],
+  "limits": [
+    "Non è un collaudo su Samsung fisico o TalkBack",
+    "Le fonti esterne e le fotografie non vengono salvate nel lettore testuale offline"
+  ],
+  "saved_guides": 161,
+  "offline_link_between_guides": true,
+  "status": "PASS"
+}
