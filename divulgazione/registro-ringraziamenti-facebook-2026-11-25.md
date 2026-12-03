@@ -1,5 +1,21 @@
 # Per Me — Ringraziamenti Facebook del 25 novembre 2026
 
+## Aggiornamento del 3 dicembre 2026 — nuovi gruppi della ricerca nazionale
+
+Completate otto richieste come Pagina Per Me / PerMeGuide: cinque iscrizioni confermate e tre richieste ancora in sospeso. I dettagli, i testi e le regole sono nel [registro della ricerca e delle adesioni del 3 dicembre](ricerca-gruppi-facebook-nazionale-2026-12-03.md#esiti-delle-adesioni-e-dei-ringraziamenti).
+
+| Destinazione | Esito del ringraziamento verificato il 3 dicembre |
+| --- | --- |
+| [A Tutela Della Nostra Pensione](https://www.facebook.com/groups/465263284492828/about) | Inviato una volta come Pagina Per Me; avviso esplicito di attesa degli amministratori |
+| [Spi Cgil Mantova](https://www.facebook.com/groups/spi.cgil.lega.mantova/about) | Inviato una volta come Pagina Per Me; avviso esplicito di attesa degli amministratori |
+| [INVALIDITÀ E DIRITTI - PENSIONI](https://www.facebook.com/groups/invaliditaedirittipensioni) | Inviato una volta come Pagina Per Me; avviso esplicito di attesa degli amministratori |
+| [Ricette dietetiche dal dimagrimento al mantenimento](https://www.facebook.com/groups/896473301098430/about) | Iscrizione confermata; grazie ancora aperto: solo ricette light ammesse, nessun benvenuto recente pertinente trovato, Pagina amministratrice senza pulsante Messaggio visibile come Per Me |
+| [Home Care Premium Italia – Informazione, Diritti e Supporto](https://www.facebook.com/groups/homecarepremiumitaliainformazionedirittie/about) | Iscrizione confermata; grazie ancora aperto: contenuti informativi/promozionali riservati all’amministratore, nessun risultato nella ricerca benvenuti, Pagina amministratrice senza pulsante Messaggio visibile come Per Me |
+
+Tre ulteriori ringraziamenti saranno dovuti se verranno accolte le richieste a [Che futuro per le pensioni?](https://www.facebook.com/groups/661126025611628/), [Alzheimer e altre demenze FVG](https://www.facebook.com/groups/alzheimerfvg/) e [Portale Diabete](https://www.facebook.com/groups/50912214568). Non conteggiati come già accolti o ringraziati.
+
+Nessun nuovo grazie registrato come già pubblico, nessun collettivo sostitutivo, nessun commento sotto post estranei. Gli arretrati e i riscontri storici sotto conservano la data della rispettiva verifica; non sono stati tutti ricontrollati il 3 dicembre.
+
 ## Correzione richiesta: ringraziare individualmente
 
 **Regola di Enrico del 25 novembre 2026: ringraziare ogni iscrizione accettata singolarmente nel gruppo o nella Pagina destinataria, come Pagina Per Me Guide. Il collettivo sulla nostra Pagina non sostituisce l’invio individuale e non chiude la voce. Se il canale manca, la voce resta aperta con il motivo.**
