@@ -1,5 +1,33 @@
 # Per Me — Ringraziamenti Facebook del 25 novembre 2026
 
+## Completamento nazionale del 3 dicembre — 18 ulteriori iscrizioni
+
+**17 nuovi ringraziamenti individuali inviati nei rispettivi gruppi: 16 pubblicati e uno in moderazione.** Ogni grazie apre lo stesso post che segnala la rubrica Pensionati all’estero. Autore Pagina Per Me, testo e foto verificati nel post singolo per i sedici pubblicati; per Palermo verifica nella coda di moderazione. Prima degli invii controllati i contenuti della Pagina: nessun precedente ringraziamento o annuncio del 3 dicembre fra quelli mostrati. I precedenti post di novembre riguardavano servizi e guide diverse.
+
+| Regione | Gruppo | Ringraziamento e annuncio verificati | Collegamento |
+| --- | --- | --- | --- |
+| Abruzzo | Teramo e provincia | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/quiho/posts/3564573327053336 |
+| Basilicata | Sei di Potenza se… | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/176177982816069/?multi_permalinks=2711703105930198 |
+| Calabria | Reggio Calabria e provincia | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/314565638553598/?multi_permalinks=29880279484888822 |
+| Campania | Notizie Napoli e provincia | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/1040483939307519/?multi_permalinks=29823690683893461 |
+| Emilia-Romagna | Sei di Modena — annunci e pubblicità | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/1350185560063201/?multi_permalinks=1711399520608468 |
+| Lazio | Provincia di Latina News | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/416054355885717/?multi_permalinks=2403729613784838 |
+| Liguria | Savona | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/2383294425/?multi_permalinks=10164110712639426 |
+| Lombardia | Lodi Annunci | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/134194276781392/?multi_permalinks=3514128215454631 |
+| Marche | Ancona e provincia | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/1243536323434369/?multi_permalinks=1828889938232335 |
+| Molise | Sei di Isernia — annunci e pubblicità | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/4050347721945096/?multi_permalinks=4574039249575938 |
+| Piemonte | Sei di Cuneo — annunci e pubblicità | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/1812245726033841/?multi_permalinks=2221698181755258 |
+| Puglia | Sei di Bari se… | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/seidibarise/?multi_permalinks=30140317345658453 |
+| Sardegna | Tutto Annunci Olbia | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/849268745084637/posts/30095837856667671 |
+| Sicilia | Palermo e provincia annunci gratuiti | In moderazione; nuovo annuncio con ringraziamento e foto ritrovato nella coda | https://www.facebook.com/groups/PALERMOEPROVINCIAANNUNCI/my_pending_content |
+| Toscana | Sei di Siena — annunci e pubblicità | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/2311677549316104/?multi_permalinks=2657561901394332 |
+| Umbria | Annunci Umbria | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/annunci.umbria/?multi_permalinks=4581187212140970 |
+| Valle d’Aosta | Sei di Aosta — annunci e pubblicità | Pubblicato, verificato nel post singolo | https://www.facebook.com/groups/1396440368780495/?multi_permalinks=1690847686006427 |
+
+L’ulteriore iscrizione ad [Annunci Palermo 💯](https://www.facebook.com/groups/196984510790263/about) è confermata, ma per partecipare il questionario richiede di invitare almeno cinque amici. Non sono stati invitati contatti, non è stato dichiarato di averlo fatto e non è stata inviata la richiesta di partecipazione. Il ringraziamento individuale resta **aperto**. Non sostituito con commenti sotto post estranei o con un collettivo sulla nostra Pagina.
+
+Testi, foto, esiti delle diciotto nuove adesioni e limiti: [registro delle venti regioni](copertura-facebook-20-regioni-2026-12-03.md). Questi diciassette nuovi invii si aggiungono ai quattro ringraziamenti delle prime otto richieste del 3 dicembre. Ricette dietetiche e HCP Italia restano senza canale consentito individuato; Alzheimer FVG e Portale Diabete restano in attesa al loro ultimo controllo. I riscontri storici successivi conservano la propria data.
+
 ## Aggiornamento del 3 dicembre 2026 — nuovi gruppi della ricerca nazionale
 
 Completate otto richieste come Pagina Per Me / PerMeGuide: sei iscrizioni confermate e due richieste ancora in sospeso. I dettagli, i testi e le regole sono nel [registro della ricerca e delle adesioni del 3 dicembre](ricerca-gruppi-facebook-nazionale-2026-12-03.md#esiti-delle-adesioni-e-dei-ringraziamenti).
