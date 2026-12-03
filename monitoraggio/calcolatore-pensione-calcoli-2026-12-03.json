@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-03",
+  "type": "Test deterministici del nucleo di calcolo incorporato",
+  "passed": 54,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Bari: margine primo anno",
+      "passed": true
+    },
+    {
+      "name": "Bari: margine anni successivi",
+      "passed": true
+    },
+    {
+      "name": "Bari: spese annue",
+      "passed": true
+    },
+    {
+      "name": "Bari: liquidità iniziale, riserva zero",
+      "passed": true
+    },
+    {
+      "name": "Plovdiv: margine primo anno",
+      "passed": true
+    },
+    {
+      "name": "Plovdiv: margine anni successivi",
+      "passed": true
+    },
+    {
+      "name": "Plovdiv: spese annue",
+      "passed": true
+    },
+    {
+      "name": "Plovdiv: liquidità iniziale, riserva zero",
+      "passed": true
+    },
+    {
+      "name": "Brașov: margine primo anno",
+      "passed": true
+    },
+    {
+      "name": "Brașov: margine anni successivi",
+      "passed": true
+    },
+    {
+      "name": "Brașov: spese annue",
+      "passed": true
+    },
+    {
+      "name": "Brașov: liquidità iniziale, riserva zero",
+      "passed": true
+    },
+    {
+      "name": "Plovdiv: affitto di 445 €/mese, primo anno 2880",
+      "passed": true
+    },
+    {
+      "name": "Plovdiv: affitto di 445 €/mese, anni successivi 4280",
+      "passed": true
+    },
+    {
+      "name": "Plovdiv: prova prudenziale della guida, primo anno 1640",
+      "passed": true
+    },
+    {
+      "name": "Plovdiv: prova prudenziale della guida, anni successivi 3040",
+      "passed": true
+    },
+    {
+      "name": "Plovdiv: netto 17000, primo anno 2640",
+      "passed": true
+    },
+    {
+      "name": "Plovdiv: netto 17000, anni successivi 4040",
+      "passed": true
+    },
+    {
+      "name": "Plovdiv: netto ridotto e spese prudenziali, primo anno 440",
+      "passed": true
+    },
+    {
+      "name": "Entrate primo anno e anni successivi indipendenti",
+      "passed": true
+    },
+    {
+      "name": "Prestazioni confermate aggiunte una volta per anno",
+      "passed": true
+    },
+    {
+      "name": "Prestazioni in sospeso escluse dal conto principale",
+      "passed": true
+    },
+    {
+      "name": "Cauzione non riduce il margine annuale",
+      "passed": true
+    },
+    {
+      "name": "Riserva non è una spesa; aumenta solo la liquidità",
+      "passed": true
+    },
+    {
+      "name": "Anticipo rimborsabile non è un costo definitivo",
+      "passed": true
+    },
+    {
+      "name": "Primo canone compreso una sola volta nelle spese",
+      "passed": true
+    },
+    {
+      "name": "Casa italiana mantenuta per 12 mesi",
+      "passed": true
+    },
+    {
+      "name": "Imprevisto considerato spesa riduce entrambi i margini",
+      "passed": true
+    },
+    {
+      "name": "Deficit negativo conservato, non azzerato",
+      "passed": true
+    },
+    {
+      "name": "Margine esattamente nullo",
+      "passed": true
+    },
+    {
+      "name": "Centésimi: punto e virgola, arrotondamento assente",
+      "passed": true
+    },
+    {
+      "name": "Zero esplicito accettato",
+      "passed": true
+    },
+    {
+      "name": "Disponibilità vuota rimane sconosciuta",
+      "passed": true
+    },
+    {
+      "name": "Disponibilità zero è nota e diversa da campo vuoto",
+      "passed": true
+    },
+    {
+      "name": "Input non valido rifiutato: \"\"",
+      "passed": true
+    },
+    {
+      "name": "Input non valido rifiutato: \" \"",
+      "passed": true
+    },
+    {
+      "name": "Input non valido rifiutato: \"-1\"",
+      "passed": true
+    },
+    {
+      "name": "Input non valido rifiutato: \"+1\"",
+      "passed": true
+    },
+    {
+      "name": "Input non valido rifiutato: \"1e3\"",
+      "passed": true
+    },
+    {
+      "name": "Input non valido rifiutato: \"Infinity\"",
+      "passed": true
+    },
+    {
+      "name": "Input non valido rifiutato: \"NaN\"",
+      "passed": true
+    },
+    {
+      "name": "Input non valido rifiutato: \"1.000,00\"",
+      "passed": true
+    },
+    {
+      "name": "Input non valido rifiutato: \"18.200\"",
+      "passed": true
+    },
+    {
+      "name": "Input non valido rifiutato: \"1,234\"",
+      "passed": true
+    },
+    {
+      "name": "Input non valido rifiutato: \"1.2.3\"",
+      "passed": true
+    },
+    {
+      "name": "Input non valido rifiutato: \"<script>\"",
+      "passed": true
+    },
+    {
+      "name": "Input non valido rifiutato: \"10000000.01\"",
+      "passed": true
+    },
+    {
+      "name": "Una cifra mancante sospende l’intero confronto",
+      "passed": true
+    },
+    {
+      "name": "Copia salvata con roundtrip dei tre scenari",
+      "passed": true
+    },
+    {
+      "name": "Copia salvata protegge chiusura script e testo utente",
+      "passed": true
+    },
+    {
+      "name": "Copia malformata rifiutata in modo atomico",
+      "passed": true
+    },
+    {
+      "name": "Pagina senza risorse di esecuzione remote o trasmissione degli importi",
+      "passed": true
+    },
+    {
+      "name": "Nessuna persistenza automatica di dati personali",
+      "passed": true
+    },
+    {
+      "name": "Schema dei 3 esempi completo e validato",
+      "passed": true
+    }
+  ]
+}

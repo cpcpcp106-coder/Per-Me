@@ -20,6 +20,11 @@ jobs:
       - name: Installa il browser di collaudo
         run: |
           npm install --no-save playwright@1.56.1
-          npx playwright install --with-deps chromium
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo "PERME_BROWSER_CHANNEL=chrome" >> "$GITHUB_ENV"
+            google-chrome --version
+          else
+            npx playwright install --with-deps chromium
+          fi
       - name: Verifica guide, percorsi e lettura offline
         run: node scripts/collaudo-digitale.cjs

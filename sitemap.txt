@@ -3,3 +3,4 @@ layout: null
 ---
 {% capture xml %}{% include_relative sitemap.xml %}{% endcapture %}{% assign urls = xml | split: '<loc>' %}{% for item in urls offset:1 %}{{ item | split: '</loc>' | first | strip }}
 {% endfor %}
+https://cpcpcp106-coder.github.io/Per-Me/calcolatore-pensione-italia-estero.html

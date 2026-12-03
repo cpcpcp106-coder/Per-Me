@@ -52,10 +52,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Installa Playwright, Chromium e axe-core
+      - name: Prepara Playwright, browser e axe-core
         run: |
           npm install --no-save playwright axe-core
-          npx playwright install --with-deps chromium
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo "PERME_BROWSER_CHANNEL=chrome" >> "$GITHUB_ENV"
+            google-chrome --version
+          else
+            npx playwright install --with-deps chromium
+          fi
       - name: Test browser responsive, WCAG automatizzati, sincronizzazione e offline
         run: node monitoraggio/collaudo_browser.cjs
       - name: Controlla tutte le destinazioni HTTP esterne
