@@ -9,6 +9,25 @@ on:
       - 'contatori-personali/**'
       - 'contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html'
       - 'app/index.html'
+      - 'site/header.inc'
+      - 'style.css'
+      - 'index.html'
+      - 'pensionati-estero.html'
+      - 'farine-quale-scegliere.html'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/test-contatori-browser.cjs'
+      - '.github/workflows/test-contatori-browser.yml'
+      - 'analytics.js'
+      - 'contatori-personali/**'
+      - 'contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html'
+      - 'app/index.html'
+      - 'site/header.inc'
+      - 'style.css'
+      - 'index.html'
+      - 'pensionati-estero.html'
+      - 'farine-quale-scegliere.html'
   workflow_dispatch:
 permissions:
   contents: read

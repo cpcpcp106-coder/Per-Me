@@ -268,9 +268,15 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
   try{
     const base='http://127.0.0.1:'+server.address().port+'/Per-Me/';
     const links=await panelCtx.newPage();
+    const socialLinks=[
+      ['facebook','Per Me su Facebook','https://www.facebook.com/PerMeGuide/'],
+      ['instagram','Per Me su Instagram','https://www.instagram.com/permeguide/'],
+      ['whatsapp-canale','Canale WhatsApp','https://whatsapp.com/channel/0029VbDxWTg4dTnMxrqamP3J'],
+      ['pinterest','Per Me su Pinterest','https://it.pinterest.com/permeguide/']
+    ];
     for(const width of [320,390,768]){
       await links.setViewportSize({width,height:844});
-      for(const file of ['index.html','farine-quale-scegliere.html']){
+      for(const file of ['index.html','farine-quale-scegliere.html','pensionati-estero.html']){
         await links.goto(base+file,{waitUntil:'networkidle'});
         const position=await links.locator('header .perme-social-top').evaluate(el=>{
           const r=el.getBoundingClientRect(),main=document.querySelector('main').getBoundingClientRect();
@@ -279,11 +285,7 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
         row('social_links_first_screen_'+file+'_'+width,
           position.top>=0&&position.bottom<=position.mainTop&&
           position.bottom<=position.viewportHeight,position);
-        for(const [social,label,destination] of [
-          ['instagram','Per Me su Instagram','https://www.instagram.com/permeguide/'],
-          ['whatsapp-canale','Canale WhatsApp','https://whatsapp.com/channel/0029VbDxWTg4dTnMxrqamP3J'],
-          ['pinterest','Per Me su Pinterest','https://it.pinterest.com/permeguide/']
-        ]){
+        for(const [social,label,destination] of socialLinks){
         const button=links.getByRole('link',{name:label,exact:true});
         const details={width,count:await button.count(),
           href:await button.getAttribute('href'),
@@ -297,9 +299,9 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
         }
         await links.evaluate(()=>document.documentElement.style.fontSize='200%');
         row('social_links_text_200_'+file+'_'+width,
-          await links.locator('.perme-social-link').evaluateAll(nodes=>
-            nodes.length===3&&nodes.every(el=>{const r=el.getBoundingClientRect();
-              return r.height>=48&&r.left>=0&&r.right<=innerWidth+2;})),{width});
+          await links.locator('.perme-social-link').evaluateAll((nodes,expectedCount)=>
+            nodes.length===expectedCount&&nodes.every(el=>{const r=el.getBoundingClientRect();
+              return r.height>=48&&r.left>=0&&r.right<=innerWidth+2;}),socialLinks.length),{width});
         await links.evaluate(()=>document.documentElement.style.removeProperty('font-size'));
       }
     }
