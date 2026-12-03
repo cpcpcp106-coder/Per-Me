@@ -1,6 +1,6 @@
 # Pensionati all’estero — gruppi Facebook, 3 dicembre 2026
 
-**Sessione conclusa: 40 annunci inviati, 14 visibili e 26 in moderazione.** I motivi dei non invii sono documentati nello stato finale in fondo. Le sezioni intermedie conservano lo stato osservato durante il lavoro. Autorizzazione di Enrico: «Pubblica la notifica su tutti i gruppi a cui iscritti». Operazioni esclusivamente come Pagina Per Me / PerMeGuide.
+**Completamento nazionale: 57 annunci inviati; ultimo stato osservato per ciascuno: 30 visibili e 27 in moderazione.** Vedi il [registro delle venti regioni](copertura-facebook-20-regioni-2026-12-03.md). La prima sessione aveva concluso 40 invii, 14 visibili e 26 in moderazione. I motivi dei non invii sono documentati nello stato finale in fondo. Le sezioni intermedie conservano lo stato osservato durante il lavoro. Autorizzazione di Enrico: «Pubblica la notifica su tutti i gruppi a cui iscritti». Operazioni esclusivamente come Pagina Per Me / PerMeGuide.
 
 Rubrica: https://cpcpcp106-coder.github.io/Per-Me/pensionati-estero.html
 
@@ -165,3 +165,11 @@ Nei nuovi gruppi Ricette dietetiche, HCP Italia, SPI Mantova e INVALIDITÀ E DIR
 ### Limiti del riepilogo
 
 Il numero iniziale di 47 idonei era una selezione preliminare: non è un obbligo di inviare a prescindere dalle regole correnti o dai rifiuti documentati. I conteggi e le indicazioni «in corso» nelle sezioni precedenti descrivono passaggi storici e sono superati da questo stato finale. I 40 invii sopra sono il risultato verificato; non sono tutti i gruppi di cui la Pagina fa parte. Nei gruppi esclusi per tema, regole, precedenti rifiuti o canale assente non è stato forzato l’invio. Nessuna spesa, messaggio privato o pubblicazione dal profilo personale.
+
+## Completamento delle venti regioni
+
+Dopo la richiesta di Enrico «Completa», la verifica territoriale è stata estesa a tutte le venti regioni. **Totale campagna: 57 gruppi raggiunti da un invio verificato.** La nuova fase aggiunge 17 annunci con ringraziamento individuale, di cui 16 pubblicati e uno in moderazione. L’ultimo stato registrato per ciascun annuncio dà 30 visibili e 27 in moderazione; i quaranta precedenti mantengono la propria data di verifica.
+
+La rubrica ha almeno un annuncio visibile in 19 regioni; in Sicilia gli invii a Catania e Palermo sono ancora in moderazione. Nessun reinvio alle code già esistenti. Diciotto nuove iscrizioni confermate: diciassette con ringraziamento nello stesso post dell’annuncio; un’ulteriore bacheca richiede cinque inviti prima di partecipare, non eseguiti. I dettagli e i collegamenti verificati per regione sono nel [registro delle venti regioni](copertura-facebook-20-regioni-2026-12-03.md).
+
+Il precedente stato finale di 40 invii descrive la sessione anteriore a questo completamento. Non si dichiara di avere censito tutti i gruppi italiani o raggiunto tutti i comuni e le province. Nessuna spesa o uso del profilo personale.
