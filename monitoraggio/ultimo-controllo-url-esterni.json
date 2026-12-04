@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-03T18:04:28.433516+00:00",
+  "date_utc": "2026-12-04T08:27:16.250040+00:00",
   "scope": {
     "pages": 182,
-    "unique_external_urls": 1156,
-    "occurrences": 3123
+    "unique_external_urls": 1157,
+    "occurrences": 3124
   },
   "counts": {
-    "bloccato_o_riservato": 148,
-    "raggiungibile": 988,
-    "non_verificato_trasporto": 18,
+    "bloccato_o_riservato": 147,
+    "raggiungibile": 992,
+    "non_verificato_trasporto": 16,
     "errore_http": 2
   },
   "results": [
@@ -2429,7 +2429,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1694914885:1796321030455389",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-366826045:1796372800015282",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -6499,7 +6499,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=714be7f3-34e8-4951-a3fb-933138a3ba55&ssb=50641263960&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=1aed834a-dcxq-4851-b27b-ab5fff13db5d&ssk=botmanager_support@radware.com&ssm=71255211281383127105349957008027&ssn=493d0a7d962bddb64da96878302cb9e7ed91617881ff-6a9a-48c9-ab8b48&sso=1d35cf70-4ea4b502445c4ab5ea2e2f0685a6c14b7f6a5e96b74cbbf9&ssp=94924899191796381613179632597851241&ssq=34603482104944787369121049415162351267947&ssr=NjguMTU0LjEyNi4yNDI=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMDRlZDFhMGUtNTRiMi00M2I0LTgwNzktY2NlMDNmYWIzZjY1MS0xNzk2MzIxMDQ5NDQwMC0wMTBjMWI0MzNhNmQzOWM4NzY5MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDYxNzg4MWZmLTZhOWEtNDhjOS1hZjcwLTRlYTRiNTAyNDQ1YzEtMTc5NjMyMTA0OTQ0MDAtMDA1NjE3ZDBlNDdiNDZjYTg5MTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=7d313c90-cfef-4327-9fa2-072967c44098&ssb=86516276028&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=4612b230-dcxq-4254-b905-2ed1e05ba03b&ssk=botmanager_support@radware.com&ssm=08066248201905567101527681765004&ssn=68965cfbbe951cfc2577b93e0835c6c4e99a555c4ea5-ca00-41d9-bb5356&sso=659fd1c5-c161d87143a87c73ffad2580909c85f934bbbb6c7e063f2f&ssp=52047261981796372664179630230519198&ssq=78866527282244552642672822524709424265839&ssr=MTcyLjIxMi4yMzAuMjEz&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1NTVjNGVhNS1jYTAwLTQxZDktYjFjNS1jMTYxZDg3MTQzYTgxLTE3OTYzNzI4MjI1MzcwLTAwNTUxMmExMDMxY2I5NTA1NjgxMCIsInV6bXgiOiI3ZmMwMDA2YTU2MGIwOC1iYjM4LTQwZmItYWJlNy00ZmY0MzdlN2IyZGYxLTE3OTYzNzI4MjI1MzcwLTAxMDY5NTU4YzIwMjNiOGFmZWUxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9356,8 +9356,9 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
@@ -9838,8 +9839,9 @@
     },
     {
       "url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -11254,9 +11256,8 @@
     },
     {
       "url": "https://www.regione.fvg.it/rafvg/comunicati/comunicato.act?dir=/rafvg/cms/RAFVG/notiziedallagiunta/&nm=20261120121725002",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.regione.fvg.it/rafvg/comunicati/comunicato.act?dir=/rafvg/cms/RAFVG/notiziedallagiunta/&nm=20261120121725002",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html",
         "caregiver-familiari-fvg-contributi.html"
@@ -11273,8 +11274,9 @@
     },
     {
       "url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
       "pages": [
         "agevolazioni-guida-04-esenzioni-ticket-italia.html"
       ]
@@ -12059,8 +12061,9 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
@@ -12186,6 +12189,15 @@
       "final_url": "https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9",
       "pages": [
         "salute-guida-06-dimissione-ospedale-ritorno-casa.html"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/channel/UCGFgsGZim9m740jTrlQeanw",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.youtube.com/channel/UCGFgsGZim9m740jTrlQeanw",
+      "pages": [
+        "index.html"
       ]
     },
     {
