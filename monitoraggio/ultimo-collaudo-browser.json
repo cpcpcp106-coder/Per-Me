@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-04T08:24:03.847Z",
+  "checked_at_utc": "2026-12-04T08:46:49.174Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -159,10 +159,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "162 pagine salvate per la lettura offline · controllo online 4 dic, 08:25.",
+        "status": "162 pagine salvate per la lettura offline · controllo online 4 dic, 08:48.",
         "stored": {
           "guides": 162,
-          "updated": "2026-12-04T08:25:11.298Z",
+          "updated": "2026-12-04T08:48:12.451Z",
           "bytes": 3160478,
           "includesNew09": true
         }
@@ -278,7 +278,7 @@
       "name": "pensione_copia_riaperta_offline",
       "result": "PASS",
       "details": {
-        "bytes": 470359,
+        "bytes": 470695,
         "picturesEmbedded": 2,
         "networkRequests": 0,
         "mode": "File HTML realmente scaricato e riaperto in Chromium senza rete, con dati e immagini."
