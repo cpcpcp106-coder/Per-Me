@@ -15,14 +15,26 @@ const pages = fs.readdirSync(root).filter(name =>
   name.endsWith('.html') && !name.startsWith('google') && !skip.has(name)
 );
 pages.push(...fs.readdirSync(path.join(root, 'app')).filter(name => name.endsWith('.html')).map(name => 'app/' + name));
+// Il calcolatore tratta dati finanziari nel browser e non usa tracciamento.
+const calculator = 'calcolatore-pensione-italia-estero.html';
+const excluded = [];
 let covered = 0;
 for (const name of pages) {
   const file = fs.readFileSync(path.join(root, name), 'utf8');
   // Il pannello amministrativo tecnico non misura le proprie aperture.
   if (name === 'contatori-personali/index.html') continue;
+  if (name === calculator) {
+    if (/<script\b[^>]*\bsrc\s*=|analytics\.js|gradimento\.js|static\.cloudflareinsights\.com|countapi\.mileshilliard\.com/i.test(file)) {
+      errors.push(name + ': il calcolatore non deve caricare script esterni o contatori');
+    } else {
+      excluded.push(name);
+    }
+    continue;
+  }
   if (!/<script\b[^>]*\bsrc\s*=\s*["'](?:\.\.\/)?analytics\.js(?:\?[^"']*)?["']/i.test(file)) {
     errors.push(name + ': manca analytics.js');
   } else covered++;
 }
-console.log(JSON.stringify({checked: pages.length, covered, errors},null,2));
+if (!pages.includes(calculator)) errors.push(calculator + ': pagina da controllare non trovata');
+console.log(JSON.stringify({checked: pages.length, covered, excluded, errors},null,2));
 if (errors.length) process.exitCode=1;

@@ -125,7 +125,7 @@ async function main(){
    await page.goto(origin+'/');
    const order=await page.evaluate(()=>{
     const hero=document.querySelector('.hero'),search=document.querySelector('#cerca-guide'),invite=document.querySelector('.reader-invite'),situations=document.querySelector('#situazioni');
-    return{heroFirst:!!(hero.compareDocumentPosition(search)&Node.DOCUMENT_POSITION_FOLLOWING),inviteLater:!!(situations.compareDocumentPosition(invite)&Node.DOCUMENT_POSITION_FOLLOWING),mainLinks:document.querySelectorAll('.hero a[href="da-dove-cominciare.html"]').length};
+    return{heroFirst:!!(hero.compareDocumentPosition(search)&Node.DOCUMENT_POSITION_FOLLOWING),inviteLater:!!(situations.compareDocumentPosition(invite)&Node.DOCUMENT_POSITION_FOLLOWING),mainLinks:document.querySelectorAll('.hero .actions a[href="da-dove-cominciare.html"]').length};
    });
    check(order.heroFirst&&order.inviteLater&&order.mainLinks===1,'home con ingresso unico e invito alle prove spostato '+width);
    check(await page.locator('#rubriche').evaluate(e=>!!(e.compareDocumentPosition(document.querySelector('#ultime-guide'))&Node.DOCUMENT_POSITION_FOLLOWING)),'rubriche prima dell’archivio delle novità '+width);
@@ -140,6 +140,16 @@ async function main(){
    await page.locator('#parole-guida').fill('busta paga');
    await page.locator('#risultati-guide a').first().waitFor();
    check((await page.locator('#risultati-guide a').first().getAttribute('href')).endsWith('come-leggere-busta-paga.html'),'busta paga mantiene il risultato prioritario '+width);
+   for(const [query,file] of [
+    ['ingrandire le scritte','digitale-telefono-leggibile.html'],['cellulare','digitale-telefono-leggibile.html'],['samsung','digitale-telefono-leggibile.html'],
+    ['come ingrandire le scritte su Samsung','digitale-telefono-leggibile.html'],['come allargare le lettere','digitale-telefono-leggibile.html'],['scrittura sul cellulare','digitale-telefono-leggibile.html'],
+    ['SPID','digitale-spid-cie-accesso-recupero.html'],['come aprire spid','digitale-spid-cie-accesso-recupero.html'],['fare spid','digitale-spid-cie-accesso-recupero.html'],
+    ['prestazione occasionale','libretto-famiglia-aiuti-occasionali.html']
+   ]){
+    await page.locator('#parole-guida').fill(query);
+    check((await page.locator('#risultati-guide a').first().getAttribute('href')).endsWith(file),'ricerca colloquiale trova prima la guida giusta: '+query+' '+width);
+   }
+   check(await page.locator('.hero-copy #cerca-guide').evaluate(e=>e.getBoundingClientRect().top<document.querySelector('.hero-copy .actions').getBoundingClientRect().top),'ricerca visibile prima dei pulsanti iniziali '+width);
    await page.locator('#parole-guida').fill('nessunarisorsaxyz');
    check(await page.locator('#risultati-guide a').count()===0&&await page.locator('#aiuto-ricerca a').isVisible(),'ricerca vuota propone il percorso per situazioni '+width);
    await page.locator('#parole-guida').fill('');
