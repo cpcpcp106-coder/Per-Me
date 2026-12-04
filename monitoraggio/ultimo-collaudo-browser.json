@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-04T08:46:49.174Z",
+  "checked_at_utc": "2026-12-04T08:54:43.183Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 173,
+        "count": 174,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 173,
+        "checked": 174,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 173,
+        "checked": 174,
         "failed": [],
         "errors": []
       }
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "162 pagine salvate per la lettura offline · controllo online 4 dic, 08:48.",
+        "status": "163 pagine salvate per la lettura offline · controllo online 4 dic, 08:56.",
         "stored": {
-          "guides": 162,
-          "updated": "2026-12-04T08:48:12.451Z",
-          "bytes": 3160478,
+          "guides": 163,
+          "updated": "2026-12-04T08:56:02.178Z",
+          "bytes": 3165319,
           "includesNew09": true
         }
       }
@@ -177,7 +177,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 162
+        "count": 163
       }
     },
     {
@@ -1163,6 +1163,12 @@
       "page": "lavoro-guida-13-cercare-lavoro-dopo-50-anni.html",
       "violations": [],
       "passes": 26,
+      "incomplete": 2
+    },
+    {
+      "page": "libretto-famiglia-aiuti-occasionali.html",
+      "violations": [],
+      "passes": 27,
       "incomplete": 2
     },
     {
