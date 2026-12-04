@@ -65,6 +65,9 @@
   ];
   const dettagliPerGuida = new Map([
     ['inps-contatti-telefono-richieste-appuntamenti.html', { parole: 'fax dismesso numero verde 803164 06164164 PIN telefonico INPS Risponde chiamare assistenza delega familiare', priorita: ['fax inps', 'telefono inps', 'contatti inps'] }],
+    ['digitale-telefono-leggibile.html', { parole: 'scritte caratteri lettere scrittura ingrandire aumentare allargare telefono cellulare smartphone Samsung scritte grandi', priorita: ['scritte', 'cellulare', 'samsung', 'ingrandire le scritte', 'ingrandire scritte', 'ingrandire scritte samsung', 'scrittura sul cellulare', 'allargare le lettere', 'telefono leggibile'] }],
+    ['digitale-spid-cie-accesso-recupero.html', { parole: 'fare aprire ottenere attivare creare SPID', priorita: ['spid', 'aprire spid', 'fare spid', 'ottenere spid', 'attivare spid', 'creare spid'] }],
+    ['libretto-famiglia-aiuti-occasionali.html', { parole: 'prestazione occasionale prestazioni occasionali lavoro occasionale', priorita: ['libretto famiglia', 'prestazione occasionale', 'prestazioni occasionali'] }],
     ['come-leggere-busta-paga.html', { parole: 'stipendio', priorita: ['cedolino'] }],
     ['controllare-cedolino-cassa-integrazione-solidarieta.html', { parole: 'busta paga CIG solidarietà' }],
     ['stipendio-diminuito-cosa-controllare.html', { parole: 'busta paga stipendio ridotto' }],
@@ -80,14 +83,18 @@
     return catalogo.normalizza(testo);
   }
 
+  function paroleRicerca(testo) {
+    return normalizza(testo).split(' ').filter(parola => parola.length >= 2 && !paroleComuni.has(parola));
+  }
+
   function leggiRicerca() {
-    return normalizza(campo.value).split(' ').filter(parola => parola.length >= 2 && !paroleComuni.has(parola));
+    return paroleRicerca(campo.value);
   }
 
   function prepara(voce) {
     return {
       ...voce,
-      priorita: voce.priorita?.map(normalizza),
+      priorita: voce.priorita?.map(frase => paroleRicerca(frase).join(' ')),
       titoloNormalizzato: normalizza(voce.titolo),
       testo: normalizza(`${voce.titolo} ${voce.parole || ''} ${voce.href.replace(/\.html|[-/#]/g, ' ')} ${voce.categoria}`)
     };
