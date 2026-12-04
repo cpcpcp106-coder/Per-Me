@@ -5,5 +5,5 @@
 - [Facebook](https://www.facebook.com/61566289361135/posts/122104240490542978/). Annuncio pubblicato dalla Pagina, in formato testuale. Meta ha segnalato l'esaurimento della quota di post con link. Il testo indica il percorso dalla Pagina.
 - [Instagram](https://www.instagram.com/permeguide/p/DghVQObwbhX/). Annuncio con foto pubblicato da permeguide e verificato sul profilo pubblico.
 - [Pinterest](https://it.pinterest.com/pin/269441990206079543/). Pin pubblicato con foto e link diretto alla guida.
-- WhatsApp. Annuncio in attesa. Il browser non può aprire il collegamento del canale nell'app.
+- WhatsApp. Enrico conferma il 4 dicembre 2026 di avere già pubblicato l'annuncio sul canale. Conferma del curatore; pubblicazione non verificata direttamente nell'app.
 - YouTube. Annuncio in attesa. Il canale è visibile, ma l'accesso richiesto per pubblicare manca nella sessione disponibile.
