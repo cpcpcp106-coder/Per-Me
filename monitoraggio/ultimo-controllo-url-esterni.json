@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-04T13:21:28.673619+00:00",
+  "date_utc": "2026-12-04T15:22:51.185296+00:00",
   "scope": {
     "pages": 183,
     "unique_external_urls": 1164,
     "occurrences": 3483
   },
   "counts": {
-    "raggiungibile": 982,
-    "bloccato_o_riservato": 147,
+    "raggiungibile": 980,
     "non_verificato_trasporto": 33,
-    "errore_http": 2
+    "bloccato_o_riservato": 146,
+    "errore_http": 5
   },
   "results": [
     {
@@ -2419,7 +2419,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S537356769:1796390446964532",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1461807835:1796397730754279",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -6525,7 +6525,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=73585f20-47c0-49eb-856e-84923f9ea3e5&ssb=44485294822&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=485657b7-dcxq-4d6e-a2df-6b9f5eab9450&ssk=botmanager_support@radware.com&ssm=23035827533163925101292799100400&ssn=b3fc0199d23ea79c1679ace9261431b5841c29328348-aa93-4d49-96d77c&sso=a4a2558f-72cd13161301c3f6ded78e8958a423a86c60cf438a314e81&ssp=89809996081796382153179632227560070&ssq=19668189047381328593490473223072240059029&ssr=MTM0LjMzLjk5LjEzNQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyOTMyODM0OC1hYTkzLTRkNDktOTU4Zi03MmNkMTMxNjEzMDExLTE3OTYzOTA0NzMxMjUwLTAwNTBlYmI0MzljMzgwZjU0YWQxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDE5Mzg1MDA0LWRhMWQtNDY2Ny05YWExLWJiNDA1NmFmNzBkMzEtMTc5NjM5MDQ3MzEyNTAtMDEwM2RlMTUzNjZmZDg4YjQ3MzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=664576c6-e753-4057-be03-de306345b2d6&ssb=62300208708&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=097a6d75-dcxq-4f9c-84b1-86db90d40fa6&ssk=botmanager_support@radware.com&ssm=10173593713013650109975571188835&ssn=6ad5f5463994789d4c77e1bde94b4f671208c381b220-7a42-4d00-a43b2e&sso=7bfaa85d-23e716e25214f7ce2290ed2e71a64df0c67e1443382b2a86&ssp=28786886771796321003179636690141152&ssq=16442909775485581941897754086825470346048&ssr=NTIuMTczLjIzNy4yNQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjMzgxYjIyMC03YTQyLTRkMDAtYTg1ZC0yM2U3MTZlMjUyMTQxLTE3OTYzOTc3NTQ0MDMwLTAwNTllMDk0MjA5ZDgzODIwNzUxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDg2M2RlY2JhLWY2ZGItNDlmOS1iYWU4LTkzYTY5YjZjMmVkMzEtMTc5NjM5Nzc1NDQwMzAtMDEwNmJmYjAxODNkOWVjMGY0NjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9379,8 +9379,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -12207,9 +12208,8 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html"
@@ -12217,18 +12217,16 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
     },
     {
       "url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html",
