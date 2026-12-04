@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-04T15:22:51.185296+00:00",
+  "date_utc": "2026-12-04T15:43:43.225000+00:00",
   "scope": {
     "pages": 183,
     "unique_external_urls": 1164,
     "occurrences": 3483
   },
   "counts": {
-    "raggiungibile": 980,
+    "raggiungibile": 982,
     "non_verificato_trasporto": 33,
     "bloccato_o_riservato": 146,
-    "errore_http": 5
+    "errore_http": 3
   },
   "results": [
     {
@@ -2419,7 +2419,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1461807835:1796397730754279",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-889128312:1796398982349788",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -2539,9 +2539,8 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/trigger-finger/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.orthoinfo.org/bodypart/hand-wrist/trigger-finger/",
+      "status": "errore_http",
+      "http": 520,
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -6525,7 +6524,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=664576c6-e753-4057-be03-de306345b2d6&ssb=62300208708&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=097a6d75-dcxq-4f9c-84b1-86db90d40fa6&ssk=botmanager_support@radware.com&ssm=10173593713013650109975571188835&ssn=6ad5f5463994789d4c77e1bde94b4f671208c381b220-7a42-4d00-a43b2e&sso=7bfaa85d-23e716e25214f7ce2290ed2e71a64df0c67e1443382b2a86&ssp=28786886771796321003179636690141152&ssq=16442909775485581941897754086825470346048&ssr=NTIuMTczLjIzNy4yNQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjMzgxYjIyMC03YTQyLTRkMDAtYTg1ZC0yM2U3MTZlMjUyMTQxLTE3OTYzOTc3NTQ0MDMwLTAwNTllMDk0MjA5ZDgzODIwNzUxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDg2M2RlY2JhLWY2ZGItNDlmOS1iYWU4LTkzYTY5YjZjMmVkMzEtMTc5NjM5Nzc1NDQwMzAtMDEwNmJmYjAxODNkOWVjMGY0NjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=851059d9-df9b-4c0d-aeb7-72722165566f&ssb=60890210328&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=484f9c6c-dcxq-4011-ab85-4ef013e2bd1f&ssk=botmanager_support@radware.com&ssm=80558690280785565109964466274143&ssn=459a736887e045c7477f85455b9fdddddc3ab20771e5-3c73-49ce-9c99e8&sso=9b68a137-86a33c03ce5dd441321b7a76e8490a8bad22fc9ae9f94d6f&ssp=97486297201796379209179633268094769&ssq=08491789900695336874299006099559271469726&ssr=MjAuMTY5LjUzLjEyMw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBiMjA3NzFlNS0zYzczLTQ5Y2UtOTEzNy04NmEzM2MwM2NlNWQxLTE3OTYzOTkwMDY0MjgwLTAwNWFiOGUxOTBhMjlkMDRhYjAxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDk0Mjk1YjRiLTdhZjUtNDc4Ni05YTA3LTliMmRmMmRkMzUxZTEtMTc5NjM5OTAwNjQyODAtMDEwYTE5ZGIwMjA3ZDNkMThiNjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -12208,8 +12207,9 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
-      "status": "errore_http",
-      "http": 500,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html"
@@ -12217,16 +12217,18 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
-      "status": "errore_http",
-      "http": 500,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
     },
     {
       "url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
-      "status": "errore_http",
-      "http": 500,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html",
