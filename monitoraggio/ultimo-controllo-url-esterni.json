@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-05T13:59:45.572664+00:00",
+  "date_utc": "2026-12-05T14:04:10.620416+00:00",
   "scope": {
-    "pages": 189,
+    "pages": 190,
     "unique_external_urls": 1179,
-    "occurrences": 3560
+    "occurrences": 3567
   },
   "counts": {
-    "raggiungibile": 992,
-    "bloccato_o_riservato": 147,
-    "non_verificato_trasporto": 38,
+    "raggiungibile": 994,
+    "non_verificato_trasporto": 37,
+    "bloccato_o_riservato": 146,
     "errore_http": 2
   },
   "results": [
@@ -133,8 +133,9 @@
     },
     {
       "url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
       "pages": [
         "relazioni-cultura-tempo-libero.html"
       ]
@@ -1220,7 +1221,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
@@ -1229,7 +1230,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1238,7 +1239,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
@@ -1248,7 +1249,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "pages": [
         "dieta-mediterranea-scientifica.html"
@@ -1257,7 +1258,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1275,7 +1276,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "pages": [
         "pizza-napoletana-con-licoli.html",
@@ -1285,7 +1286,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "pages": [
         "pizza-napoletana-con-licoli.html"
@@ -2341,6 +2342,7 @@
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html",
         "tutorial-smartphone.html",
+        "una-domanda-una-soluzione.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "viaggi-costo-soggiorno-breve.html",
         "viaggi-piccole-partenze.html",
@@ -2476,7 +2478,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-636687988:1796479144656267",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S2098862721:1796479405970700",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3699,6 +3701,7 @@
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html",
         "tutorial-smartphone.html",
+        "una-domanda-una-soluzione.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "viaggi-costo-soggiorno-breve.html",
         "viaggi-piccole-partenze.html",
@@ -6651,7 +6654,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=6747363c-02c2-4110-8dcf-628d6d18508a&ssb=62437273391&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=24a06ee3-dcxq-4349-8761-d5c2ed13c5f3&ssk=botmanager_support@radware.com&ssm=36069165839589071103935580983452&ssn=2154e283d2161d0235e20781291ad2b34463975231bb-315b-406a-b6f5b0&sso=99467c54-94566d0e5f1152532a803a4ecb2cca9da4164b92e7718c08&ssp=26845086591796490269179644151825963&ssq=44405507916845978147279168614173935714898&ssr=MTcyLjE3OS42LjE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA5NzUyMzFiYi0zMTViLTQwNmEtYmM1NC05NDU2NmQwZTVmMTExLTE3OTY0NzkxNjgzNjMwLTAwNTkyMjc1NzY1N2I0MWM3NGExMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDExMWMzNDk1LWQyYmMtNDgzMy05Y2MxLThkOGEwYTM0MDM3ZjEtMTc5NjQ3OTE2ODM2MzAtMDEwOWMxN2E5MTkzZTJlOTcwNDEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=b078de69-e5ad-4a07-a620-6b819d7f2d5a&ssb=37284268270&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=f9053487-dcxq-42e8-a58f-9d35e44320b7&ssk=botmanager_support@radware.com&ssm=73788694709118106106117302655389&ssn=028fd7cb242558bdf89b683b250dba0051f67e66cdee-9089-40a5-a0b382&sso=7940d271-f2758861ac80197cce0b9f33db66a075d1d760580fee5e8c&ssp=62251675021796486682179645697497581&ssq=59979927943291019835479432429725888172853&ssr=MjAuMTY5LjExNC4yNg==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDA5NTQxNGNkZC1iMGYyLTRkMjktYWYyNC1jMWY3ZWZmMzM5YzAxLTE3OTY0Nzk0MzI5ODIwLTAxMDUxYzFmMWRjNWFlNTMwYmExMCIsIl9fdXptZiI6IjdmOTAwMDdlNjZjZGVlLTkwODktNDBhNS1hMjcxLWYyNzU4ODYxYWM4MDEtMTc5NjQ3OTQzMjk4MjAtMDA1NTMyNzYxZDc5ZTNmYWE3NzEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -7130,6 +7133,9 @@
         "tutorial-smartphone.html",
         "tutorial-smartphone.html",
         "tutorial-smartphone.html",
+        "una-domanda-una-soluzione.html",
+        "una-domanda-una-soluzione.html",
+        "una-domanda-una-soluzione.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
@@ -9517,8 +9523,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -9693,6 +9700,7 @@
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html",
         "tutorial-smartphone.html",
+        "una-domanda-una-soluzione.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "viaggi-costo-soggiorno-breve.html",
         "viaggi-piccole-partenze.html",
@@ -12764,6 +12772,7 @@
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html",
         "tutorial-smartphone.html",
+        "una-domanda-una-soluzione.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "viaggi-costo-soggiorno-breve.html",
         "viaggi-piccole-partenze.html",

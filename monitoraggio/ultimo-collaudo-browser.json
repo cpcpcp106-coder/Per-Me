@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T13:55:34.837Z",
+  "checked_at_utc": "2026-12-05T14:00:02.004Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 179,
+        "count": 180,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 179,
+        "checked": 180,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 179,
+        "checked": 180,
         "failed": [],
         "errors": []
       }
@@ -159,10 +159,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "166 pagine salvate per la lettura offline · controllo online 5 dic, 13:57.",
+        "status": "166 pagine salvate per la lettura offline · controllo online 5 dic, 14:01.",
         "stored": {
           "guides": 166,
-          "updated": "2026-12-05T13:57:07.258Z",
+          "updated": "2026-12-05T14:01:21.461Z",
           "bytes": 3242014,
           "includesNew09": true
         }
@@ -1487,6 +1487,12 @@
       "page": "tutorial-smartphone.html",
       "violations": [],
       "passes": 26,
+      "incomplete": 2
+    },
+    {
+      "page": "una-domanda-una-soluzione.html",
+      "violations": [],
+      "passes": 27,
       "incomplete": 2
     },
     {
