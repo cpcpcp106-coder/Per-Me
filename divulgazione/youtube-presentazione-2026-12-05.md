@@ -34,6 +34,8 @@ Impostazioni verificate nella composizione: lingua italiano; non destinato ai ba
 - Il link al sito è presente nella descrizione come testo. Studio richiede una verifica una tantum del canale per rendere cliccabili i collegamenti esterni; non è stata eseguita una verifica dell’identità.
 - La riproduzione nel browser di controllo è rimasta in caricamento a 0:00, anche dopo un ricaricamento. Nessun errore esplicito del lettore, ma mancano fotogrammi decodificati: **riproduzione pubblica non attestata**. Questo limite non è presentato come errore accertato del file o come mancata pubblicazione.
 
+Controllo aggiuntivo del 5 dicembre 2026: il file originale di 79 secondi è stato decodificato integralmente con FFmpeg senza errori. Nel browser di controllo il lettore è rimasto a 0:00 anche selezionando 360p; nessun errore esplicito, fotogrammi non decodificati. Resta non attestata la riproduzione pubblica; la verifica del file non sostituisce quella del lettore YouTube.
+
 Il precedente blocco di accesso al canale è stato superato. Nessuna credenziale è riportata nel registro.
 
 Fonti di continuità: [video originale nel sito](../assets/per-me-presentazione-enrico-2026-12-04.mp4), [registro della distribuzione nei gruppi](registro-video-presentazione-gruppi-2026-12-04.md).
