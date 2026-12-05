@@ -29,13 +29,14 @@ function render(){
  el('risultato-piano').hidden=!active;
  for(const sec of sections){
   const show=active&&selected.includes(sec.dataset.percorso);
-  sec.hidden=active&&!show;
+  sec.hidden=!show;
   for(const li of sec.querySelectorAll('[data-task]')){
    const c=li.querySelector('input');c.disabled=!show;c.checked=show&&completed.has(li.dataset.task);li.classList.toggle('completato',c.checked);
   }
  }
+ el('ricorda-piano').disabled=!active;el('stampa-piano').disabled=!active;
  if(!active)return;
- const tasks=allTasks.filter(li=>selected.includes(li.closest('[data-percorso]').dataset.percorso));
+ const tasks=selected.flatMap(id=>allTasks.filter(li=>li.closest('[data-percorso]').dataset.percorso===id));
  const n=tasks.filter(t=>completed.has(t.dataset.task)).length;
  el('avanzamento').max=tasks.length;el('avanzamento').value=n;
  el('conteggio-passi').textContent=n+' di '+tasks.length+' passi segnati come completati.';
