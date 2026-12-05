@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T14:32:12.359Z",
+  "checked_at_utc": "2026-12-05T14:50:55.793Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 180,
+        "count": 181,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 180,
+        "checked": 181,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 180,
+        "checked": 181,
         "failed": [],
         "errors": []
       }
@@ -159,10 +159,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "169 pagine salvate per la lettura offline · controllo online 5 dic, 14:33.",
+        "status": "169 pagine salvate per la lettura offline · controllo online 5 dic, 14:52.",
         "stored": {
           "guides": 169,
-          "updated": "2026-12-05T14:33:41.556Z",
+          "updated": "2026-12-05T14:52:16.290Z",
           "bytes": 3260564,
           "includesNew09": true
         }
@@ -429,6 +429,14 @@
       }
     },
     {
+      "name": "un_passo_alla_volta_funzioni",
+      "result": "FAIL",
+      "details": {
+        "error": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /Conservare il documento/. Input:\n\n'Annotare entrate, spese essenziali, debiti e accantonamenti.'\n\n    at module.exports (/home/runner/work/Per-Me/Per-Me/scripts/collaudo-un-passo.cjs:10:9)\n    at async start (/home/runner/work/Per-Me/Per-Me/monitoraggio/collaudo_browser.cjs:397:1)\n    at async /home/runner/work/Per-Me/Per-Me/monitoraggio/collaudo_browser.cjs:427:16",
+        "errors": []
+      }
+    },
+    {
       "name": "published_home",
       "result": "PASS",
       "details": {
@@ -552,6 +560,15 @@
         "http": 200,
         "title": "Una domanda, una soluzione | Per Me",
         "url": "https://cpcpcp106-coder.github.io/Per-Me/una-domanda-una-soluzione.html"
+      }
+    },
+    {
+      "name": "published_un_passo",
+      "result": "PASS",
+      "details": {
+        "http": 200,
+        "title": "Un passo alla volta: il mio percorso personale | Per Me",
+        "url": "https://cpcpcp106-coder.github.io/Per-Me/un-passo-alla-volta.html"
       }
     }
   ],
@@ -739,7 +756,7 @@
     {
       "page": "contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html",
       "violations": [],
-      "passes": 16,
+      "passes": 17,
       "incomplete": 0
     },
     {
@@ -1604,6 +1621,12 @@
       "page": "tutorial-smartphone.html",
       "violations": [],
       "passes": 26,
+      "incomplete": 2
+    },
+    {
+      "page": "un-passo-alla-volta.html",
+      "violations": [],
+      "passes": 28,
       "incomplete": 2
     },
     {
