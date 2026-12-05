@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-05T13:51:46+00:00",
+  "date_utc": "2026-12-05T13:57:16+00:00",
   "method": "HTMLParser su sorgente main + risoluzione locale; verifica solamente statica",
   "scope": {
-    "html_total": 189,
-    "editorial_pages": 185,
+    "html_total": 190,
+    "editorial_pages": 186,
     "technical_pages": 4,
     "guide_pages": 34
   },
   "links": {
-    "local_occurrences": 6809,
-    "external_occurrences": 3560,
+    "local_occurrences": 6837,
+    "external_occurrences": 3567,
     "external_unique": 1179,
     "actions": 15,
     "broken_local": [],
@@ -197,6 +197,7 @@
       "tutor-ai-verifica-fonti-date.html",
       "tutor-ai.html",
       "tutorial-smartphone.html",
+      "una-domanda-una-soluzione.html",
       "verbale-invalidita-civile-legge-104-come-leggerlo.html",
       "viaggi-costo-soggiorno-breve.html",
       "viaggi-piccole-partenze.html",
@@ -390,7 +391,9 @@
       "viaggi-treno-coincidenze-assistenza.html",
       "vivere-soli-dopo-60-anni.html"
     ],
-    "missing_from_sitemap": [],
+    "missing_from_sitemap": [
+      "una-domanda-una-soluzione.html"
+    ],
     "sitemap_not_indexable": []
   },
   "pwa_static": {
@@ -3189,6 +3192,21 @@
       "images_without_alt": 0,
       "links_local": 26,
       "links_external": 8,
+      "missing_local": 0,
+      "noindex": false,
+      "canonical": true,
+      "description": true,
+      "skip_link": true,
+      "candidate_numeric_legal_mentions": 0
+    },
+    {
+      "file": "una-domanda-una-soluzione.html",
+      "title": "Una domanda, una soluzione | Per Me",
+      "h1": 1,
+      "images": 1,
+      "images_without_alt": 0,
+      "links_local": 28,
+      "links_external": 7,
       "missing_local": 0,
       "noindex": false,
       "canonical": true,
