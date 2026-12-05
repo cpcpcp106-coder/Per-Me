@@ -23,3 +23,17 @@ Search Console ufficiale rinvia a presentazione pubblica; GSC Wizard rifiuta let
 
 ## Stato
 Fase 4 aperta per Google, residui link e verifica normativa/documentale, revisione professionale indipendente, diritti individuali foto, accessibilità assistiva reale non attestata, CAP/lotto e verifica pubblica indipendente aggiornata. Solo registro aggiunto; nessun cambiamento applicativo, nessuna nuova operazione Samsung, nessuna comunicazione email/social, nessuna spesa o modifica a Offrimi un caffè.
+
+## Pubblicazione dell’aggiornamento del 5 dicembre
+
+Dopo il controllo tecnico, la sintesi per il pubblico è stata aggiunta a «Guide e notizie recenti» nella [home di Per Me](https://cpcpcp106-coder.github.io/Per-Me/#aggiornamento-5-dicembre), con il [commit 48370b31](https://github.com/cpcpcp106-coder/Per-Me/commit/48370b31391ce04115811ba36e00547ac3256a8c). Verificati sul sito pubblico il titolo, la foto con testo alternativo, il pulsante Facebook, il collegamento al calcolatore della spesa e l’apertura dell’app. L’app ha mostrato «163 pagine salvate per la lettura offline» al termine dell’aggiornamento nel browser. Tutti i 25 workflow avviati dal commit della home hanno concluso con successo.
+
+| Canale | Stato verificato |
+| --- | --- |
+| Facebook | [Post pubblico della Pagina Per Me Guide](https://www.facebook.com/PerMeGuide/posts/pfbid0TJnQ2jS4qGvQA3vYEzkLWci1DnA28SA8ZDJmUAAUh9mngMuQKgyNX4HP381uby2al). La Pagina ha raggiunto il limite gratuito per i post con link. Il testo indica il percorso da «In breve». |
+| Instagram | [Post pubblico di @permeguide](https://www.instagram.com/permeguide/p/Dgj1SG9BDPZ/). Il testo rimanda al link del sito nel profilo. |
+| Pinterest | [Pin pubblico](https://it.pinterest.com/pin/269441990206142950/) nella bacheca «Guide e strumenti \| Per Me», con link alla notizia. |
+| WhatsApp | Pubblicazione non effettuata. Il browser non ha aperto il canale nella sessione disponibile. |
+| YouTube | Pubblicazione non effettuata. La sessione era sul canale personale e il controllo automatico ha bloccato l’apertura del selettore per cambiare canale. |
+
+Foto illustrativa originale già registrata in [FONTI/registro-diritti-immagini.json](../FONTI/registro-diritti-immagini.json) con nome `assets/digitale-telefono-leggibile-originale.webp`. Nessuna promozione a pagamento.
