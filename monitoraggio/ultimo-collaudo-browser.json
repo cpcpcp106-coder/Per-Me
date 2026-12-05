@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T13:37:01.940Z",
+  "checked_at_utc": "2026-12-05T13:40:52.587Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -159,10 +159,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "166 pagine salvate per la lettura offline · controllo online 5 dic, 13:38.",
+        "status": "166 pagine salvate per la lettura offline · controllo online 5 dic, 13:42.",
         "stored": {
           "guides": 166,
-          "updated": "2026-12-05T13:38:25.627Z",
+          "updated": "2026-12-05T13:42:11.076Z",
           "bytes": 3242014,
           "includesNew09": true
         }
@@ -466,8 +466,8 @@
     {
       "page": "agenda-personale.html",
       "violations": [],
-      "passes": 28,
-      "incomplete": 1
+      "passes": 29,
+      "incomplete": 2
     },
     {
       "page": "agevolazioni-diritti.html",
@@ -622,7 +622,7 @@
     {
       "page": "contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html",
       "violations": [],
-      "passes": 17,
+      "passes": 16,
       "incomplete": 0
     },
     {
@@ -1090,8 +1090,8 @@
     {
       "page": "ho-ricevuto-una-lettera.html",
       "violations": [],
-      "passes": 24,
-      "incomplete": 1
+      "passes": 28,
+      "incomplete": 2
     },
     {
       "page": "index.html",
