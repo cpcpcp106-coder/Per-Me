@@ -187,6 +187,11 @@ function openGuide(path,scroll){
  element('catalogue').hidden=true;element('reader').hidden=false;
  element('reader-category').textContent=g.category+(g.stale?' · COPIA DA VERIFICARE':'');element('reader-title').textContent=g.title;const warning=element('reader-warning');warning.hidden=!(g.stale||!isOnline()||!model.storageOk);if(!warning.hidden){warning.textContent=!model.storageOk?'Attenzione: il salvataggio non è riuscito. Dopo aver chiuso l’app, le nuove guide potrebbero non essere disponibili.':g.stale?'Attenzione: copia non aggiornata. Prima di prendere decisioni consulta le fonti ufficiali.':'Stai leggendo una copia offline. Ultimo controllo: '+dateLabel(model.updated)+'. Verifica online le scadenze prima di agire.';}
  element('reader-content').innerHTML=g.content;
+ // Il lettore offline conserva testi e link, non moduli, audio o script interattivi.
+ if(['vivere-soli-dopo-60-anni.html','ho-ricevuto-una-lettera.html','agenda-personale.html','per-me-da-ascoltare.html','una-domanda-una-soluzione.html'].includes(path)){
+  const notice=document.createElement('p');notice.className='smallstatus';notice.textContent='Questa è la versione da leggere. Per utilizzare i comandi e i moduli, apri la pagina completa online. ';
+  const link=document.createElement('a');link.href=new URL(path,ROOT).href;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Apri lo strumento completo';notice.append(link);element('reader-content').prepend(notice);
+ }
  if(window.PerMeLettura)window.PerMeLettura.mount(element('reader-content'),{path:g.path,title:g.title});
  if(window.PerMeGradimento?.mount)window.PerMeGradimento.mount(element('reader-rating'),path);
  if(window.PerMeGradimento?.whatsappLink){
