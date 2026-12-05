@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T14:22:51.117Z",
+  "checked_at_utc": "2026-12-05T14:27:14.047Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "166 pagine salvate per la lettura offline · controllo online 5 dic, 14:24.",
+        "status": "166 pagine salvate per la lettura offline · controllo online 5 dic, 14:29.",
         "stored": {
           "guides": 166,
-          "updated": "2026-12-05T14:24:38.258Z",
-          "bytes": 3242014,
+          "updated": "2026-12-05T14:29:03.263Z",
+          "bytes": 3242084,
           "includesNew09": true
         }
       }
@@ -583,7 +583,7 @@
     {
       "page": "agenda-personale.html",
       "violations": [],
-      "passes": 29,
+      "passes": 30,
       "incomplete": 2
     },
     {
@@ -1207,7 +1207,7 @@
     {
       "page": "ho-ricevuto-una-lettera.html",
       "violations": [],
-      "passes": 28,
+      "passes": 29,
       "incomplete": 2
     },
     {
@@ -1399,7 +1399,7 @@
     {
       "page": "per-me-da-ascoltare.html",
       "violations": [],
-      "passes": 26,
+      "passes": 27,
       "incomplete": 2
     },
     {
@@ -1609,7 +1609,7 @@
     {
       "page": "una-domanda-una-soluzione.html",
       "violations": [],
-      "passes": 27,
+      "passes": 28,
       "incomplete": 2
     },
     {
