@@ -1,13 +1,13 @@
 {
-  "date_utc": "2026-12-05T14:18:09.869104+00:00",
+  "date_utc": "2026-12-05T14:22:29.030332+00:00",
   "scope": {
     "pages": 190,
     "unique_external_urls": 1179,
     "occurrences": 3567
   },
   "counts": {
-    "raggiungibile": 991,
-    "non_verificato_trasporto": 40,
+    "raggiungibile": 993,
+    "non_verificato_trasporto": 38,
     "bloccato_o_riservato": 146,
     "errore_http": 2
   },
@@ -2478,7 +2478,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1389064506:1796480252160020",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S421284958:1796480515849217",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -6654,7 +6654,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=1bdf02d2-7884-46ee-920e-bac20b8b46a7&ssb=39377246091&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=15a927d0-dcxq-402f-ae3a-175e3a2d9093&ssk=botmanager_support@radware.com&ssm=32684891918575671101264550978607&ssn=6e6ebb02db9cda07196c546c96734446e89de2883607-e8f8-4a0d-9cd54d&sso=f8fd649a-51f3da95778edb5249189d4485e502ead15359511f997fe0&ssp=62974569041796459430179641759346301&ssq=14937478027346818894180273883975234816290&ssr=NjQuMjM2LjE0Mi4yMjk=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBlMjg4MzYwNy1lOGY4LTRhMGQtOTQ5YS01MWYzZGE5NTc3OGUxLTE3OTY0ODAyNzM0NzMwLTAwNTVkMTdkMzc4MDMxZjY1NTMxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGMxMDNiMzJlLTkxMTctNGJmNS05ZTI5LTgxNzBjYTFhMDE4ZDEtMTc5NjQ4MDI3MzQ3MzAtMDEwZTY2OGYxMzdkY2NjZTFhNzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=9b837368-1310-45ee-841b-f8be48d81bb3&ssb=11546206121&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=4df32fd4-dcxq-4a7b-ad45-c4e354e1e5d2&ssk=botmanager_support@radware.com&ssm=27536248278141819106376113644437&ssn=d77e69d0c1e52e3e1de075e68e7cab3753f4dcc11288-3eb9-41fa-b58c0c&sso=62e31346-e03ecaecb6387ccc719bbe20024049f4cca244fcda286bb8&ssp=78619308531796408522179649784292690&ssq=57032618053158161750080531338132584991946&ssr=NjQuMjM2LjE0MS4xNzY=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGRjYzExMjg4LTNlYjktNDFmYS1iMzQ2LWUwM2VjYWVjYjYzODEtMTc5NjQ4MDUzMTU5MTAtMDA1MzU1OWRkZTI3Yzk0NjYzOTEwIiwidXpteCI6IjdmYzAwMDFjNzIwYWFkLTBmMzMtNDFmYi04ZDMyLTVkZTNlNDZlNDM0MzEtMTc5NjQ4MDUzMTU5MTAtMDEwMDkwNGZiZTRjMTY3Y2YxYjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -7190,8 +7190,9 @@
     },
     {
       "url": "https://www.finances.gov.tn/fr/apercu-general-sur-la-fiscalite",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.finances.gov.tn/fr/apercu-general-sur-la-fiscalite",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -11659,8 +11660,9 @@
     },
     {
       "url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
       "pages": [
         "agevolazioni-guida-04-esenzioni-ticket-italia.html"
       ]
@@ -12472,17 +12474,17 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "tutor-ai.html"
       ]
     },
     {
       "url": "https://www.uslsudest.toscana.it/come-fare-per/assistenza-sanitaria-estero-cittadini-italiani/assistenza-sanitaria-a-italiani-residenti-all-estero-in-occasione-di-temporanei-rientri-in-italia",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.uslsudest.toscana.it/come-fare-per/assistenza-sanitaria-estero-cittadini-italiani/assistenza-sanitaria-a-italiani-residenti-all-estero-in-occasione-di-temporanei-rientri-in-italia",
       "pages": [
         "pensionati-estero-mete.html",
         "pensionati-estero-trasferimento.html"

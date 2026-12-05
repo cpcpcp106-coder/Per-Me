@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T14:13:54.030Z",
+  "checked_at_utc": "2026-12-05T14:18:27.467Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -159,10 +159,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "166 pagine salvate per la lettura offline · controllo online 5 dic, 14:15.",
+        "status": "166 pagine salvate per la lettura offline · controllo online 5 dic, 14:20.",
         "stored": {
           "guides": 166,
-          "updated": "2026-12-05T14:15:38.438Z",
+          "updated": "2026-12-05T14:20:21.238Z",
           "bytes": 3242014,
           "includesNew09": true
         }
@@ -366,6 +366,69 @@
       "details": []
     },
     {
+      "name": "strumenti_quotidiani_ricerca_e_home",
+      "result": "PASS",
+      "details": {
+        "mode": "Chromium simulato"
+      }
+    },
+    {
+      "name": "strumenti_quotidiani_bilancio",
+      "result": "PASS",
+      "details": {
+        "mode": "Chromium simulato"
+      }
+    },
+    {
+      "name": "strumenti_quotidiani_scheda_settimanale",
+      "result": "PASS",
+      "details": {
+        "mode": "Chromium simulato"
+      }
+    },
+    {
+      "name": "strumenti_quotidiani_lettera",
+      "result": "PASS",
+      "details": {
+        "mode": "Chromium simulato"
+      }
+    },
+    {
+      "name": "strumenti_quotidiani_agenda",
+      "result": "PASS",
+      "details": {
+        "mode": "Chromium simulato"
+      }
+    },
+    {
+      "name": "strumenti_quotidiani_audio_comandi_simulati",
+      "result": "PASS",
+      "details": {
+        "mode": "Chromium simulato"
+      }
+    },
+    {
+      "name": "strumenti_quotidiani_domande",
+      "result": "PASS",
+      "details": {
+        "mode": "Chromium simulato"
+      }
+    },
+    {
+      "name": "strumenti_quotidiani_reflow_320_200",
+      "result": "PASS",
+      "details": {
+        "mode": "Chromium simulato"
+      }
+    },
+    {
+      "name": "strumenti_quotidiani_errori_js",
+      "result": "PASS",
+      "details": {
+        "errors": []
+      }
+    },
+    {
       "name": "published_home",
       "result": "PASS",
       "details": {
@@ -435,6 +498,60 @@
         "http": 200,
         "title": "Per Me · Guide offline",
         "url": "https://cpcpcp106-coder.github.io/Per-Me/app/"
+      }
+    },
+    {
+      "name": "published_bilancio",
+      "result": "PASS",
+      "details": {
+        "http": 200,
+        "title": "Arrivare alla fine del mese: bilancio familiare | Per Me",
+        "url": "https://cpcpcp106-coder.github.io/Per-Me/strumenti/bilancio-familiare.html"
+      }
+    },
+    {
+      "name": "published_vivere_soli",
+      "result": "PASS",
+      "details": {
+        "http": 200,
+        "title": "Vivere soli dopo i 60 anni: autonomia e vita quotidiana | Per Me",
+        "url": "https://cpcpcp106-coder.github.io/Per-Me/vivere-soli-dopo-60-anni.html"
+      }
+    },
+    {
+      "name": "published_lettera",
+      "result": "PASS",
+      "details": {
+        "http": 200,
+        "title": "Ho ricevuto una lettera. Cosa faccio? | Per Me",
+        "url": "https://cpcpcp106-coder.github.io/Per-Me/ho-ricevuto-una-lettera.html"
+      }
+    },
+    {
+      "name": "published_agenda",
+      "result": "PASS",
+      "details": {
+        "http": 200,
+        "title": "La mia agenda personale: appuntamenti e scadenze | Per Me",
+        "url": "https://cpcpcp106-coder.github.io/Per-Me/agenda-personale.html"
+      }
+    },
+    {
+      "name": "published_ascoltare",
+      "result": "PASS",
+      "details": {
+        "http": 200,
+        "title": "Per Me da ascoltare: brevi guide audio | Per Me",
+        "url": "https://cpcpcp106-coder.github.io/Per-Me/per-me-da-ascoltare.html"
+      }
+    },
+    {
+      "name": "published_domande",
+      "result": "PASS",
+      "details": {
+        "http": 200,
+        "title": "Una domanda, una soluzione | Per Me",
+        "url": "https://cpcpcp106-coder.github.io/Per-Me/una-domanda-una-soluzione.html"
       }
     }
   ],
