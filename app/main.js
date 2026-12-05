@@ -190,7 +190,7 @@ function openGuide(path,scroll){
  // Il lettore offline conserva testi e link, non moduli, audio o script interattivi.
  if(['vivere-soli-dopo-60-anni.html','ho-ricevuto-una-lettera.html','agenda-personale.html','per-me-da-ascoltare.html','una-domanda-una-soluzione.html'].includes(path)){
   const notice=document.createElement('p');notice.className='smallstatus';notice.textContent='Questa è la versione da leggere. Per utilizzare i comandi e i moduli, apri la pagina completa online. ';
-  const link=document.createElement('a');link.href=new URL(path,ROOT).href;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Apri lo strumento completo';notice.append(link);element('reader-content').prepend(notice);
+  const link=document.createElement('a');link.href=new URL(path,ROOT).href;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Apri lo strumento completo';link.dataset.permeOnline='true';notice.append(link);element('reader-content').prepend(notice);
  }
  if(window.PerMeLettura)window.PerMeLettura.mount(element('reader-content'),{path:g.path,title:g.title});
  if(window.PerMeGradimento?.mount)window.PerMeGradimento.mount(element('reader-rating'),path);
@@ -245,7 +245,7 @@ function init(){
  element('back').addEventListener('click',back);element('bottom-back').addEventListener('click',back);
  element('favorite').addEventListener('click',()=>{let path=model.current;if(!path)return;model.favorites=model.favorites.includes(path)?model.favorites.filter(p=>p!==path):[...model.favorites,path];persist();openGuide(path,false)});
  element('reader-content').addEventListener('click',e=>{
-  let a=e.target.closest('a[href]');if(!a)return;
+  let a=e.target.closest('a[href]');if(!a||a.dataset.permeOnline==='true')return;
   try{
    const u=new URL(a.href,ROOT);
    if(u.origin!==ROOT.origin||!u.pathname.startsWith(ROOT.pathname))return;
