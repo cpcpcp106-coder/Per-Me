@@ -393,6 +393,7 @@ await page.waitForTimeout(800);
 record('app_back_online_after_offline',(await page.locator('h1').count())>=1,'App reopened after offline test');
 await mediterraneanMenuTest(browserInstance);
 await require('../scripts/collaudo-calcolatore-pensione.cjs')(browserInstance,URL,record,axeTest);
+await require('../scripts/collaudo-strumenti-quotidiani.cjs')(browserInstance,URL,record);
 
 const deployed=await context.newPage();
 for (const [label,remote,locator] of [
@@ -403,7 +404,13 @@ for (const [label,remote,locator] of [
  ['published_guide_03','https://cpcpcp106-coder.github.io/Per-Me/agevolazioni-guida-03-trasporti-fvg.html','article h1'],
  ['published_guide_04','https://cpcpcp106-coder.github.io/Per-Me/agevolazioni-guida-04-esenzioni-ticket-fvg.html','article h1'],
  ['published_guide_05','https://cpcpcp106-coder.github.io/Per-Me/agevolazioni-guida-05-comune-servizi-sociali-italia.html','article h1'],
- ['published_app','https://cpcpcp106-coder.github.io/Per-Me/app/','#catalogue-title']
+ ['published_app','https://cpcpcp106-coder.github.io/Per-Me/app/','#catalogue-title'],
+ ['published_bilancio','https://cpcpcp106-coder.github.io/Per-Me/strumenti/bilancio-familiare.html','main h1'],
+ ['published_vivere_soli','https://cpcpcp106-coder.github.io/Per-Me/vivere-soli-dopo-60-anni.html','main h1'],
+ ['published_lettera','https://cpcpcp106-coder.github.io/Per-Me/ho-ricevuto-una-lettera.html','main h1'],
+ ['published_agenda','https://cpcpcp106-coder.github.io/Per-Me/agenda-personale.html','main h1'],
+ ['published_ascoltare','https://cpcpcp106-coder.github.io/Per-Me/per-me-da-ascoltare.html','main h1'],
+ ['published_domande','https://cpcpcp106-coder.github.io/Per-Me/una-domanda-una-soluzione.html','main h1']
 ]){
  try{
  const res=await deployed.goto(remote,{waitUntil:'domcontentloaded',timeout:30000});
