@@ -12,7 +12,12 @@ assert.equal(ids.length,new Set(ids).size,'ID duplicati');
 for(const m of html.matchAll(/href="#([^"]+)"/g))assert.ok(ids.includes(m[1]),'Ancora non valida: '+m[1]);
 const prompts=[...html.matchAll(/<blockquote id="(prompt-[^"]+)" aria-label="([^"]+)">([\s\S]*?)<\/blockquote>/g)];
 const buttons=[...html.matchAll(/<button\b[^>]*data-copy="([^"]+)"[^>]*>/g)];
-assert.equal(prompts.length,30,'Trenta richieste con etichetta');
+assert.equal(prompts.length,32,'Trenta richieste base e due esercizi aggiuntivi con etichetta');
+const extra=html.split('<section id="ai-ricerca-immagini"')[1]?.split('<h2 id="offline">')[0]||'';
+const extraIds=[...extra.matchAll(/<blockquote id="(prompt-[^"]+)"/g)].map(m=>m[1]);
+assert.deepEqual(extraIds,['prompt-scadenza-fonte-dicembre','prompt-schermata-dicembre'],'Due esercizi supplementari, senza sostituire il percorso base');
+assert.equal(prompts.filter(m=>!extraIds.includes(m[1])).length,30,'Trenta richieste del percorso base');
+assert.equal((extra.match(/<strong>Da controllare\.<\/strong>/g)||[]).length,2,'Ogni esercizio aggiuntivo ha un criterio di verifica');
 assert.deepEqual(buttons.map(m=>m[1]),prompts.map(m=>m[1]),'Un pulsante per richiesta, nello stesso ordine');
 for(const [,id,,content] of prompts){
  assert.ok(content.replace(/<[^>]+>/g,' ').trim().length>35,'Prompt troppo breve '+id);
@@ -24,7 +29,7 @@ const monthly=html.split('<section id="mese"')[1].split('<section id="richieste-
 const weeks=[...monthly.matchAll(/<details id="(settimana-[1-4]|fine-mese)"[^>]*>([\s\S]*?)<\/details>/g)];
 assert.deepEqual(weeks.map(m=>m[1]),['settimana-1','settimana-2','settimana-3','settimana-4','fine-mese']);
 assert.deepEqual(weeks.map(m=>(m[2].match(/<blockquote id="prompt-/g)||[]).length),[5,6,5,6,2]);
-assert.equal((html.match(/<strong>Da controllare\.<\/strong>/g)||[]).length,30);
+assert.equal((html.match(/<strong>Da controllare\.<\/strong>/g)||[]).length,32);
 for(const a of html.matchAll(/<img\b[^>]*>/gi))assert.match(a[0],/\balt="[^"]*"/i,'Alt obbligatorio');
 for(const tag of ['p','h2','blockquote','article','main','nav','div']){
  const opens=(html.match(new RegExp('<'+tag+'(?:\\s|>)','gi'))||[]).length;
@@ -81,5 +86,5 @@ assert.ok(sw.includes("'./"+versionJS+"'"),'La cache PWA non usa il JavaScript r
 assert.ok(sw.includes("'./"+versionCSS+"'"),'La cache PWA non usa il CSS richiesto');
 assert.match(sw,/const CACHE='perme-reader-v\d+-\d{8}-[^']+';/,'Nome cache PWA versionato mancante');
 
-console.log('PASS Tutor AI: 30 richieste, percorso mensile, copia, privacy, SEO e salvataggio testo PWA.');
+console.log('PASS Tutor AI: 30 richieste base e due aggiuntive, percorso mensile, copia, privacy, SEO e salvataggio testo PWA.');
 console.log('LIMITI: test statico. Per il dispositivo Android reale verificare manualmente copia e incolla e salvataggio offline aggiornato.');
