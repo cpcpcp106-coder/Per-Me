@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-05T14:36:31.660590+00:00",
+  "date_utc": "2026-12-05T14:57:27.589361+00:00",
   "scope": {
-    "pages": 190,
+    "pages": 191,
     "unique_external_urls": 1179,
-    "occurrences": 3568
+    "occurrences": 3575
   },
   "counts": {
-    "raggiungibile": 994,
+    "raggiungibile": 993,
+    "bloccato_o_riservato": 147,
     "non_verificato_trasporto": 37,
-    "bloccato_o_riservato": 146,
     "errore_http": 2
   },
   "results": [
@@ -1267,7 +1267,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -2342,6 +2342,7 @@
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html",
         "tutorial-smartphone.html",
+        "un-passo-alla-volta.html",
         "una-domanda-una-soluzione.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "viaggi-costo-soggiorno-breve.html",
@@ -2478,7 +2479,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1127681894:1796481349701744",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1931264989:1796482603253059",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3701,6 +3702,7 @@
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html",
         "tutorial-smartphone.html",
+        "un-passo-alla-volta.html",
         "una-domanda-una-soluzione.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "viaggi-costo-soggiorno-breve.html",
@@ -6654,7 +6656,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=46d26de2-4eb9-45e4-a238-6e861b4f1887&ssb=59993235264&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=d4ac4c87-dcxq-4394-acdd-ab2b077fec5a&ssk=botmanager_support@radware.com&ssm=25436460943808768109921148020838&ssn=7733d2e27b50cfc977564b2e5f3d2077cef6219e4563-0fa7-4ad6-aded5e&sso=c0fd0186-3e1c5e50b6a87fa5fcb41ebe8749ca0ddbb9451821fd47f4&ssp=43158146181796488892179641882472578&ssq=70751728137349796257281373622346981554417&ssr=MjAuMTIwLjIzMS4yMTc=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyMTllNDU2My0wZmE3LTRhZDYtYTE4Ni0zZTFjNWU1MGI2YTgxLTE3OTY0ODEzNzM5MzcwLTAwNTU2MDA4MDMyYzZmODU4ZjUxMCIsInV6bXgiOiI3ZmMwMDBhZTQwMTlkNy0yNWM3LTQ3ZTEtODM4Ny01ZTZkYjRiN2EyNmMxLTE3OTY0ODEzNzM5MzcwLTAxMDNkNWU5YTUxZWJhODkzZjAxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=55ba54d4-cec4-4e6c-8d54-ca130d61f384&ssb=73224240212&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=d319491a-dcxq-4bdb-ac47-0cae8cd2795d&ssk=botmanager_support@radware.com&ssm=66694141234554428105619052367886&ssn=19276067dee801d75d3e051749e1149a30a777651a55-8308-41ee-8769e0&sso=5b076720-3d8a2986d462dae192a84e84c16c6b3b38566bd5b4c18373&ssp=65040872691796490858179646653225641&ssq=32825628262854570398682628291081069432890&ssr=MTcyLjIxNS4yMTcuODA=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNDkyZjU1ODgtMWE4ZC00ZmNiLTg3MTctZjMwOWUxNjAwMmVkMS0xNzk2NDgyNjI4MDkzMC0wMTA4ZDViM2ViYWI3MDllMDFlMTAiLCJfX3V6bWYiOiI3ZjkwMDA3NzY1MWE1NS04MzA4LTQxZWUtODcyMC0zZDhhMjk4NmQ0NjIxLTE3OTY0ODI2MjgwOTMwLTAwNWQxN2Y1Y2IyYWQyNTBlNzkxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -7134,6 +7136,9 @@
         "tutorial-smartphone.html",
         "tutorial-smartphone.html",
         "tutorial-smartphone.html",
+        "un-passo-alla-volta.html",
+        "un-passo-alla-volta.html",
+        "un-passo-alla-volta.html",
         "una-domanda-una-soluzione.html",
         "una-domanda-una-soluzione.html",
         "una-domanda-una-soluzione.html",
@@ -9524,9 +9529,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -9701,6 +9705,7 @@
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html",
         "tutorial-smartphone.html",
+        "un-passo-alla-volta.html",
         "una-domanda-una-soluzione.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "viaggi-costo-soggiorno-breve.html",
@@ -12773,6 +12778,7 @@
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html",
         "tutorial-smartphone.html",
+        "un-passo-alla-volta.html",
         "una-domanda-una-soluzione.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "viaggi-costo-soggiorno-breve.html",
