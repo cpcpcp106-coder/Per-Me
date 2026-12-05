@@ -6,7 +6,8 @@ const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
 const BASE='http://127.0.0.1:8787/';
 const OUT='monitoraggio/ultimo-collaudo-tutor-mobile.json';
-const expectedPrompts=30;
+const expectedPrompts=32;
+const extraPromptIds=['prompt-scadenza-fonte-dicembre','prompt-schermata-dicembre'];
 const report={date:new Date().toISOString(),environment:'Chromium Linux + viewport 390x844 / 320x720 + touch Android emulato',physical_android_test:false,checks:[],errors:[]};
 let server,browser;
 const step=async(label,task)=>{
@@ -50,10 +51,12 @@ async function checkSavedPrompt(page,id){
    assert.match(await page.locator('main h1').innerText(),/Tutor AI essenziale/);
   });
   let ids=[];
-  await step('Trenta riquadri e trenta pulsanti distinti nella pagina',async()=>{
+  await step('Trenta riquadri base e due esercizi aggiuntivi, tutti con pulsanti distinti',async()=>{
    const values=await page.locator('button[data-copy]').evaluateAll(nodes=>nodes.map(x=>x.getAttribute('data-copy')));
    assert.equal(values.length,expectedPrompts);
    assert.equal(new Set(values).size,expectedPrompts);
+   assert.deepEqual(values.filter(id=>extraPromptIds.includes(id)),extraPromptIds);
+   assert.equal(values.filter(id=>!extraPromptIds.includes(id)).length,30);
    ids=values;
    for(const id of ids)assert.equal(await page.locator('blockquote#'+id).count(),1);
    return {requests:ids.length};
@@ -178,7 +181,7 @@ async function checkSavedPrompt(page,id){
    assert.ok(saved.tutor.content.includes('aria-label="Agenda della settimana"'));
    return {totalSaved:saved.total,tutorContentLength:saved.tutor.content.length};
   });
-  await step('PWA online: trenta tasti di copia, percorso mensile navigabile',async()=>{
+  await step('PWA online: 32 tasti di copia, percorso mensile navigabile',async()=>{
    await page.locator('#guide-list .guide-card').filter({has:page.locator('strong').filter({hasText:/^Tutor AI essenziale$/})}).first().click();
    assert.match(await page.locator('#reader-title').innerText(),/Tutor AI/);
    assert.equal(await page.locator('#reader-content .prompt-copy').count(),expectedPrompts);
@@ -186,7 +189,9 @@ async function checkSavedPrompt(page,id){
    await page.locator('#reader-content #settimana-1 summary').click();
    const sample=await checkSavedPrompt(page,'prompt-agenda-settimanale');
    const base=await checkSavedPrompt(page,'prompt-avviso');
-   return {buttons:expectedPrompts,pastedCharacters:[sample,base]};
+   const extra=[]; // copia in sequenza: gli appunti sono condivisi
+   for(const id of extraPromptIds)extra.push(await checkSavedPrompt(page,id));
+   return {buttons:expectedPrompts,pastedCharacters:[sample,base,...extra]};
   });
   await step('PWA online: nuova guida Android ha copia funzionante',async()=>{
    await page.locator('#back').click();
@@ -223,7 +228,9 @@ async function checkSavedPrompt(page,id){
    await page.locator('#reader-content #fine-mese summary').click();
    const sample=await checkSavedPrompt(page,'prompt-riuso-mensile');
    const base=await checkSavedPrompt(page,'prompt-correzione');
-   return {copyOffline:true,pastedCharacters:[sample,base]};
+   const extra=[];
+   for(const id of extraPromptIds)extra.push(await checkSavedPrompt(page,id));
+   return {copyOffline:true,pastedCharacters:[sample,base,...extra]};
   });
   await step('PWA offline: nuova guida Android leggibile e copiabile',async()=>{
    await page.locator('#back').click();
