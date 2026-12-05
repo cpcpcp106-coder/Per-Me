@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-05T13:38:36+00:00",
+  "date_utc": "2026-12-05T13:51:17+00:00",
   "method": "HTMLParser su sorgente main + risoluzione locale; verifica solamente statica",
   "scope": {
-    "html_total": 188,
-    "editorial_pages": 184,
+    "html_total": 189,
+    "editorial_pages": 185,
     "technical_pages": 4,
     "guide_pages": 34
   },
   "links": {
-    "local_occurrences": 6783,
-    "external_occurrences": 3554,
+    "local_occurrences": 6807,
+    "external_occurrences": 3560,
     "external_unique": 1179,
     "actions": 15,
     "broken_local": [],
@@ -157,6 +157,7 @@
       "pensionati-estero.html",
       "pensione-cumulo-organizzazioni-internazionali.html",
       "pensione-invalidita.html",
+      "per-me-da-ascoltare.html",
       "pizza-napoletana-con-licoli.html",
       "prova-lettori.html",
       "redditi-red-comunicazioni-obbligatorie-inps.html",
@@ -388,7 +389,9 @@
       "viaggi-treno-coincidenze-assistenza.html",
       "vivere-soli-dopo-60-anni.html"
     ],
-    "missing_from_sitemap": [],
+    "missing_from_sitemap": [
+      "per-me-da-ascoltare.html"
+    ],
     "sitemap_not_indexable": []
   },
   "pwa_static": {
@@ -2593,6 +2596,21 @@
       "description": true,
       "skip_link": true,
       "candidate_numeric_legal_mentions": 6
+    },
+    {
+      "file": "per-me-da-ascoltare.html",
+      "title": "Per Me da ascoltare: brevi guide audio | Per Me",
+      "h1": 1,
+      "images": 1,
+      "images_without_alt": 0,
+      "links_local": 24,
+      "links_external": 6,
+      "missing_local": 0,
+      "noindex": false,
+      "canonical": true,
+      "description": true,
+      "skip_link": true,
+      "candidate_numeric_legal_mentions": 1
     },
     {
       "file": "pizza-napoletana-con-licoli.html",
