@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-05T11:20:18+00:00",
+  "date_utc": "2026-12-05T13:21:44+00:00",
   "method": "HTMLParser su sorgente main + risoluzione locale; verifica solamente statica",
   "scope": {
-    "html_total": 184,
-    "editorial_pages": 180,
+    "html_total": 185,
+    "editorial_pages": 181,
     "technical_pages": 4,
     "guide_pages": 34
   },
   "links": {
-    "local_occurrences": 6660,
+    "local_occurrences": 6676,
     "external_occurrences": 3533,
     "external_unique": 1176,
     "actions": 15,
@@ -180,6 +180,7 @@
       "soldi-lavoro.html",
       "spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html",
       "stipendio-diminuito-cosa-controllare.html",
+      "strumenti/bilancio-familiare.html",
       "strumenti/costo-pasto-mediterraneo.html",
       "strumenti/costo-spesa-settimanale.html",
       "strumenti/orientamento-benefici.html",
@@ -380,7 +381,9 @@
       "viaggi-piccole-partenze.html",
       "viaggi-treno-coincidenze-assistenza.html"
     ],
-    "missing_from_sitemap": [],
+    "missing_from_sitemap": [
+      "strumenti/bilancio-familiare.html"
+    ],
     "sitemap_not_indexable": []
   },
   "pwa_static": {
@@ -2382,7 +2385,7 @@
       "h1": 1,
       "images": 1,
       "images_without_alt": 0,
-      "links_local": 34,
+      "links_local": 35,
       "links_external": 7,
       "missing_local": 0,
       "noindex": false,
@@ -2930,6 +2933,21 @@
       "description": true,
       "skip_link": true,
       "candidate_numeric_legal_mentions": 4
+    },
+    {
+      "file": "strumenti/bilancio-familiare.html",
+      "title": "Arrivare alla fine del mese: bilancio familiare | Per Me",
+      "h1": 1,
+      "images": 1,
+      "images_without_alt": 0,
+      "links_local": 15,
+      "links_external": 0,
+      "missing_local": 0,
+      "noindex": false,
+      "canonical": true,
+      "description": true,
+      "skip_link": true,
+      "candidate_numeric_legal_mentions": 2
     },
     {
       "file": "strumenti/costo-pasto-mediterraneo.html",
