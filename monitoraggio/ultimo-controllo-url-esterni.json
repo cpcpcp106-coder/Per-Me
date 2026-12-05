@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-05T08:13:49.972675+00:00",
+  "date_utc": "2026-12-05T11:24:46.929135+00:00",
   "scope": {
-    "pages": 183,
-    "unique_external_urls": 1165,
-    "occurrences": 3484
+    "pages": 184,
+    "unique_external_urls": 1176,
+    "occurrences": 3533
   },
   "counts": {
-    "raggiungibile": 977,
-    "bloccato_o_riservato": 148,
+    "raggiungibile": 990,
     "non_verificato_trasporto": 38,
+    "bloccato_o_riservato": 146,
     "errore_http": 2
   },
   "results": [
@@ -129,6 +129,15 @@
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
         "dieta-mediterranea-scientifica.html"
+      ]
+    },
+    {
+      "url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
+      "pages": [
+        "relazioni-cultura-tempo-libero.html"
       ]
     },
     {
@@ -425,6 +434,15 @@
       ]
     },
     {
+      "url": "https://convienesaperlo.agcm.it/diritto/diritto-di-recesso/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://convienesaperlo.agcm.it/diritto/diritto-di-recesso/",
+      "pages": [
+        "acquisti-contratti.html"
+      ]
+    },
+    {
       "url": "https://creafuturo.crea.gov.it/15290/",
       "status": "raggiungibile",
       "http": 200,
@@ -435,20 +453,21 @@
     },
     {
       "url": "https://cultura.gov.it/comunicato/26541",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/comunicato/26541",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/domenicalmuseo",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
+        "relazioni-cultura-tempo-libero.html",
         "relazioni-cultura-tempo-libero.html"
       ]
     },
@@ -467,6 +486,14 @@
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html"
+      ]
+    },
+    {
+      "url": "https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&codiceOrdinamento=0000000000000010000000000000000000000000000007620000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7B2A89E911-9717-4DF1-9152-8F67AC56C37F%7D",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+      "pages": [
+        "fisco-semplice.html"
       ]
     },
     {
@@ -1193,7 +1220,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
@@ -1211,7 +1238,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
@@ -1549,6 +1576,24 @@
         "tutor-ai-quando-chiedere-aiuto.html",
         "tutor-ai-riassumere-confrontare.html",
         "tutor-ai-verifica-fonti-date.html",
+        "tutor-ai.html"
+      ]
+    },
+    {
+      "url": "https://help.openai.com/it-it/articles/9237897-searching-the-web-with-chatgpt",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://help.openai.com/it-it/articles/9237897-searching-the-web-with-chatgpt",
+      "pages": [
+        "tutor-ai.html"
+      ]
+    },
+    {
+      "url": "https://help.openai.com/it-it/articles/9260256-chatgpt-capabilities-overview",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://help.openai.com/it-it/articles/9260256-chatgpt-capabilities-overview",
+      "pages": [
         "tutor-ai.html"
       ]
     },
@@ -2246,6 +2291,7 @@
         "licoli-da-zero.html",
         "lievito-madre.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "metodo.html",
         "modelli-e-strumenti.html",
         "monitoraggio.html",
@@ -2426,7 +2472,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1562868270:1796458389255833",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S553896049:1796469844468565",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3599,6 +3645,7 @@
         "licoli-da-zero.html",
         "lievito-madre.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "metodo.html",
         "modelli-e-strumenti.html",
         "monitoraggio.html",
@@ -4542,7 +4589,8 @@
       "pages": [
         "dieta-guida-04-porzioni-pesi-crudo-cotto-tabelle-crea.html",
         "dieta-guida-04-porzioni-pesi-crudo-cotto-tabelle-crea.html",
-        "menu-mediterraneo-30-novembre-6-dicembre-2026.html"
+        "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
     },
     {
@@ -4595,6 +4643,7 @@
         "dieta-ricette-piatti-legumi.html",
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html"
       ]
     },
@@ -4621,6 +4670,7 @@
         "dieta-ricette-ricotta.html",
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html"
       ]
     },
@@ -4658,6 +4708,7 @@
         "dieta-ricette-piatti-legumi.html",
         "dieta-ricette-ricotta.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-pasta-integrale-ceci-cavolfiore.html"
       ]
     },
@@ -4670,7 +4721,8 @@
         "dieta-ricette-colazioni.html",
         "dieta-ricette-colazioni.html",
         "dieta-ricette-colazioni.html",
-        "menu-mediterraneo-30-novembre-6-dicembre-2026.html"
+        "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
     },
     {
@@ -4692,7 +4744,8 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004010",
       "pages": [
-        "menu-mediterraneo-30-novembre-6-dicembre-2026.html"
+        "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
     },
     {
@@ -4745,7 +4798,8 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004510",
       "pages": [
-        "menu-mediterraneo-30-novembre-6-dicembre-2026.html"
+        "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
     },
     {
@@ -4780,6 +4834,7 @@
         "dieta-ricette-ricotta.html",
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-zuppa-orzo-lenticchie-porro-carota.html"
       ]
     },
@@ -4800,6 +4855,7 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005160",
       "pages": [
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-pasta-integrale-ceci-cavolfiore.html"
       ]
     },
@@ -4828,7 +4884,8 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005300",
       "pages": [
-        "menu-mediterraneo-30-novembre-6-dicembre-2026.html"
+        "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
     },
     {
@@ -4841,6 +4898,7 @@
         "dieta-ricette-ricotta.html",
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-merluzzo-patate-finocchio-limone.html"
       ]
     },
@@ -4873,6 +4931,7 @@
         "dieta-ricette-piatti-legumi.html",
         "dieta-ricette-ricotta.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html"
       ]
     },
@@ -4885,6 +4944,7 @@
         "dieta-ricette-minestre-legumi.html",
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html"
       ]
     },
@@ -4907,6 +4967,7 @@
         "dieta-ricette-pesce.html",
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-merluzzo-patate-finocchio-limone.html"
       ]
     },
@@ -4945,7 +5006,8 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/006680",
       "pages": [
-        "menu-mediterraneo-30-novembre-6-dicembre-2026.html"
+        "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
     },
     {
@@ -4964,7 +5026,8 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/007120",
       "pages": [
         "dieta-ricette-colazioni.html",
-        "menu-mediterraneo-30-novembre-6-dicembre-2026.html"
+        "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
     },
     {
@@ -4992,7 +5055,8 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/008000",
       "pages": [
         "dieta-ricette-colazioni.html",
-        "menu-mediterraneo-30-novembre-6-dicembre-2026.html"
+        "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
     },
     {
@@ -5004,6 +5068,7 @@
         "dieta-ricette-pesce.html",
         "dieta-ricette-pesce.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-merluzzo-patate-finocchio-limone.html"
       ]
     },
@@ -5025,6 +5090,7 @@
       "pages": [
         "dieta-ricette-colazioni.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html"
       ]
     },
@@ -5055,6 +5121,7 @@
         "dieta-ricette-uova-carne-bianca.html",
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html",
         "ricetta-insalata-borlotti-riso-integrale-pomodori.html",
         "ricetta-merluzzo-patate-finocchio-limone.html",
@@ -5072,6 +5139,7 @@
       "pages": [
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html"
       ]
     },
@@ -5100,7 +5168,8 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/121430",
       "pages": [
-        "menu-mediterraneo-30-novembre-6-dicembre-2026.html"
+        "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
     },
     {
@@ -5119,7 +5188,8 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/123000",
       "pages": [
         "dieta-ricette-pesce.html",
-        "menu-mediterraneo-30-novembre-6-dicembre-2026.html"
+        "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
     },
     {
@@ -5146,7 +5216,8 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/135820",
       "pages": [
-        "menu-mediterraneo-30-novembre-6-dicembre-2026.html"
+        "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
     },
     {
@@ -5165,7 +5236,8 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/151000",
       "pages": [
-        "menu-mediterraneo-30-novembre-6-dicembre-2026.html"
+        "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
     },
     {
@@ -5177,7 +5249,8 @@
         "dieta-ricette-colazioni.html",
         "dieta-ricette-ricotta.html",
         "dieta-ricette-ricotta.html",
-        "menu-mediterraneo-30-novembre-6-dicembre-2026.html"
+        "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
     },
     {
@@ -5189,6 +5262,7 @@
         "dieta-ricette-uova-carne-bianca.html",
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html"
       ]
     },
@@ -5494,16 +5568,18 @@
     },
     {
       "url": "https://www.bibliotechecivichepadova.it/it/eventi-e-mostre/reading-letterari-gruppi-lettura",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bibliotechecivichepadova.it/it/eventi-e-mostre/reading-letterari-gruppi-lettura",
       "pages": [
         "cultura-biblioteca-prestito-gruppi.html"
       ]
     },
     {
       "url": "https://www.bibliotechecivichepadova.it/it/servizi/iscriviti-mlol",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bibliotechecivichepadova.it/it/servizi/iscriviti-mlol",
       "pages": [
         "cultura-biblioteca-prestito-gruppi.html"
       ]
@@ -5998,6 +6074,15 @@
       ]
     },
     {
+      "url": "https://www.commissariatodips.it/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.commissariatodips.it/",
+      "pages": [
+        "acquisti-contratti.html"
+      ]
+    },
+    {
       "url": "https://www.conferenzastatocitta.gov.it/home/approfondimenti/tematiche-di-interesse/il-piano-casa/il-piano-casa-dl-662026-convertito-con-modificazioni-dalla-legge-1162026/",
       "status": "raggiungibile",
       "http": 200,
@@ -6146,12 +6231,22 @@
       ]
     },
     {
+      "url": "https://www.efficienzaenergetica.enea.it/vi-segnaliamo/energia-riscaldamenti-da-enea-quattro-linee-guida-per-linverno.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.efficienzaenergetica.enea.it/vi-segnaliamo/energia-riscaldamenti-da-enea-quattro-linee-guida-per-linverno.html",
+      "pages": [
+        "casa-autonomia-quotidiana.html"
+      ]
+    },
+    {
       "url": "https://www.efsa.europa.eu/it/safe2eat/proper-food-handling",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.efsa.europa.eu/it/safe2eat/proper-food-handling",
       "pages": [
-        "menu-mediterraneo-30-novembre-6-dicembre-2026.html"
+        "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
     },
     {
@@ -6530,7 +6625,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=5038657f-73ed-4762-86a1-74b0c9c68db2&ssb=88463253329&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=3af66ac3-dcxq-4d14-ad7c-cc863b4b71a4&ssk=botmanager_support@radware.com&ssm=25940722028044981102981076895357&ssn=3f9dfb887b5f42720c020dc1e95f86d21cd54f8122ee-c6bd-460f-bc5c53&sso=4a330dfe-ff96b0068ac9dfd9e0e907f827cb1c8d075c9d20f1fc1a3b&ssp=29388535091796400396179649656486623&ssq=60393225841208328744358412576208560900068&ssr=NDAuMTI0LjEwMi4xMjg=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZTM0YWMzNWMtZWQ3OS00NTc5LWFjNzEtMmIwZjFmNzIxMmVlMS0xNzk2NDU4NDEyMTU1MC0wMTBmMDJjNzZkZTY4MzUxMTUwMTAiLCJfX3V6bWYiOiI3ZjkwMDA0ZjgxMjJlZS1jNmJkLTQ2MGYtYmRmZS1mZjk2YjAwNjhhYzkxLTE3OTY0NTg0MTIxNTUwLTAwNTdkNjZhN2JiOTFiN2MyZGExMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=d44c8120-c712-4803-a2b1-f1f6284f3e4e&ssb=28040210024&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=ac8abc05-dcxq-424f-9893-cebfc9423657&ssk=botmanager_support@radware.com&ssm=42913103340617596108111779393686&ssn=6488239868b315d9953df1bacfc3f2cf77ae0713ea08-2d69-4e5d-91cc43&sso=b4e247a0-f6d185b1822546cede1d8a91d6b789d40f5d9d8a4c7c6e31&ssp=81172139411796451335179642362136867&ssq=78535896986864277542769868885474760602876&ssr=MjAuMTcyLjEwOS4xMzY=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwNzEzZWEwOC0yZDY5LTRlNWQtOTdhMC1mNmQxODViMTgyMjUxLTE3OTY0Njk4Njg2NjcwLTAwNTcxNzcyZjlhZjk5OWFhODQxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDNlNGQ0YzYwLWM2NzQtNDJhZC1iOGQyLWZkODdhZmIzMzQ2ODEtMTc5NjQ2OTg2ODY2NzAtMDEwMmQ5ZDUxZmMyZWU4MGQ1YzEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -6875,6 +6970,9 @@
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "metodo.html",
         "metodo.html",
         "metodo.html",
@@ -8201,6 +8299,7 @@
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-08-assegno-unico-aiuti-famiglie-2026.html",
+        "fisco-semplice.html",
         "scadenze-del-mese.html"
       ]
     },
@@ -9384,8 +9483,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -9510,6 +9610,7 @@
         "licoli-da-zero.html",
         "lievito-madre.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "metodo.html",
         "modelli-e-strumenti.html",
         "monitoraggio.html",
@@ -10074,8 +10175,9 @@
     },
     {
       "url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -11570,6 +11672,15 @@
       ]
     },
     {
+      "url": "https://www.salute.gov.it/imgs/C_17_opuscoliPoster_283_ulterioriallegati_ulterioreallegato_14_alleg.pdf#page=2",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.salute.gov.it/imgs/C_17_opuscoliPoster_283_ulterioriallegati_ulterioreallegato_14_alleg.pdf#page=2",
+      "pages": [
+        "casa-autonomia-quotidiana.html"
+      ]
+    },
+    {
       "url": "https://www.salute.gov.it/new/it/banche-dati/banca-dati-delle-malattie-croniche-esenti/",
       "status": "raggiungibile",
       "http": 200,
@@ -12345,6 +12456,14 @@
       ]
     },
     {
+      "url": "https://www.vigilfuoco.it/comando-vvf-padova/notizie/allarme-monossido-di-carbonio-durnate-un-intervento-noventa-padovana",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
+        "casa-autonomia-quotidiana.html"
+      ]
+    },
+    {
       "url": "https://www.vigilfuoco.it/emergenza-115",
       "status": "non_verificato_trasporto",
       "error": "<urlopen error timed out>",
@@ -12549,6 +12668,7 @@
         "licoli-da-zero.html",
         "lievito-madre.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+        "menu-mediterraneo-7-13-dicembre-2026.html",
         "metodo.html",
         "modelli-e-strumenti.html",
         "monitoraggio.html",
@@ -12626,6 +12746,25 @@
       "final_url": "https://www1.agenziaentrate.gov.it/web_app_entrate/agevolazioni_disabilita.html",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
+      ]
+    },
+    {
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/dati/download.htm?anno=2026",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/dati/download.htm?anno=2026",
+      "pages": [
+        "fisco-semplice.html"
+      ]
+    },
+    {
+      "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/sceltaregione.htm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/sceltaregione.htm",
+      "pages": [
+        "fisco-semplice.html",
+        "scadenze-del-mese.html"
       ]
     }
   ],

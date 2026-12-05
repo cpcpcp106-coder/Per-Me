@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T08:09:29.372Z",
+  "checked_at_utc": "2026-12-05T11:20:28.444Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 174,
+        "count": 175,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 174,
+        "checked": 175,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 174,
+        "checked": 175,
         "failed": [],
         "errors": []
       }
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "163 pagine salvate per la lettura offline · controllo online 5 dic, 08:11.",
+        "status": "165 pagine salvate per la lettura offline · controllo online 5 dic, 11:22.",
         "stored": {
-          "guides": 163,
-          "updated": "2026-12-05T08:11:12.399Z",
-          "bytes": 3167494,
+          "guides": 165,
+          "updated": "2026-12-05T11:22:04.159Z",
+          "bytes": 3234057,
           "includesNew09": true
         }
       }
@@ -177,7 +177,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 163
+        "count": 165
       }
     },
     {
@@ -185,7 +185,7 @@
       "result": "PASS",
       "details": {
         "title": "Acquisti e contratti senza sorprese",
-        "chars": 2911
+        "chars": 4672
       }
     },
     {
@@ -1185,6 +1185,12 @@
     },
     {
       "page": "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 2
+    },
+    {
+      "page": "menu-mediterraneo-7-13-dicembre-2026.html",
       "violations": [],
       "passes": 28,
       "incomplete": 2
