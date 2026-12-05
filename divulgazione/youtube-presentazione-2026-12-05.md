@@ -36,6 +36,15 @@ Impostazioni verificate nella composizione: lingua italiano; non destinato ai ba
 
 Controllo aggiuntivo del 5 dicembre 2026: il file originale di 79 secondi è stato decodificato integralmente con FFmpeg senza errori. Nel browser di controllo il lettore è rimasto a 0:00 anche selezionando 360p; nessun errore esplicito, fotogrammi non decodificati. Resta non attestata la riproduzione pubblica; la verifica del file non sostituisce quella del lettore YouTube.
 
+## Verifica della riproduzione — 2026-12-05T11:49:27+01:00
+
+- La presentazione ospitata direttamente sul [sito Per Me](https://cpcpcp106-coder.github.io/Per-Me/#presentazione-enrico) è stata riprodotta nel browser di controllo: fotogrammi 1920 × 1080 decodificati, sottotitoli italiani visibili, avanzamento iniziale rilevato a 5,07 secondi e successivo arrivo a 79 secondi su 79, senza errore del lettore, readyState 4.
+- La pagina YouTube della presentazione è stata riaperta in una nuova scheda dopo la chiusura di schede di lavoro concluse. Il video resta a 0:00, readyState 0, senza fotogrammi decodificati e senza errore esplicito. Anche l’anteprima «Incorpora» non è avanzata. Le statistiche del lettore indicavano attività di rete 0 KB e buffer 0,00 secondi.
+- Prova di confronto nella stessa sessione: anche il [precedente video Per Me sulla busta paga](https://www.youtube.com/watch?v=eOkovE4X-4A) e un [video del canale Rai](https://www.youtube.com/watch?v=OgmfZLkdagk) restano a 0:00 e readyState 0. La mancata riproduzione non è quindi circoscritta al nuovo caricamento.
+- Causa tecnica del blocco dello streaming YouTube non accertata. Non è stato eseguito un ripristino del browser remoto, non disponibile fra i comandi esposti; nessuna modifica alle credenziali, nessuna cancellazione dei dati di accesso e nessun nuovo caricamento dei video.
+
+**Esito:** riproduzione completa confermata sul sito Per Me; pubblicazione YouTube confermata, riproduzione YouTube nella sessione di controllo ancora non verificata.
+
 Il precedente blocco di accesso al canale è stato superato. Nessuna credenziale è riportata nel registro.
 
 Fonti di continuità: [video originale nel sito](../assets/per-me-presentazione-enrico-2026-12-04.mp4), [registro della distribuzione nei gruppi](registro-video-presentazione-gruppi-2026-12-04.md).
