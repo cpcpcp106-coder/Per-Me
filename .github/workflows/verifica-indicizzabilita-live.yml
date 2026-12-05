@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/verifica-indicizzabilita-live.yml'
+      - 'scripts/audit-indicizzazione.py'
   schedule:
     - cron: '35 7 * * *'
   workflow_dispatch:

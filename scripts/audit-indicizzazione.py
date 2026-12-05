@@ -161,8 +161,8 @@ def audit_source(root):
     return result
 
 
-def fetch(url):
-    request = Request(url, headers={"User-Agent": "PerMe-Indexing-Audit/1.0", "Cache-Control": "no-cache"})
+def fetch(url, user_agent="PerMe-Indexing-Audit/1.0"):
+    request = Request(url, headers={"User-Agent": user_agent, "Cache-Control": "no-cache"})
     for attempt in range(2):
         try:
             with urlopen(request, timeout=25) as response:
@@ -224,19 +224,62 @@ def audit_live(source):
 
     with ThreadPoolExecutor(max_workers=8) as pool:
         pages = list(pool.map(check, requests.items()))
-    code, headers, body, _ = fetch(BASE + "sitemap.xml")
-    header = next((v for k, v in headers.items() if k.lower() == "x-robots-tag"), "")
-    if code != 200 or BLOCK.search(header):
-        issues.append(f"sitemap pubblicata: HTTP {code}, X-Robots-Tag {header}")
-    try:
-        urls = [n.text.strip() for n in ET.fromstring(body).iter() if n.tag.split("}")[-1] == "loc" and n.text]
-        if sorted(urls) != sorted(source["sitemap_urls"]):
-            issues.append("Sitemap pubblicata diversa dal sorgente")
-    except ET.ParseError:
-        issues.append("Sitemap pubblicata non XML")
+    sitemap_checks = []
+    sitemap_url = BASE + "sitemap.xml"
+    agents = {
+        "audit": "PerMe-Indexing-Audit/1.0",
+        "browser": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36",
+        "googlebot_ua_simulato": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+    }
+    for label, ua in agents.items():
+        row = {"client": label, "requested_url": sitemap_url, "issues": [], "warnings": []}
+        try:
+            code, headers, body, final = fetch(sitemap_url, ua)
+            normalized = {k.lower(): v for k, v in headers.items()}
+            content_type = normalized.get("content-type", "")
+            robot_header = normalized.get("x-robots-tag", "")
+            row.update(http=code, final_url=final, content_type=content_type,
+                       x_robots_tag=robot_header, bytes=len(body),
+                       sha256=hashlib.sha256(body).hexdigest(),
+                       content_encoding=normalized.get("content-encoding", ""),
+                       etag=normalized.get("etag", ""),
+                       last_modified=normalized.get("last-modified", ""))
+            if code != 200:
+                row["issues"].append(f"HTTP {code}")
+            if BLOCK.search(robot_header):
+                row["issues"].append(f"X-Robots-Tag: {robot_header}")
+            if final != sitemap_url:
+                row["warnings"].append("URL finale diversa: verificare eventuale redirect")
+            if content_type.split(";")[0].strip().lower() not in {
+                "application/xml", "text/xml", "application/sitemap+xml"
+            }:
+                row["warnings"].append("Content-Type non XML o assente: verificare")
+            try:
+                root = ET.fromstring(body)
+                ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+                if root.tag != ns + "urlset":
+                    row["issues"].append(f"Elemento radice o namespace inatteso: {root.tag}")
+                urls = [n.text.strip() for n in root.iter(ns + "loc") if n.text]
+                row["url_count"] = len(urls)
+                if len(urls) != len(set(urls)):
+                    row["issues"].append("URL duplicate")
+                if sorted(urls) != sorted(source["sitemap_urls"]):
+                    row["issues"].append("Elenco URL diverso dal sorgente")
+            except ET.ParseError:
+                row["issues"].append("Risposta non XML valida")
+        except (URLError, TimeoutError, OSError) as exc:
+            row["issues"].append(str(exc))
+        sitemap_checks.append(row)
+        issues.extend(f"sitemap {label}: {msg}" for msg in row["issues"])
+        print("SITEMAP", json.dumps(row, ensure_ascii=False))
+    hashes = {row["sha256"] for row in sitemap_checks if row.get("http") == 200 and "sha256" in row}
+    if len(hashes) > 1:
+        issues.append("Risposte della sitemap differiscono tra User-Agent simulati")
     return {"checked_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
             "robots_url": robots_url, "robots_http": status,
-            "urls_checked": len(pages), "pages": pages, "issues": issues}
+            "urls_checked": len(pages), "pages": pages, "issues": issues,
+            "sitemap_checks": sitemap_checks,
+            "sitemap_check_limits": "Richieste da GitHub Actions con User-Agent variati; non sono richieste provenienti da Google né prove di indicizzazione."}
 
 
 def main():
