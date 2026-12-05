@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-05T14:31:54.286364+00:00",
+  "date_utc": "2026-12-05T14:36:31.660590+00:00",
   "scope": {
     "pages": 190,
     "unique_external_urls": 1179,
     "occurrences": 3568
   },
   "counts": {
-    "raggiungibile": 993,
-    "bloccato_o_riservato": 147,
+    "raggiungibile": 994,
     "non_verificato_trasporto": 37,
+    "bloccato_o_riservato": 146,
     "errore_http": 2
   },
   "results": [
@@ -2478,7 +2478,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1188821912:1796481070919271",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1127681894:1796481349701744",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -6654,7 +6654,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=59bb3f81-d102-4895-867f-ecb8a77934c6&ssb=78147283716&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=76863b80-dcxq-4915-892d-041fa335bf9e&ssk=botmanager_support@radware.com&ssm=16106461834917433100020077203618&ssn=0b3a887aaf586687754efdcdf894b8d08896503597ca-a167-4b89-9a0857&sso=0e5b741c-9e3231fc4a4c3ceeacc277c8c5468b706b8ba3031eb2cde4&ssp=42886045961796407410179642558110563&ssq=27651228109698253244081096533231655726605&ssr=NDAuNjUuNTguMTM0&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNDRlYTQ1ZTEtZWI0Ni00NzE5LTlhMDctY2VmMTkyZTQ1ZmYyMS0xNzk2NDgxMDk2NDI1MC0wMTAwNTlmMTQ3OGJhN2Q3NmY4MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDUwMzU5N2NhLWExNjctNGI4OS05NDFjLTllMzIzMWZjNGE0YzEtMTc5NjQ4MTA5NjQyNTAtMDA1NDEzYWQwM2U4MTQ3M2MzNTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=46d26de2-4eb9-45e4-a238-6e861b4f1887&ssb=59993235264&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=d4ac4c87-dcxq-4394-acdd-ab2b077fec5a&ssk=botmanager_support@radware.com&ssm=25436460943808768109921148020838&ssn=7733d2e27b50cfc977564b2e5f3d2077cef6219e4563-0fa7-4ad6-aded5e&sso=c0fd0186-3e1c5e50b6a87fa5fcb41ebe8749ca0ddbb9451821fd47f4&ssp=43158146181796488892179641882472578&ssq=70751728137349796257281373622346981554417&ssr=MjAuMTIwLjIzMS4yMTc=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyMTllNDU2My0wZmE3LTRhZDYtYTE4Ni0zZTFjNWU1MGI2YTgxLTE3OTY0ODEzNzM5MzcwLTAwNTU2MDA4MDMyYzZmODU4ZjUxMCIsInV6bXgiOiI3ZmMwMDBhZTQwMTlkNy0yNWM3LTQ3ZTEtODM4Ny01ZTZkYjRiN2EyNmMxLTE3OTY0ODEzNzM5MzcwLTAxMDNkNWU5YTUxZWJhODkzZjAxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9524,8 +9524,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",

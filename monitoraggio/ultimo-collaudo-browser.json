@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T14:27:14.047Z",
+  "checked_at_utc": "2026-12-05T14:32:12.359Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "166 pagine salvate per la lettura offline · controllo online 5 dic, 14:29.",
+        "status": "169 pagine salvate per la lettura offline · controllo online 5 dic, 14:33.",
         "stored": {
-          "guides": 166,
-          "updated": "2026-12-05T14:29:03.263Z",
-          "bytes": 3242084,
+          "guides": 169,
+          "updated": "2026-12-05T14:33:41.556Z",
+          "bytes": 3260564,
           "includesNew09": true
         }
       }
@@ -177,7 +177,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 166
+        "count": 169
       }
     },
     {
