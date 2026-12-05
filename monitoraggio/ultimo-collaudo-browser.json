@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T13:40:52.587Z",
+  "checked_at_utc": "2026-12-05T13:51:27.022Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 178,
+        "count": 179,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 178,
+        "checked": 179,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 178,
+        "checked": 179,
         "failed": [],
         "errors": []
       }
@@ -159,10 +159,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "166 pagine salvate per la lettura offline · controllo online 5 dic, 13:42.",
+        "status": "166 pagine salvate per la lettura offline · controllo online 5 dic, 13:52.",
         "stored": {
           "guides": 166,
-          "updated": "2026-12-05T13:42:11.076Z",
+          "updated": "2026-12-05T13:52:49.781Z",
           "bytes": 3242014,
           "includesNew09": true
         }
@@ -1277,6 +1277,12 @@
       "page": "pensione-invalidita.html",
       "violations": [],
       "passes": 27,
+      "incomplete": 2
+    },
+    {
+      "page": "per-me-da-ascoltare.html",
+      "violations": [],
+      "passes": 26,
       "incomplete": 2
     },
     {
