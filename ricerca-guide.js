@@ -13,6 +13,7 @@
   const perPagina = 6;
   const paroleComuni = new Set('al alla alle che come con da dal dalla dei del della delle dello di ho il in la le nel non per posso si su sul un una'.split(' '));
   const collegamentiDiretti = [
+    {"href":"un-passo-alla-volta.html","titolo":"Un passo alla volta — il mio percorso personale","categoria":"Per Me — strumenti quotidiani","parole":"piano personale percorso azioni passi accompagnamento checklist difficoltà problemi","priorita":["un passo alla volta","percorso personale","piano personale","prossimo passo"]},
     {"href":"strumenti/bilancio-familiare.html","titolo":"Arrivare alla fine del mese","categoria":"Per Me — strumenti quotidiani","parole":"bilancio budget soldi spese mensili stipendio pensione entrate uscite arrivare fine mese","priorita":["bilancio familiare","fine mese","bilancio","budget"]},
     {"href":"vivere-soli-dopo-60-anni.html","titolo":"Vivere soli dopo i 60 anni","categoria":"Per Me — strumenti quotidiani","parole":"vivere solo soli solitudine autonomia amicizie 60 anni anziani","priorita":["vivere soli","vivere solo","solitudine"]},
     {"href":"ho-ricevuto-una-lettera.html","titolo":"Ho ricevuto una lettera. Cosa faccio?","categoria":"Per Me — strumenti quotidiani","parole":"lettera lettere raccomandata comunicazione notifica avviso scadenza mittente","priorita":["ho ricevuto una lettera","lettera","raccomandata"]},

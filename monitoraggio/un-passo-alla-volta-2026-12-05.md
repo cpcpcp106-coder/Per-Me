@@ -1,0 +1,5 @@
+# Un passo alla volta — prima versione, 5 dicembre 2026
+
+Sei percorsi editoriali e 23 azioni predefinite. Scelta multipla, riepilogo, spunte, prossimo passo suggerito, salvataggio facoltativo in localStorage e cancellazione, stampa. Nessuna raccolta di dati identificativi o valutazione individuale clinica/giuridica. La selezione delle situazioni non viene inviata; gli eventuali riscontri generali volontari usano due contatori numerici esterni separati dal percorso, non misurano persone uniche o esiti certificati. La foto è il riuso di assets/inps-contatti-originale.webp con provenienza documentata nel registro esistente.
+
+Accessi: homepage, ricerca, Modelli e strumenti, Da dove cominciare, collegamento online nell'app. I testi delle copie offline non equivalgono alle funzioni interattive. Test browser aggiunto (selezione, priorità lettera, spunte, persistenza, cancellazione, riscontro simulato e reflow). Esiti da leggere nel rapporto di collaudo; non attestati al momento della creazione. Nessuna nuova spesa, revisione indipendente non documentata.
