@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T13:32:44.916Z",
+  "checked_at_utc": "2026-12-05T13:37:01.940Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 177,
+        "count": 178,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 177,
+        "checked": 178,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 177,
+        "checked": 178,
         "failed": [],
         "errors": []
       }
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "166 pagine salvate per la lettura offline · controllo online 5 dic, 13:34.",
+        "status": "166 pagine salvate per la lettura offline · controllo online 5 dic, 13:38.",
         "stored": {
           "guides": 166,
-          "updated": "2026-12-05T13:34:04.422Z",
-          "bytes": 3241624,
+          "updated": "2026-12-05T13:38:25.627Z",
+          "bytes": 3242014,
           "includesNew09": true
         }
       }
@@ -464,6 +464,12 @@
       "incomplete": 2
     },
     {
+      "page": "agenda-personale.html",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 1
+    },
+    {
       "page": "agevolazioni-diritti.html",
       "violations": [],
       "passes": 27,
@@ -616,7 +622,7 @@
     {
       "page": "contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html",
       "violations": [],
-      "passes": 16,
+      "passes": 17,
       "incomplete": 0
     },
     {

@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-05T13:36:37.900640+00:00",
+  "date_utc": "2026-12-05T13:40:38.637684+00:00",
   "scope": {
-    "pages": 187,
+    "pages": 188,
     "unique_external_urls": 1179,
-    "occurrences": 3548
+    "occurrences": 3554
   },
   "counts": {
-    "raggiungibile": 991,
-    "bloccato_o_riservato": 149,
-    "non_verificato_trasporto": 37,
+    "raggiungibile": 992,
+    "non_verificato_trasporto": 39,
+    "bloccato_o_riservato": 146,
     "errore_http": 2
   },
   "results": [
@@ -133,9 +133,8 @@
     },
     {
       "url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "relazioni-cultura-tempo-libero.html"
       ]
@@ -462,9 +461,8 @@
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/domenicalmuseo",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -1221,7 +1219,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
@@ -1230,7 +1228,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1239,7 +1237,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
@@ -1249,7 +1247,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "pages": [
         "dieta-mediterranea-scientifica.html"
@@ -1258,7 +1256,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1267,7 +1265,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -1276,7 +1274,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "pages": [
         "pizza-napoletana-con-licoli.html",
@@ -1286,7 +1284,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "pages": [
         "pizza-napoletana-con-licoli.html"
@@ -2172,6 +2170,7 @@
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
         "acquisti-recesso-resi-rimborsi.html",
+        "agenda-personale.html",
         "agevolazioni-diritti.html",
         "agevolazioni-guida-01-isee-corrente.html",
         "agevolazioni-guida-02-bonus-sociali.html",
@@ -2475,7 +2474,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1127681894:1796477753170790",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-15368044:1796478003990363",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3528,6 +3527,7 @@
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
         "acquisti-recesso-resi-rimborsi.html",
+        "agenda-personale.html",
         "agevolazioni-diritti.html",
         "agevolazioni-guida-01-isee-corrente.html",
         "agevolazioni-guida-02-bonus-sociali.html",
@@ -6648,7 +6648,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=e01a2eca-7bc0-4f14-b5bb-ce1adeca2b25&ssb=63035239397&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=da8dc6a8-dcxq-434a-852e-d03ff675e4be&ssk=botmanager_support@radware.com&ssm=00747123088951588106563544541396&ssn=ffb9d26c22cc6d513e403a109865d82f0c401dd5240c-2307-430c-8b726f&sso=aeb3f6fa-48e51bd0420ff41faaaa3dce832d95735207542d1f8ce6b0&ssp=71552777391796485536179640654777212&ssq=18287737778197075180677781481158852208165&ssr=My40Mi4xNTcuMTA5&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAxZGQ1MjQwYy0yMzA3LTQzMGMtODZmYS00OGU1MWJkMDQyMGYxLTE3OTY0Nzc3ODExMzQwLTAwNWRiY2ExNTc3ZDI0NGY0NDAxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDhhMjI1MGIxLTZiZjUtNDVlZi1hNDAxLTZiOGExMjc4NmNiYTEtMTc5NjQ3Nzc4MTEzNDAtMDEwYzUzZjU5ZDY5NjMwZGE0YzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=aa2d9550-3ea5-4abb-83ae-b184087d1f36&ssb=57664295520&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=775860d0-dcxq-447a-bf71-313de547d792&ssk=botmanager_support@radware.com&ssm=20399497621966364100943995068621&ssn=dbfa05b2acaf9690985762101ce5a7b2f07e82c2e864-d562-45dd-b37020&sso=cd7c0bc1-231f598e6870311147f4a4a7b3b33dadbbc4a3b4a76bc5f4&ssp=46058833781796419702179649177950451&ssq=03343567802143732393978021351915294330678&ssr=MjAuMTYxLjQ2LjM4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA4MmMyZTg2NC1kNTYyLTQ1ZGQtYmJjMS0yMzFmNTk4ZTY4NzAxLTE3OTY0NzgwMjE5NzgwLTAwNTFiMWY1OGVkNjM3NDJhZTMxMCIsInV6bXgiOiI3ZmMwMDA5Y2FlMTMyNi1mZWMxLTQ4MWMtYTg3Mi0wYzE2M2I1MGZjNDIxLTE3OTY0NzgwMjE5NzgwLTAxMGFmMWMxMDljYjA1NGMxZDgxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -6667,7 +6667,7 @@
       "url": "https://www.facebook.com/PerMeGuide",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide",
+      "final_url": "https://www.facebook.com/PerMeGuide",
       "pages": [
         "dieta-guida-01-modello-mediterraneo-diabete-evidenze.html",
         "dieta-guida-02-prevenzione-cardiovascolare-studi.html",
@@ -6704,6 +6704,8 @@
         "acquisti-recesso-resi-rimborsi.html",
         "acquisti-recesso-resi-rimborsi.html",
         "acquisti-recesso-resi-rimborsi.html",
+        "agenda-personale.html",
+        "agenda-personale.html",
         "agevolazioni-diritti.html",
         "agevolazioni-diritti.html",
         "agevolazioni-diritti.html",
@@ -7671,8 +7673,9 @@
     },
     {
       "url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -9509,12 +9512,14 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
         "acquisti-recesso-resi-rimborsi.html",
+        "agenda-personale.html",
         "agevolazioni-diritti.html",
         "agevolazioni-guida-01-isee-corrente.html",
         "agevolazioni-guida-02-bonus-sociali.html",
@@ -10211,8 +10216,9 @@
     },
     {
       "url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -12583,6 +12589,7 @@
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
         "acquisti-recesso-resi-rimborsi.html",
+        "agenda-personale.html",
         "agevolazioni-diritti.html",
         "agevolazioni-guida-01-isee-corrente.html",
         "agevolazioni-guida-02-bonus-sociali.html",
