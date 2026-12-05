@@ -1,0 +1,18 @@
+# Revisione trasversale Per Me — 5 dicembre 2026
+
+## Esiti verificati
+- Rapporto browser delle 14:18:27 UTC: 66 test PASS, 185 pagine nel controllo axe senza violazioni segnalate, nessun errore JavaScript riportato. I nove controlli mirati degli strumenti quotidiani risultano PASS, inclusi bilancio/salvataggio, scheda, lettere, agenda/esportazione ICS, comandi audio simulati, domanda, ricerca e reflow 320px al 200%. Tutte le sei pagine pubbliche hanno risposto HTTP 200. [Rapporto](ultimo-collaudo-browser.json). Non certifica TalkBack o riproduzione effettiva dell'audio su Android.
+- Audit statico 14:24:21 UTC: 186 pagine tecnicamente indicizzabili e 186 in sitemap, nessuna mancante; 6.853 occorrenze di link locali, nessun collegamento o ancoraggio locale rotto. [Rapporto](ultimo-audit-statico.json).
+- Fallimento del controllo immagini [run 47529634007](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/47529634007): cinque fotografie editoriali mancanti. Inserite immagini pertinenti già registrate (riuso dichiarato) nelle cinque pagine e nel bilancio, aggiunti alt e pulsante Facebook al bilancio. [Controllo immagini dopo correzioni](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/47530201721): PASS. Provenienza secondo [registro](../FONTI/registro-diritti-immagini.json), non nuova certificazione indipendente. Nessuna nuova fotografia acquistata o generata.
+- [Audit editoriale dopo correzioni](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/47530201681): PASS; non equivale a revisione specialistica indipendente dei contenuti.
+- Audit link esterni delle 14:22:29 UTC: 1.179 URL, 993 raggiungibili, 146 bloccati/riservati, 38 trasporto inconcludente e 2 errori HTTP. [Rapporto](ultimo-controllo-url-esterni.json). CNAS Romania (503 nel runner) leggibile attraverso lettore web il 5/12: mantenuto. FDA farina (404 nel runner): contenuto originario leggibile in ricerca, sostituito nelle due guide con [pagina ufficiale alternativa sullo stesso tema](https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts) verificata via lettore web. [Ultimo commit FDA](https://github.com/cpcpcp106-coder/Per-Me/commit/ab6ee0c56046df3a893d317ace3c7914851822c9); nuovo audit browser in attesa, non attestato.
+
+## Visibilità Google
+GSC Wizard: accesso rifiutato per fine prova/abbonamento assente. Nessun acquisto.
+Search Console tramite Windsor.ai, estrazione per pagina del 5/12, 13/10–3/12/2026: homepage 4 impressioni e 3 clic; app 19 impressioni e 0 clic; Tutor AI 17 impressioni e 0 clic. Totale righe restituite: 40 impressioni, 3 clic. Periodo 7/11–3/12: homepage 4 impressioni e 3 clic, unica riga restituita. Dati di ricerca, non visite complessive né conteggio di URL indicizzati. Ultimo conteggio autenticato delle pagine indicizzate resta quello registrato il 1/12 (dati 27/11); non inferire indicizzazione dalle impressioni.
+
+## Priorità
+1. Verificare esiti definitivi dell'ultimo collaudo dopo le foto e la sostituzione FDA; ricontrollare le destinazioni non raggiungibili senza dichiararle tutte rotte.
+2. Accertare stato sitemap e copertura URL in Search Console; accesso specialistico all'ispezione URL non disponibile a costo zero in questa sessione.
+3. Prove reali TalkBack e audio, validazione editoriale indipendente e coinvolgimento lettori. Social: credito browser esaurito, nessuna nuova pubblicazione confermata. Non acquistati crediti, nessuna modifica a Offrimi un caffè.
+Metodologia: controlli specializzati del repository, lettore web, Search Console tramite connettore; nessuna attestazione di revisione da parte di agenti autonomi o professionisti umani.
