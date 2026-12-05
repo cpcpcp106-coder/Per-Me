@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-05T13:28:52.694471+00:00",
+  "date_utc": "2026-12-05T13:32:18.170921+00:00",
   "scope": {
-    "pages": 185,
-    "unique_external_urls": 1176,
-    "occurrences": 3533
+    "pages": 186,
+    "unique_external_urls": 1179,
+    "occurrences": 3542
   },
   "counts": {
-    "raggiungibile": 973,
-    "non_verificato_trasporto": 40,
-    "bloccato_o_riservato": 160,
-    "errore_http": 3
+    "raggiungibile": 990,
+    "bloccato_o_riservato": 149,
+    "non_verificato_trasporto": 39,
+    "errore_http": 1
   },
   "results": [
     {
@@ -462,9 +462,8 @@
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/domenicalmuseo",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -2342,7 +2341,8 @@
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "viaggi-costo-soggiorno-breve.html",
         "viaggi-piccole-partenze.html",
-        "viaggi-treno-coincidenze-assistenza.html"
+        "viaggi-treno-coincidenze-assistenza.html",
+        "vivere-soli-dopo-60-anni.html"
       ]
     },
     {
@@ -2473,7 +2473,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-65854303:1796477304171893",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S285780906:1796477511508472",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3230,8 +3230,9 @@
     },
     {
       "url": "https://support.google.com/accessibility/android/answer/11183305?hl=it",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/accessibility/android/answer/11183305?hl=it",
       "pages": [
         "digitale-telefono-leggibile.html",
         "tutor-ai-android-primi-passi.html"
@@ -3239,96 +3240,108 @@
     },
     {
       "url": "https://support.google.com/accessibility/android/answer/13532420?hl=it",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/accessibility/android/answer/13532420?hl=it",
       "pages": [
         "digitale-telefono-leggibile.html"
       ]
     },
     {
       "url": "https://support.google.com/accessibility/android/answer/6006949?hl=it",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/accessibility/android/answer/6006949?hl=it",
       "pages": [
         "digitale-telefono-leggibile.html"
       ]
     },
     {
       "url": "https://support.google.com/accounts/answer/185839?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/accounts/answer/185839?co=GENIE.Platform%3DAndroid&hl=it",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
     },
     {
       "url": "https://support.google.com/accounts/answer/32040?hl=it",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/accounts/answer/32040?hl=it",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
     },
     {
       "url": "https://support.google.com/accounts/answer/6294825?hl=it",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/accounts/answer/6294825?hl=it",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
     },
     {
       "url": "https://support.google.com/android/answer/9110661?hl=it",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/android/answer/9110661?hl=it",
       "pages": [
         "digitale-documenti-telefono-pdf-allegati.html"
       ]
     },
     {
       "url": "https://support.google.com/chrome/answer/1069693?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/chrome/answer/1069693?co=GENIE.Platform%3DAndroid&hl=it",
       "pages": [
         "tutorial-smartphone.html"
       ]
     },
     {
       "url": "https://support.google.com/chrome/answer/95617?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/chrome/answer/95617?co=GENIE.Platform%3DAndroid&hl=it",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
     },
     {
       "url": "https://support.google.com/docs/answer/161768?co=GENIE.Platform%3DAndroid",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/docs/answer/161768?co=GENIE.Platform%3DAndroid",
       "pages": [
         "tutor-ai-android-primi-passi.html"
       ]
     },
     {
       "url": "https://support.google.com/drive/answer/3145835?co=GENIE.Platform%3DAndroid&hl=it-IT",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/drive/answer/3145835?co=GENIE.Platform%3DAndroid&hl=it-IT",
       "pages": [
         "digitale-documenti-telefono-pdf-allegati.html"
       ]
     },
     {
       "url": "https://support.google.com/mail/answer/30719?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/mail/answer/30719?co=GENIE.Platform%3DAndroid&hl=it",
       "pages": [
         "digitale-documenti-telefono-pdf-allegati.html"
       ]
     },
     {
       "url": "https://support.google.com/mail/answer/6584?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/mail/answer/6584?co=GENIE.Platform%3DAndroid&hl=it",
       "pages": [
         "digitale-documenti-telefono-pdf-allegati.html"
       ]
@@ -3373,16 +3386,18 @@
     },
     {
       "url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
       "pages": [
         "dal-lordo-al-netto.html"
       ]
     },
     {
       "url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -3681,7 +3696,8 @@
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "viaggi-costo-soggiorno-breve.html",
         "viaggi-piccole-partenze.html",
-        "viaggi-treno-coincidenze-assistenza.html"
+        "viaggi-treno-coincidenze-assistenza.html",
+        "vivere-soli-dopo-60-anni.html"
       ]
     },
     {
@@ -5841,7 +5857,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -6546,6 +6562,24 @@
       ]
     },
     {
+      "url": "https://www.epicentro.iss.it/passi-argento/dati/isolamento",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.epicentro.iss.it/passi-argento/dati/isolamento",
+      "pages": [
+        "vivere-soli-dopo-60-anni.html"
+      ]
+    },
+    {
+      "url": "https://www.epicentro.iss.it/passi-argento/dati/partecipazione",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.epicentro.iss.it/passi-argento/dati/partecipazione",
+      "pages": [
+        "vivere-soli-dopo-60-anni.html"
+      ]
+    },
+    {
       "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/atrial-fibrillation/",
       "status": "raggiungibile",
       "http": 200,
@@ -6611,7 +6645,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=d0f7b149-b746-4553-823e-afa4efd5c349&ssb=23719278769&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=39baff8d-dcxq-47b9-ac2d-4317a3cf50bb&ssk=botmanager_support@radware.com&ssm=21993013703079716103535627898120&ssn=5e39210169f7eddd5fc3aeb42a6a7c9d80750af54d17-e96a-4564-a3095a&sso=e8f52680-cb803b35778eb277a2c29560903d6199fae8daa4a8dcd1bd&ssp=12100354971796428506179646671515934&ssq=84573767731871310696677318870679382646410&ssr=MTguMjMzLjg3LjE1NA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDBhZjU0ZDE3LWU5NmEtNDU2NC1hNjgwLWNiODAzYjM1Nzc4ZTEtMTc5NjQ3NzMxODk4NTAtMDA1YTdjZTU5MjUwNTYzY2ZmYzEwIiwidXpteCI6IjdmYzAwMDgwM2NmOWJhLTMyOTctNDc2Yi04ZGUxLTkzYWQ5YTI0ODJlNzEtMTc5NjQ3NzMxODk4NTAtMDEwMjg3YWFlYTgxMWE5ZDJhYzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=d20e00b8-212a-4c6f-9e68-bd6a31c75d9e&ssb=22021283148&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=47f2c3ef-dcxq-4279-9671-02c4f1e65f8e&ssk=botmanager_support@radware.com&ssm=22767407207593160105750686805941&ssn=5c9bea301f178a47fd1b95ff9be4952c692a054fb136-6c1e-47b1-b679d6&sso=3f4d8e35-335046e108a5a30103eac9e59a7ef06918a09448e9f3679b&ssp=04217797771796483776179648954715278&ssq=40075337752485874824777524056790869479710&ssr=My40MS4yMTAuNzU=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwNTRmYjEzNi02YzFlLTQ3YjEtYmUzNS0zMzUwNDZlMTA4YTUxLTE3OTY0Nzc1MjQzMTgwLTAwNWNhYTUwNDlkMGYyOTlhMmExMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDY5MzhmZDQwLTc0NmEtNDVhZC05NDlkLWQ1NDEyYzM2YjYxYTEtMTc5NjQ3NzUyNDMxODAtMDEwMzE3MmQ3YmVmZjg2NThhZjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -7095,7 +7129,9 @@
         "viaggi-piccole-partenze.html",
         "viaggi-treno-coincidenze-assistenza.html",
         "viaggi-treno-coincidenze-assistenza.html",
-        "viaggi-treno-coincidenze-assistenza.html"
+        "viaggi-treno-coincidenze-assistenza.html",
+        "vivere-soli-dopo-60-anni.html",
+        "vivere-soli-dopo-60-anni.html"
       ]
     },
     {
@@ -9469,9 +9505,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -9646,7 +9681,17 @@
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "viaggi-costo-soggiorno-breve.html",
         "viaggi-piccole-partenze.html",
-        "viaggi-treno-coincidenze-assistenza.html"
+        "viaggi-treno-coincidenze-assistenza.html",
+        "vivere-soli-dopo-60-anni.html"
+      ]
+    },
+    {
+      "url": "https://www.interno.gov.it/it/numeri-utili",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.interno.gov.it/it/numeri-utili",
+      "pages": [
+        "vivere-soli-dopo-60-anni.html"
       ]
     },
     {
@@ -9678,8 +9723,9 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
@@ -9687,8 +9733,9 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-terapia-diabete-tipo2",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.iss.it/-/snlg-terapia-diabete-tipo2",
       "pages": [
         "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
@@ -10159,9 +10206,8 @@
     },
     {
       "url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -12701,7 +12747,8 @@
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "viaggi-costo-soggiorno-breve.html",
         "viaggi-piccole-partenze.html",
-        "viaggi-treno-coincidenze-assistenza.html"
+        "viaggi-treno-coincidenze-assistenza.html",
+        "vivere-soli-dopo-60-anni.html"
       ]
     },
     {
