@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-05T13:32:18.170921+00:00",
+  "date_utc": "2026-12-05T13:36:37.900640+00:00",
   "scope": {
-    "pages": 186,
+    "pages": 187,
     "unique_external_urls": 1179,
-    "occurrences": 3542
+    "occurrences": 3548
   },
   "counts": {
-    "raggiungibile": 990,
+    "raggiungibile": 991,
     "bloccato_o_riservato": 149,
-    "non_verificato_trasporto": 39,
-    "errore_http": 1
+    "non_verificato_trasporto": 37,
+    "errore_http": 2
   },
   "results": [
     {
@@ -462,8 +462,9 @@
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/domenicalmuseo",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -1220,7 +1221,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
@@ -1229,7 +1230,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1238,7 +1239,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
@@ -1248,7 +1249,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "pages": [
         "dieta-mediterranea-scientifica.html"
@@ -1257,7 +1258,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1266,7 +1267,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -1275,7 +1276,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "pages": [
         "pizza-napoletana-con-licoli.html",
@@ -1285,7 +1286,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "pages": [
         "pizza-napoletana-con-licoli.html"
@@ -2273,6 +2274,7 @@
         "fisco-semplice.html",
         "gestione-separata-rimborso-contributi-massimale.html",
         "gradimento.html",
+        "ho-ricevuto-una-lettera.html",
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
         "inps-malattia-pagamento-diretto-sr212.html",
@@ -2473,7 +2475,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S285780906:1796477511508472",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1127681894:1796477753170790",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3628,6 +3630,7 @@
         "fisco-semplice.html",
         "gestione-separata-rimborso-contributi-massimale.html",
         "gradimento.html",
+        "ho-ricevuto-una-lettera.html",
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
         "inps-malattia-pagamento-diretto-sr212.html",
@@ -6645,7 +6648,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=d20e00b8-212a-4c6f-9e68-bd6a31c75d9e&ssb=22021283148&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=47f2c3ef-dcxq-4279-9671-02c4f1e65f8e&ssk=botmanager_support@radware.com&ssm=22767407207593160105750686805941&ssn=5c9bea301f178a47fd1b95ff9be4952c692a054fb136-6c1e-47b1-b679d6&sso=3f4d8e35-335046e108a5a30103eac9e59a7ef06918a09448e9f3679b&ssp=04217797771796483776179648954715278&ssq=40075337752485874824777524056790869479710&ssr=My40MS4yMTAuNzU=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwNTRmYjEzNi02YzFlLTQ3YjEtYmUzNS0zMzUwNDZlMTA4YTUxLTE3OTY0Nzc1MjQzMTgwLTAwNWNhYTUwNDlkMGYyOTlhMmExMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDY5MzhmZDQwLTc0NmEtNDVhZC05NDlkLWQ1NDEyYzM2YjYxYTEtMTc5NjQ3NzUyNDMxODAtMDEwMzE3MmQ3YmVmZjg2NThhZjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=e01a2eca-7bc0-4f14-b5bb-ce1adeca2b25&ssb=63035239397&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=da8dc6a8-dcxq-434a-852e-d03ff675e4be&ssk=botmanager_support@radware.com&ssm=00747123088951588106563544541396&ssn=ffb9d26c22cc6d513e403a109865d82f0c401dd5240c-2307-430c-8b726f&sso=aeb3f6fa-48e51bd0420ff41faaaa3dce832d95735207542d1f8ce6b0&ssp=71552777391796485536179640654777212&ssq=18287737778197075180677781481158852208165&ssr=My40Mi4xNTcuMTA5&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAxZGQ1MjQwYy0yMzA3LTQzMGMtODZmYS00OGU1MWJkMDQyMGYxLTE3OTY0Nzc3ODExMzQwLTAwNWRiY2ExNTc3ZDI0NGY0NDAxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDhhMjI1MGIxLTZiZjUtNDVlZi1hNDAxLTZiOGExMjc4NmNiYTEtMTc5NjQ3Nzc4MTEzNDAtMDEwYzUzZjU5ZDY5NjMwZGE0YzEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -6690,7 +6693,7 @@
       "url": "https://www.facebook.com/PerMeGuide/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide%2F",
+      "final_url": "https://www.facebook.com/PerMeGuide/",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-contratti.html",
@@ -6937,6 +6940,8 @@
         "gestione-separata-rimborso-contributi-massimale.html",
         "gradimento.html",
         "gradimento.html",
+        "ho-ricevuto-una-lettera.html",
+        "ho-ricevuto-una-lettera.html",
         "index.html",
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
@@ -7154,9 +7159,8 @@
     },
     {
       "url": "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know",
+      "status": "errore_http",
+      "http": 404,
       "pages": [
         "farine-quale-scegliere.html",
         "tangzhong-autolisi-biga-poolish.html"
@@ -9613,6 +9617,7 @@
         "fisco-semplice.html",
         "gestione-separata-rimborso-contributi-massimale.html",
         "gradimento.html",
+        "ho-ricevuto-una-lettera.html",
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
         "inps-malattia-pagamento-diretto-sr212.html",
@@ -12450,8 +12455,9 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
       "pages": [
         "tutor-ai.html"
       ]
@@ -12679,6 +12685,7 @@
         "fisco-semplice.html",
         "gestione-separata-rimborso-contributi-massimale.html",
         "gradimento.html",
+        "ho-ricevuto-una-lettera.html",
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
         "inps-malattia-pagamento-diretto-sr212.html",

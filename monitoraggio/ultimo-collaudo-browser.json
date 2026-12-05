@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T13:29:17.071Z",
+  "checked_at_utc": "2026-12-05T13:32:44.916Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 176,
+        "count": 177,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 176,
+        "checked": 177,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 176,
+        "checked": 177,
         "failed": [],
         "errors": []
       }
@@ -159,10 +159,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "166 pagine salvate per la lettura offline · controllo online 5 dic, 13:30.",
+        "status": "166 pagine salvate per la lettura offline · controllo online 5 dic, 13:34.",
         "stored": {
           "guides": 166,
-          "updated": "2026-12-05T13:30:36.496Z",
+          "updated": "2026-12-05T13:34:04.422Z",
           "bytes": 3241624,
           "includesNew09": true
         }
@@ -616,7 +616,7 @@
     {
       "page": "contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html",
       "violations": [],
-      "passes": 17,
+      "passes": 16,
       "incomplete": 0
     },
     {
@@ -1080,6 +1080,12 @@
       "violations": [],
       "passes": 22,
       "incomplete": 0
+    },
+    {
+      "page": "ho-ricevuto-una-lettera.html",
+      "violations": [],
+      "passes": 24,
+      "incomplete": 1
     },
     {
       "page": "index.html",
