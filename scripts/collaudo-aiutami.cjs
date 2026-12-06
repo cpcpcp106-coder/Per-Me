@@ -5,7 +5,20 @@ module.exports=async function(browser,base,record){
  const page=await context.newPage();const errors=[];const outside=[];page.on('pageerror',e=>errors.push(String(e)));
  await context.route('**/*',route=>{const url=new URL(route.request().url());if(url.origin===new URL(base).origin)return route.continue();outside.push(url.href);return route.abort();});
  const go=async(hash='')=>{const r=await page.goto(base+'aiutami-ad-aiutarti.html'+hash,{waitUntil:'domcontentloaded'});if(r)assert.equal(r.status(),200);};
- const wide=async()=>{await page.setViewportSize({width:320,height:844});await page.evaluate(()=>document.documentElement.style.setProperty('font-size',parseFloat(getComputedStyle(document.documentElement).fontSize)*2+'px','important'));assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+3),'reflow 320px al 200%');};
+ const wide=async()=>{
+  await page.setViewportSize({width:320,height:844});
+  const result=await page.evaluate(()=>{
+   const root=document.documentElement;
+   const prior=root.style.getPropertyValue('font-size'),priority=root.style.getPropertyPriority('font-size');
+   root.style.removeProperty('font-size');
+   const normal=parseFloat(getComputedStyle(root).fontSize);
+   root.style.setProperty('font-size',(normal*2)+'px','important');
+   try{return {normal,actual:parseFloat(getComputedStyle(root).fontSize),viewport:innerWidth,scrollWidth:root.scrollWidth,overflow:[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>innerWidth+3).slice(0,8).map(e=>({tag:e.tagName,id:e.id,className:String(e.className).slice(0,80)}))};}
+   finally{if(prior)root.style.setProperty('font-size',prior,priority);else root.style.removeProperty('font-size');}
+  });
+  assert.ok(Math.abs(result.actual-result.normal*2)<0.1,'zoom effettivo al 200%');
+  assert.ok(result.scrollWidth<=result.viewport+3,'reflow 320px al 200%: '+JSON.stringify(result));
+ };
  try{
  await page.addInitScript(()=>{Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>{window.testCopied=text;}}});Object.defineProperty(navigator,'share',{configurable:true,value:async data=>{window.testShared=data;}});});
  await go();
