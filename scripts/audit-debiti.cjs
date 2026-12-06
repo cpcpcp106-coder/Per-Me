@@ -68,6 +68,15 @@ const guida08=fs.readFileSync(path.join(root,filenames[7]),'utf8');
 assert.match(guida08,/articolo 70, comma 4/i,'Guida 08 senza norma sulle misure protettive');
 assert.match(guida08,/Presentare una domanda all.OCC non equivale/i,'Guida 08 senza avviso OCC non sospende');
 assert.match(guida08,/Tre anni di controlli sulle nuove utilità/i,'Guida 08 senza limite all.esdebitazione incapiente');
+// Aggiornamento documentale mirato: guardie anti-regressione, non parere legale.
+assert.match(guida08,/28 novembre 2026/);
+assert.match(guida08,/due riferimenti alternativi per il reddito annuo/);
+assert.doesNotMatch(guida08,/reddito su base annua, dopo aver dedotto/);
+assert.match(guida08,/anche senza l'assistenza di un avvocato/);
+assert.match(guida08,/articolo 272, comma 3-ter/i);
+assert.match(guida08,/3\.000 euro/);
+assert.match(guida08,/articolo 67, comma 4/);
+assert.match(guida08,/26A06291/);
 const css=fs.readFileSync(path.join(root,'style.css'),'utf8');
 assert.ok(css.includes('.rubrica-debiti'),'Stili dedicati Rubrica 03');
 console.log('OK: '+inspected+' pagine HTML, 9 immagini presenti con percorsi distinti, navigazione interna e riferimenti critici.');
