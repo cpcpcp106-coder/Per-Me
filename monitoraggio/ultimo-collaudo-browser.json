@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-06T09:23:00.030Z",
+  "checked_at_utc": "2026-12-06T10:07:18.568Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -159,10 +159,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "169 pagine salvate per la lettura offline · controllo online 6 dic, 09:24.",
+        "status": "169 pagine salvate per la lettura offline · controllo online 6 dic, 10:08.",
         "stored": {
           "guides": 169,
-          "updated": "2026-12-06T09:24:25.204Z",
+          "updated": "2026-12-06T10:08:22.731Z",
           "bytes": 3262656,
           "includesNew09": true
         }
@@ -444,18 +444,10 @@
     },
     {
       "name": "aiutami_ad_aiutarti_funzioni",
-      "result": "PASS",
+      "result": "FAIL",
       "details": {
-        "schede": 6,
-        "anteprima": true,
-        "consenso": true,
-        "copia_simulata": true,
-        "link_whatsapp": true,
-        "ricezione_scheda": true,
-        "spunte_non_persistenti": true,
-        "fragment_sconosciuto": true,
-        "reflow": "320px al 200%",
-        "nessun_invio_reale": true
+        "error": "AssertionError [ERR_ASSERTION]: reflow 320px al 200%\n    at wide (/home/runner/work/Per-Me/Per-Me/scripts/collaudo-aiutami.cjs:8:245)\n    at async module.exports (/home/runner/work/Per-Me/Per-Me/scripts/collaudo-aiutami.cjs:44:96)\n    at async start (/home/runner/work/Per-Me/Per-Me/monitoraggio/collaudo_browser.cjs:398:1)\n    at async /home/runner/work/Per-Me/Per-Me/monitoraggio/collaudo_browser.cjs:429:16",
+        "errors": []
       }
     },
     {
