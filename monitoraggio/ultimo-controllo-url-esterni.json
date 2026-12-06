@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-05T14:57:27.589361+00:00",
+  "date_utc": "2026-12-06T08:52:50.743457+00:00",
   "scope": {
     "pages": 191,
-    "unique_external_urls": 1179,
-    "occurrences": 3575
+    "unique_external_urls": 1180,
+    "occurrences": 3576
   },
   "counts": {
-    "raggiungibile": 993,
-    "bloccato_o_riservato": 147,
-    "non_verificato_trasporto": 37,
+    "raggiungibile": 989,
+    "non_verificato_trasporto": 43,
+    "bloccato_o_riservato": 146,
     "errore_http": 2
   },
   "results": [
@@ -133,9 +133,8 @@
     },
     {
       "url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "relazioni-cultura-tempo-libero.html"
       ]
@@ -1267,7 +1266,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -2479,7 +2478,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1931264989:1796482603253059",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-516489432:1796547129138741",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -4462,9 +4461,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/-/diabete-mellito-2-nuove-posologie-semaglutide",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/-/diabete-mellito-2-nuove-posologie-semaglutide",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html"
       ]
@@ -4532,9 +4530,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/it/note-aifa",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/it/note-aifa",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html"
@@ -4552,9 +4549,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-100",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/nota-100",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
@@ -6656,7 +6652,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=55ba54d4-cec4-4e6c-8d54-ca130d61f384&ssb=73224240212&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=d319491a-dcxq-4bdb-ac47-0cae8cd2795d&ssk=botmanager_support@radware.com&ssm=66694141234554428105619052367886&ssn=19276067dee801d75d3e051749e1149a30a777651a55-8308-41ee-8769e0&sso=5b076720-3d8a2986d462dae192a84e84c16c6b3b38566bd5b4c18373&ssp=65040872691796490858179646653225641&ssq=32825628262854570398682628291081069432890&ssr=MTcyLjIxNS4yMTcuODA=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNDkyZjU1ODgtMWE4ZC00ZmNiLTg3MTctZjMwOWUxNjAwMmVkMS0xNzk2NDgyNjI4MDkzMC0wMTA4ZDViM2ViYWI3MDllMDFlMTAiLCJfX3V6bWYiOiI3ZjkwMDA3NzY1MWE1NS04MzA4LTQxZWUtODcyMC0zZDhhMjk4NmQ0NjIxLTE3OTY0ODI2MjgwOTMwLTAwNWQxN2Y1Y2IyYWQyNTBlNzkxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=fd2892a1-8cbf-4b0d-80d6-3dd4a5648dbc&ssb=39110213065&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=7d3f69dc-dcxq-40ba-b351-f48b34b3999b&ssk=botmanager_support@radware.com&ssm=41621032784564605100520235946131&ssn=963c3fc7d7a1b0a5ac0515c8848c7ac61d434e7b0615-6afe-4e6f-a3b718&sso=764b1817-30c49a6ceaf806e0a39c42d6c07cb857cefd071d469d3f2b&ssp=98847365531796526905179653377810455&ssq=99643834715239335305847152112068198910231&ssr=MjAuMTYxLjc4LjUw&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA0ZTdiMDYxNS02YWZlLTRlNmYtYTgxNy0zMGM0OWE2Y2VhZjgxLTE3OTY1NDcxNTIxMTgwLTAwNWFlNDJhMGZjNjMyNzQyNmExMCIsInV6bXgiOiI3ZmMwMDBjOTQ4NWY4My0wNGFlLTRiNDctYjkzNS04MTVhOTc4OTAwMzkxLTE3OTY1NDcxNTIxMTgwLTAxMGMyODc3N2U5MjZiMDg1ODUxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -7296,6 +7292,15 @@
       "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=17G00092&art.dataPubblicazioneGazzetta=2017-06-09&art.flagTipoArticolo=1&art.idArticolo=19&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
       "pages": [
         "pensionati-estero-mete.html"
+      ]
+    },
+    {
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26A06291&art.dataPubblicazioneGazzetta=2026-11-27&art.flagTipoArticolo=0&art.idArticolo=2&art.idGruppo=0&art.idSottoArticolo=5&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26A06291&art.dataPubblicazioneGazzetta=2026-11-27&art.flagTipoArticolo=0&art.idArticolo=2&art.idGruppo=0&art.idSottoArticolo=5&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "pages": [
+        "debiti-guida-08-sovraindebitamento.html"
       ]
     },
     {
@@ -9529,8 +9534,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -9819,9 +9825,8 @@
     },
     {
       "url": "https://www.kidney.org/kidney-failure-risk-factor-urine-albumin-creatinine-ratio-uacr",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.kidney.org/kidney-failure-risk-factor-urine-albumin-creatinine-ratio-uacr",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-11-reni-albuminuria-funzione-renale.html",
         "diabete-guida-11-reni-albuminuria-funzione-renale.html"
@@ -9829,9 +9834,8 @@
     },
     {
       "url": "https://www.kidney.org/what-criteria-ckd",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.kidney.org/what-criteria-ckd",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-11-reni-albuminuria-funzione-renale.html"
       ]

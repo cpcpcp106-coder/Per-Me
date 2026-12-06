@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T14:52:44.964Z",
+  "checked_at_utc": "2026-12-06T08:48:48.415Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "169 pagine salvate per la lettura offline · controllo online 5 dic, 14:54.",
+        "status": "169 pagine salvate per la lettura offline · controllo online 6 dic, 08:50.",
         "stored": {
           "guides": 169,
-          "updated": "2026-12-05T14:54:33.612Z",
-          "bytes": 3260564,
+          "updated": "2026-12-06T08:50:15.558Z",
+          "bytes": 3262656,
           "includesNew09": true
         }
       }
@@ -762,7 +762,7 @@
     {
       "page": "contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html",
       "violations": [],
-      "passes": 16,
+      "passes": 17,
       "incomplete": 0
     },
     {
