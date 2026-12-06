@@ -29,3 +29,11 @@ Nessuna affiliazione o approvazione dichiarata. Nessun appuntamento, costo o imp
 5. Confrontare settimanalmente visite, accessi per provenienza, segnalazioni accettate e link effettivamente pubblicati. Prima di introdurre nuovi contatori, verificare la documentazione sulla riservatezza e i test. Non confondere visite e persone uniche.
 
 Fonti tecniche: https://www2.bing.com/webmasters/help/sitemaps-3b5cf6ed ; https://www4.bing.com/webmasters/help/url-submission-62f2860b
+
+## Aggiornamento operativo del 6 dicembre — autorizzazione Enrico
+Quattro invii Gmail confermati SENT; ricezione non verificata:
+- Repubblica Digitale: https://mail.google.com/mail/u/?authuser=cpcpcp106%40gmail.com#all/1a24b9f85acab112
+- CSVnet: https://mail.google.com/mail/u/?authuser=cpcpcp106%40gmail.com#all/1a24b9f8e4ca03ee
+- Forum Terzo Settore: https://mail.google.com/mail/u/?authuser=cpcpcp106%40gmail.com#all/1a24b9f96073e8e1
+- Redattore Sociale: https://mail.google.com/mail/u/?authuser=cpcpcp106%40gmail.com#all/1a24b9fa087a712a
+Automazione quotidiana Completamento Per Me aggiornata, attiva; prossima esecuzione 7 dicembre ore 08:00 Europe/Rome. Nuova automazione separata rifiutata per limite 15. Nessuna spesa. Bing/IndexNow e diffusione QR ancora da completare.
