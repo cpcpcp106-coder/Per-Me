@@ -1,0 +1,31 @@
+# Piano di diffusione — 6 dicembre 2026
+
+Obiettivo: aumentare gli accessi reali al sito in tutta Italia, senza pubblicità a pagamento, mantenendo il progetto gratuito, indipendente e non commerciale. Il pubblico prioritario resta quello 50–70 anni e familiari; le risorse sono aperte a tutti.
+
+## Riscontri
+- Homepage nel repository: cinque canali social (Facebook, Instagram, WhatsApp, Pinterest, YouTube), presentazione video e condivisione WhatsApp già presenti.
+- Sitemap nel repository: 188 elementi URL, apertura e chiusura dei tag bilanciate nel controllo eseguito. Questo non certifica l'indicizzazione né la raggiungibilità di tutti gli URL.
+- analytics.js: conteggi per Facebook, Instagram, Pinterest, WhatsApp, Google; altre campagne confluiscono in "altri". Contatore visite per browser ogni 30 minuti, non utenti unici.
+- GSC Wizard: accesso rifiutato per fine prova/assenza di abbonamento. Nessun acquisto.
+- Verifica pubblica diretta della homepage non riuscita con lo strumento web usato; codice letto da GitHub.
+
+## Nuove comunicazioni
+Controllo posta inviata in entrambi gli account collegati: nessuna corrispondenza per i quattro recapiti esatti. Controllo bozze nell'account del progetto: nessuna corrispondenza precedente. Quattro bozze create il 6 dicembre, NON INVIATE. Recapiti pubblicati nei siti ufficiali; capacità di ricezione e disponibilità non ancora verificate.
+
+| Destinatario | Fonte | Richiesta | Stato |
+|---|---|---|---|
+| Repubblica Digitale | https://repubblicadigitale.gov.it/portale/chi-siamo | Chiarire possibilità di segnalazione ai referenti dei Punti Digitale Facile e requisiti | Bozza |
+| CSVnet | https://benicomuni.csvnet.it/contatti/ | Valutare segnalazione nella rete CSV | Bozza |
+| Forum Nazionale del Terzo Settore | https://www.forumterzosettore.it/contatti/ | Valutare condivisione tramite canali informativi | Bozza |
+| Redattore Sociale | https://www.redattoresociale.it/page/contatti | Valutare segnalazione editoriale indipendente | Bozza |
+
+Nessuna affiliazione o approvazione dichiarata. Nessun appuntamento, costo o impegno richiesto.
+
+## Priorità operative proposte
+1. Verificare stato Bing Webmaster Tools, sitemap e IndexNow (https://www.bing.com/webmasters/); evitare duplicati e distinguere invio da indicizzazione.
+2. Sviluppare segnalazioni mirate tramite reti nazionali, punti di facilitazione ancora attivi, newsletter civiche, biblioteche e stampa sociale. Usare un link pertinente e un tag di campagna per singolo canale. Nessun invio indiscriminato.
+3. Trasformare le guide esistenti in video brevi, schede condivisibili e risposte utili nelle comunità che consentono link. Niente Telegram.
+4. Valutare un kit gratuito di diffusione: scheda stampabile, QR code e testo riutilizzabile per gli enti che lo desiderano; nessun costo per il progetto.
+5. Confrontare settimanalmente visite, accessi per provenienza, segnalazioni accettate e link effettivamente pubblicati. Prima di introdurre nuovi contatori, verificare la documentazione sulla riservatezza e i test. Non confondere visite e persone uniche.
+
+Fonti tecniche: https://www2.bing.com/webmasters/help/sitemaps-3b5cf6ed ; https://www4.bing.com/webmasters/help/url-submission-62f2860b
