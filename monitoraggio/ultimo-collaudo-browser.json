@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-06T08:48:48.415Z",
+  "checked_at_utc": "2026-12-06T09:23:00.030Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 181,
+        "count": 182,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 181,
+        "checked": 182,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 181,
+        "checked": 182,
         "failed": [],
         "errors": []
       }
@@ -159,10 +159,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "169 pagine salvate per la lettura offline · controllo online 6 dic, 08:50.",
+        "status": "169 pagine salvate per la lettura offline · controllo online 6 dic, 09:24.",
         "stored": {
           "guides": 169,
-          "updated": "2026-12-06T08:50:15.558Z",
+          "updated": "2026-12-06T09:24:25.204Z",
           "bytes": 3262656,
           "includesNew09": true
         }
@@ -443,6 +443,22 @@
       }
     },
     {
+      "name": "aiutami_ad_aiutarti_funzioni",
+      "result": "PASS",
+      "details": {
+        "schede": 6,
+        "anteprima": true,
+        "consenso": true,
+        "copia_simulata": true,
+        "link_whatsapp": true,
+        "ricezione_scheda": true,
+        "spunte_non_persistenti": true,
+        "fragment_sconosciuto": true,
+        "reflow": "320px al 200%",
+        "nessun_invio_reale": true
+      }
+    },
+    {
       "name": "published_home",
       "result": "PASS",
       "details": {
@@ -576,6 +592,15 @@
         "title": "Un passo alla volta: il mio percorso personale | Per Me",
         "url": "https://cpcpcp106-coder.github.io/Per-Me/un-passo-alla-volta.html"
       }
+    },
+    {
+      "name": "published_aiutami",
+      "result": "PASS",
+      "details": {
+        "http": 200,
+        "title": "Aiutami ad aiutarti: chiedere una mano a una persona di fiducia | Per Me",
+        "url": "https://cpcpcp106-coder.github.io/Per-Me/aiutami-ad-aiutarti.html"
+      }
     }
   ],
   "axe": [
@@ -682,6 +707,12 @@
       "incomplete": 2
     },
     {
+      "page": "aiutami-ad-aiutarti.html",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 2
+    },
+    {
       "page": "aoi-invalidita-civile-differenze.html",
       "violations": [],
       "passes": 29,
@@ -762,7 +793,7 @@
     {
       "page": "contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html",
       "violations": [],
-      "passes": 17,
+      "passes": 16,
       "incomplete": 0
     },
     {
