@@ -1,0 +1,749 @@
+{
+  "week": "2026-12-14/2026-12-20",
+  "timezone": "Europe/Rome",
+  "persons": 1,
+  "recipes": {
+    "C1": {
+      "title": "Yogurt con avena, mela e noci",
+      "ing": {
+        "yogurt": "200",
+        "avena": "50",
+        "mela": "150",
+        "noci": "15"
+      },
+      "time": "5 minuti",
+      "steps": [
+        "Lava la mela, elimina il torsolo, pesa la parte edibile e tagliala a dadini.",
+        "Mescola yogurt e fiocchi d’avena. Aggiungi mela e noci spezzettate."
+      ],
+      "water": "",
+      "salt": "0"
+    },
+    "C2": {
+      "title": "Pane e ricotta con arancia e noci",
+      "ing": {
+        "pane": "80",
+        "ricotta": "80",
+        "arancia": "150",
+        "noci": "10"
+      },
+      "time": "5 minuti",
+      "steps": [
+        "Spalma la ricotta sul pane, tostato a secco per 2 minuti se preferisci.",
+        "Servi con l’arancia a spicchi e le noci a parte."
+      ],
+      "water": "",
+      "salt": "0"
+    },
+    "C3": {
+      "title": "Porridge al latte con mela e noci",
+      "ing": {
+        "avena": "50",
+        "latte": "200",
+        "mela": "150",
+        "noci": "15"
+      },
+      "time": "12 minuti",
+      "steps": [
+        "Scalda latte e avena a fuoco dolce per 7–8 minuti, mescolando.",
+        "Lava e taglia la mela senza torsolo, quindi aggiungila con le noci spezzettate. Per una mela più morbida aggiungila all’inizio della cottura."
+      ],
+      "water": "",
+      "salt": "0"
+    },
+    "S1": {
+      "title": "Spuntino con yogurt, arancia e noci",
+      "ing": {
+        "yogurt": "125",
+        "arancia": "150",
+        "noci": "15"
+      },
+      "time": "3 minuti",
+      "steps": [
+        "Sbuccia l’arancia e pesa la polpa. Servi con yogurt al naturale e noci. È un unico spuntino pomeridiano."
+      ],
+      "water": "",
+      "salt": "0"
+    },
+    "S2": {
+      "title": "Spuntino con yogurt, mela e noci",
+      "ing": {
+        "yogurt": "125",
+        "mela": "150",
+        "noci": "15"
+      },
+      "time": "3 minuti",
+      "steps": [
+        "Lava la mela ed elimina il torsolo. Servi la parte edibile con yogurt e noci. È un unico spuntino pomeridiano."
+      ],
+      "water": "",
+      "salt": "0"
+    },
+    "P1": {
+      "title": "Pasta integrale con borlotti e broccoli",
+      "ing": {
+        "pasta": "60",
+        "borlotti": "150",
+        "broccoli": "200",
+        "cipolla": "30",
+        "olio": "15"
+      },
+      "time": "30 minuti",
+      "steps": [
+        "Taglia i broccoli in piccole cimette e i gambi teneri a fettine. Stufali con cipolla tritata e 100 ml d’acqua per 15 minuti, coperti.",
+        "Aggiungi i borlotti sgocciolati e 0,3 g di sale; scalda per 5 minuti e schiaccia alcuni fagioli con la forchetta.",
+        "Cuoci la pasta secondo la confezione, scolala e mescolala al condimento. Completa con tutto l’olio."
+      ],
+      "water": "1 litro d’acqua per la pasta, da scolare; 100 ml per le verdure. Nessun altro sale nell’acqua.",
+      "salt": "0.3"
+    },
+    "D1": {
+      "title": "Merluzzo in umido con pomodoro e patate",
+      "ing": {
+        "merluzzo": "180",
+        "pelati": "200",
+        "patate": "300",
+        "cipolla": "30",
+        "olio": "15"
+      },
+      "time": "35 minuti oltre all’eventuale scongelamento",
+      "steps": [
+        "Segui l’etichetta per scongelamento e cottura dei filetti. Lessa le patate a cubetti di 2 cm per circa 15–20 minuti, poi scolale.",
+        "Ammorbidisci la cipolla con 50 ml d’acqua per 5 minuti. Aggiungi i pelati schiacciati e 0,3 g di sale; cuoci 10 minuti.",
+        "Unisci il pesce e cuoci coperto per circa 10–12 minuti, o secondo confezione, fino a polpa opaca e sfaldabile. Servi con le patate e tutto l’olio."
+      ],
+      "water": "800 ml d’acqua per le patate, da scolare; 50 ml per il sugo.",
+      "salt": "0.3"
+    },
+    "P2": {
+      "title": "Riso integrale con lenticchie e broccoli",
+      "ing": {
+        "riso": "60",
+        "lenticchie": "150",
+        "broccoli": "200",
+        "cipolla": "30",
+        "olio": "15"
+      },
+      "time": "40 minuti",
+      "steps": [
+        "Lessa il riso secondo il tempo indicato sulla confezione.",
+        "Stufa cipolla tritata e broccoli a pezzetti con 100 ml d’acqua per 15–20 minuti. Aggiungi lenticchie sgocciolate e 0,3 g di sale e scalda 5 minuti.",
+        "Mescola con il riso scolato e completa con tutto l’olio."
+      ],
+      "water": "800 ml d’acqua per il riso, da scolare; 100 ml per le verdure.",
+      "salt": "0.3"
+    },
+    "D2": {
+      "title": "Pollo all’arancia con carote e pane",
+      "ing": {
+        "pollo": "150",
+        "arancia": "100",
+        "carote": "250",
+        "pane": "100",
+        "olio": "15"
+      },
+      "time": "30 minuti",
+      "steps": [
+        "Taglia le carote a rondelle sottili. Stufale coperte con 80 ml d’acqua e metà del sale previsto per 15–20 minuti.",
+        "Taglia il pollo a bocconcini piccoli. Cuocilo con 5 g d’olio in un’altra padella per circa 10–12 minuti, girando e aggiungendo 40 ml d’acqua se serve.",
+        "Unisci la polpa d’arancia a pezzetti, senza semi, e il sale rimasto; cuoci altri 3 minuti fino a completa cottura della carne. Servi con carote, pane e i 10 g d’olio restanti."
+      ],
+      "water": "80 ml d’acqua per le carote e fino a 40 ml per il pollo. Sale totale 0,3 g. Si usa tutta la polpa d’arancia, non una spremuta da bere.",
+      "salt": "0.3"
+    },
+    "P3": {
+      "title": "Pasta con crema di zucca e ricotta",
+      "ing": {
+        "pasta": "80",
+        "zucca": "250",
+        "ricotta": "100",
+        "cipolla": "30",
+        "olio": "10"
+      },
+      "time": "30 minuti",
+      "steps": [
+        "Cuoci zucca a piccoli cubetti e cipolla tritata con 100 ml d’acqua per circa 20 minuti. Schiaccia con la forchetta.",
+        "Aggiungi ricotta e 0,3 g di sale, mescolando fino a ottenere una crema.",
+        "Cuoci la pasta secondo confezione, scolala tenendo poca acqua per ammorbidire la crema e condisci con tutto l’olio."
+      ],
+      "water": "1 litro d’acqua per la pasta, da scolare; 100 ml per la zucca. Se necessario, conserva 30 ml d’acqua della pasta.",
+      "salt": "0.3"
+    },
+    "D3": {
+      "title": "Frittata di spinaci con pane",
+      "ing": {
+        "uova": "100",
+        "spinaci": "250",
+        "pane": "100",
+        "olio": "15"
+      },
+      "time": "25 minuti",
+      "steps": [
+        "Cuoci gli spinaci lavati con 50 ml d’acqua per 8–10 minuti. Lasciali intiepidire, elimina l’acqua libera e tritali.",
+        "Sbatti le uova con 0,3 g di sale e unisci gli spinaci. Scalda 5 g d’olio in una piccola padella antiaderente.",
+        "Versa il composto e cuoci coperto a fuoco basso per 6–8 minuti; gira con un piatto e termina per 2–3 minuti, fino a uovo completamente rappreso. Servi con pane e i 10 g d’olio restanti."
+      ],
+      "water": "50 ml d’acqua. 100 g di uova senza guscio corrispondono indicativamente a 2 uova medie: verificare il peso.",
+      "salt": "0.3"
+    },
+    "P4": {
+      "title": "Minestra di borlotti, patate e spinaci",
+      "ing": {
+        "borlotti": "200",
+        "patate": "250",
+        "spinaci": "150",
+        "cipolla": "30",
+        "pane": "40",
+        "olio": "15"
+      },
+      "time": "35 minuti",
+      "steps": [
+        "Metti in pentola patate a cubetti e cipolla tritata con 400 ml d’acqua; cuoci per 15–20 minuti.",
+        "Aggiungi borlotti sgocciolati, spinaci e 0,3 g di sale; cuoci ancora 8–10 minuti. Schiaccia qualche patata per addensare.",
+        "Servi tutta la minestra con il pane e tutto l’olio a crudo."
+      ],
+      "water": "400 ml d’acqua, tutta utilizzata nella minestra.",
+      "salt": "0.3"
+    },
+    "D4": {
+      "title": "Sgombro al limone con carote e riso",
+      "ing": {
+        "sgombro": "150",
+        "riso": "60",
+        "carote": "200",
+        "limone": "20",
+        "olio": "10"
+      },
+      "time": "40 minuti",
+      "steps": [
+        "Lessa il riso secondo confezione. Taglia le carote a fettine e stufale con 80 ml d’acqua per 15–20 minuti.",
+        "Controlla le lische dei filetti. Cuocili in padella con 5 g d’olio, il succo di limone, 30 ml d’acqua e 0,3 g di sale per circa 10–12 minuti, fino a polpa opaca e sfaldabile.",
+        "Servi con riso, carote e i 5 g d’olio rimasti."
+      ],
+      "water": "800 ml d’acqua per il riso, da scolare; 80 ml per le carote e 30 ml per il pesce.",
+      "salt": "0.3"
+    },
+    "P5": {
+      "title": "Pasta e lenticchie al pomodoro",
+      "ing": {
+        "pasta": "60",
+        "lenticchie": "180",
+        "pelati": "200",
+        "carote": "100",
+        "cipolla": "30",
+        "olio": "15"
+      },
+      "time": "30 minuti",
+      "steps": [
+        "Stufa cipolla e carota a dadini con 80 ml d’acqua per 10 minuti.",
+        "Aggiungi pelati, lenticchie sgocciolate e 0,3 g di sale; cuoci 12 minuti, schiacciando una parte delle lenticchie.",
+        "Cuoci la pasta secondo confezione, scolala e mescolala al sugo. Completa con tutto l’olio."
+      ],
+      "water": "1 litro d’acqua per la pasta, da scolare; 80 ml per le verdure.",
+      "salt": "0.3"
+    },
+    "D5": {
+      "title": "Ricotta tiepida con spinaci e patate",
+      "ing": {
+        "ricotta": "150",
+        "spinaci": "250",
+        "patate": "300",
+        "olio": "15",
+        "limone": "15"
+      },
+      "time": "30 minuti",
+      "steps": [
+        "Lessa le patate a cubetti per 15–20 minuti. Cuoci gli spinaci in un’altra pentola con 50 ml d’acqua per 8–10 minuti.",
+        "Scalda la ricotta a cucchiaiate in una padella antiaderente con 20 ml d’acqua per 2–3 minuti, senza farla asciugare.",
+        "Servi con patate e spinaci scolati; distribuisci 0,3 g di sale, succo di limone e tutto l’olio."
+      ],
+      "water": "800 ml d’acqua per le patate, da scolare; 50 ml per gli spinaci; 20 ml per la ricotta.",
+      "salt": "0.3"
+    },
+    "P6": {
+      "title": "Riso integrale con pollo e zucca",
+      "ing": {
+        "riso": "75",
+        "pollo": "150",
+        "zucca": "250",
+        "cipolla": "30",
+        "olio": "15"
+      },
+      "time": "40 minuti",
+      "steps": [
+        "Lessa il riso secondo confezione. Stufa zucca a dadini e cipolla con 100 ml d’acqua per 15 minuti.",
+        "Aggiungi il pollo a striscioline sottili e 0,3 g di sale; cuoci altri 10–12 minuti, verificando la completa cottura della carne.",
+        "Unisci il riso scolato e tutto l’olio."
+      ],
+      "water": "800 ml d’acqua per il riso, da scolare; 100 ml per il condimento.",
+      "salt": "0.3"
+    },
+    "D6": {
+      "title": "Crema rustica di borlotti e carote con crostini",
+      "ing": {
+        "borlotti": "200",
+        "carote": "200",
+        "pane": "90",
+        "cipolla": "30",
+        "olio": "15"
+      },
+      "time": "30 minuti",
+      "steps": [
+        "Cuoci cipolla e carote a pezzetti con 300 ml d’acqua per 20 minuti.",
+        "Aggiungi borlotti sgocciolati e 0,3 g di sale e fai sobbollire 5 minuti. Schiaccia con uno schiacciapatate o frulla fuori dal fuoco, con cautela.",
+        "Tosta il pane a cubetti a secco per 3–4 minuti. Servi con tutta la crema e tutto l’olio."
+      ],
+      "water": "300 ml d’acqua, tutta utilizzata nella crema.",
+      "salt": "0.3"
+    },
+    "P7": {
+      "title": "Riso con broccoli e uova strapazzate",
+      "ing": {
+        "riso": "75",
+        "uova": "100",
+        "broccoli": "250",
+        "cipolla": "30",
+        "olio": "15"
+      },
+      "time": "40 minuti",
+      "steps": [
+        "Lessa il riso secondo confezione. Stufa broccoli piccoli e cipolla con 100 ml d’acqua per 15–20 minuti, finché teneri.",
+        "Scalda 5 g d’olio in padella. Versa le uova leggermente sbattute con 0,3 g di sale e mescola per 3–5 minuti, fino a completa cottura.",
+        "Unisci riso scolato e broccoli, scalda insieme per 1 minuto e completa con i 10 g d’olio rimasti."
+      ],
+      "water": "800 ml d’acqua per il riso, da scolare; 100 ml per le verdure. Uova: circa 2 medie, verificando 100 g senza guscio.",
+      "salt": "0.3"
+    },
+    "D7": {
+      "title": "Lenticchie e spinaci in umido con pane",
+      "ing": {
+        "lenticchie": "200",
+        "spinaci": "200",
+        "pelati": "150",
+        "cipolla": "30",
+        "pane": "80",
+        "olio": "15"
+      },
+      "time": "25 minuti",
+      "steps": [
+        "Ammorbidisci la cipolla con 50 ml d’acqua per 5 minuti. Aggiungi pelati schiacciati e cuoci per 8 minuti.",
+        "Unisci lenticchie sgocciolate, spinaci e 0,3 g di sale; copri e cuoci per altri 8–10 minuti.",
+        "Servi con tutto l’olio e il pane, eventualmente tostato a secco."
+      ],
+      "water": "50 ml d’acqua, più 50 ml se il fondo si asciuga.",
+      "salt": "0.3"
+    }
+  },
+  "source": {
+    "000850": {
+      "id": "000850",
+      "name": "Pasta di semola, integrale",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000850",
+      "date": "2026-12-07",
+      "energy": "330",
+      "carbs": "64.8"
+    },
+    "003030": {
+      "id": "003030",
+      "name": "Fiocchi d'avena",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/003030",
+      "date": "2026-12-07",
+      "energy": "367",
+      "carbs": "66.8"
+    },
+    "000550": {
+      "id": "000550",
+      "name": "Pane di tipo integrale",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000550",
+      "date": "2026-12-07",
+      "energy": "224",
+      "carbs": "44.1"
+    },
+    "000110": {
+      "id": "000110",
+      "name": "Riso, integrale",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000110",
+      "date": "2026-12-07",
+      "energy": "341",
+      "carbs": "77.4"
+    },
+    "008570": {
+      "id": "008570",
+      "name": "Noci, secche",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/008570",
+      "date": "2026-12-07",
+      "energy": "702",
+      "carbs": "5.1"
+    },
+    "004130": {
+      "id": "004130",
+      "name": "Fagioli, Borlotti, in scatola, scolati",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004130",
+      "date": "2026-12-07",
+      "energy": "102",
+      "carbs": "15.9"
+    },
+    "004510": {
+      "id": "004510",
+      "name": "Lenticchie, in scatola, scolate",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004510",
+      "date": "2026-12-07",
+      "energy": "91",
+      "carbs": "15.4"
+    },
+    "006680": {
+      "id": "006680",
+      "name": "Pomodori, pelati in scatola",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/006680",
+      "date": "2026-12-07",
+      "energy": "22",
+      "carbs": "3.0"
+    },
+    "006500": {
+      "id": "006500",
+      "name": "Patate, crude",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/006500",
+      "date": "2026-12-07",
+      "energy": "72",
+      "carbs": "16.0"
+    },
+    "005720": {
+      "id": "005720",
+      "name": "Zucca gialla, fresca",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005720",
+      "date": "2026-12-07",
+      "energy": "29",
+      "carbs": "3.5"
+    },
+    "005150": {
+      "id": "005150",
+      "name": "Carote, crude",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005150",
+      "date": "2026-12-07",
+      "energy": "41",
+      "carbs": "7.6"
+    },
+    "005700": {
+      "id": "005700",
+      "name": "Spinaci, crudi",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005700",
+      "date": "2026-12-07",
+      "energy": "35",
+      "carbs": "2.9"
+    },
+    "005320": {
+      "id": "005320",
+      "name": "Finocchi, crudi",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005320",
+      "date": "2026-12-07",
+      "energy": "15",
+      "carbs": "1.5"
+    },
+    "005300": {
+      "id": "005300",
+      "name": "Cipolle, crude",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005300",
+      "date": "2026-12-07",
+      "energy": "28",
+      "carbs": "5.7"
+    },
+    "007120": {
+      "id": "007120",
+      "name": "Mele, fresche, con buccia",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/007120",
+      "date": "2026-12-07",
+      "energy": "44",
+      "carbs": "10.0"
+    },
+    "008000": {
+      "id": "008000",
+      "name": "Arance, fresche",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/008000",
+      "date": "2026-12-07",
+      "energy": "37",
+      "carbs": "7.8"
+    },
+    "008040": {
+      "id": "008040",
+      "name": "Limoni, succo",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/008040",
+      "date": "2026-12-07",
+      "energy": "10",
+      "carbs": "2.5"
+    },
+    "135820": {
+      "id": "135820",
+      "name": "Latte di vacca, UHT, parzialmente scremato",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/135820",
+      "date": "2026-12-07",
+      "energy": "46",
+      "carbs": "5.1"
+    },
+    "151000": {
+      "id": "151000",
+      "name": "Yogurt da latte, parzialmente scremato",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/151000",
+      "date": "2026-12-07",
+      "energy": "43",
+      "carbs": "3.8"
+    },
+    "166820": {
+      "id": "166820",
+      "name": "Ricotta di vacca",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/166820",
+      "date": "2026-12-07",
+      "energy": "146",
+      "carbs": "3.5"
+    },
+    "181100": {
+      "id": "181100",
+      "name": "Uova di gallina, intero",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/181100",
+      "date": "2026-12-07",
+      "energy": "128",
+      "carbs": "tr"
+    },
+    "106500": {
+      "id": "106500",
+      "name": "Pollo, petto, crudo",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/106500",
+      "date": "2026-12-07",
+      "energy": "100",
+      "carbs": "0"
+    },
+    "121430": {
+      "id": "121430",
+      "name": "Merluzzo o nasello, surgelato, filetti",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/121430",
+      "date": "2026-12-07",
+      "energy": "68",
+      "carbs": "0"
+    },
+    "123000": {
+      "id": "123000",
+      "name": "Sgombro o maccarello",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/123000",
+      "date": "2026-12-07",
+      "energy": "170",
+      "carbs": "0.5"
+    },
+    "009210": {
+      "id": "009210",
+      "name": "Olio di oliva extra vergine",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/009210",
+      "date": "2026-12-07",
+      "energy": "899",
+      "carbs": "0"
+    },
+    "005110": {
+      "id": "005110",
+      "name": "Broccolo a testa, crudo",
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005110",
+      "date": "2026-12-07",
+      "energy": "33",
+      "carbs": "3.1"
+    }
+  },
+  "values": {
+    "C1": {
+      "energy": "440.8",
+      "carbs": "56.765"
+    },
+    "C2": {
+      "energy": "421.7",
+      "carbs": "50.29"
+    },
+    "C3": {
+      "energy": "446.8",
+      "carbs": "59.365"
+    },
+    "S1": {
+      "energy": "214.55",
+      "carbs": "17.215"
+    },
+    "S2": {
+      "energy": "225.05",
+      "carbs": "20.515"
+    },
+    "P1": {
+      "energy": "560.25",
+      "carbs": "70.64"
+    },
+    "D1": {
+      "energy": "525.65",
+      "carbs": "55.71"
+    },
+    "P2": {
+      "energy": "550.35",
+      "carbs": "77.45"
+    },
+    "D2": {
+      "energy": "648.35",
+      "carbs": "70.9"
+    },
+    "P3": {
+      "energy": "580.8",
+      "carbs": "65.80"
+    },
+    "D3": {
+      "energy": "574.35",
+      "carbs": "51.35"
+    },
+    "P4": {
+      "energy": "669.35",
+      "carbs": "95.50"
+    },
+    "D4": {
+      "energy": "633.5",
+      "carbs": "62.89"
+    },
+    "P5": {
+      "energy": "590.05",
+      "carbs": "81.91"
+    },
+    "D5": {
+      "energy": "658.85",
+      "carbs": "60.875"
+    },
+    "P6": {
+      "energy": "621.50",
+      "carbs": "68.51"
+    },
+    "D6": {
+      "energy": "630.85",
+      "carbs": "88.40"
+    },
+    "P7": {
+      "energy": "609.50",
+      "carbs": "67.51"
+    },
+    "D7": {
+      "energy": "607.45",
+      "carbs": "78.09"
+    }
+  },
+  "days": [
+    {
+      "day": "Lunedì 14 dicembre 2026",
+      "recipes": [
+        "C1",
+        "P1",
+        "D1",
+        "S1"
+      ],
+      "display_total": [
+        1740,
+        201
+      ]
+    },
+    {
+      "day": "Martedì 15 dicembre 2026",
+      "recipes": [
+        "C2",
+        "P2",
+        "D2",
+        "S2"
+      ],
+      "display_total": [
+        1845,
+        219
+      ]
+    },
+    {
+      "day": "Mercoledì 16 dicembre 2026",
+      "recipes": [
+        "C3",
+        "P3",
+        "D3",
+        "S1"
+      ],
+      "display_total": [
+        1815,
+        193
+      ]
+    },
+    {
+      "day": "Giovedì 17 dicembre 2026",
+      "recipes": [
+        "C1",
+        "P4",
+        "D4",
+        "S2"
+      ],
+      "display_total": [
+        1970,
+        237
+      ]
+    },
+    {
+      "day": "Venerdì 18 dicembre 2026",
+      "recipes": [
+        "C2",
+        "P5",
+        "D5",
+        "S1"
+      ],
+      "display_total": [
+        1885,
+        210
+      ]
+    },
+    {
+      "day": "Sabato 19 dicembre 2026",
+      "recipes": [
+        "C3",
+        "P6",
+        "D6",
+        "S2"
+      ],
+      "display_total": [
+        1920,
+        237
+      ]
+    },
+    {
+      "day": "Domenica 20 dicembre 2026",
+      "recipes": [
+        "C1",
+        "P7",
+        "D7",
+        "S1"
+      ],
+      "display_total": [
+        1870,
+        220
+      ]
+    }
+  ],
+  "shopping": {
+    "yogurt": "1475",
+    "avena": "250",
+    "mela": "1200",
+    "noci": "200",
+    "pasta": "200",
+    "borlotti": "550",
+    "broccoli": "650",
+    "cipolla": "300",
+    "olio": "200",
+    "merluzzo": "180",
+    "pelati": "550",
+    "patate": "850",
+    "arancia": "1000",
+    "pane": "570",
+    "ricotta": "410",
+    "riso": "270",
+    "lenticchie": "530",
+    "pollo": "300",
+    "carote": "750",
+    "latte": "400",
+    "zucca": "500",
+    "uova": "200",
+    "spinaci": "850",
+    "sgombro": "150",
+    "limone": "35"
+  },
+  "salt": "4.2",
+  "checked": true,
+  "publication": "2026-12-07",
+  "attribution": "CREA Centro di ricerca Alimenti e Nutrizione, Tabelle di composizione degli alimenti, AlimentiNUTrizione."
+}
