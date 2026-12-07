@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-07T09:19:44.558251+00:00",
+  "date_utc": "2026-12-07T09:24:11.799921+00:00",
   "scope": {
     "pages": 193,
     "unique_external_urls": 1181,
-    "occurrences": 3611
+    "occurrences": 3617
   },
   "counts": {
-    "raggiungibile": 978,
-    "bloccato_o_riservato": 150,
-    "non_verificato_trasporto": 37,
+    "raggiungibile": 982,
+    "bloccato_o_riservato": 148,
+    "non_verificato_trasporto": 35,
     "errore_http": 16
   },
   "results": [
@@ -373,9 +373,8 @@
     },
     {
       "url": "https://cert-agid.gov.it/news/falso-avviso-di-consegna-una-nuova-campagna-di-smishing-colpisce-gli-utenti-di-poste-italiane/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cert-agid.gov.it/news/falso-avviso-di-consegna-una-nuova-campagna-di-smishing-colpisce-gli-utenti-di-poste-italiane/",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "tutor-ai.html"
       ]
@@ -2295,6 +2294,7 @@
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
+        "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "metodo.html",
@@ -2481,7 +2481,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1912693620:1796635152743838",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1858432428:1796635405911691",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3393,16 +3393,18 @@
     },
     {
       "url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
       "pages": [
         "dal-lordo-al-netto.html"
       ]
     },
     {
       "url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -3524,8 +3526,9 @@
     },
     {
       "url": "https://whatsapp.com/channel/0029VbDxWTg4dTnMxrqamP3J",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.whatsapp.com/channel/0029VbDxWTg4dTnMxrqamP3J",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -3652,6 +3655,7 @@
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
+        "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "metodo.html",
@@ -5602,16 +5606,18 @@
     },
     {
       "url": "https://www.bibliotechecivichepadova.it/it/eventi-e-mostre/reading-letterari-gruppi-lettura",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bibliotechecivichepadova.it/it/eventi-e-mostre/reading-letterari-gruppi-lettura",
       "pages": [
         "cultura-biblioteca-prestito-gruppi.html"
       ]
     },
     {
       "url": "https://www.bibliotechecivichepadova.it/it/servizi/iscriviti-mlol",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bibliotechecivichepadova.it/it/servizi/iscriviti-mlol",
       "pages": [
         "cultura-biblioteca-prestito-gruppi.html"
       ]
@@ -5887,7 +5893,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -6675,7 +6681,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=66224e88-f57d-4424-a5f2-14a4d61a2ea8&ssb=05963266716&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=ab5fc8d4-dcxq-463f-a8d4-a7f719d2a9a0&ssk=botmanager_support@radware.com&ssm=26108105828458398101107259590944&ssn=afe83b0bf6529ad241682dca6979f90f8df21ae93621-65b5-4232-95a1f9&sso=fa6053da-f33848e9a3c90438ff376bcd4eae3a084b433e948616a64a&ssp=57742990801796695268179662917236985&ssq=36057373516976968360435169371425462912427&ssr=MTAwLjYyLjEzMi4yMzI=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAxYWU5MzYyMS02NWI1LTQyMzItOTNkYS1mMzM4NDhlOWEzYzkxLTE3OTY2MzUxNjkxNjgwLTAwNTE5NmM0ODEyNzRiMDNlYmUxMCIsInV6bXgiOiI3ZmMwMDA3MDQ2YTliNy01ZmE0LTQ3OWMtOTg3MS1hZDRhODBkMTBhZmQxLTE3OTY2MzUxNjkxNjgwLTAxMTZmODczYTNkZjNhZjBhOTIxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=c00232a5-285f-44b1-b6df-8e466d32db02&ssb=34449277232&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=10ba7dfd-dcxq-4982-803d-3d53f93e25eb&ssk=botmanager_support@radware.com&ssm=22571581166907001109232741998973&ssn=99b33f6a1af2721f7c8b8d597f4a601671b75ae42ef6-6247-43d9-b8a975&sso=5ac59a5e-816f18b8e1ef8a51dd7bc5275f533a6b8271769b15d468c9&ssp=89839801831796685882179661722454832&ssq=63031223543327545289735433246624243897185&ssr=MTM0LjMzLjY3LjExMw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwM2Y0ZGQ2YWQtNzk2Yy00MjU0LWFhMmUtYmY2NDgzZTU1OTM4MS0xNzk2NjM1NDMzODMyMC0wMTE4MzA5MzdiYzJmZGQxMjQ5MTAiLCJfX3V6bWYiOiI3ZjkwMDA1YWU0MmVmNi02MjQ3LTQzZDktYmE1ZS04MTZmMThiOGUxZWYxLTE3OTY2MzU0MzM4MzIwLTAwNTVmOTFmZTM3OThjZjk5ZDkxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -6694,7 +6700,7 @@
       "url": "https://www.facebook.com/PerMeGuide",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide",
+      "final_url": "https://www.facebook.com/PerMeGuide",
       "pages": [
         "dieta-guida-01-modello-mediterraneo-diabete-evidenze.html",
         "dieta-guida-02-prevenzione-cardiovascolare-studi.html",
@@ -6720,7 +6726,7 @@
       "url": "https://www.facebook.com/PerMeGuide/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide%2F",
+      "final_url": "https://www.facebook.com/PerMeGuide/",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-contratti.html",
@@ -7025,6 +7031,8 @@
         "lievito-madre.html",
         "lievito-madre.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -7201,9 +7209,8 @@
     },
     {
       "url": "https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts",
+      "status": "errore_http",
+      "http": 404,
       "pages": [
         "farine-quale-scegliere.html",
         "tangzhong-autolisi-biga-poolish.html"
@@ -7723,8 +7730,9 @@
     },
     {
       "url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -9561,9 +9569,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -9690,6 +9697,7 @@
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
+        "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "metodo.html",
@@ -10269,8 +10277,9 @@
     },
     {
       "url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -12764,6 +12773,7 @@
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
+        "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "metodo.html",
