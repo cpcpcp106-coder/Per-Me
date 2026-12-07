@@ -117,3 +117,5 @@ Il controllo delle pianificazioni trova attive:
 Il [collaudo browser corrente](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/47788623966) e il deployment successivo [47793008206](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/47793008206) risultano riusciti. Il rapporto browser delle 09:20 UTC documenta PASS per Un passo alla volta e Aiutami ad aiutarti e 170 testi nel catalogo offline; sono prove automatiche, non un nuovo test TalkBack o Samsung.
 
 Restano aperti l'elaborazione della sitemap e le decisioni di indicizzazione Google, la verifica Pinterest residua e gli esiti delle proposte agli enti. La Fase 4 non è dichiarata conclusa integralmente. Nessuna operazione richiesta a Enrico sul telefono.
+
+Il controllo quotidiano «Completamento Per Me» è stato aggiornato con il collegamento a questo rapporto, i nuovi percorsi di lettura già riusciti e le richieste già accettate da non duplicare. Confermati attivo e prossima esecuzione 8 dicembre 2026 alle 08:00 Europe/Rome; nessuna nuova attività creata e nessun cambio di frequenza.
