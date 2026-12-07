@@ -7,12 +7,12 @@ module.exports=async function(browser,base,record){
  try{
  const go=async()=>{const r=await page.goto(base+'un-passo-alla-volta.html',{waitUntil:'domcontentloaded'});assert.equal(r.status(),200);};
  await go();await page.locator('#scelta-soldi').check();await page.locator('#scelta-lettera').check();await page.locator('#scegli-percorso button').click();
- assert.match(await page.locator('#prossimo-testo').innerText(),/Conservare il documento/);
+ assert.equal(await page.locator('#prossimo-testo').innerText(),"Conserva la lettera, la busta e le prove di ricezione. Cerca subito una scadenza.");
  assert.equal(await page.locator('.percorso-passo:visible').count(),2);
  assert.match(await page.locator('#conteggio-passi').innerText(),/0 di 7/);
  await page.locator('#passo-lettera-1').check();assert.match(await page.locator('#conteggio-passi').innerText(),/1 di 7/);
  assert.equal(await page.evaluate(()=>localStorage.getItem('perme-un-passo-v1')),null);
- await page.locator('#ricorda-piano').check();await go();assert.ok(await page.locator('#passo-lettera-1').isChecked());assert.match(await page.locator('#prossimo-testo').innerText(),/Verificare il mittente/);
+ await page.locator('#ricorda-piano').check();await go();assert.ok(await page.locator('#passo-lettera-1').isChecked());assert.equal(await page.locator('#prossimo-testo').innerText(),"Controlla chi ti ha scritto usando un recapito ufficiale trovato separatamente.");
  await page.locator('#scelta-soldi').uncheck();await page.locator('#scegli-percorso button').click();assert.match(await page.locator('#conteggio-passi').innerText(),/1 di 4/);
  await page.locator('[data-riscontro-passo="utile"]').click();await page.waitForFunction(()=>document.getElementById('riscontro-stato').textContent.includes('registrato'));
  assert.deepEqual(hits,['/api/v1/hit/perme-20261205-passo-utile']);
