@@ -1,6 +1,6 @@
 # Menù 14–20 dicembre: annunci social — 7 dicembre 2026
 
-Autorizzazione di Enrico: richiesta di notificare la pubblicazione su tutti i social. Canali del progetto, gratuiti; nessun invio su profili personali o nei gruppi. WhatsApp resta gestito da Enrico secondo la sua preferenza già confermata.
+Autorizzazione di Enrico: richiesta di notificare la pubblicazione su tutti i social. Primo invio sui canali del progetto, gratuiti, senza uso di profili personali. La successiva diffusione nei gruppi è documentata nell’aggiornamento in fondo. WhatsApp resta gestito da Enrico secondo la sua preferenza già confermata.
 
 Guida pubblica: https://cpcpcp106-coder.github.io/Per-Me/menu-mediterraneo-14-20-dicembre-2026.html
 
@@ -73,3 +73,9 @@ https://cpcpcp106-coder.github.io/Per-Me/menu-mediterraneo-14-20-dicembre-2026.h
 ## Verifica successiva: Pinterest pubblicato
 
 Il 7 dicembre è stata recuperata la bacheca pubblica dal percorso Pinterest → Analytics → Guide e strumenti. Il Pin del menù è presente: https://it.pinterest.com/pin/269441990206287913/ . Aperto il singolo Pin e verificati autore Per Me Guide, titolo esatto, foto della pasta con borlotti e broccoli con date 14–20 dicembre 2026, descrizione integrale, etichetta AI modified e destinazione https://cpcpcp106-coder.github.io/Per-Me/menu-mediterraneo-14-20-dicembre-2026.html?utm_source=Pinterest&utm_medium=organic . La sezione precedente sul limite della verifica conserva la storia del primo controllo; l'esito ora è pubblicato e verificato. Il testo alternativo resta documentato dal modulo originario, senza attribuire una nuova verifica pubblica dell'alt. Nessun nuovo caricamento o invio.
+
+## Diffusione successiva nei gruppi Facebook
+
+Su richiesta esplicita di Enrico («Fallo tu»), il 7 dicembre 2026 l’annuncio è stato inviato come Pagina Per Me in 41 gruppi: 32 post verificati visibili, 8 in moderazione e 1 rimosso a Venezia, senza reinvio. Nessun invio negli altri 116 gruppi del censimento del 4 dicembre per regole, pertinenza, limite di cinque post pendenti o compositore non disponibile. Non dichiarato un nuovo censimento delle iscrizioni.
+
+Registro completo con gruppi, motivi e ID rilevati: [registro-menu-14-20-dicembre-gruppi-2026-12-07.md](registro-menu-14-20-dicembre-gruppi-2026-12-07.md). Dati strutturati nel JSON omonimo. Nessuna spesa, nessun uso del profilo personale.
