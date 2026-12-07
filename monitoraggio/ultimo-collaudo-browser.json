@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-07T08:01:53.939Z",
+  "checked_at_utc": "2026-12-07T09:16:14.429Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 182,
+        "count": 183,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 182,
+        "checked": 183,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 182,
+        "checked": 183,
         "failed": [],
         "errors": []
       }
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "169 pagine salvate per la lettura offline · controllo online 7 dic, 08:03.",
+        "status": "170 pagine salvate per la lettura offline · controllo online 7 dic, 09:17.",
         "stored": {
-          "guides": 169,
-          "updated": "2026-12-07T08:03:46.099Z",
-          "bytes": 3262656,
+          "guides": 170,
+          "updated": "2026-12-07T09:17:34.571Z",
+          "bytes": 3308685,
           "includesNew09": true
         }
       }
@@ -177,7 +177,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 169
+        "count": 170
       }
     },
     {
@@ -798,7 +798,7 @@
     {
       "page": "contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html",
       "violations": [],
-      "passes": 16,
+      "passes": 17,
       "incomplete": 0
     },
     {
@@ -1369,6 +1369,12 @@
       "page": "lievito-madre.html",
       "violations": [],
       "passes": 24,
+      "incomplete": 2
+    },
+    {
+      "page": "menu-mediterraneo-14-20-dicembre-2026.html",
+      "violations": [],
+      "passes": 28,
       "incomplete": 2
     },
     {
