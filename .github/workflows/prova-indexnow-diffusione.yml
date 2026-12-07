@@ -1,0 +1,59 @@
+name: Per Me - Prova IndexNow e diffusione
+on:
+  push:
+    branches: [main]
+    paths:
+      - '73d4c624b98e481b81af9e6d02f15c7a.txt'
+permissions:
+  contents: read
+jobs:
+  verifica:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Verifica pubblicazione e invia una sola notifica
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.parse, urllib.error, json, time, datetime
+          root = 'https://cpcpcp106-coder.github.io/Per-Me/'
+          key = '73d4c624b98e481b81af9e6d02f15c7a'
+          key_url = root + key + '.txt'
+          guide = root + 'debiti-guida-08-sovraindebitamento.html'
+          def get(url):
+              try:
+                  req = urllib.request.Request(url, headers={'User-Agent':'PerMe-Public-Verification/1.0','Cache-Control':'no-cache'})
+                  with urllib.request.urlopen(req,timeout=12) as res:
+                      return res.status,res.read(2000000),res.geturl()
+              except urllib.error.HTTPError as ex:
+                  return ex.code,b'',ex.geturl()
+              except Exception as ex:
+                  print('Errore trasporto:',type(ex).__name__,str(ex)[:120],flush=True)
+                  return 0,b'',url
+          print('Data UTC:',datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+          ready = False
+          for i in range(12):
+              status, body, final = get(key_url)
+              ready = status == 200 and final == key_url and body.decode('utf-8',errors='replace').strip() == key
+              print('Chiave pubblica:',status,'contenuto coerente:',ready,flush=True)
+              if ready: break
+              if i < 11: time.sleep(15)
+          for path, marker in [('sitemap.xml','debiti-guida-08-sovraindebitamento.html'),('divulgazione/scheda-qr-per-me.svg','<svg'),('debiti-guida-08-sovraindebitamento.html','due riferimenti alternativi')]:
+              status,body,final = get(root+path)
+              ok = status == 200 and marker in body.decode('utf-8',errors='replace')
+              print('Pubblico',path,'HTTP',status,'contenuto atteso',ok,flush=True)
+          status,body,final = get(guide)
+          if ready and status == 200 and 'due riferimenti alternativi' in body.decode('utf-8',errors='replace'):
+              url = 'https://api.indexnow.org/indexnow?' + urllib.parse.urlencode({'url':guide,'key':key,'keyLocation':key_url})
+              code,_,_ = get(url)
+              print('IndexNow: UNA notifica pilota; HTTP',code,'(200/202 non equivalgono a indicizzazione)',flush=True)
+          else:
+              print('IndexNow: non inviato, prerequisiti pubblici non confermati',flush=True)
+          # Letture aggregate, mai endpoint /hit/.
+          base='https://countapi.mileshilliard.com/api/v1/get/'
+          keys={'visite':'perme-visite-dal-20261018-43bcc26da793','facebook':'perme-origine-facebook-dal-20261023-43bcc26da793','instagram':'perme-origine-instagram-dal-20261120-43bcc26da793','pinterest':'perme-origine-pinterest-dal-20261122-43bcc26da793','whatsapp':'perme-origine-whatsapp-dal-20261115-43bcc26da793','google':'perme-origine-google-dal-20261023-43bcc26da793','altri':'perme-origine-altri-dal-20261023-43bcc26da793','sconosciuta':'perme-origine-sconosciuta-dal-20261023-43bcc26da793'}
+          for label,k in keys.items():
+              code,body,_=get(base+urllib.parse.quote(k))
+              print('Contatore cumulativo',label,'HTTP',code,body.decode('utf-8',errors='replace')[:150] if code==200 else 'non disponibile',flush=True)
+          PY
