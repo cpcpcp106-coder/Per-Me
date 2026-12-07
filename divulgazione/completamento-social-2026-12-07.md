@@ -73,3 +73,9 @@ Restano da verificare su Pinterest gli annunci recenti non già coperti dai regi
 ## Materiale non annunciato
 
 Il menù 14–20 dicembre risulta bozza nei file di lavoro: in questo incarico non ne è stata verificata la pubblicazione sul sito. Nessun annuncio che lo dichiari disponibile è stato inviato.
+
+## Verifica successiva del 7 dicembre — bacheca Pinterest recuperata
+
+Dal menu Pinterest → Analytics → bacheca pubblica Guide e strumenti, trovato il [Pin guide offline già pubblicato](https://it.pinterest.com/pin/269441990206142950/) e verificati autore, titolo, descrizione, etichetta AI e destinazione. Recuperato e verificato anche il [Pin del menù 14–20 dicembre](https://it.pinterest.com/pin/269441990206287913/), già inviato in un altro incarico: nessuna ripubblicazione. Il menù è nel frattempo online e annunciato come descritto nel [registro dedicato](menu-14-20-dicembre-social-2026-12-07.md); la precedente sezione Materiale non annunciato è storica.
+
+La bacheca Tutor AI e smartphone dichiara 10 Pin ma non carica le schede, anche dopo un solo ricaricamento. Rilevate risposte HTTP 429 per alcune risorse; nessuna negazione anti-bot esplicita. Per Un passo alla volta il controllo resta incompleto: non è dimostrata l'assenza del Pin e nessun doppione viene creato. Per Aiutami ad aiutarti resta il riscontro positivo di Enrico già registrato. [Evidenze, visite e limiti della verifica](../monitoraggio/google-visite-diffusione-2026-12-07.md). Nessun nuovo post pubblicato in questa verifica.

@@ -11,7 +11,7 @@ Guida pubblica: https://cpcpcp106-coder.github.io/Per-Me/menu-mediterraneo-14-20
 | Facebook, Pagina Per Me | PUBBLICATO | Ricevuta Meta «Il tuo post è stato pubblicato»; ID 122104347122542978; riga con foto e didascalia in Pubblicati |
 | Instagram @permeguide | PUBBLICATO | Riga Meta «Con cross-posting», «Per Me, permeguide», entrambe le icone; ID Instagram 18005070507102622 rilevato dal menu del nuovo post; nuova foto e testo alternativo visibili come primo post nel profilo pubblico |
 | YouTube @permeguide, sezione Post | PUBBLICATO E RIAPERTO | https://www.youtube.com/post/UgkxXCAYLmrSTQO1skG5BR9zgEwUtZvRCKIV ; autore Per Me Guide, visibilità pubblica, foto e testo |
-| Pinterest @permeguide | INVIO ESEGUITO, ESITO PUBBLICO NON VERIFICATO | Modulo Create Pin: foto, titolo, descrizione, link e testo alternativo compilati; AI-Modified attivo; bacheca Guide e strumenti. Click Publish → Publishing 0% → modulo vuoto e bozza scomparsa. Non acquisita una ricevuta con ID o URL; non ripetere l'invio senza prima verificare |
+| Pinterest @permeguide | PUBBLICATO E VERIFICATO NEL CONTROLLO SUCCESSIVO | https://it.pinterest.com/pin/269441990206287913/ ; autore Per Me Guide, foto e date, titolo, descrizione, etichetta AI modified e destinazione verificati. Invio originario riuscito; nessuna ripubblicazione |
 | WhatsApp | FOTO E TESTO PRONTI PER ENRICO | Nuova immagine mostrata nella conversazione; testo copiabile sotto. Nessun invio autonomo al canale |
 
 Gestione Meta: https://business.facebook.com/latest/posts/published_posts?asset_id=1075712805623980&business_id=1116645454603609
@@ -69,3 +69,7 @@ Aprilo gratis e condividilo con chi organizza i pasti in famiglia:
 https://cpcpcp106-coder.github.io/Per-Me/menu-mediterraneo-14-20-dicembre-2026.html
 
 È un esempio generale, non una dieta personalizzata.
+
+## Verifica successiva: Pinterest pubblicato
+
+Il 7 dicembre è stata recuperata la bacheca pubblica dal percorso Pinterest → Analytics → Guide e strumenti. Il Pin del menù è presente: https://it.pinterest.com/pin/269441990206287913/ . Aperto il singolo Pin e verificati autore Per Me Guide, titolo esatto, foto della pasta con borlotti e broccoli con date 14–20 dicembre 2026, descrizione integrale, etichetta AI modified e destinazione https://cpcpcp106-coder.github.io/Per-Me/menu-mediterraneo-14-20-dicembre-2026.html?utm_source=Pinterest&utm_medium=organic . La sezione precedente sul limite della verifica conserva la storia del primo controllo; l'esito ora è pubblicato e verificato. Il testo alternativo resta documentato dal modulo originario, senza attribuire una nuova verifica pubblica dell'alt. Nessun nuovo caricamento o invio.
