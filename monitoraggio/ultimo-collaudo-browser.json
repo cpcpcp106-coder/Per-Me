@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-06T15:34:50.842Z",
+  "checked_at_utc": "2026-12-07T08:01:53.939Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -159,10 +159,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "169 pagine salvate per la lettura offline · controllo online 6 dic, 15:36.",
+        "status": "169 pagine salvate per la lettura offline · controllo online 7 dic, 08:03.",
         "stored": {
           "guides": 169,
-          "updated": "2026-12-06T15:36:19.209Z",
+          "updated": "2026-12-07T08:03:46.099Z",
           "bytes": 3262656,
           "includesNew09": true
         }
@@ -430,10 +430,16 @@
     },
     {
       "name": "un_passo_alla_volta_funzioni",
-      "result": "FAIL",
+      "result": "PASS",
       "details": {
-        "error": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /Conservare il documento/. Input:\n\n'Conserva la lettera, la busta e le prove di ricezione. Cerca subito una scadenza.'\n\n    at module.exports (/home/runner/work/Per-Me/Per-Me/scripts/collaudo-un-passo.cjs:10:9)\n    at async start (/home/runner/work/Per-Me/Per-Me/monitoraggio/collaudo_browser.cjs:397:1)\n    at async /home/runner/work/Per-Me/Per-Me/monitoraggio/collaudo_browser.cjs:429:16",
-        "errors": []
+        "selection": true,
+        "priority": true,
+        "progress": true,
+        "storage_opt_in": true,
+        "restore": true,
+        "reset": true,
+        "feedback": "simulato, nessun invio reale",
+        "reflow": "320px al 200%"
       }
     },
     {
@@ -792,7 +798,7 @@
     {
       "page": "contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html",
       "violations": [],
-      "passes": 17,
+      "passes": 16,
       "incomplete": 0
     },
     {

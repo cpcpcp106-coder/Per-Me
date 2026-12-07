@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-06T13:39:25.742915+00:00",
+  "date_utc": "2026-12-07T08:06:28.115186+00:00",
   "scope": {
     "pages": 192,
     "unique_external_urls": 1180,
     "occurrences": 3583
   },
   "counts": {
-    "raggiungibile": 989,
+    "raggiungibile": 992,
     "bloccato_o_riservato": 148,
-    "non_verificato_trasporto": 41,
+    "non_verificato_trasporto": 38,
     "errore_http": 2
   },
   "results": [
@@ -88,8 +88,9 @@
     },
     {
       "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -1221,7 +1222,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
@@ -1230,7 +1231,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1239,7 +1240,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
@@ -1249,7 +1250,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "pages": [
         "dieta-mediterranea-scientifica.html"
@@ -1258,7 +1259,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1276,7 +1277,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "pages": [
         "pizza-napoletana-con-licoli.html",
@@ -1286,7 +1287,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "pages": [
         "pizza-napoletana-con-licoli.html"
@@ -2480,7 +2481,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-737599585:1796564320131754",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1814012755:1796630749134019",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -6657,7 +6658,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=63bfe02f-5029-42d5-b3f7-a061725c6098&ssb=45096209794&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=1f9a4a77-dcxq-4287-92b0-90cd9721c62a&ssk=botmanager_support@radware.com&ssm=85302282362997866103336642193781&ssn=366ef0f42ceacf81bf12392ef12b6d4c2e7951c40a77-3c8b-4b72-b47889&sso=ba4f8d64-b1a2165522dd7d4249babb4574a4d4d59e1cb5dacef33bfd&ssp=82120394321796548827179654768108692&ssq=51397106434617947205164346177778052072454&ssr=MjAuMTUuMjMxLjIyOA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDA0ZjcxZDliOS03NjFiLTRlYmYtYTM3Ni05ZDFiYmFjODAxYzIxLTE3OTY1NjQzNDY3NjkwLTAxMGYzYjZkNmY2YWZmOTI3OWUxMCIsIl9fdXptZiI6IjdmOTAwMDUxYzQwYTc3LTNjOGItNGI3Mi1iZDY0LWIxYTIxNjU1MjJkZDEtMTc5NjU2NDM0Njc2OTAtMDA1OTQzNGVlYmZjYzRlNWZmODEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=2ccfac1b-3060-4b52-9e44-22c22f1a42a2&ssb=04963232678&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=698ed90c-dcxq-40d3-a76b-190c23120139&ssk=botmanager_support@radware.com&ssm=70817269991157097105603189344928&ssn=0ff627d2dd9e7ca196cd2662e9308a42f97ecd9e5cbb-6f11-498d-9e7d9b&sso=dd716e38-1cb24163d805f84c2d6283191e299b8679aa0cbafac9ceb0&ssp=91104177041796623992179669368737089&ssq=56479393077137312360430771391336841927329&ssr=MTcyLjE0OS40OC4xOTM=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGNkOWU1Y2JiLTZmMTEtNDk4ZC05ZTM4LTFjYjI0MTYzZDgwNTEtMTc5NjYzMDc3MTE2MDAtMDA1ODkwODNkMDUwNTE2NDAxMzEwIiwidXpteCI6IjdmYzAwMGQyN2I3MTgzLWRmZDItNDE2ZS1hMmNjLWUyZDk4M2FkOWE5NzEtMTc5NjYzMDc3MTE2MDAtMDExZTlmNmEwYmMzOTIyNjU1NzEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9766,9 +9767,8 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
@@ -9776,9 +9776,8 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-terapia-diabete-tipo2",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.iss.it/-/snlg-terapia-diabete-tipo2",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
@@ -9843,8 +9842,9 @@
     },
     {
       "url": "https://www.kidney.org/what-criteria-ckd",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.kidney.org/what-criteria-ckd",
       "pages": [
         "diabete-guida-11-reni-albuminuria-funzione-renale.html"
       ]
@@ -10605,8 +10605,9 @@
     },
     {
       "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease",
       "pages": [
         "diabete-guida-11-reni-albuminuria-funzione-renale.html"
       ]
@@ -10675,8 +10676,9 @@
     },
     {
       "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis/treatment",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis/treatment",
       "pages": [
         "diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html"
       ]
@@ -10702,8 +10704,9 @@
     },
     {
       "url": "https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/how-gastroparesis-affect-people-with-diabetes",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/how-gastroparesis-affect-people-with-diabetes",
       "pages": [
         "diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html",
         "diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html"
@@ -12472,8 +12475,9 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
@@ -12490,9 +12494,8 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "tutor-ai.html"
       ]
