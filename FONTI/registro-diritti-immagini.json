@@ -1,6 +1,6 @@
 {
   "scope": "Per Me",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "rule": "Per Me usa immagini create o elaborate con ChatGPT per il progetto (origini dichiarate dall'autore) e fotografie stock Pexels/Unsplash con licenza gratuita. Nessun abbonamento o acquisto immagini. Le nuove immagini devono avere fonte documentata prima della pubblicazione.",
   "stock": [
     {
@@ -2042,6 +2042,16 @@
       "source_history_verified": true,
       "used_in": "divulgazione/menu-14-20-dicembre-social-2026-12-07.md",
       "notes": "Illustrazione con testo e piatto generati con AI. Non documenta una prova in cucina. Originale PNG usato per gli invii social."
+    },
+    {
+      "file": "divulgazione/scheda-qr-per-me.svg",
+      "git_blob_sha": "e824c2e73bb49048aa42fb8ebae4cfcfb6a18d76",
+      "licensing": "PROVENIENZA_DOCUMENTATA",
+      "origin": "Grafica vettoriale originale A4 composta per Per Me il 7 dicembre 2026, con testo e matrice QR generata offline; non è una fotografia.",
+      "provenance_evidence": "Commit di introduzione https://github.com/cpcpcp106-coder/Per-Me/commit/e475114ac532148f61684ae8fdbf895eab406877 ; impronta blob identica alla versione corrente. Generazione e decodifica QR documentate in monitoraggio/fase-4-controllo-2026-12-07.md. SVG verificato: testo e forme vettoriali, nessuna immagine esterna incorporata.",
+      "license_or_ownership": "Grafica originale funzionale creata per il progetto, dichiarata condivisibile gratuitamente nella scheda; nessuna fotografia stock o materiale grafico di terzi osservato. Non è certificazione legale indipendente.",
+      "source_history_verified": true,
+      "used_in": "divulgazione/scheda-qr-per-me.svg; piano di diffusione nazionale"
     }
   ],
   "notes": [
