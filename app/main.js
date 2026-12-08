@@ -234,7 +234,7 @@ function setupInstall(){
   const prompt=installEvent;installEvent=null;
   try{await prompt.prompt();await prompt.userChoice;}catch(e){tip.textContent='Installazione non riuscita da questo pulsante. Prova dal menu ⋮ di Chrome.'}
  });
- window.addEventListener('appinstalled',()=>{help.hidden=true});
+ window.addEventListener('appinstalled',()=>{installEvent=null;help.hidden=true});
 }
 function init(){
  restore();setupInstall();statusConnection();renderList();renderSyncSummary();
