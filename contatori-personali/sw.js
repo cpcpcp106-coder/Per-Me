@@ -1,4 +1,4 @@
-const CACHE='perme-contatori-shell-v8-install-metrics';
+const CACHE='perme-contatori-shell-v8-20261208-install-metrics';
 const SHELL=['./','./index.html','./manifest.webmanifest','../app/icon-192.png'];
 self.addEventListener('install',e=>{
  e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()));

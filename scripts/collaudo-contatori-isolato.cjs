@@ -34,7 +34,7 @@ const server=http.createServer((req,res)=>{
  let c=await ctx(),p=await c.newPage();
  await p.goto(base+'app/',{waitUntil:'domcontentloaded'});
  await p.waitForFunction(()=>!!navigator.serviceWorker.controller);
- check('native service worker active',await p.evaluate(()=>caches.keys().then(k=>k.includes('perme-reader-v46-install-metrics'))));
+ check('native service worker active',await p.evaluate(()=>caches.keys().then(k=>k.includes('perme-reader-v46-20261208-install-metrics'))));
  check('analytics in native cache',await p.evaluate(()=>caches.match(new URL('../analytics.js?v=4',location.href)).then(Boolean)));
  await wait(()=>n(V)===1);
  check('browser visit recorded, no install',n(I)===0&&n(F)===0);

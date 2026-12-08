@@ -1,4 +1,4 @@
-const CACHE='perme-reader-v46-install-metrics';
+const CACHE='perme-reader-v46-20261208-install-metrics';
 const SHELL=['./','./index.html','./app.css?v=15','./catalogo-guide.js?v=11','./main.js?v=26','../analytics.js?v=4','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
 const MENU='./menu-mediterraneo.html';
 const MENU_ASSETS=['./menu-mediterraneo.css?v=1','./menu-mediterraneo.js?v=1','./ricette-mediterranee.js?v=1','../assets/logo-per-me.png','../assets/dieta-menu-spesa-originale.webp'];
