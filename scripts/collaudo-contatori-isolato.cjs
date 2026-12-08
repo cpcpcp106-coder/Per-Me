@@ -21,7 +21,7 @@ const server=http.createServer((req,res)=>{
 });
 (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port+'/Per-Me/';
  let b;
- try{b=await chromium.launch({headless:true,args:['--no-sandbox','--disable-background-networking','--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE localhost']});
+ try{b=await chromium.launch({headless:true,executablePath:process.env.PERME_TEST_CHROME||undefined,args:['--no-sandbox','--disable-background-networking','--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1, EXCLUDE localhost']});
  const n=k=>hits.filter(x=>x===k).length;
  async function ctx(standalone=false){
   const c=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});

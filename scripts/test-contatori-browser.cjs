@@ -321,8 +321,8 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
     missingInstagram=true;
     await panel.locator('#refresh').click();
     await panel.waitForFunction(()=>!document.getElementById('refresh').disabled);
-    row('new_counter_404_is_zero',await panel.locator('#instagram').innerText()==='0'&&
-      await panel.locator('#pinterest').innerText()==='0',{});
+    row('new_counter_404_is_unavailable',await panel.locator('#instagram').innerText()==='—'&&
+      await panel.locator('#pinterest').innerText()==='—',{});
     missingInstagram=false;
     await panel.locator('#refresh').click();
     await panel.waitForFunction(()=>!document.getElementById('refresh').disabled);
