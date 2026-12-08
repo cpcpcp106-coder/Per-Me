@@ -5,9 +5,10 @@
   "metodo": "I dati cambiano: confrontare sempre l'ultima fonte ufficiale; gli indici ISTAT non sono prezzi al dettaglio dei singoli prodotti. Non sostituire automaticamente gli importi delle pagine senza verifica dei requisiti.",
   "prossimo_controllo": {
     "istat_ottobre_dato_definitivo": "Completato 2026-11-18 (comunicato definitivo ISTAT del 17-11-2026)",
-    "istat_novembre_dato_provvisorio": "2026-11-30, salvo modifiche calendario ISTAT",
+    "istat_novembre_dato_provvisorio": "Completato 2026-12-08 (comunicato 30-11-2026)",
     "ricognizione_mensile": "2026-12-18",
-    "pensioni_rivalutazione_annuale": "alla circolare INPS su importi 2027; non anticipare importi non ancora pubblicati"
+    "pensioni_rivalutazione_annuale": "alla circolare INPS su importi 2027; non anticipare importi non ancora pubblicati",
+    "istat_novembre_dato_definitivo": "2026-12-16, salvo variazione calendario ISTAT"
   },
   "dati": [
     {
@@ -195,8 +196,41 @@
       "fonte": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/02/Circolare_15153/Allegati/16573_Circolare-numero-8-del-03-02-2026.pdf",
       "verificato_il": "2026-11-26",
       "riesame": "Annuale o nuova circolare INPS"
+    },
+    {
+      "chiave": "istat_nic_generale_novembre_2026",
+      "anno": 2026,
+      "periodo": "2026-11",
+      "valore": "+5,5",
+      "unita": "% tendenziale anno su anno",
+      "stato": "PROVVISORIO; stima preliminare del 30 novembre 2026, non dato definitivo",
+      "fonte": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-dati-provvisori-novembre-2026/",
+      "pubblicato": "2026-11-30",
+      "nota": "NIC generale; variazione mensile -0,3%."
+    },
+    {
+      "chiave": "istat_alimenti_non_lavorati_novembre_2026",
+      "anno": 2026,
+      "periodo": "2026-11",
+      "valore": "+7,6",
+      "unita": "% tendenziale anno su anno",
+      "stato": "PROVVISORIO; stima preliminare del 30 novembre 2026, non dato definitivo",
+      "fonte": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-dati-provvisori-novembre-2026/",
+      "pubblicato": "2026-11-30",
+      "nota": "Alimentari non lavorati; non è il prezzo dei singoli prodotti."
+    },
+    {
+      "chiave": "istat_carrello_spesa_novembre_2026",
+      "anno": 2026,
+      "periodo": "2026-11",
+      "valore": "+2,6",
+      "unita": "% tendenziale anno su anno",
+      "stato": "PROVVISORIO; stima preliminare del 30 novembre 2026, non dato definitivo",
+      "fonte": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-dati-provvisori-novembre-2026/",
+      "pubblicato": "2026-11-30",
+      "nota": "Aggregato beni alimentari, cura della casa e della persona; non solo alimentari."
     }
   ],
   "politica_ricette": "Nessun costo totale di ricetta o spesa settimanale senza prezzi osservati per TUTTI gli ingredienti, quantità edibili, luogo, data e oneri accessori. Indicare costo dell'olio solo per ml effettivamente usati; il peso in g non coincide con il volume in ml. La dichiarazione di origine 100% italiana va verificata in etichetta fisica: la descrizione commerciale da sola non basta. Distinguere scelta editoriale da validità nutrizionale: anche extravergine non italiano può essere idoneo. Non trattare il reddito nominale come disponibilità dopo affitto, farmaci e utenze; evitare rischio di malnutrizione.",
-  "ultimo_aggiornamento_parziale": "2026-11-18 (ISTAT ottobre definitivo, ARERA teleriscaldamento, INPS RED, novità LEA 2026 già vigenti, esempio listino olio online)"
+  "ultimo_aggiornamento_parziale": "2026-12-08 (ISTAT novembre provvisorio; precedenti dati storici conservati; altre voci non integralmente rivalidate)"
 }
