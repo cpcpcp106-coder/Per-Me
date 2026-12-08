@@ -162,14 +162,56 @@
   visit();
   window.addEventListener('online', visit);
 
-  // Solo l'evento di installazione confermata, non il semplice clic.
-  const appPage = location.pathname === ROOT + 'app/' ||
-                  location.pathname === ROOT + 'app/index.html';
+  // Segnali distinti: appinstalled (anche prima del completamento WebAPK)
+  // e primo avvio autonomo osservato per archivio locale, non per persona.
+  const manifest = document.querySelector('link[rel~="manifest"]');
+  const appPage = location.pathname.startsWith(ROOT + 'app/') &&
+    manifest?.href === new URL(ROOT + 'app/manifest.webmanifest', location.origin).href;
   if (appPage) {
-    let counted = false;
+    const FIRST_KEY = 'perme-primi-avvii-autonomi-v1';
+    const FIRST_STATE = 'per-me-primo-avvio-autonomo-v1';
+    const INSTALL_PENDING = 'per-me-appinstalled-in-attesa-v1';
+    const mode = window.matchMedia('(display-mode: standalone)');
+    let installSeen = false;
+    let pendingInMemory = false;
+    function get(key) { try { return localStorage.getItem(key); } catch (_) { return undefined; } }
+    function put(key, value) { try { localStorage.setItem(key, value); return true; } catch (_) { return false; } }
+    // Serializza le operazioni tra finestre dello stesso archivio dove Web Locks è disponibile.
+    // Senza Web Locks, la protezione localStorage è best effort.
+    function locked(fn) {
+      if (navigator.locks?.request) {
+        navigator.locks.request('per-me-install-metrics-v1', fn).catch(() => {});
+      } else fn();
+    }
+    function flush() {
+      if (!navigator.onLine) return;
+      if (pendingInMemory || get(INSTALL_PENDING) === 'pending') {
+        // Marca prima della richiesta: un esito HTTP incerto non viene ritentato.
+        if (get(INSTALL_PENDING) !== 'pending' || put(INSTALL_PENDING, 'attempted')) {
+          pendingInMemory = false;
+          track('installazione', INSTALLS_KEY);
+        }
+      }
+      if (get(FIRST_STATE) === 'pending' && put(FIRST_STATE, 'attempted')) {
+        track('primo-avvio-autonomo', FIRST_KEY);
+      }
+    }
+    function observe() {
+      if (mode.matches || navigator.standalone === true) {
+        if (get(FIRST_STATE) === null) put(FIRST_STATE, 'pending');
+      }
+      flush();
+    }
     window.addEventListener('appinstalled', () => {
-      if (counted) return;
-      counted = track('installazione', INSTALLS_KEY);
+      if (installSeen) return;
+      installSeen = true;
+      locked(() => {
+        if (!put(INSTALL_PENDING, 'pending')) pendingInMemory = true;
+        flush();
+      });
     });
+    window.addEventListener('online', () => locked(observe));
+    mode.addEventListener?.('change', () => locked(observe));
+    locked(observe);
   }
 })();

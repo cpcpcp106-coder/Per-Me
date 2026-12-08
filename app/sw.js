@@ -1,5 +1,5 @@
-const CACHE='perme-reader-v45-20261206-aiuto';
-const SHELL=['./','./index.html','./app.css?v=15','./catalogo-guide.js?v=11','./main.js?v=25','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
+const CACHE='perme-reader-v46-install-metrics';
+const SHELL=['./','./index.html','./app.css?v=15','./catalogo-guide.js?v=11','./main.js?v=26','../analytics.js?v=4','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
 const MENU='./menu-mediterraneo.html';
 const MENU_ASSETS=['./menu-mediterraneo.css?v=1','./menu-mediterraneo.js?v=1','./ricette-mediterranee.js?v=1','../assets/logo-per-me.png','../assets/dieta-menu-spesa-originale.webp'];
 const GUIDE_ASSETS=['../gradimento.js?v=4','../gradimento.css?v=4','../lettura-guide.js?v=2'];
@@ -13,7 +13,7 @@ self.addEventListener('fetch',event=>{
  const req=event.request,url=new URL(req.url);
  if(req.method!=='GET'||url.origin!==self.location.origin)return;
  const menuAsset=MENU_ASSETS.includes('../assets/'+url.pathname.split('/').pop())&&url.pathname.includes('/assets/');
- const guideAsset=GUIDE_ASSETS.some(asset=>new URL(asset,self.location.href).href===url.href);
+ const guideAsset=[...GUIDE_ASSETS,'../analytics.js?v=4'].some(asset=>new URL(asset,self.location.href).href===url.href);
  if(!url.pathname.includes('/app/')&&!menuAsset&&!guideAsset)return;
  if(req.mode==='navigate'){
   const entry=url.pathname.endsWith('/menu-mediterraneo.html')?MENU:'./index.html';
