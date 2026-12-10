@@ -4,9 +4,9 @@
 .risparmio-page .foto-guida{margin:24px 0}
 .risparmio-page .foto-guida img{display:block;width:100%;max-width:100%;height:auto;border-radius:10px}
 .risparmio-page figcaption,.risparmio-data{font-size:1rem;line-height:1.6;color:#41584c}
-.risparmio-page .risparmio-button,.risparmio-page .risparmio-button:visited{display:inline-flex;align-items:center;justify-content:center;min-height:56px;max-width:100%;padding:13px 18px;border:2px solid #234438;border-radius:8px;background:#234438;color:#fff;font:inherit;font-weight:750;text-decoration:none;text-align:center;line-height:1.5;white-space:normal;cursor:pointer;box-sizing:border-box}
-.risparmio-page .risparmio-button:hover{background:#173027;color:#fff}
-.risparmio-page .risparmio-button.secondario{background:#fff;color:#234438}
+.pagina-interna.risparmio-page .article .risparmio-button,.pagina-interna.risparmio-page .article .risparmio-button:link,.pagina-interna.risparmio-page .article .risparmio-button:visited{display:inline-flex;align-items:center;justify-content:center;min-height:56px;max-width:100%;padding:13px 18px;border:2px solid #234438;border-radius:8px;background:#234438;color:#fff;font:inherit;font-weight:750;text-decoration:none;text-align:center;line-height:1.5;white-space:normal;cursor:pointer;box-sizing:border-box}
+.pagina-interna.risparmio-page .article .risparmio-button:hover,.pagina-interna.risparmio-page .article .risparmio-button:focus-visible,.pagina-interna.risparmio-page .article .risparmio-button:active{background:#173027;color:#fff}
+.pagina-interna.risparmio-page .article .risparmio-button.secondario,.pagina-interna.risparmio-page .article .risparmio-button.secondario:link,.pagina-interna.risparmio-page .article .risparmio-button.secondario:visited,.pagina-interna.risparmio-page .article .risparmio-button.secondario:hover,.pagina-interna.risparmio-page .article .risparmio-button.secondario:focus-visible,.pagina-interna.risparmio-page .article .risparmio-button.secondario:active{background:#fff;color:#234438}
 .risparmio-page :is(a,button,input,summary):focus-visible{outline:3px solid #9a5900;outline-offset:4px}
 .risparmio-page section[id],.risparmio-page #confronto-telefono{scroll-margin-top:22px}
 .risparmio-page :is(ul,ol){padding-left:1.35em}
@@ -40,3 +40,5 @@
 .risparmio-page [hidden]{display:none!important}
 @media(max-width:600px){.risparmio-page .article{padding:24px 16px;font-size:1.15rem}.risparmio-page .risparmio-button{width:100%}.risparmio-page fieldset{padding:14px 11px}.risparmio-page legend{font-size:1.07rem}.risparmio-page details{padding:0 11px}.risparmio-page .nota-risparmio,.risparmio-page .esempio-risparmio,.risparmio-page .risparmio-risultato{padding:16px 13px}.risparmio-guide>section{padding:17px 14px}.risparmio-page .risparmio-azioni,.risparmio-page .risparmio-continua{flex-direction:column}}
 @media print{.risparmio-page header,.risparmio-page footer,.risparmio-page .skip,.risparmio-page .risparmio-azioni,.risparmio-page .perme-facebook-contact{display:none!important}.risparmio-page .article{box-shadow:none;border:0;padding:0}.risparmio-page .foto-guida{max-width:380px}.risparmio-page .risparmio-risultato{break-inside:avoid}.risparmio-page .risparmio-risultato details{display:block}.risparmio-page a{color:#152f22}}
+
+@media print{.pagina-interna.risparmio-page .article .risparmio-button,.pagina-interna.risparmio-page .article .risparmio-button:link,.pagina-interna.risparmio-page .article .risparmio-button:visited{background:#fff;color:#152f22;border-color:#152f22}}

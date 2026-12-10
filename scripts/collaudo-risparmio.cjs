@@ -24,6 +24,66 @@ const server = http.createServer((request, response) => {
   fs.createReadStream(file).pipe(response);
 });
 
+async function buttonContrastChecks(browser, base, file){
+  const context = await browser.newContext({viewport:{width:390,height:844}});
+  await context.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
+  const page = await context.newPage();
+  await page.goto(base+file, {waitUntil:'domcontentloaded'});
+  // :visited viene nascosto da getComputedStyle per privacy. Riproduciamo quindi
+  // l'intera cascata con un attributo della stessa specificita, senza modificare
+  // il CSS sorgente o affidarci alla cronologia del browser di collaudo.
+  await page.evaluate(() => {
+    const sheets = [...document.styleSheets];
+    const css = sheets.map(sheet => [...sheet.cssRules].map(rule => rule.cssText).join('\n')).join('\n');
+    sheets.forEach(sheet => sheet.disabled = true);
+    const copy = document.createElement('style');
+    copy.textContent = css.replace(/:visited\b/g, '[data-qa-visited]').replace(/:link\b/g, ':not([data-qa-visited])');
+    document.head.appendChild(copy);
+    document.querySelectorAll('main .risparmio-button').forEach((button,index) => button.setAttribute('data-qa-button', String(index)));
+  });
+  await page.mouse.move(0,0);
+  const cdp = await context.newCDPSession(page);
+  await cdp.send('DOM.enable');
+  await cdp.send('CSS.enable');
+  const {root:documentRoot} = await cdp.send('DOM.getDocument');
+  const buttons = page.locator('main .risparmio-button');
+  const results = [];
+  try{
+    for(let index=0;index<await buttons.count();index++){
+      const button = buttons.nth(index);
+      const {nodeId} = await cdp.send('DOM.querySelector', {nodeId:documentRoot.nodeId,selector:'[data-qa-button="'+index+'"]'});
+      const isLink = await button.evaluate(element => element.tagName==='A');
+      for(const visited of isLink ? [false,true] : [false]){
+        await button.evaluate((element,visited) => element.toggleAttribute('data-qa-visited', visited), visited);
+        for(const [state,pseudos] of [['normal',[]],['hover',['hover']],['focus',['focus']],['focus-visible',['focus','focus-visible']],['active',['active']]]){
+          await cdp.send('CSS.forcePseudoState', {nodeId,forcedPseudoClasses:pseudos});
+          const value = await button.evaluate(element => {
+            const rgba = text => {const a=text.match(/[\d.]+/g).map(Number);return [a[0],a[1],a[2],a.length>3?a[3]:1];};
+            const blend=(foreground,background)=>foreground.slice(0,3).map((value,index)=>value*foreground[3]+background[index]*(1-foreground[3]));
+            let background=[255,255,255];
+            const chain=[];for(let node=element;node;node=node.parentElement)chain.unshift(node);
+            for(const node of chain)background=blend(rgba(getComputedStyle(node).backgroundColor),background);
+            const foreground=blend(rgba(getComputedStyle(element).color),background);
+            const luminance=rgb=>rgb.map(v=>{v/=255;return v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4);}).reduce((sum,value,index)=>sum+value*[.2126,.7152,.0722][index],0);
+            const a=luminance(foreground),b=luminance(background);
+            const style=getComputedStyle(element);
+            return {label:element.textContent.trim(),color:style.color,background:style.backgroundColor,ratio:(Math.max(a,b)+.05)/(Math.min(a,b)+.05),outline:style.outlineStyle,outlineWidth:parseFloat(style.outlineWidth)};
+          });
+          results.push({state,visitedSimulated:visited,...value});
+          if(value.ratio<4.5){
+            await button.scrollIntoViewIfNeeded();
+            await button.screenshot({path:'/tmp/perme-risparmio-button-failure.png'});
+          }
+          assert.ok(value.ratio>=4.5,'Contrasto pulsante '+file+' '+JSON.stringify({state,visitedSimulated:visited,...value}));
+          if(state==='focus-visible')assert.ok(value.outline!=='none'&&value.outlineWidth>=2,'Focus visibile: '+file+' '+value.label);
+        }
+      }
+      await cdp.send('CSS.forcePseudoState', {nodeId,forcedPseudoClasses:[]});
+    }
+    record('contrasto_pulsanti_stati_'+file, {buttons:await buttons.count(),states:results.length,minRatio:Math.min(...results.map(result=>result.ratio)),visited:'Simulazione della cascata con attributo di pari specificita; non getComputedStyle del vero :visited'});
+  }finally{await cdp.detach();await context.close();}
+}
+
 async function pageChecks(browser, base){
   const context = await browser.newContext({viewport:{width:390,height:844}});
   await context.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
@@ -48,6 +108,7 @@ async function pageChecks(browser, base){
       const facebook = page.locator('main a[href="https://www.facebook.com/PerMeGuide/"]').first();
       assert.ok(await facebook.count() > 0, 'Pulsante Facebook: ' + file);
       assert.ok((await facebook.boundingBox()).height >= 56, 'Facebook minimo 56px: ' + file);
+      await buttonContrastChecks(browser, base, file);
       for(const width of [320,390]){
         for(const scale of [1,2]){
           await page.setViewportSize({width,height:844});
