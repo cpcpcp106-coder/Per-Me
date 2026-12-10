@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-10T06:57:14.402Z",
+  "checked_at_utc": "2026-12-10T08:20:43.581Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 187,
+        "count": 190,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 187,
+        "checked": 190,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 187,
+        "checked": 190,
         "failed": [],
         "errors": []
       }
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "175 pagine salvate per la lettura offline · controllo online 10 dic, 06:58.",
+        "status": "178 pagine salvate per la lettura offline · controllo online 10 dic, 08:21.",
         "stored": {
-          "guides": 175,
-          "updated": "2026-12-10T06:58:38.790Z",
-          "bytes": 3348803,
+          "guides": 178,
+          "updated": "2026-12-10T08:21:59.641Z",
+          "bytes": 3362962,
           "includesNew09": true
         }
       }
@@ -177,7 +177,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 175
+        "count": 178
       }
     },
     {
@@ -1200,7 +1200,7 @@
     {
       "page": "digitale-quotidiano.html",
       "violations": [],
-      "passes": 24,
+      "passes": 26,
       "incomplete": 2
     },
     {
@@ -1372,6 +1372,12 @@
       "incomplete": 2
     },
     {
+      "page": "menu-lista-spesa-calcolatore-stampa.html",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 2
+    },
+    {
       "page": "menu-mediterraneo-14-20-dicembre-2026.html",
       "violations": [],
       "passes": 28,
@@ -1462,9 +1468,21 @@
       "incomplete": 2
     },
     {
+      "page": "per-me-app-installare-salvare-guide.html",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 2
+    },
+    {
       "page": "per-me-da-ascoltare.html",
       "violations": [],
       "passes": 27,
+      "incomplete": 2
+    },
+    {
+      "page": "per-me-guide-offline-cerca-preferiti.html",
+      "violations": [],
+      "passes": 26,
       "incomplete": 2
     },
     {

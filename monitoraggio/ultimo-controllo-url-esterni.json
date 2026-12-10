@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-10T07:01:43.122362+00:00",
+  "date_utc": "2026-12-10T08:24:43.936225+00:00",
   "scope": {
-    "pages": 197,
-    "unique_external_urls": 1188,
-    "occurrences": 3657
+    "pages": 200,
+    "unique_external_urls": 1189,
+    "occurrences": 3679
   },
   "counts": {
-    "raggiungibile": 997,
-    "bloccato_o_riservato": 148,
+    "raggiungibile": 999,
     "non_verificato_trasporto": 41,
+    "bloccato_o_riservato": 147,
     "errore_http": 2
   },
   "results": [
@@ -88,8 +88,9 @@
     },
     {
       "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -105,9 +106,8 @@
     },
     {
       "url": "https://administracion.gob.es/tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/obtencion-residencia/inscribirte-residente",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://administracion.gob.es/tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/obtencion-residencia/inscribirte-residente",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -2293,6 +2293,7 @@
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
+        "menu-lista-spesa-calcolatore-stampa.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
@@ -2308,7 +2309,9 @@
         "pensionati-estero.html",
         "pensione-cumulo-organizzazioni-internazionali.html",
         "pensione-invalidita.html",
+        "per-me-app-installare-salvare-guide.html",
         "per-me-da-ascoltare.html",
+        "per-me-guide-offline-cerca-preferiti.html",
         "pizza-napoletana-con-licoli.html",
         "prova-lettori.html",
         "redditi-red-comunicazioni-obbligatorie-inps.html",
@@ -2484,7 +2487,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1641408003:1796886052470841",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1929599597:1796891038345384",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3321,6 +3324,15 @@
       ]
     },
     {
+      "url": "https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DAndroid&hl=it",
+      "pages": [
+        "per-me-app-installare-salvare-guide.html"
+      ]
+    },
+    {
       "url": "https://support.google.com/docs/answer/161768?co=GENIE.Platform%3DAndroid",
       "status": "raggiungibile",
       "http": 200,
@@ -3658,6 +3670,7 @@
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
+        "menu-lista-spesa-calcolatore-stampa.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
@@ -3673,7 +3686,9 @@
         "pensionati-estero.html",
         "pensione-cumulo-organizzazioni-internazionali.html",
         "pensione-invalidita.html",
+        "per-me-app-installare-salvare-guide.html",
         "per-me-da-ascoltare.html",
+        "per-me-guide-offline-cerca-preferiti.html",
         "pizza-napoletana-con-licoli.html",
         "prova-lettori.html",
         "redditi-red-comunicazioni-obbligatorie-inps.html",
@@ -4434,9 +4449,8 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/link-esterni/ComunicazioneSommeDovuteDefinizioneAgevolata.link",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.entrateriscossione.it/RDC/richiestaCOMDAG22.action",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
       "pages": [
         "debiti-guida-05-rottamazione.html"
       ]
@@ -6750,7 +6764,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=dfc15b91-529d-43e9-989c-22bd7a448bdf&ssb=73664241146&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=9d467f8e-dcxq-4d54-ae60-5dce705feb90&ssk=botmanager_support@radware.com&ssm=57239880613464746102378950249667&ssn=cf3ef7a5fbfb5f3044dcb79f5e2b297715c018f53297-841c-4922-82efa3&sso=ecbbf72b-b86576a74c5ec1cb5a22e873b439756aa27d63441a1214b1&ssp=51553248461796874620179689534918710&ssq=88202148608192967780386081290341520279211&ssr=NC4xNTUuMTc1LjQ4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDBjYTU0Zjc1Ni1hMTIxLTRiOGItOTEyNC0xMzhkZWY1NDNmZGMxLTE3OTY4ODYwODE3ODkwLTAxMTQxNzQ3ZWI3YTcxOGE5MjgxMCIsIl9fdXptZiI6IjdmOTAwMDE4ZjUzMjk3LTg0MWMtNDkyMi04NzJiLWI4NjU3NmE3NGM1ZTEtMTc5Njg4NjA4MTc4OTAtMDA1MTBiNjAwMDAxYzRjNTQyMDEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=106e1aa1-24e9-4a84-8d29-450f43d440f0&ssb=36030295305&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=06c364a3-dcxq-4881-8277-7a060a54334d&ssk=botmanager_support@radware.com&ssm=86524281123661667105547113026996&ssn=6f994845841823deec8955a8d9b7c66500bf5c174bbd-1839-4933-806346&sso=2a7da130-20cea519eab0a077ec470e321b4e4e164730345b99ace32d&ssp=55585465981796858132179686047446971&ssq=33830629106309608070191063820055872838241&ssr=MjAuNDYuMjM5LjIxNw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1YzE3NGJiZC0xODM5LTQ5MzMtODEzMC0yMGNlYTUxOWVhYjAxLTE3OTY4OTEwNjM5MjkwLTAwNTVjYWI1NWU5YTBhNjRiYWIxMCIsInV6bXgiOiI3ZmMwMDAzZGQwZTQwMy03Y2Q3LTRiOWYtOWUwMy01YjlhYWZjZWQzMmIxLTE3OTY4OTEwNjM5MjkwLTAxMWVjNmQzZjMyNzAyODQzY2QxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -7099,6 +7113,9 @@
         "lievito-madre.html",
         "lievito-madre.html",
         "lievito-madre.html",
+        "menu-lista-spesa-calcolatore-stampa.html",
+        "menu-lista-spesa-calcolatore-stampa.html",
+        "menu-lista-spesa-calcolatore-stampa.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
@@ -7143,8 +7160,14 @@
         "pensione-invalidita.html",
         "pensione-invalidita.html",
         "pensione-invalidita.html",
+        "per-me-app-installare-salvare-guide.html",
+        "per-me-app-installare-salvare-guide.html",
+        "per-me-app-installare-salvare-guide.html",
         "per-me-da-ascoltare.html",
         "per-me-da-ascoltare.html",
+        "per-me-guide-offline-cerca-preferiti.html",
+        "per-me-guide-offline-cerca-preferiti.html",
+        "per-me-guide-offline-cerca-preferiti.html",
         "pizza-napoletana-con-licoli.html",
         "pizza-napoletana-con-licoli.html",
         "pizza-napoletana-con-licoli.html",
@@ -9659,8 +9682,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -9787,6 +9811,7 @@
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
+        "menu-lista-spesa-calcolatore-stampa.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
@@ -9802,7 +9827,9 @@
         "pensionati-estero.html",
         "pensione-cumulo-organizzazioni-internazionali.html",
         "pensione-invalidita.html",
+        "per-me-app-installare-salvare-guide.html",
         "per-me-da-ascoltare.html",
+        "per-me-guide-offline-cerca-preferiti.html",
         "pizza-napoletana-con-licoli.html",
         "prova-lettori.html",
         "redditi-red-comunicazioni-obbligatorie-inps.html",
@@ -12605,8 +12632,9 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
@@ -12873,6 +12901,7 @@
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
+        "menu-lista-spesa-calcolatore-stampa.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
@@ -12888,7 +12917,9 @@
         "pensionati-estero.html",
         "pensione-cumulo-organizzazioni-internazionali.html",
         "pensione-invalidita.html",
+        "per-me-app-installare-salvare-guide.html",
         "per-me-da-ascoltare.html",
+        "per-me-guide-offline-cerca-preferiti.html",
         "pizza-napoletana-con-licoli.html",
         "prova-lettori.html",
         "redditi-red-comunicazioni-obbligatorie-inps.html",
