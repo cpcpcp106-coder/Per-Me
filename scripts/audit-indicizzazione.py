@@ -321,6 +321,14 @@ def main():
         summary["live_urls_checked"] = result["live"]["urls_checked"]
         summary["origin_robots_http"] = result["live"]["robots_http"]
     print("PER ME INDICIZZAZIONE", json.dumps(summary, ensure_ascii=False))
+    for url in result["navigation"]["review_fewer_than_two_incoming"]:
+        print("SEO REVIEW LINK", json.dumps({
+            "url": url, "sources": result["navigation"]["incoming_sources"][url]
+        }, ensure_ascii=False))
+    for url in result["navigation"]["review_more_than_three_clicks"]:
+        print("SEO REVIEW DEPTH", json.dumps({
+            "url": url, "depth": result["navigation"]["depth_from_home"][url]
+        }, ensure_ascii=False))
     for error in errors:
         print("ERRORE", error)
     if args.report:
