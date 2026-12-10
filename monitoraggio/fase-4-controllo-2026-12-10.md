@@ -21,3 +21,21 @@ Base main osservata: 48f8cac3ab0238844a4b6dcb61f4f65148cf47d2. Riletti il piano 
 - In questo incarico nessun nuovo invio social/email/WhatsApp, modifica bozza privata Offrimi un caffè, dato personale aggiuntivo, richiesta Samsung o spesa. Unica modifica eseguita: questo rapporto.
 
 Fase 4 aperta per verifica assistiva reale, revisione professionale indipendente, fonti/norme e diritti residui, CAP/lotto EVO, Search Console ufficiale e indicizzazione. Nessun riavvio delle fasi precedenti.
+
+## Pubblicazione delle tre guide pratiche
+
+Pubblicate il 10 dicembre, con [un unico aggiornamento](https://github.com/cpcpcp106-coder/Per-Me/commit/b7dcbcd17c508189683ab9360b4b1e9ba70b1589), e collegate da [Guide e notizie recenti](https://cpcpcp106-coder.github.io/Per-Me/#tre-guide-pratiche-per-me) e da «Digitale quotidiano». Le voci sono presenti nella sitemap XML.
+
+- [Installa Per Me e controlla che le guide siano salvate](https://cpcpcp106-coder.github.io/Per-Me/per-me-app-installare-salvare-guide.html)
+- [Ritrova le guide di Per Me senza Internet](https://cpcpcp106-coder.github.io/Per-Me/per-me-guide-offline-cerca-preferiti.html)
+- [Dal menù alla lista della spesa, con calcolo e stampa](https://cpcpcp106-coder.github.io/Per-Me/menu-lista-spesa-calcolatore-stampa.html)
+
+Sul sito pubblico verificati titolo, foto con testo alternativo, pulsante Facebook e percorsi di navigazione. Il catalogo dell’app ha salvato 178 pagine dopo l’aggiornamento. I tre nuovi titoli comparivano tra i testi salvati ed è stato aperto il testo della guida su cerca e preferiti. Tutti i 27 workflow del commit sono conclusi con successo, incluso il [collaudo browser](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/48503630564). Le fotografie riutilizzate erano già documentate nel registro del sito.
+
+| Canale | Risultato |
+| --- | --- |
+| Facebook | [Annuncio verificato sulla Pagina Per Me Guide](https://www.facebook.com/PerMeGuide/posts/pfbid0w13nNDYzAfYtNxWQmpFsQYfWpWV32JFJAjtFHvSRquN4ZA6RUPPJqcRpNmNpV72il) con foto e rimando al link del profilo. |
+| Instagram | [Annuncio con foto verificato su @permeguide](https://www.instagram.com/permeguide/p/Dgwt0DkIAS2/), con rimando al link del profilo. |
+| Pinterest | [Pin verificato nella bacheca Guide e strumenti](https://it.pinterest.com/pin/269441990206462989/) con foto, testo alternativo e link alla raccolta. |
+| YouTube | [Post verificato sul canale Per Me Guide](https://www.youtube.com/post/Ugkxti2li73Bhhtn2wZbamiCOK9XndgMMhdq) con foto e indirizzo della raccolta. |
+| WhatsApp | In attesa di collegare la sessione Web al telefono. Nessun aggiornamento inviato al canale. |
