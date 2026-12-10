@@ -1,13 +1,13 @@
 {
-  "date_utc": "2026-12-10T13:52:33.789608+00:00",
+  "date_utc": "2026-12-10T13:56:47.536097+00:00",
   "scope": {
     "pages": 200,
     "unique_external_urls": 1189,
     "occurrences": 3680
   },
   "counts": {
-    "raggiungibile": 996,
-    "non_verificato_trasporto": 44,
+    "raggiungibile": 1002,
+    "non_verificato_trasporto": 38,
     "bloccato_o_riservato": 147,
     "errore_http": 2
   },
@@ -134,8 +134,9 @@
     },
     {
       "url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
       "pages": [
         "relazioni-cultura-tempo-libero.html"
       ]
@@ -2488,7 +2489,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S521102828:1796910699202249",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S179397:1796910970597632",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -6617,8 +6618,9 @@
     },
     {
       "url": "https://www.epicentro.iss.it/croniche/primo-studio-ita-masld",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.epicentro.iss.it/croniche/primo-studio-ita-masld",
       "pages": [
         "diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html",
         "diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html"
@@ -6626,8 +6628,9 @@
     },
     {
       "url": "https://www.epicentro.iss.it/demenza/mappa-cdcd",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.epicentro.iss.it/demenza/mappa-cdcd",
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
@@ -6635,8 +6638,9 @@
     },
     {
       "url": "https://www.epicentro.iss.it/diabete/",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.epicentro.iss.it/diabete/",
       "pages": [
         "diabete-guida-01-cause-sintomi-diagnosi.html",
         "diabete-tipo-2.html"
@@ -6663,16 +6667,18 @@
     },
     {
       "url": "https://www.epicentro.iss.it/incidenti-domestici/rischi-cadute-anziani",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.epicentro.iss.it/incidenti-domestici/rischi-cadute-anziani",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
     },
     {
       "url": "https://www.epicentro.iss.it/passi-argento/dati/cadute",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.epicentro.iss.it/passi-argento/dati/cadute",
       "pages": [
         "casa-autonomia-quotidiana.html",
         "casa-luce-contrasti.html"
@@ -6762,7 +6768,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=ff3aea1e-ab22-4956-91d9-7ee133320d09&ssb=93212210000&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=59359f70-dcxq-4302-aee2-bdcd4686aedf&ssk=botmanager_support@radware.com&ssm=43281990561753999107521907704453&ssn=a57a6c430ba846726fa5de3add7bd2b839835091e912-3506-455a-bde78e&sso=84d7b270-13ae71e78ca3b3cd19e9fef8e38baf985cf19737b1cfe0ea&ssp=80312712911796957254179695646063527&ssq=81017841073005985751010730711097586613068&ssr=NzQuMTU5LjEyMy4xNzk=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1MDkxZTkxMi0zNTA2LTQ1NWEtYjI3MC0xM2FlNzFlNzhjYTMxLTE3OTY5MTA3MzA3NjUwLTAwNTRlYTdhNzA0NGU3MjhmYTExMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGIwZjkwZWM2LTE3YTUtNGUxMS1iZWQ1LWFmNDJiNTM2MzVkNjEtMTc5NjkxMDczMDc2NTAtMDExN2MxNjBiYWRmOTMwZjI1MjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=306f0299-04f5-4181-ac60-03fd6ce4d160&ssb=34875250771&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=efdaeec1-dcxq-4925-a94e-fe65246f799d&ssk=botmanager_support@radware.com&ssm=91943196640438593105920616364447&ssn=91a3e538b918b7fc8d5a2ce5bc8abd2935dc62e0028e-4b87-44f4-96f406&sso=ed017be0-fb10c512afa09f7037e11072b4e90e3b5b5e0511db7c1e4b&ssp=52283571371796961327179696575080102&ssq=99295731099036491010310990476928304048134&ssr=MjAuMjQ2LjUzLjIxMA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDYyZTAwMjhlLTRiODctNDRmNC05YmUwLWZiMTBjNTEyYWZhMDEtMTc5NjkxMDk5MDA3NjAtMDA1MTk4MWIzMTEzZmZiYWE4YTEwIiwidXpteCI6IjdmYzAwMDhhYWM1OWYzLTc3MmQtNGZiNy04OTNjLTA4MWMwMWJmZjZmODEtMTc5NjkxMDk5MDA3NjAtMDExYjM0ZDlkNDY1N2Q2NmFhYzEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9914,7 +9920,7 @@
     {
       "url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
       "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "error": "Remote end closed connection without response",
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
@@ -9923,7 +9929,7 @@
     {
       "url": "https://www.iss.it/-/snlg-terapia-diabete-tipo2",
       "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "error": "Remote end closed connection without response",
       "pages": [
         "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
