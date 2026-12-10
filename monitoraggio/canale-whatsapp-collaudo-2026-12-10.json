@@ -444,8 +444,8 @@
       "name": "new_service_worker_shared_assets_cached",
       "result": "PASS",
       "assets": [
-        "http://127.0.0.1:41967/gradimento.js?v=4",
-        "http://127.0.0.1:41967/gradimento.css?v=5-20261210-canale"
+        "http://127.0.0.1:46169/gradimento.js?v=4",
+        "http://127.0.0.1:46169/gradimento.css?v=5-20261210-canale"
       ]
     },
     {
@@ -482,5 +482,6 @@
     "cta_target": "https://whatsapp.com/channel/0029VbDxWTg4dTnMxrqamP3J",
     "keyboard_focus": "PASS",
     "hover_white_text": "PASS"
-  }
+  },
+  "service_worker_install": "Nuova cache prelevata con Request cache:reload; ricarica offline col CSS v5 e JS condiviso verificata dopo la modifica."
 }
