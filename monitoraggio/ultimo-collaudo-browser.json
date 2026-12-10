@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-08T07:34:43.315Z",
+  "checked_at_utc": "2026-12-10T06:41:45.089Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 183,
+        "count": 187,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 183,
+        "checked": 187,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 183,
+        "checked": 187,
         "failed": [],
         "errors": []
       }
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "170 pagine salvate per la lettura offline · controllo online 8 dic, 07:36.",
+        "status": "175 pagine salvate per la lettura offline · controllo online 10 dic, 06:43.",
         "stored": {
-          "guides": 170,
-          "updated": "2026-12-08T07:36:23.644Z",
-          "bytes": 3310429,
+          "guides": 175,
+          "updated": "2026-12-10T06:43:03.297Z",
+          "bytes": 3348803,
           "includesNew09": true
         }
       }
@@ -177,7 +177,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 170
+        "count": 175
       }
     },
     {
@@ -1540,6 +1540,24 @@
       "incomplete": 2
     },
     {
+      "page": "risparmio-bollette.html",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 2
+    },
+    {
+      "page": "risparmio-spesa-una-due-persone.html",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 2
+    },
+    {
+      "page": "risparmio-telefono-internet.html",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 2
+    },
+    {
       "page": "salute-autonomia.html",
       "violations": [],
       "passes": 24,
@@ -1603,6 +1621,12 @@
       "page": "soldi-lavoro.html",
       "violations": [],
       "passes": 27,
+      "incomplete": 2
+    },
+    {
+      "page": "spendere-meno-vivere-meglio.html",
+      "violations": [],
+      "passes": 26,
       "incomplete": 2
     },
     {
