@@ -1,13 +1,13 @@
 {
-  "date_utc": "2026-12-10T10:05:50.525035+00:00",
+  "date_utc": "2026-12-10T13:52:33.789608+00:00",
   "scope": {
     "pages": 200,
     "unique_external_urls": 1189,
     "occurrences": 3680
   },
   "counts": {
-    "raggiungibile": 1000,
-    "non_verificato_trasporto": 40,
+    "raggiungibile": 996,
+    "non_verificato_trasporto": 44,
     "bloccato_o_riservato": 147,
     "errore_http": 2
   },
@@ -134,9 +134,8 @@
     },
     {
       "url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "relazioni-cultura-tempo-libero.html"
       ]
@@ -2489,7 +2488,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1579166936:1796897108874637",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S521102828:1796910699202249",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -4452,8 +4451,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/link-esterni/ComunicazioneSommeDovuteDefinizioneAgevolata.link",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.entrateriscossione.it/RDC/richiestaCOMDAG22.action",
       "pages": [
         "debiti-guida-05-rottamazione.html"
       ]
@@ -6617,9 +6617,8 @@
     },
     {
       "url": "https://www.epicentro.iss.it/croniche/primo-studio-ita-masld",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.epicentro.iss.it/croniche/primo-studio-ita-masld",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html",
         "diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html"
@@ -6627,9 +6626,8 @@
     },
     {
       "url": "https://www.epicentro.iss.it/demenza/mappa-cdcd",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.epicentro.iss.it/demenza/mappa-cdcd",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
@@ -6637,9 +6635,8 @@
     },
     {
       "url": "https://www.epicentro.iss.it/diabete/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.epicentro.iss.it/diabete/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-01-cause-sintomi-diagnosi.html",
         "diabete-tipo-2.html"
@@ -6666,18 +6663,16 @@
     },
     {
       "url": "https://www.epicentro.iss.it/incidenti-domestici/rischi-cadute-anziani",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.epicentro.iss.it/incidenti-domestici/rischi-cadute-anziani",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
     },
     {
       "url": "https://www.epicentro.iss.it/passi-argento/dati/cadute",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.epicentro.iss.it/passi-argento/dati/cadute",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "casa-autonomia-quotidiana.html",
         "casa-luce-contrasti.html"
@@ -6767,7 +6762,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=928485d6-56e3-4514-9418-2c51af9d3b4f&ssb=41179232522&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=005b0c5a-dcxq-4128-88c0-92af076ac65f&ssk=botmanager_support@radware.com&ssm=13469476487600946100725955730382&ssn=7d8dc757bdbe8377d694226a63271cba49dcb30d6f2d-6577-4331-baa713&sso=7e11429b-ea9ddc74f24a57c088ab0f452c7b93716adddc8f86ffaa75&ssp=19911080631796811443179683123062300&ssq=19436169713274459485097132671017992773338&ssr=MjAuNjQuNjcuNg==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwOGFlZWViNTUtOWE4My00MjhkLWJhNzctY2ZkNzkyNzkxMzAwMS0xNzk2ODk3MTMyODI5MC0wMTEyZDg5NTQxMGU5OGZjOTM2MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGIzMGQ2ZjJkLTY1NzctNDMzMS1iMjliLWVhOWRkYzc0ZjI0YTEtMTc5Njg5NzEzMjgyOTAtMDA1YjA3NmI5MTRhMGU4ZDU0ODEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=ff3aea1e-ab22-4956-91d9-7ee133320d09&ssb=93212210000&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=59359f70-dcxq-4302-aee2-bdcd4686aedf&ssk=botmanager_support@radware.com&ssm=43281990561753999107521907704453&ssn=a57a6c430ba846726fa5de3add7bd2b839835091e912-3506-455a-bde78e&sso=84d7b270-13ae71e78ca3b3cd19e9fef8e38baf985cf19737b1cfe0ea&ssp=80312712911796957254179695646063527&ssq=81017841073005985751010730711097586613068&ssr=NzQuMTU5LjEyMy4xNzk=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1MDkxZTkxMi0zNTA2LTQ1NWEtYjI3MC0xM2FlNzFlNzhjYTMxLTE3OTY5MTA3MzA3NjUwLTAwNTRlYTdhNzA0NGU3MjhmYTExMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGIwZjkwZWM2LTE3YTUtNGUxMS1iZWQ1LWFmNDJiNTM2MzVkNjEtMTc5NjkxMDczMDc2NTAtMDExN2MxNjBiYWRmOTMwZjI1MjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9919,7 +9914,7 @@
     {
       "url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
       "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
@@ -9928,7 +9923,7 @@
     {
       "url": "https://www.iss.it/-/snlg-terapia-diabete-tipo2",
       "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
@@ -11309,8 +11304,9 @@
     },
     {
       "url": "https://www.parlamento.it/parlam/leggi/00328l.htm",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.parlamento.it/parlam/leggi/00328l.htm",
       "pages": [
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html",
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html"
