@@ -92,7 +92,9 @@ test('Service worker: navigazione offline usa la pagina in cache',async()=>{
  const cacheHit={ok:true,source:'pagina in cache'};
  const shell=[];
  const environment={
-  URL,self:{
+  URL,Request:class extends Request{
+   constructor(input,options){super(new URL(input,ROOT+'app/sw.js'),options)}
+  },self:{
    location:new URL(ROOT+'app/sw.js'),
    addEventListener:(event,handler)=>{handlers[event]=handler},
    skipWaiting:async()=>{},
@@ -111,12 +113,14 @@ test('Service worker: navigazione offline usa la pagina in cache',async()=>{
  assert.equal(typeof handlers.install,'function');
  let installed;handlers.install({waitUntil:p=>{installed=p}});
  await installed;
- assert.ok(shell.includes('./index.html'));
+ const cachedURLs=shell.map(request=>request.url);
+ assert.ok(cachedURLs.includes(ROOT+'app/index.html'));
  const catalogueScript=fs.readFileSync(path.join(app,'index.html'),'utf8').match(/src="(catalogo-guide\.js\?v=\d+)"/)?.[1];
- assert.ok(catalogueScript && shell.includes('./'+catalogueScript));
- assert.ok(shell.some(x=>String(x).includes('main.js')));
- assert.ok(shell.some(x=>x.startsWith('../gradimento.js?')));
- assert.ok(shell.some(x=>x.startsWith('../gradimento.css?')));
+ assert.ok(catalogueScript && cachedURLs.includes(ROOT+'app/'+catalogueScript));
+ assert.ok(cachedURLs.some(url=>url.includes('main.js')));
+ assert.ok(cachedURLs.some(url=>url.startsWith(ROOT+'gradimento.js?')));
+ assert.ok(cachedURLs.some(url=>url.startsWith(ROOT+'gradimento.css?')));
+ assert.ok(shell.every(request=>request.cache==='reload'),'La nuova cache non riutilizza risorse HTTP precedenti');
  let fallback;handlers.fetch({
   request:{method:'GET',mode:'navigate',url:ROOT+'app/'},
   respondWith:p=>{fallback=p}

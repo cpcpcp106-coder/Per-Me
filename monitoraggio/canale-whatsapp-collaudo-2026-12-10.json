@@ -483,5 +483,20 @@
     "keyboard_focus": "PASS",
     "hover_white_text": "PASS"
   },
-  "service_worker_install": "Nuova cache prelevata con Request cache:reload; ricarica offline col CSS v5 e JS condiviso verificata dopo la modifica."
+  "service_worker_install": "Nuova cache prelevata con Request cache:reload; ricarica offline col CSS v5 e JS condiviso verificata dopo la modifica.",
+  "app_unit_tests": {
+    "command": "node --test app/tests/*.test.cjs",
+    "passed": 19,
+    "failed": 0,
+    "cache_install": "Richieste Request con cache:reload verificate"
+  },
+  "coverage": {
+    "published_articles_using_shared_component": 178,
+    "editorial_pages_without_component": [
+      "metodo.html",
+      "chi-siamo.html",
+      "monitoraggio.html"
+    ],
+    "layout_pages": 189
+  }
 }
