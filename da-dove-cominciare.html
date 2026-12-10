@@ -93,7 +93,7 @@ header .top,header .top nav,header .top nav a{min-width:0;overflow-wrap:anywhere
 <div class="filtro-problemi" id="filtro-problemi" hidden>
 <label for="cerca-problema">Cerca un problema con poche parole (facoltativo)</label>
 <input type="search" id="cerca-problema" autocomplete="off" placeholder="Per esempio: bolletta, affitto, stipendio" aria-controls="elenco-problemi">
-<p id="conta-problemi" role="status" aria-live="polite">12 percorsi disponibili.</p>
+<p id="conta-problemi" role="status" aria-live="polite">14 percorsi disponibili.</p>
 </div>
 <h2 id="scegli-problema">Altre situazioni e strumenti</h2>
 <nav class="problemi" id="elenco-problemi" aria-label="Scegli un problema">
@@ -120,6 +120,7 @@ const input=document.getElementById('cerca-problema');
 const status=document.getElementById('conta-problemi');
 const links=Array.from(document.querySelectorAll('#elenco-problemi a'));
 container.hidden=false;
+status.textContent=links.length+' percorsi disponibili.';
 const normalize=s=>s.toLocaleLowerCase('it-IT').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
 input.addEventListener('input',function(){
  const words=normalize(input.value).split(/\s+/).filter(Boolean);
@@ -129,7 +130,7 @@ input.addEventListener('input',function(){
   const ok=words.every(w=>txt.includes(w));
   link.hidden=!ok;if(ok)shown++;
  }
- status.textContent=words.length?(shown?shown+' percorsi trovati.':'Nessun percorso corrispondente. Cancella la ricerca per vedere tutti i 12 percorsi.'):'12 percorsi disponibili.';
+ status.textContent=words.length?(shown?shown+' percorsi trovati.':'Nessun percorso corrispondente. Cancella la ricerca per vedere tutti i '+links.length+' percorsi.'):links.length+' percorsi disponibili.';
 });
 })();
 </script></body></html>
