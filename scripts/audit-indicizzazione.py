@@ -131,9 +131,26 @@ def audit_source(root):
                 depth[target] = depth[current] + 1
                 pending.append(target)
     unreachable = sorted(set(graph) - set(depth))
+    # Contare pagine sorgenti distinte, escludendo gli auto-collegamenti.
+    # Sono indicatori di navigazione, non soglie ufficiali di Google.
+    incoming = {url: set() for url in graph}
+    for origin, targets in graph.items():
+        for target in targets:
+            if origin != target:
+                incoming[target].add(origin)
+    low_incoming = sorted(url for url, origins in incoming.items()
+                          if url != BASE and len(origins) < 2)
+    deep_pages = sorted(url for url, steps in depth.items() if steps > 3)
     result["navigation"] = {"reachable_from_home": len(depth),
                             "unreachable_from_home": unreachable,
-                            "depth_from_home": dict(sorted(depth.items()))}
+                            "depth_from_home": dict(sorted(depth.items())),
+                            "distinct_incoming_pages": {url: len(origins)
+                                for url, origins in sorted(incoming.items())},
+                            "incoming_sources": {url: sorted(origins)
+                                for url, origins in sorted(incoming.items())},
+                            "review_fewer_than_two_incoming": low_incoming,
+                            "review_more_than_three_clicks": deep_pages,
+                            "diagnostic_limits": "Link HTML distinti, inclusi menu e footer; soglie operative non ufficiali e non bloccanti."}
     for url in unreachable:
         result["issues"].append(f"{navigation[url][0]}: non raggiungibile dalla home tramite link HTML")
 
@@ -296,11 +313,22 @@ def main():
         errors.extend(f"{r['url']}: {e}" for r in result["live"]["pages"] for e in r["issues"])
     summary = {"public_pages": len(result["public_pages"]), "technical_pages": len(result["technical_pages"]),
                "sitemap_urls": len(result.get("sitemap_urls", [])),
-               "reachable_from_home": result["navigation"]["reachable_from_home"], "issues": len(errors)}
+               "reachable_from_home": result["navigation"]["reachable_from_home"],
+               "review_fewer_than_two_incoming": len(result["navigation"]["review_fewer_than_two_incoming"]),
+               "review_more_than_three_clicks": len(result["navigation"]["review_more_than_three_clicks"]),
+               "issues": len(errors)}
     if args.live:
         summary["live_urls_checked"] = result["live"]["urls_checked"]
         summary["origin_robots_http"] = result["live"]["robots_http"]
     print("PER ME INDICIZZAZIONE", json.dumps(summary, ensure_ascii=False))
+    for url in result["navigation"]["review_fewer_than_two_incoming"]:
+        print("SEO REVIEW LINK", json.dumps({
+            "url": url, "sources": result["navigation"]["incoming_sources"][url]
+        }, ensure_ascii=False))
+    for url in result["navigation"]["review_more_than_three_clicks"]:
+        print("SEO REVIEW DEPTH", json.dumps({
+            "url": url, "depth": result["navigation"]["depth_from_home"][url]
+        }, ensure_ascii=False))
     for error in errors:
         print("ERRORE", error)
     if args.report:
