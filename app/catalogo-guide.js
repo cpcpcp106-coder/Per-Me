@@ -2,6 +2,7 @@
 
 window.PerMeCatalogo = (() => {
   const sezioni = new Map([
+    ['spendere-meno-vivere-meglio.html', 'Spendere meno, vivere meglio'],
     ['soldi-lavoro.html', 'Soldi & Lavoro'],
     ['pensione-invalidita.html', 'Pensione e invalidità'],
     ['pensionati-estero.html', 'Pensionati all’estero'],

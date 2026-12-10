@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-10",
+  "scope": "Rubrica nazionale Spendere meno, vivere meglio: fonti primarie e conti di esempi inventati. Verifica editoriale con agenti AI, nessuna revisione giuridica o clinica indipendente attribuita.",
+  "sources": [
+    {
+      "url": "https://www.agcom.it/agcom-per-te/i-miei-diritti/trasparenza-delle-offerte-dei-servizi-di-telecomunicazione",
+      "status": 200,
+      "use": "Consultata e confrontata con le affermazioni pertinenti della guida; raggiungibilità verificata."
+    },
+    {
+      "url": "https://www.agcom.it/competenze/consumatori/interventi-regolamentari-tutela-degli-utenti-finali-attuazione-del-nuovo/trasparenza-contratti",
+      "status": 200,
+      "use": "Consultata e confrontata con le affermazioni pertinenti della guida; raggiungibilità verificata."
+    },
+    {
+      "url": "https://www.arera.it/comunicati-stampa/dettaglio/energia-1-luglio-nuova-bolletta-luce-gas-piu-chiara-e-comprensibile",
+      "status": 200,
+      "use": "Consultata e confrontata con le affermazioni pertinenti della guida; raggiungibilità verificata."
+    },
+    {
+      "url": "https://www.arera.it/consumatori/il-portale-offerte",
+      "status": 200,
+      "use": "Consultata e confrontata con le affermazioni pertinenti della guida; raggiungibilità verificata."
+    },
+    {
+      "url": "https://www.crea.gov.it/documents/59764/0/decalogo%2Bantispreco.pdf/f065e8eb-2a2a-e920-0a51-30334b57da06?t=1588069084394",
+      "status": 200,
+      "use": "Consultata e confrontata con le affermazioni pertinenti della guida; raggiungibilità verificata."
+    },
+    {
+      "url": "https://www.ilportaleofferte.it/portaleOfferte/",
+      "status": 200,
+      "use": "Consultata e confrontata con le affermazioni pertinenti della guida; raggiungibilità verificata."
+    },
+    {
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/codice-del-consumo",
+      "status": 200,
+      "use": "Consultata e confrontata con le affermazioni pertinenti della guida; raggiungibilità verificata."
+    },
+    {
+      "url": "https://www.salute.gov.it/imgs/C_17_opuscoliPoster_256_allegato.pdf",
+      "status": 200,
+      "use": "NON UTILIZZATA, convalida Gcore al posto PDF"
+    }
+  ],
+  "examples": {
+    "phone": {
+      "current_eur": 264,
+      "alternative_eur": 129.88,
+      "difference_eur": 134.12,
+      "common_device_instalments_eur": 120,
+      "current_with_device_eur": 384,
+      "alternative_with_device_eur": 249.88
+    },
+    "promotion": {
+      "promotion_months": 6,
+      "promotion_eur_per_month": 6.99,
+      "subsequent_eur_per_month": 9.99,
+      "activation_eur": 10,
+      "total_eur": 111.88
+    },
+    "food": {
+      "small_kg": 0.5,
+      "small_eur": 2,
+      "large_kg": 1,
+      "large_eur": 3,
+      "large_cost_per_used_kg_if_only_half_used": 6
+    },
+    "energy": {
+      "annual_kwh": 2400,
+      "a_eur_per_kwh": 0.12,
+      "a_fixed_eur": 120,
+      "b_eur_per_kwh": 0.1,
+      "b_fixed_eur": 168,
+      "commercial_part_both_eur": 408,
+      "excluded": "rete, oneri, imposte e altre eventuali voci: non è una bolletta completa"
+    }
+  },
+  "limitations": "Non sono tariffe disponibili né risparmi garantiti. Testi leggibili offline dopo sincronizzazione; modulo interattivo telefono solo nel browser."
+}

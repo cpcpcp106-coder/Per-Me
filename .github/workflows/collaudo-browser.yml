@@ -9,9 +9,12 @@ on:
       - "contatori-personali/**"
       - "monitoraggio/riscontri*"
       - "style.css"
+      - "risparmio.js"
+      - "risparmio.css"
       - "site/**"
       - "scripts/genera-ricette-mediterranee.cjs"
       - "scripts/collaudo-*.cjs"
+      - "scripts/test-risparmio.cjs"
       - "lettura-guide.js"
       - "gradimento.js"
       - "monitoraggio/collaudo_browser.cjs"
@@ -26,9 +29,12 @@ on:
       - "contatori-personali/**"
       - "monitoraggio/riscontri*"
       - "style.css"
+      - "risparmio.js"
+      - "risparmio.css"
       - "site/**"
       - "scripts/genera-ricette-mediterranee.cjs"
       - "scripts/collaudo-*.cjs"
+      - "scripts/test-risparmio.cjs"
       - "lettura-guide.js"
       - "gradimento.js"
       - "sitemap.xml"
@@ -63,6 +69,10 @@ jobs:
           else
             npx playwright install --with-deps chromium
           fi
+      - name: Test dei calcoli della rubrica Spendere meno, vivere meglio
+        run: node --test scripts/test-risparmio.cjs
+      - name: Test browser e lettura offline della rubrica Spendere meno, vivere meglio
+        run: node scripts/collaudo-risparmio.cjs
       - name: Test browser responsive, WCAG automatizzati, sincronizzazione e offline
         run: node monitoraggio/collaudo_browser.cjs
       - name: Controlla tutte le destinazioni HTTP esterne
