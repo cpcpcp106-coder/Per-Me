@@ -43,3 +43,16 @@ main a.perme-whatsapp-share,main .article a.perme-whatsapp-share,#contenuto a.pe
 main a.perme-whatsapp-share:hover{background:#17372b;text-decoration:underline}
 main a.perme-whatsapp-share:focus-visible{outline:3px solid #a9652b;outline-offset:4px}
 @media(max-width:600px){main a.perme-whatsapp-share{display:flex;width:100%}}
+
+/* Richiamo condiviso al canale: link bianco leggibile anche nelle guide con colori propri. */
+main .perme-whatsapp-channel{box-sizing:border-box;clear:both;margin:28px 0;padding:24px 20px;max-width:100%;border:2px solid #8ba998;border-radius:12px;background:#f0f6f1;color:#1d3529;overflow-wrap:anywhere}
+main .perme-whatsapp-channel h2{margin:0 0 12px;padding:0;border:0;font-size:clamp(1.35rem,4vw,1.7rem);line-height:1.35;color:#183c2b}
+main .perme-whatsapp-channel p{margin:0 0 18px;font-size:1.125rem;line-height:1.6;color:#243e30;max-width:68ch}
+main .perme-whatsapp-channel a.perme-whatsapp-channel-button:any-link,
+.pagina-interna .article .perme-whatsapp-channel a.perme-whatsapp-channel-button:any-link{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:58px;max-width:100%;padding:14px 20px;border:2px solid #214333;border-radius:9px;background:#214333;color:#fff;text-align:center;text-decoration:none;font:800 1.125rem/1.4 system-ui,sans-serif;overflow-wrap:anywhere}
+main .perme-whatsapp-channel a.perme-whatsapp-channel-button:hover,
+.pagina-interna .article .perme-whatsapp-channel a.perme-whatsapp-channel-button:hover{background:#153125;color:#fff;text-decoration:underline}
+main .perme-whatsapp-channel a.perme-whatsapp-channel-button:focus-visible{outline:4px solid #a9652b;outline-offset:4px}
+main .perme-whatsapp-channel .perme-whatsapp-channel-help{margin:14px 0 0;font-weight:650}
+@media(max-width:600px){main .perme-whatsapp-channel{padding:22px 15px}main .perme-whatsapp-channel a.perme-whatsapp-channel-button{display:flex;width:100%}}
+@media print{main .perme-whatsapp-channel{display:none}}

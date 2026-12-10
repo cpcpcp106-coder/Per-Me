@@ -8,7 +8,7 @@ if(!window.PerMeLettura&&!document.querySelector('script[data-perme-lettura]')){
 }
 const api='https://countapi.mileshilliard.com/api/v1/';
 const stars=[1,2,3,4,5];
-const css=document.createElement('link');css.rel='stylesheet';css.href=new URL('gradimento.css?v=4',root).href;document.head.append(css);
+const css=document.createElement('link');css.rel='stylesheet';css.href=new URL('gradimento.css?v=5-20261210-canale',root).href;document.head.append(css);
 const valid=p=>/^[a-z0-9-]+\.html$/.test(p)&&p!=='gradimento.html';
 const key=p=>p.replace(/\.html$/,'');
 const action=n=>'perme-stelle-'+n;
@@ -123,10 +123,21 @@ function whatsappLink(page,title){
  link.href=share.href;
  link.target='_blank';
  link.rel='noopener noreferrer';
- link.textContent='Condividi su WhatsApp';
+ link.textContent='Condividi questa guida su WhatsApp';
  return link;
 }
 window.PerMeGradimento=Object.freeze({mount,whatsappLink});
+
+// Seguire il canale è distinto dalla condivisione della singola guida.
+function whatsappChannel(article){
+ if(!article||article.id==='reader-content'||article.querySelector('.perme-whatsapp-channel'))return;
+ const box=document.createElement('section');box.className='perme-whatsapp-channel';box.setAttribute('aria-label','Segui le nuove guide sul canale WhatsApp');
+ const title=document.createElement('h2');title.textContent='Le nuove guide, anche su WhatsApp';
+ const intro=document.createElement('p');intro.textContent='Nel canale Per Me Guide trovi gli avvisi sulle nuove guide gratuite e i collegamenti per leggerle.';
+ const link=document.createElement('a');link.className='perme-whatsapp-channel-button';link.href='https://whatsapp.com/channel/0029VbDxWTg4dTnMxrqamP3J';link.target='_blank';link.rel='noopener noreferrer';link.textContent='Segui gratis Per Me Guide su WhatsApp';
+ const help=document.createElement('p');help.className='perme-whatsapp-channel-help';help.textContent='Apri il canale e premi Segui. Per aprirlo serve una connessione Internet.';
+ box.append(title,intro,link,help);article.append(box);
+}
 
 // Collegamento alla pagina Facebook ufficiale di Per Me, presente anche su smartphone.
 function facebookContact(article){
@@ -160,6 +171,7 @@ function boot(){
   if(valid(p)){
    const canonical=document.querySelector('link[rel="canonical"]')?.href||location.href;
    const title=target.querySelector('h1')?.textContent||document.title;
+   whatsappChannel(target);
    target.append(whatsappLink(canonical,title));
    facebookContact(target);
    const slot=document.createElement('div');slot.id='valuta-articolo';target.append(slot);mount(slot,p);
