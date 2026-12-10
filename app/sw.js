@@ -1,10 +1,12 @@
-const CACHE='perme-reader-v47-20261210-risparmio';
+const CACHE='perme-reader-v48-20261210-canale';
 const SHELL=['./','./index.html','./app.css?v=15','./catalogo-guide.js?v=12','./main.js?v=26','../analytics.js?v=4','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
 const MENU='./menu-mediterraneo.html';
 const MENU_ASSETS=['./menu-mediterraneo.css?v=1','./menu-mediterraneo.js?v=1','./ricette-mediterranee.js?v=1','../assets/logo-per-me.png','../assets/dieta-menu-spesa-originale.webp'];
-const GUIDE_ASSETS=['../gradimento.js?v=4','../gradimento.css?v=4','../lettura-guide.js?v=2'];
+const GUIDE_ASSETS=['../gradimento.js?v=4','../gradimento.css?v=5-20261210-canale','../lettura-guide.js?v=2'];
 self.addEventListener('install',event=>{
- event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll([...SHELL,MENU,...MENU_ASSETS,...GUIDE_ASSETS])).then(()=>self.skipWaiting()));
+ // La nuova cache deve contenere le risorse pubblicate, anche se il browser ha una copia HTTP precedente.
+ const assets=[...SHELL,MENU,...MENU_ASSETS,...GUIDE_ASSETS].map(asset=>new Request(asset,{cache:'reload'}));
+ event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(assets)).then(()=>self.skipWaiting()));
 });
 self.addEventListener('activate',event=>{
  event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('perme-reader-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));
