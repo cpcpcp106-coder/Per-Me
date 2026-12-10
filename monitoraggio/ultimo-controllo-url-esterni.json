@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-10T06:45:56.228597+00:00",
+  "date_utc": "2026-12-10T07:01:43.122362+00:00",
   "scope": {
     "pages": 197,
     "unique_external_urls": 1188,
     "occurrences": 3657
   },
   "counts": {
-    "raggiungibile": 996,
-    "non_verificato_trasporto": 42,
-    "bloccato_o_riservato": 147,
-    "errore_http": 3
+    "raggiungibile": 997,
+    "bloccato_o_riservato": 148,
+    "non_verificato_trasporto": 41,
+    "errore_http": 2
   },
   "results": [
     {
@@ -133,8 +133,9 @@
     },
     {
       "url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
       "pages": [
         "relazioni-cultura-tempo-libero.html"
       ]
@@ -461,9 +462,8 @@
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/domenicalmuseo",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -2484,7 +2484,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-81726061:1796885107197727",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1641408003:1796886052470841",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -6750,7 +6750,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=e7716962-6840-4c37-85a6-ca2232edf96f&ssb=02924275635&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=d6696df6-dcxq-4d80-b0c2-f95b9f583fc8&ssk=botmanager_support@radware.com&ssm=10374506529004362106638614857169&ssn=88a192bfc3cae9b1e98aa5dc77722c4b2100fa1280ef-4017-4936-886054&sso=aa1957ea-e2d69534b8eb14dde035ca77e8e65614bb6feb67053be134&ssp=82763972681796831867179680130324889&ssq=21050318513304672612885133701750874804568&ssr=MjAuMTUuMjA2LjIyNA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBmYTEyODBlZi00MDE3LTQ5MzYtODdlYS1lMmQ2OTUzNGI4ZWIxLTE3OTY4ODUxMzM3MDgwLTAwNTk5Yjg5MGM5OWYzYmQ5ZmUxMCIsInV6bXgiOiI3ZmMwMDBiZWEwNGVlOC1kNTY3LTQ3ZDMtOTMwNS0xYWZiZTNjMDU4M2YxLTE3OTY4ODUxMzM3MDgwLTAxMTYxMzMyNzdlMDI0YmExYzkxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=dfc15b91-529d-43e9-989c-22bd7a448bdf&ssb=73664241146&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=9d467f8e-dcxq-4d54-ae60-5dce705feb90&ssk=botmanager_support@radware.com&ssm=57239880613464746102378950249667&ssn=cf3ef7a5fbfb5f3044dcb79f5e2b297715c018f53297-841c-4922-82efa3&sso=ecbbf72b-b86576a74c5ec1cb5a22e873b439756aa27d63441a1214b1&ssp=51553248461796874620179689534918710&ssq=88202148608192967780386081290341520279211&ssr=NC4xNTUuMTc1LjQ4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDBjYTU0Zjc1Ni1hMTIxLTRiOGItOTEyNC0xMzhkZWY1NDNmZGMxLTE3OTY4ODYwODE3ODkwLTAxMTQxNzQ3ZWI3YTcxOGE5MjgxMCIsIl9fdXptZiI6IjdmOTAwMDE4ZjUzMjk3LTg0MWMtNDkyMi04NzJiLWI4NjU3NmE3NGM1ZTEtMTc5Njg4NjA4MTc4OTAtMDA1MTBiNjAwMDAxYzRjNTQyMDEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9659,9 +9659,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -10100,8 +10099,9 @@
     },
     {
       "url": "https://www.lavoro.gov.it/documenti-e-norme/normativa/DI-del-24062025",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.lavoro.gov.it/documenti-e-norme/normativa/DI-del-24062025",
       "pages": [
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html",
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html"
@@ -10285,8 +10285,9 @@
     },
     {
       "url": "https://www.migracion.gob.pa/?jet_download=b303341991472f96a930b9c73e0e48f172bb40e9",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.migracion.gob.pa/?jet_download=b303341991472f96a930b9c73e0e48f172bb40e9",
       "pages": [
         "pensionati-estero-mete.html"
       ]
