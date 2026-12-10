@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-10T06:53:12.782Z",
+  "scope": "Chromium Linux simulato; non certifica Samsung fisico o lettore schermo",
+  "checks": [],
+  "errors": [
+    {
+      "message": "AssertionError [ERR_ASSERTION]: Contrasto pulsante spendere-meno-vivere-meglio.html {\"state\":\"normal\",\"visitedSimulated\":false,\"label\":\"Confronta il costo di telefono e internet\",\"color\":\"rgb(35, 68, 56)\",\"background\":\"rgb(35, 68, 56)\",\"ratio\":1,\"outline\":\"none\",\"outlineWidth\":3}",
+      "stack": "AssertionError [ERR_ASSERTION]: Contrasto pulsante spendere-meno-vivere-meglio.html {\"state\":\"normal\",\"visitedSimulated\":false,\"label\":\"Confronta il costo di telefono e internet\",\"color\":\"rgb(35, 68, 56)\",\"background\":\"rgb(35, 68, 56)\",\"ratio\":1,\"outline\":\"none\",\"outlineWidth\":3}\n    at buttonContrastChecks (/workspace/scratch/132e5b5fbddb/Per-Me/scripts/collaudo-risparmio.cjs:77:18)\n    at async pageChecks (/workspace/scratch/132e5b5fbddb/Per-Me/scripts/collaudo-risparmio.cjs:111:7)\n    at async run (/workspace/scratch/132e5b5fbddb/Per-Me/scripts/collaudo-risparmio.cjs:241:20)"
+    }
+  ],
+  "status": "FAIL"
+}
