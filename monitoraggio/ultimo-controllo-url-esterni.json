@@ -1,13 +1,13 @@
 {
-  "date_utc": "2026-12-10T08:24:43.936225+00:00",
+  "date_utc": "2026-12-10T10:05:50.525035+00:00",
   "scope": {
     "pages": 200,
     "unique_external_urls": 1189,
-    "occurrences": 3679
+    "occurrences": 3680
   },
   "counts": {
-    "raggiungibile": 999,
-    "non_verificato_trasporto": 41,
+    "raggiungibile": 1000,
+    "non_verificato_trasporto": 40,
     "bloccato_o_riservato": 147,
     "errore_http": 2
   },
@@ -106,8 +106,9 @@
     },
     {
       "url": "https://administracion.gob.es/tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/obtencion-residencia/inscribirte-residente",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://administracion.gob.es/tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/obtencion-residencia/inscribirte-residente",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -462,8 +463,9 @@
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/domenicalmuseo",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -2487,7 +2489,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1929599597:1796891038345384",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1579166936:1796897108874637",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3653,6 +3655,7 @@
         "gestione-separata-rimborso-contributi-massimale.html",
         "gradimento.html",
         "ho-ricevuto-una-lettera.html",
+        "index.html",
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
         "inps-malattia-pagamento-diretto-sr212.html",
@@ -6764,7 +6767,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=106e1aa1-24e9-4a84-8d29-450f43d440f0&ssb=36030295305&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=06c364a3-dcxq-4881-8277-7a060a54334d&ssk=botmanager_support@radware.com&ssm=86524281123661667105547113026996&ssn=6f994845841823deec8955a8d9b7c66500bf5c174bbd-1839-4933-806346&sso=2a7da130-20cea519eab0a077ec470e321b4e4e164730345b99ace32d&ssp=55585465981796858132179686047446971&ssq=33830629106309608070191063820055872838241&ssr=MjAuNDYuMjM5LjIxNw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1YzE3NGJiZC0xODM5LTQ5MzMtODEzMC0yMGNlYTUxOWVhYjAxLTE3OTY4OTEwNjM5MjkwLTAwNTVjYWI1NWU5YTBhNjRiYWIxMCIsInV6bXgiOiI3ZmMwMDAzZGQwZTQwMy03Y2Q3LTRiOWYtOWUwMy01YjlhYWZjZWQzMmIxLTE3OTY4OTEwNjM5MjkwLTAxMWVjNmQzZjMyNzAyODQzY2QxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=928485d6-56e3-4514-9418-2c51af9d3b4f&ssb=41179232522&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=005b0c5a-dcxq-4128-88c0-92af076ac65f&ssk=botmanager_support@radware.com&ssm=13469476487600946100725955730382&ssn=7d8dc757bdbe8377d694226a63271cba49dcb30d6f2d-6577-4331-baa713&sso=7e11429b-ea9ddc74f24a57c088ab0f452c7b93716adddc8f86ffaa75&ssp=19911080631796811443179683123062300&ssq=19436169713274459485097132671017992773338&ssr=MjAuNjQuNjcuNg==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwOGFlZWViNTUtOWE4My00MjhkLWJhNzctY2ZkNzkyNzkxMzAwMS0xNzk2ODk3MTMyODI5MC0wMTEyZDg5NTQxMGU5OGZjOTM2MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGIzMGQ2ZjJkLTY1NzctNDMzMS1iMjliLWVhOWRkYzc0ZjI0YTEtMTc5Njg5NzEzMjgyOTAtMDA1YjA3NmI5MTRhMGU4ZDU0ODEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -11306,9 +11309,8 @@
     },
     {
       "url": "https://www.parlamento.it/parlam/leggi/00328l.htm",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.parlamento.it/parlam/leggi/00328l.htm",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html",
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html"
