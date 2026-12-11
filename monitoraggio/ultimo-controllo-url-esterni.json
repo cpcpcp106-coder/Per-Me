@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-11T07:35:25.066566+00:00",
+  "date_utc": "2026-12-11T14:31:50.577022+00:00",
   "scope": {
-    "pages": 201,
+    "pages": 202,
     "unique_external_urls": 1200,
-    "occurrences": 3702
+    "occurrences": 3709
   },
   "counts": {
-    "raggiungibile": 1013,
-    "non_verificato_trasporto": 37,
-    "bloccato_o_riservato": 148,
+    "raggiungibile": 1004,
+    "non_verificato_trasporto": 43,
+    "bloccato_o_riservato": 151,
     "errore_http": 2
   },
   "results": [
@@ -88,8 +88,9 @@
     },
     {
       "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -1542,8 +1543,9 @@
     },
     {
       "url": "https://github.com/cpcpcp106-coder/Per-Me/commits/main/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://github.com/cpcpcp106-coder/Per-Me/commits/main/",
       "pages": [
         "metodo.html"
       ]
@@ -1626,8 +1628,9 @@
     },
     {
       "url": "https://help.openai.com/it-it/articles/9237897-searching-the-web-with-chatgpt",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://help.openai.com/it-it/articles/9237897-searching-the-web-with-chatgpt",
       "pages": [
         "tutor-ai.html"
       ]
@@ -2327,6 +2330,7 @@
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "inps-send-indebiti-notifiche-2027.html",
+        "instagram.html",
         "italia-turchia-previdenza-distacco-contributi.html",
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html",
         "lavoro-guida-08-pagamento-cassa-integrazione-inps-ritardi.html",
@@ -2530,9 +2534,8 @@
     },
     {
       "url": "https://mvr.bg/migration/en/legislation/citizens-of-eu",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://mvr.bg/migration/en/legislation/citizens-of-eu",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -2541,7 +2544,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1612610994:1796974474749855",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-737589172:1796999468713377",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3726,6 +3729,7 @@
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "inps-send-indebiti-notifiche-2027.html",
+        "instagram.html",
         "italia-turchia-previdenza-distacco-contributi.html",
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html",
         "lavoro-guida-08-pagamento-cassa-integrazione-inps-ritardi.html",
@@ -4565,27 +4569,24 @@
     },
     {
       "url": "https://www.aifa.gov.it/-/aggiornamento-scheda-multifarmaco-di-monitoraggio-semplificato-intravitreali-anti-vegf_eydenzelt",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/-/aggiornamento-scheda-multifarmaco-di-monitoraggio-semplificato-intravitreali-anti-vegf_eydenzelt",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-09-retinopatia-edema-maculare-vista.html"
       ]
     },
     {
       "url": "https://www.aifa.gov.it/-/diabete-mellito-2-nuove-posologie-semaglutide",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/-/diabete-mellito-2-nuove-posologie-semaglutide",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html"
       ]
     },
     {
       "url": "https://www.aifa.gov.it/-/metoclopramide-il-chmp-conferma-restrizioni-d-uso",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/-/metoclopramide-il-chmp-conferma-restrizioni-d-uso",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html",
         "diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html"
@@ -4644,9 +4645,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/it/note-aifa",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/it/note-aifa",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html"
@@ -4664,9 +4664,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-100",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/nota-100",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
@@ -4689,9 +4688,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-98",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/nota-98",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-09-retinopatia-edema-maculare-vista.html",
         "diabete-guida-09-retinopatia-edema-maculare-vista.html"
@@ -6833,7 +6831,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=4fd096de-206d-4d1a-aef2-909ef98d7956&ssb=08239226582&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=77dbb497-dcxq-4312-973c-4abdddcdef54&ssk=botmanager_support@radware.com&ssm=17694245742517495103782079024402&ssn=327f4b71240193001bba9f0d541503b42a2a717265c2-7430-4db6-aa49af&sso=d4710e4d-8542712619297998597a87d97ce5e4a4f1e726772b035e79&ssp=61735613901796963453179695038050545&ssq=32342337449945656486774499132219580697815&ssr=MjAuODAuMTY1Ljc1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA3MTcyNjVjMi03NDMwLTRkYjYtYWU0ZC04NTQyNzEyNjE5MjkxLTE3OTY5NzQ0OTk1MDMwLTAwNTU1ZDZiZGMyYmM3MWE4MzYxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDRmNDdhZmU2LWM0Y2MtNGY5My04ZjY1LTExNGM1ZmFiMjc0YTEtMTc5Njk3NDQ5OTUwMzAtMDExOWRlODRhN2UyM2U3MDRkZTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=6182c089-0ab1-44c2-84ed-5dc25cbb5ca3&ssb=36827263632&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=870dc31a-dcxq-45cb-a749-ed122118ae47&ssk=botmanager_support@radware.com&ssm=72756703253668625103409308397645&ssn=93f3e57888eea351f3d4354f857b02ddf19f01824638-7c88-4ded-a4e47b&sso=c7329ad1-4b74aed87b57484a38e4460505030168a320126259c7d9f8&ssp=25457273801796943779179692792918392&ssq=15305239949337849867299493088627629006799&ssr=MjAuMy4yMzEuMTE5&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwMTgyNDYzOC03Yzg4LTRkZWQtYWFkMS00Yjc0YWVkODdiNTcxLTE3OTY5OTk0OTMyODAwLTAwNWU5NDM4MDJiMjAzNWEyODcxMCIsInV6bXgiOiI3ZmMwMDA4ZmNkOGNkNC1kZDMwLTQyMmMtODRmNi1mYjMyMGVjM2ZhNzgxLTE3OTY5OTk0OTMyODAwLTAxMTZiZWMwZDU1YmM2MWE1ZjMxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -7152,6 +7150,9 @@
         "inps-send-indebiti-notifiche-2027.html",
         "inps-send-indebiti-notifiche-2027.html",
         "inps-send-indebiti-notifiche-2027.html",
+        "instagram.html",
+        "instagram.html",
+        "instagram.html",
         "italia-turchia-previdenza-distacco-contributi.html",
         "italia-turchia-previdenza-distacco-contributi.html",
         "italia-turchia-previdenza-distacco-contributi.html",
@@ -9893,6 +9894,7 @@
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "inps-send-indebiti-notifiche-2027.html",
+        "instagram.html",
         "italia-turchia-previdenza-distacco-contributi.html",
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html",
         "lavoro-guida-08-pagamento-cassa-integrazione-inps-ritardi.html",
@@ -10008,9 +10010,8 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
@@ -10018,9 +10019,8 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-terapia-diabete-tipo2",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.iss.it/-/snlg-terapia-diabete-tipo2",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
@@ -11401,9 +11401,8 @@
     },
     {
       "url": "https://www.parlamento.it/parlam/leggi/00328l.htm",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.parlamento.it/parlam/leggi/00328l.htm",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html",
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html"
@@ -11411,18 +11410,16 @@
     },
     {
       "url": "https://www.parlamento.it/parlam/leggi/98431l.htm",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.parlamento.it/parlam/leggi/98431l.htm",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
       ]
     },
     {
       "url": "https://www.parlamento.it/parlam/leggi/deleghe/03066dl.htm",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.parlamento.it/parlam/leggi/deleghe/03066dl.htm",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -13004,6 +13001,7 @@
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "inps-send-indebiti-notifiche-2027.html",
+        "instagram.html",
         "italia-turchia-previdenza-distacco-contributi.html",
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html",
         "lavoro-guida-08-pagamento-cassa-integrazione-inps-ritardi.html",

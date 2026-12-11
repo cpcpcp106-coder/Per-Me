@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-11T07:30:50.119Z",
+  "checked_at_utc": "2026-12-11T14:27:05.830Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 191,
+        "count": 192,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 191,
+        "checked": 192,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 191,
+        "checked": 192,
         "failed": [],
         "errors": []
       }
@@ -159,10 +159,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "179 pagine salvate per la lettura offline · controllo online 11 dic, 07:32.",
+        "status": "179 pagine salvate per la lettura offline · controllo online 11 dic, 14:28.",
         "stored": {
           "guides": 179,
-          "updated": "2026-12-11T07:32:22.273Z",
+          "updated": "2026-12-11T14:28:41.689Z",
           "bytes": 3419490,
           "includesNew09": true
         }
@@ -1310,6 +1310,12 @@
       "violations": [],
       "passes": 28,
       "incomplete": 2
+    },
+    {
+      "page": "instagram.html",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
     },
     {
       "page": "italia-turchia-previdenza-distacco-contributi.html",
