@@ -8,8 +8,8 @@ const vm=require('node:vm');
 const source=fs.readFileSync(path.join(__dirname,'..','analytics.js'),'utf8');
 const root='https://cpcpcp106-coder.github.io/Per-Me/';
 
-function simulate({query='',referrer='',owner=false,cookie='',online=true,standalone=false,last=0,origin=root}={}){
- const events={},hits=[],appended=[],store=new Map();
+function simulate({query='',referrer='',owner=false,cookie='',online=true,standalone=false,last=0,origin=root,storage=null}={}){
+ const events={},hits=[],appended=[],store=storage||new Map();
  if(owner)store.set('per-me-non-contare-questo-browser','1');
  if(last)store.set('per-me-ultima-visita-30min-v1',String(last));
  const location=new URL(origin+query);
@@ -59,6 +59,30 @@ test('Il canale WhatsApp mantiene totale e dettaglio, senza attribuzione Pintere
  assert.equal(result.hits.filter(u=>u.includes('origine-pinterest-')).length,0);
 });
 
+for(const [medium,detail] of [['profile','profilo'],['story','storia'],['%20PROFILE%20','profilo']])
+test('Instagram '+medium+': una visita, un totale e il solo dettaglio corretto',()=>{
+ const result=simulate({query:'?utm_source=instagram&utm_medium='+medium+'&utm_campaign=instagram_perme_20261211'});
+ assert.equal(result.hits.length,3);
+ assert.equal(result.hits.filter(u=>u.includes('perme-visite-dal-')).length,1);
+ assert.equal(result.hits.filter(u=>u.includes('perme-origine-instagram-')).length,1);
+ assert.equal(result.hits.filter(u=>u.includes('perme-instagram-'+detail+'-')).length,1);
+ assert.equal(result.hits.filter(u=>u.includes('perme-instagram-'+(detail==='profilo'?'storia':'profilo')+'-')).length,0);
+});
+
+test('Il passaggio dalla pagina Instagram a una guida non aggiunge una seconda visita',()=>{
+ const first=simulate({origin:root+'instagram.html',query:'?utm_source=instagram&utm_medium=profile&utm_campaign=instagram_perme_20261211'});
+ const next=simulate({origin:root+'strumenti/costo-spesa-settimanale.html',query:'?utm_source=instagram&utm_medium=profile&utm_campaign=instagram_perme_20261211',storage:first.store});
+ assert.equal(first.hits.length,3);
+ assert.equal(next.hits.length,0);
+});
+
+for(const query of ['?utm_source=instagram&utm_medium=bio','?utm_source=instagram&utm_medium=channel','?utm_source=facebook&utm_medium=story','?utm_source=whatsapp&utm_medium=profile'])
+test('Nessun dettaglio Instagram assegnato a un medium o una provenienza diversi: '+query,()=>{
+ const result=simulate({query});
+ assert.equal(result.hits.length,2);
+ assert.equal(result.hits.filter(u=>u.includes('perme-instagram-')).length,0);
+});
+
 for(const [name,options] of [
  ['Curatore escluso tramite memoria',{owner:true}],
  ['Curatore escluso tramite cookie',{cookie:'perme_no_count=1'}],
@@ -83,6 +107,8 @@ test('I pannelli leggono la stessa chiave Pinterest e non incrementano i contato
   const html=fs.readFileSync(path.join(__dirname,'..',file),'utf8');
   assert.match(html,/id="pinterest"/);
   assert.match(html,/perme-origine-pinterest-dal-20261122-43bcc26da793/);
+  assert.match(html,/perme-instagram-profilo-dal-20261211-43bcc26da793/);
+  assert.match(html,/perme-instagram-storia-dal-20261211-43bcc26da793/);
   assert.doesNotMatch(html,/api\/v1\/hit\//);
  }
 });

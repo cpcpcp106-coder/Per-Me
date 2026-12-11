@@ -25,6 +25,10 @@
     sconosciuta: 'perme-origine-sconosciuta-dal-20261023-43bcc26da793'
   });
   const WHATSAPP_CHANNEL_KEY = 'perme-canale-whatsapp-dal-20261120-43bcc26da793';
+  // Sottoinsiemi del totale Instagram, dalla pubblicazione dell'11 dicembre 2026.
+  // I tag riconoscono i link preparati per profilo e Storie, anche se inoltrati.
+  const INSTAGRAM_PROFILE_KEY = 'perme-instagram-profilo-dal-20261211-43bcc26da793';
+  const INSTAGRAM_STORY_KEY = 'perme-instagram-storia-dal-20261211-43bcc26da793';
 
   function sourceForVisit() {
     const qs = new URL(location.href).searchParams;
@@ -156,6 +160,11 @@
         .trim().toLowerCase();
       if (source === 'whatsapp' && medium === 'channel')
         track('canale-whatsapp', WHATSAPP_CHANNEL_KEY);
+      // Stessa visita: totale Instagram e dettaglio non vanno sommati.
+      if (source === 'instagram' && medium === 'profile')
+        track('instagram-profilo', INSTAGRAM_PROFILE_KEY);
+      if (source === 'instagram' && medium === 'story')
+        track('instagram-storia', INSTAGRAM_STORY_KEY);
     }
   }
 
