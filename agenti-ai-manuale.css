@@ -1,0 +1,40 @@
+
+.manuale-ai{--reading-size:22px;--course-green:#234438;--course-ink:#22352c}
+.manuale-ai .article{font-size:var(--reading-size);line-height:1.75;color:var(--course-ink);max-width:980px;margin-inline:auto;overflow-wrap:anywhere}
+.manuale-ai .article h1{font-size:clamp(2rem,4.4vw,3rem);max-width:26ch}
+.manuale-ai .article h2{font-size:1.6em;line-height:1.22}
+.manuale-ai .article h3{font-size:1.24em;line-height:1.3;margin-top:1.6em}
+.manuale-ai .article h4{font-family:inherit;font-size:1.1em;margin-block:1.2em .5em}
+.manuale-ai .article [id]{scroll-margin-top:22px}
+.manuale-ai .article a,.manuale-ai .article a:visited{color:#234438;text-decoration:underline;text-underline-offset:.14em}
+.manuale-ai .article a:hover{color:#132b21}
+.manuale-ai .article a:focus-visible,.manuale-ai .article button:focus-visible,.manuale-ai .article summary:focus-visible{outline:3px solid #934c12;outline-offset:4px}
+.manuale-ai .article .course-button,.manuale-ai .article .course-button:visited,.manuale-ai .article .course-button:hover,.manuale-ai .article .course-button:focus-visible{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 18px;font:inherit;font-size:max(1.08rem,1em);font-weight:700;line-height:1.35;color:#fff;background:#234438;border:2px solid #234438;border-radius:8px;text-align:center;text-decoration:none;cursor:pointer;max-width:100%;touch-action:manipulation}
+.manuale-ai .article .course-button:hover{background:#173025;border-color:#173025;color:#fff}
+.manuale-ai .article .course-button[aria-pressed=true]{background:#173025;color:#fff}
+.manuale-ai [hidden]{display:none!important}
+.manuale-ai .course-actions,.manuale-ai .reading-tools{display:flex;flex-wrap:wrap;gap:12px;margin-block:20px}
+.manuale-ai .course-intro,.manuale-ai .course-navigation{background:#f1f5ef;border:1px solid #b2c2b5;border-radius:12px;padding:20px;margin-block:24px}
+.manuale-ai .course-navigation h2{margin-top:0;padding-top:0;border:0}
+.manuale-ai .course-navigation ol{padding-left:1.5em;margin-bottom:0}
+.manuale-ai .course-navigation li{margin-block:12px}
+.manuale-ai .course-navigation a{display:block;min-height:56px;align-content:center;padding-block:6px;line-height:1.5}
+.manuale-ai figure.course-photo{margin:28px 0}
+.manuale-ai .course-photo img{width:100%;height:auto;max-height:430px;object-fit:cover;border-radius:12px;display:block}
+.manuale-ai .course-photo figcaption{font-size:max(1rem,.82em);line-height:1.6;margin-top:10px;color:#425147}
+.manuale-ai .exercise{border-left:5px solid #234438;background:#f1f5ef;padding:18px;margin-block:24px;border-radius:0 10px 10px 0}
+.manuale-ai .exercise pre{font:inherit;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 18px;user-select:text;-webkit-user-select:text}
+.manuale-ai .exercise-label{font-size:.92em;font-weight:700;margin-bottom:12px}
+.manuale-ai .copy-state{font-weight:600;line-height:1.55;margin:14px 0 0}
+.manuale-ai .copy-state:empty{display:none}
+.manuale-ai .answer{border:1px solid #b2c2b5;padding:0 18px;border-radius:10px;margin-block:20px;background:#fff}
+.manuale-ai .answer summary{cursor:pointer;min-height:56px;padding-block:14px;font-weight:700;line-height:1.5}
+.manuale-ai .answer p{margin-block:12px 20px}
+.manuale-ai .lesson-end{border-top:1px solid #b2c2b5;padding-top:18px;margin-top:26px}
+.manuale-ai .source-ref{white-space:nowrap;font-size:.86em}
+.manuale-ai .source-list{padding-left:1.3em}
+.manuale-ai .source-list li{margin-block:18px}
+.manuale-ai .preview-banner{background:#f1e4ce;color:#392d1c;padding:14px 20px;text-align:center;font-size:1.08rem}
+.manuale-ai .course-status{min-height:1.8em;font-size:.95em}
+@media(max-width:600px){.manuale-ai main.wrap{padding-inline:10px}.manuale-ai .article{padding:24px 16px}.manuale-ai .course-actions,.manuale-ai .reading-tools{flex-direction:column}.manuale-ai .course-button{width:100%}.manuale-ai .course-intro,.manuale-ai .course-navigation{padding:16px}.manuale-ai .exercise{padding:15px}.manuale-ai .answer{padding-inline:14px}.manuale-ai .course-photo img{max-height:none}.manuale-ai .brand-logo{width:82px;height:82px}}
+@media print{.manuale-ai header,.manuale-ai footer,.manuale-ai .course-actions,.manuale-ai .reading-tools,.manuale-ai .lesson-end,.manuale-ai .course-status,.manuale-ai .preview-banner,.manuale-ai .exercise button{display:none!important}.manuale-ai{--reading-size:14pt}.manuale-ai .article{max-width:none;padding:0;border:0;box-shadow:none}.manuale-ai .answer{display:block}.manuale-ai .answer>p{display:block}.manuale-ai section.lab{break-before:page}.manuale-ai h2,.manuale-ai h3,.manuale-ai h4{break-after:avoid}}
