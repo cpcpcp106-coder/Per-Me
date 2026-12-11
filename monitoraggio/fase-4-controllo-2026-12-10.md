@@ -38,4 +38,4 @@ Sul sito pubblico verificati titolo, foto con testo alternativo, pulsante Facebo
 | Instagram | [Annuncio con foto verificato su @permeguide](https://www.instagram.com/permeguide/p/Dgwt0DkIAS2/), con rimando al link del profilo. |
 | Pinterest | [Pin verificato nella bacheca Guide e strumenti](https://it.pinterest.com/pin/269441990206462989/) con foto, testo alternativo e link alla raccolta. |
 | YouTube | [Post verificato sul canale Per Me Guide](https://www.youtube.com/post/Ugkxti2li73Bhhtn2wZbamiCOK9XndgMMhdq) con foto e indirizzo della raccolta. |
-| WhatsApp | In attesa di collegare la sessione Web al telefono. Nessun aggiornamento inviato al canale. |
+| WhatsApp | Pubblicato da Enrico sul [canale Per Me](https://whatsapp.com/channel/0029VbDxWTg4dTnMxrqamP3J), come confermato in chat l’11 dicembre 2026. Link diretto al singolo aggiornamento non disponibile. |
