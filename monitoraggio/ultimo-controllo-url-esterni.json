@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-10T13:56:47.536097+00:00",
+  "date_utc": "2026-12-11T07:26:06.671413+00:00",
   "scope": {
     "pages": 200,
     "unique_external_urls": 1189,
-    "occurrences": 3680
+    "occurrences": 3684
   },
   "counts": {
-    "raggiungibile": 1002,
-    "non_verificato_trasporto": 38,
-    "bloccato_o_riservato": 147,
-    "errore_http": 2
+    "raggiungibile": 998,
+    "non_verificato_trasporto": 40,
+    "bloccato_o_riservato": 148,
+    "errore_http": 3
   },
   "results": [
     {
@@ -88,9 +88,8 @@
     },
     {
       "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -1534,9 +1533,8 @@
     },
     {
       "url": "https://github.com/cpcpcp106-coder/Per-Me/commits/main/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://github.com/cpcpcp106-coder/Per-Me/commits/main/",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "metodo.html"
       ]
@@ -2489,7 +2487,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S179397:1796910970597632",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1674006331:1796973918558430",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -2509,6 +2507,7 @@
       "http": 200,
       "final_url": "https://notifichedigitali.it/cittadini",
       "pages": [
+        "ho-ricevuto-una-lettera.html",
         "inps-send-indebiti-notifiche-2027.html"
       ]
     },
@@ -2609,9 +2608,8 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/trigger-finger/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.orthoinfo.org/bodypart/hand-wrist/trigger-finger/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -2790,8 +2788,9 @@
     },
     {
       "url": "https://ppl.regione.fvg.it/public/News/2017/MANUALE%20PPL%20PANE_FVG.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://ppl.regione.fvg.it/public/News/2017/MANUALE%20PPL%20PANE_FVG.pdf",
       "pages": [
         "pasta-madre-solida-da-zero.html"
       ]
@@ -3987,7 +3986,8 @@
       "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/le-procedure/notifica/",
       "pages": [
         "debiti-guida-01-leggere-cartella.html",
-        "debiti-guida-01-leggere-cartella.html"
+        "debiti-guida-01-leggere-cartella.html",
+        "ho-ricevuto-una-lettera.html"
       ]
     },
     {
@@ -5763,9 +5763,8 @@
     },
     {
       "url": "https://www.carrefour.it/p/lenticchie-800-g/8020204325749.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.carrefour.it/p/lenticchie-800-g/8020204325749.html",
+      "status": "errore_http",
+      "http": 502,
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
       ]
@@ -6768,7 +6767,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=306f0299-04f5-4181-ac60-03fd6ce4d160&ssb=34875250771&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=efdaeec1-dcxq-4925-a94e-fe65246f799d&ssk=botmanager_support@radware.com&ssm=91943196640438593105920616364447&ssn=91a3e538b918b7fc8d5a2ce5bc8abd2935dc62e0028e-4b87-44f4-96f406&sso=ed017be0-fb10c512afa09f7037e11072b4e90e3b5b5e0511db7c1e4b&ssp=52283571371796961327179696575080102&ssq=99295731099036491010310990476928304048134&ssr=MjAuMjQ2LjUzLjIxMA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDYyZTAwMjhlLTRiODctNDRmNC05YmUwLWZiMTBjNTEyYWZhMDEtMTc5NjkxMDk5MDA3NjAtMDA1MTk4MWIzMTEzZmZiYWE4YTEwIiwidXpteCI6IjdmYzAwMDhhYWM1OWYzLTc3MmQtNGZiNy04OTNjLTA4MWMwMWJmZjZmODEtMTc5NjkxMDk5MDA3NjAtMDExYjM0ZDlkNDY1N2Q2NmFhYzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=0a8c5fee-0a17-4214-a445-2016556558b2&ssb=41912206406&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=ddfce4c4-dcxq-4e9d-b139-06d2e47e6f12&ssk=botmanager_support@radware.com&ssm=28999312608522199108999750781534&ssn=384a5466866f78a47520e6cbf11cebaaf24a5d519304-674b-4d71-a53d86&sso=c7eb3c80-193ed22f5aa18aec95a1273c7ca24781378e3144627fb416&ssp=12337434441796935398179691095688670&ssq=18915797394736800858273947994764219835987&ssr=MTMuODMuMTYyLjM1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwN2M1YmZmOGQtNjQ3ZS00ZWE4LTgzM2ItZDZjMzZhYmQ1YmJmMS0xNzk2OTczOTQ3MzI0MC0wMTE3ZGRhMmYyYzM0OGQwMDYwMTAiLCJfX3V6bWYiOiI3ZjkwMDA1ZDUxOTMwNC02NzRiLTRkNzEtYWM4MC0xOTNlZDIyZjVhYTExLTE3OTY5NzM5NDczMjQwLTAwNTg4NmZlNzk3MzNhZTI1ZGExMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8626,6 +8625,7 @@
       "http": 200,
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.cassetta-postale-online-50207.cassetta-postale-online.html",
       "pages": [
+        "ho-ricevuto-una-lettera.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html"
@@ -8919,6 +8919,7 @@
       "http": 200,
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.stato-di-una-pratica-o-di-una-domanda.html",
       "pages": [
+        "ho-ricevuto-una-lettera.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "pensione-invalidita.html"
@@ -9919,8 +9920,9 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
@@ -9928,8 +9930,9 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-terapia-diabete-tipo2",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.iss.it/-/snlg-terapia-diabete-tipo2",
       "pages": [
         "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
@@ -11264,18 +11267,16 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art546",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art546",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art617",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art617",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html",
         "debiti-guida-06-fermo-pignoramento.html"
@@ -12636,9 +12637,8 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
