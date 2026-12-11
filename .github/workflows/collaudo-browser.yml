@@ -71,6 +71,8 @@ jobs:
           fi
       - name: Test dei calcoli della rubrica Spendere meno, vivere meglio
         run: node --test scripts/test-risparmio.cjs
+      - name: Test guida agenti AI, smartphone emulato e lettura offline
+        run: node scripts/collaudo-agenti-ai.cjs
       - name: Test browser e lettura offline della rubrica Spendere meno, vivere meglio
         run: node scripts/collaudo-risparmio.cjs
       - name: Test browser responsive, WCAG automatizzati, sincronizzazione e offline
@@ -83,7 +85,10 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: collaudo-browser-${{ github.run_id }}
-          path: monitoraggio/ultimo-collaudo-browser.json
+          path: |
+            monitoraggio/ultimo-collaudo-browser.json
+            monitoraggio/ultimo-collaudo-agenti-ai.json
+            monitoraggio/agenti-ai-schermate/*.png
       - name: Archivia risultati con controlli non superati espliciti
         if: always() && github.ref == 'refs/heads/main'
         run: |
