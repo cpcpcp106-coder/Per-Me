@@ -108,8 +108,9 @@ async function checkLayout(page, label){
     await app.evaluate(()=>navigator.serviceWorker.ready);
     await app.waitForFunction(()=>!!navigator.serviceWorker.controller);
     await context.setOffline(true);await app.reload({waitUntil:'domcontentloaded'});
-    await app.locator('#search').fill('Agenti AI: dal primo incarico');
-    await app.locator('.guide-card').filter({hasText:'Agenti AI: dal primo incarico al risultato controllato'}).click();
+    // L'app riapre direttamente la guida indicata nell'hash, anche senza rete.
+    await app.locator('#reader-title').waitFor({state:'visible'});
+    assert.equal(await app.locator('#reader-title').innerText(),'Agenti AI: dal primo incarico al risultato controllato');
     assert.equal(await app.locator('#reader-content').innerText(),content);
     assert.match(await app.locator('#reader-warning').innerText(),/offline/i);
     record('Nuova guida sincronizzata e riaperta nella PWA senza rete',{lessons:21,instructions:8,identicalText:true});
