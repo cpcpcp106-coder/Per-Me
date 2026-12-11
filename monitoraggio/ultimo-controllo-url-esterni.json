@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-11T07:26:06.671413+00:00",
+  "date_utc": "2026-12-11T07:35:25.066566+00:00",
   "scope": {
-    "pages": 200,
-    "unique_external_urls": 1189,
-    "occurrences": 3684
+    "pages": 201,
+    "unique_external_urls": 1200,
+    "occurrences": 3702
   },
   "counts": {
-    "raggiungibile": 998,
-    "non_verificato_trasporto": 40,
+    "raggiungibile": 1013,
+    "non_verificato_trasporto": 37,
     "bloccato_o_riservato": 148,
-    "errore_http": 3
+    "errore_http": 2
   },
   "results": [
     {
@@ -1293,6 +1293,15 @@
       ]
     },
     {
+      "url": "https://europa.eu/youreurope/business/growing/protecting-intellectual-property/copyright/index_it.htm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://europa.eu/youreurope/business/growing/protecting-intellectual-property/copyright/index_it.htm",
+      "pages": [
+        "agenti-ai-incarichi-risultati.html"
+      ]
+    },
+    {
       "url": "https://europa.eu/youreurope/citizens/consumers/shopping/pricing-payments/index_it.htm",
       "status": "raggiungibile",
       "http": 200,
@@ -1549,6 +1558,42 @@
       ]
     },
     {
+      "url": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
+      "pages": [
+        "agenti-ai-incarichi-risultati.html"
+      ]
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+      "pages": [
+        "agenti-ai-incarichi-risultati.html"
+      ]
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt",
+      "pages": [
+        "agenti-ai-incarichi-risultati.html"
+      ]
+    },
+    {
+      "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt",
+      "pages": [
+        "agenti-ai-incarichi-risultati.html"
+      ]
+    },
+    {
       "url": "https://help.openai.com/it-it/articles/7730893-data-controls-in-chatgpt",
       "status": "raggiungibile",
       "http": 200,
@@ -1581,9 +1626,8 @@
     },
     {
       "url": "https://help.openai.com/it-it/articles/9237897-searching-the-web-with-chatgpt",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://help.openai.com/it-it/articles/9237897-searching-the-web-with-chatgpt",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "tutor-ai.html"
       ]
@@ -2172,6 +2216,7 @@
         "acquisti-garanzia-prodotto-difettoso.html",
         "acquisti-recesso-resi-rimborsi.html",
         "agenda-personale.html",
+        "agenti-ai-incarichi-risultati.html",
         "agevolazioni-diritti.html",
         "agevolazioni-guida-01-isee-corrente.html",
         "agevolazioni-guida-02-bonus-sociali.html",
@@ -2423,6 +2468,15 @@
       ]
     },
     {
+      "url": "https://learn.chatgpt.com/docs/working-with-agents",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://learn.chatgpt.com/docs/working-with-agents",
+      "pages": [
+        "agenti-ai-incarichi-risultati.html"
+      ]
+    },
+    {
       "url": "https://lesaffre.it/faq/",
       "status": "raggiungibile",
       "http": 200,
@@ -2487,7 +2541,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1674006331:1796973918558430",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1612610994:1796974474749855",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -2587,6 +2641,15 @@
       ]
     },
     {
+      "url": "https://openai.com/safety/prompt-injections/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://openai.com/safety/prompt-injections/",
+      "pages": [
+        "agenti-ai-incarichi-risultati.html"
+      ]
+    },
+    {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/dupuytrens-disease/",
       "status": "raggiungibile",
       "http": 200,
@@ -2608,8 +2671,9 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/trigger-finger/",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.orthoinfo.org/bodypart/hand-wrist/trigger-finger/",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -3550,6 +3614,7 @@
         "acquisti-garanzia-prodotto-difettoso.html",
         "acquisti-recesso-resi-rimborsi.html",
         "agenda-personale.html",
+        "agenti-ai-incarichi-risultati.html",
         "agevolazioni-diritti.html",
         "agevolazioni-guida-01-isee-corrente.html",
         "agevolazioni-guida-02-bonus-sociali.html",
@@ -5763,8 +5828,9 @@
     },
     {
       "url": "https://www.carrefour.it/p/lenticchie-800-g/8020204325749.html",
-      "status": "errore_http",
-      "http": 502,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.carrefour.it/p/lenticchie-800-g/8020204325749.html",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
       ]
@@ -6767,7 +6833,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=0a8c5fee-0a17-4214-a445-2016556558b2&ssb=41912206406&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=ddfce4c4-dcxq-4e9d-b139-06d2e47e6f12&ssk=botmanager_support@radware.com&ssm=28999312608522199108999750781534&ssn=384a5466866f78a47520e6cbf11cebaaf24a5d519304-674b-4d71-a53d86&sso=c7eb3c80-193ed22f5aa18aec95a1273c7ca24781378e3144627fb416&ssp=12337434441796935398179691095688670&ssq=18915797394736800858273947994764219835987&ssr=MTMuODMuMTYyLjM1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwN2M1YmZmOGQtNjQ3ZS00ZWE4LTgzM2ItZDZjMzZhYmQ1YmJmMS0xNzk2OTczOTQ3MzI0MC0wMTE3ZGRhMmYyYzM0OGQwMDYwMTAiLCJfX3V6bWYiOiI3ZjkwMDA1ZDUxOTMwNC02NzRiLTRkNzEtYWM4MC0xOTNlZDIyZjVhYTExLTE3OTY5NzM5NDczMjQwLTAwNTg4NmZlNzk3MzNhZTI1ZGExMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=4fd096de-206d-4d1a-aef2-909ef98d7956&ssb=08239226582&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=77dbb497-dcxq-4312-973c-4abdddcdef54&ssk=botmanager_support@radware.com&ssm=17694245742517495103782079024402&ssn=327f4b71240193001bba9f0d541503b42a2a717265c2-7430-4db6-aa49af&sso=d4710e4d-8542712619297998597a87d97ce5e4a4f1e726772b035e79&ssp=61735613901796963453179695038050545&ssq=32342337449945656486774499132219580697815&ssr=MjAuODAuMTY1Ljc1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA3MTcyNjVjMi03NDMwLTRkYjYtYWU0ZC04NTQyNzEyNjE5MjkxLTE3OTY5NzQ0OTk1MDMwLTAwNTU1ZDZiZGMyYmM3MWE4MzYxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDRmNDdhZmU2LWM0Y2MtNGY5My04ZjY1LTExNGM1ZmFiMjc0YTEtMTc5Njk3NDQ5OTUwMzAtMDExOWRlODRhN2UyM2U3MDRkZTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -6825,6 +6891,9 @@
         "acquisti-recesso-resi-rimborsi.html",
         "agenda-personale.html",
         "agenda-personale.html",
+        "agenti-ai-incarichi-risultati.html",
+        "agenti-ai-incarichi-risultati.html",
+        "agenti-ai-incarichi-risultati.html",
         "agevolazioni-diritti.html",
         "agevolazioni-diritti.html",
         "agevolazioni-diritti.html",
@@ -7377,6 +7446,24 @@
       "pages": [
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html",
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html"
+      ]
+    },
+    {
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10262105",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10262105",
+      "pages": [
+        "agenti-ai-incarichi-risultati.html"
+      ]
+    },
+    {
+      "url": "https://www.garanteprivacy.it/home/principi-fondamentali-del-trattamento",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.garanteprivacy.it/home/principi-fondamentali-del-trattamento",
+      "pages": [
+        "agenti-ai-incarichi-risultati.html"
       ]
     },
     {
@@ -9695,6 +9782,7 @@
         "acquisti-garanzia-prodotto-difettoso.html",
         "acquisti-recesso-resi-rimborsi.html",
         "agenda-personale.html",
+        "agenti-ai-incarichi-risultati.html",
         "agevolazioni-diritti.html",
         "agevolazioni-guida-01-isee-corrente.html",
         "agevolazioni-guida-02-bonus-sociali.html",
@@ -11267,16 +11355,18 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art546",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art546",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art617",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art617",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html",
         "debiti-guida-06-fermo-pignoramento.html"
@@ -12637,8 +12727,9 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
@@ -12716,6 +12807,15 @@
       ]
     },
     {
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "pages": [
+        "agenti-ai-incarichi-risultati.html"
+      ]
+    },
+    {
       "url": "https://www.who.int/en/news-room/fact-sheets/detail/healthy-diet",
       "status": "raggiungibile",
       "http": 200,
@@ -12775,6 +12875,15 @@
       ]
     },
     {
+      "url": "https://www.wipo.int/en/web/copyright/protection",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.wipo.int/en/web/copyright/protection",
+      "pages": [
+        "agenti-ai-incarichi-risultati.html"
+      ]
+    },
+    {
       "url": "https://www.youtube.com/channel/UCGFgsGZim9m740jTrlQeanw",
       "status": "raggiungibile",
       "http": 200,
@@ -12784,6 +12893,7 @@
         "acquisti-garanzia-prodotto-difettoso.html",
         "acquisti-recesso-resi-rimborsi.html",
         "agenda-personale.html",
+        "agenti-ai-incarichi-risultati.html",
         "agevolazioni-diritti.html",
         "agevolazioni-guida-01-isee-corrente.html",
         "agevolazioni-guida-02-bonus-sociali.html",

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-11T07:21:23.383Z",
+  "checked_at_utc": "2026-12-11T07:30:50.119Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 190,
+        "count": 191,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 190,
+        "checked": 191,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 190,
+        "checked": 191,
         "failed": [],
         "errors": []
       }
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "178 pagine salvate per la lettura offline · controllo online 11 dic, 07:22.",
+        "status": "179 pagine salvate per la lettura offline · controllo online 11 dic, 07:32.",
         "stored": {
-          "guides": 178,
-          "updated": "2026-12-11T07:22:58.800Z",
-          "bytes": 3368745,
+          "guides": 179,
+          "updated": "2026-12-11T07:32:22.273Z",
+          "bytes": 3419490,
           "includesNew09": true
         }
       }
@@ -177,7 +177,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 178
+        "count": 179
       }
     },
     {
@@ -637,6 +637,12 @@
       "page": "agenda-personale.html",
       "violations": [],
       "passes": 30,
+      "incomplete": 2
+    },
+    {
+      "page": "agenti-ai-incarichi-risultati.html",
+      "violations": [],
+      "passes": 27,
       "incomplete": 2
     },
     {
