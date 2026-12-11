@@ -49,6 +49,7 @@ async function checkLayout(page, label){
     const page=await context.newPage();
     const errors=[];page.on('pageerror',error=>errors.push(String(error)));
     assert.equal((await page.goto(base+file)).status(),200);
+    await page.locator('.perme-lettura').waitFor({state:'visible'});
     assert.equal(await page.locator('h1').count(),1);
     assert.equal(await page.locator('section.lab').count(),7);
     assert.equal(await page.locator('h3').filter({hasText:/^Lezione /}).count(),21);
@@ -62,6 +63,13 @@ async function checkLayout(page, label){
       await page.screenshot({path:path.join(output,'guida-'+width+'.png')});
     }
     await page.setViewportSize({width:320,height:900});
+    assert.equal(await page.locator('#bigger-text').isVisible(),false);
+    for(let i=0;i<4;i++)await page.getByRole('button',{name:'Ingrandisci la dimensione del testo',exact:true}).click();
+    assert.ok(parseFloat(await page.locator('.article').evaluate(e=>getComputedStyle(e).fontSize))>=43.9);
+    await checkLayout(page,'Comando condiviso: corpo del testo al 200% su 320px');
+    await page.getByRole('button',{name:'Normale: ripristina la dimensione iniziale del testo',exact:true}).click();
+    // Se il componente condiviso non è disponibile, restano utilizzabili i comandi locali.
+    await page.locator('.perme-lettura').evaluate(e=>e.remove());
     for(let i=0;i<4;i++)await page.locator('#bigger-text').click();
     assert.equal(await page.locator('.article').evaluate(e=>getComputedStyle(e).fontSize),'30px');
     await checkLayout(page,'Testo a 30px su 320px');
