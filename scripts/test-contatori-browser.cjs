@@ -258,10 +258,11 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
   await panelCtx.route('**/api/v1/get/**',route=>{
     if(offline)return route.abort();
     const key=route.request().url();
-    const value=key.includes('origine-instagram')?13:
+    const value=key.includes('instagram-profilo')?4:key.includes('instagram-storia')?2:
+      key.includes('origine-instagram')?13:
       key.includes('origine-pinterest')?17:
       key.includes('canale-whatsapp')?8:key.includes('origine-whatsapp')?21:101;
-    return route.fulfill({status:missingInstagram&&/origine-(instagram|pinterest)/.test(key)?404:200,
+    return route.fulfill({status:missingInstagram&&/(?:origine-(instagram|pinterest)|instagram-(profilo|storia))/.test(key)?404:200,
       contentType:'application/json',headers:{'Access-Control-Allow-Origin':'*'},
       body:JSON.stringify({value})});
   });
@@ -307,9 +308,42 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
       }
     }
     await links.close();
+    const entry=await panelCtx.newPage();
+    await entry.goto(base+'instagram.html?utm_source=instagram&utm_medium=profile&utm_campaign=instagram_perme_20261211',{waitUntil:'networkidle'});
+    for(const width of [320,390,768]){
+      await entry.setViewportSize({width,height:844});
+      const state=await entry.evaluate(()=>({
+        width:innerWidth,scrollWidth:document.documentElement.scrollWidth,
+        choices:[...document.querySelectorAll('.instagram-choices a')].map(a=>{
+          const r=a.getBoundingClientRect(),style=getComputedStyle(a),u=new URL(a.href);
+          return {height:r.height,left:r.left,right:r.right,font:parseFloat(style.fontSize),
+            source:u.searchParams.get('utm_source'),medium:u.searchParams.get('utm_medium'),
+            campaign:u.searchParams.get('utm_campaign')};
+        })
+      }));
+      row('instagram_entry_width_'+width,state.scrollWidth<=state.width+1&&state.choices.length===3&&
+        state.choices.every(c=>c.height>=56&&c.left>=0&&c.right<=state.width+1&&c.font>=18&&
+          c.source==='instagram'&&c.medium==='profile'&&c.campaign==='instagram_perme_20261211'),state);
+      await entry.evaluate(()=>document.documentElement.style.fontSize=
+        (parseFloat(getComputedStyle(document.documentElement).fontSize)*2)+'px');
+      row('instagram_entry_text_200_'+width,await entry.evaluate(()=>
+        document.documentElement.scrollWidth<=innerWidth+1),{width});
+      await entry.evaluate(()=>document.documentElement.style.removeProperty('font-size'));
+    }
+    await entry.locator('.instagram-photo img').scrollIntoViewIfNeeded();
+    row('instagram_entry_photo',await entry.locator('.instagram-photo img').evaluate(img=>
+      img.decode().then(()=>img.naturalWidth>0)),{});
+    await entry.getByRole('link',{name:'Calcola la tua spesa',exact:false}).click();
+    const calculatorUrl=new URL(entry.url());
+    row('instagram_entry_to_calculator',calculatorUrl.pathname.endsWith('/strumenti/costo-spesa-settimanale.html')&&
+      calculatorUrl.searchParams.get('utm_source')==='instagram'&&calculatorUrl.searchParams.get('utm_medium')==='profile'&&
+      await entry.locator('script[src*="analytics.js"]').count()===1,{});
+    await entry.close();
     const panel=await panelCtx.newPage();
     await panel.goto(base+'contatori-personali/',{waitUntil:'networkidle'});
     row('social_panel_values',await panel.locator('#instagram').innerText()==='13'&&
+      await panel.locator('#instagram-profilo').innerText()==='4'&&
+      await panel.locator('#instagram-storia').innerText()==='2'&&
       await panel.locator('#pinterest').innerText()==='17'&&
       await panel.locator('#whatsapp').innerText()==='21'&&
       await panel.locator('#whatsapp-canale').innerText()==='8',{});
@@ -322,6 +356,8 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
     await panel.locator('#refresh').click();
     await panel.waitForFunction(()=>!document.getElementById('refresh').disabled);
     row('new_counter_404_is_unavailable',await panel.locator('#instagram').innerText()==='—'&&
+      await panel.locator('#instagram-profilo').innerText()==='N/D'&&
+      await panel.locator('#instagram-storia').innerText()==='N/D'&&
       await panel.locator('#pinterest').innerText()==='—',{});
     missingInstagram=false;
     await panel.locator('#refresh').click();
@@ -334,14 +370,24 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
     await panel.reload({waitUntil:'domcontentloaded'});
     await panel.waitForFunction(()=>document.getElementById('status').textContent.includes('Impossibile aggiornare'));
     row('counter_offline_shell_and_saved_values',await panel.locator('#instagram').innerText()==='13'&&
+      await panel.locator('#instagram-profilo').innerText()==='4'&&
+      await panel.locator('#instagram-storia').innerText()==='2'&&
       await panel.locator('#pinterest').innerText()==='17'&&
       await panel.locator('#whatsapp-canale').innerText()==='8',{});
     await panelCtx.setOffline(false);offline=false;
     await panel.goto(base+'contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html',{
       waitUntil:'networkidle'});
     row('legacy_panel_social_values',await panel.locator('#instagram').innerText()==='13'&&
+      await panel.locator('#instagram-profilo').innerText()==='4'&&
+      await panel.locator('#instagram-storia').innerText()==='2'&&
       await panel.locator('#pinterest').innerText()==='17'&&
       await panel.locator('#whatsapp-canale').innerText()==='8',{});
+    missingInstagram=true;
+    await panel.locator('#refresh').click();
+    await panel.waitForFunction(()=>!document.getElementById('refresh').disabled);
+    row('legacy_panel_instagram_details_404',
+      (await panel.locator('#instagram-profilo').innerText()).startsWith('N/D')&&
+      (await panel.locator('#instagram-storia').innerText()).startsWith('N/D'),{});
     row('panels_never_increment',panelHits===0,{panelHits});
   }finally{
     await panelCtx.close();await new Promise(resolve=>server.close(resolve));

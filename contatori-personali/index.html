@@ -56,6 +56,8 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
  <p class="period">Conteggi per provenienza dal 23 ottobre 2026. WhatsApp dal 15 novembre; Instagram e dettaglio dei link del canale WhatsApp dal 20 novembre; Pinterest dal 22 novembre 2026.</p>
  <div class="origin-row"><span>Facebook</span><output id="facebook" aria-live="polite">—</output></div>
  <div class="origin-row"><span>Instagram</span><output id="instagram" aria-live="polite">—</output></div>
+ <div class="origin-row origin-detail"><span>Di cui dai link del profilo</span><output id="instagram-profilo" aria-live="polite">N/D</output></div>
+ <div class="origin-row origin-detail"><span>Di cui dai link delle Storie</span><output id="instagram-storia" aria-live="polite">N/D</output></div>
  <div class="origin-row"><span>Pinterest</span><output id="pinterest" aria-live="polite">—</output></div>
  <div class="origin-row"><span>WhatsApp, totale</span><output id="whatsapp" aria-live="polite">—</output></div>
  <div class="origin-row origin-detail"><span>Di cui dai link del canale</span><output id="whatsapp-canale" aria-live="polite">—</output></div>
@@ -70,9 +72,10 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
  <p><strong>Attenzione:</strong> il totale delle aperture non misura i lettori reali. Può includere nostre prove, sessioni automatiche e visite ripetute; non sappiamo quante aperture siano di persone esterne.</p><p>Leggere questo pannello non aumenta i contatori.</p>
  <p><strong>Installazioni e primi avvii:</strong> sono due segnali distinti, da non sommare. Il primo avvio osservato può riguardare app già installate e viene rilevato una volta per archivio locale conservato. Un trattino indica un dato non disponibile, non zero.</p>
  <p><strong>Provenienze indicative:</strong> Facebook, Instagram, Pinterest, WhatsApp e Google vengono riconosciuti dal sito di partenza o dai parametri del collegamento. Se un'app o un browser non comunica la provenienza e il link non è contrassegnato, l'apertura finisce nella voce «Diretto o origine sconosciuta». «Google» non indica necessariamente un clic da ricerca organica.</p>
+ <p><strong>Dettagli Instagram dall’attivazione dell’11 dicembre 2026:</strong> profilo e Storie sono già compresi nel totale Instagram e non vanno sommati. Riconoscono i link preparati per quei percorsi, anche se inoltrati, senza ricostruire gli accessi precedenti. N/D significa dato non disponibile, non zero.</p>
  <p><strong>Pinterest dal 22 novembre 2026:</strong> conta le aperture riconosciute dei link alle guide, anche se inoltrati altrove. Non misura le visualizzazioni o i salvataggi dei post su Pinterest e non recupera le aperture precedenti, già classificate in altre voci.</p>
  <p><strong>WhatsApp, totale</strong> comprende chat, condivisioni, Stato e canale quando riconoscibili. Il dettaglio «Di cui dai link del canale» è già compreso nel totale WhatsApp: non va sommato di nuovo. Riconosce i link preparati per il canale, anche quando vengono inoltrati altrove.</p>
- <p>I nuovi conteggi non ricostruiscono gli accessi passati e non misurano follower, iscritti o visualizzazioni dei post. Totale, provenienza e dettaglio del canale richiedono registrazioni separate: i numeri possono differire se una richiesta fallisce.</p>
+ <p>I nuovi conteggi non ricostruiscono gli accessi passati e non misurano follower, iscritti o visualizzazioni dei post. Totale, provenienza e dettagli dei link richiedono registrazioni separate: i numeri possono differire se una richiesta fallisce.</p>
  <p>Per vedere gli aggiornamenti serve Internet. Se la connessione manca, vengono mostrati soltanto gli ultimi valori salvati sul dispositivo, quando disponibili.</p>
  <p><strong>Nuova serie dal 18 ottobre 2026:</strong> i contatori del precedente fornitore sono attualmente irraggiungibili e non vengono sommati o stimati. Il servizio alternativo è quello utilizzato anche per le stelle; come ogni servizio web esterno può trattare dati tecnici di rete.</p>
  <p>Questa pagina non compare nella navigazione pubblica di Per Me. I conteggi restano però tecnicamente accessibili tramite il servizio esterno senza password.</p>
@@ -89,6 +92,8 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
   ['primo-avvio','perme-primi-avvii-autonomi-v1','primi-avvii'],
   ['origine-facebook','perme-origine-facebook-dal-20261023-43bcc26da793','facebook'],
   ['origine-instagram','perme-origine-instagram-dal-20261120-43bcc26da793','instagram'],
+  ['instagram-profilo','perme-instagram-profilo-dal-20261211-43bcc26da793','instagram-profilo'],
+  ['instagram-storia','perme-instagram-storia-dal-20261211-43bcc26da793','instagram-storia'],
   ['origine-pinterest','perme-origine-pinterest-dal-20261122-43bcc26da793','pinterest'],
   ['origine-whatsapp','perme-origine-whatsapp-dal-20261115-43bcc26da793','whatsapp'],
   ['canale-whatsapp','perme-canale-whatsapp-dal-20261120-43bcc26da793','whatsapp-canale'],
@@ -128,7 +133,7 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),14000);
    try{
     const resp=await fetch(endpoint,{method:'GET',mode:'cors',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:controller.signal});
-    if(resp.status===404){numbers[id]=null;$(id).textContent='—';return 'missing';}
+    if(resp.status===404){numbers[id]=null;$(id).textContent=id.startsWith('instagram-')?'N/D':'—';return 'missing';}
     if(!resp.ok)throw Error('HTTP '+resp.status);
     const data=await resp.json(),raw=data.value;
     if(typeof raw!=='number' && !(typeof raw==='string' && /^\d+$/.test(raw)))throw Error('Conteggio non valido');
@@ -141,7 +146,7 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
   const missing=results.filter(x=>x.status==='fulfilled'&&x.value==='missing').length;
   if(!errors){
    const at=new Date().toISOString();
-   $('status').textContent=missing?'Contatori non trovati (HTTP 404): '+missing+'. Il trattino non equivale a zero.':'Aggiornato alle '+new Date(at).toLocaleString('it-IT')+'.';
+   $('status').textContent=missing?'Contatori non trovati (HTTP 404): '+missing+'. N/D e il trattino non equivalgono a zero.':'Aggiornato alle '+new Date(at).toLocaleString('it-IT')+'.';
    try{localStorage.setItem(storedKey,JSON.stringify({...numbers,at}));}catch(_){}
   }else{
    $('status').textContent='Impossibile aggiornare '+(errors===items.length?'tutti i contatori.':errors+' contatori.')

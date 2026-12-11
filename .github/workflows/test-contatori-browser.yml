@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - 'scripts/test-contatori-browser.cjs'
+      - 'scripts/test-origini-contatori.cjs'
+      - 'instagram.html'
+      - 'strumenti/costo-spesa-settimanale.html'
       - '.github/workflows/test-contatori-browser.yml'
       - 'analytics.js'
       - 'contatori-personali/**'
@@ -19,6 +22,9 @@ on:
     branches: [main]
     paths:
       - 'scripts/test-contatori-browser.cjs'
+      - 'scripts/test-origini-contatori.cjs'
+      - 'instagram.html'
+      - 'strumenti/costo-spesa-settimanale.html'
       - '.github/workflows/test-contatori-browser.yml'
       - 'analytics.js'
       - 'contatori-personali/**'

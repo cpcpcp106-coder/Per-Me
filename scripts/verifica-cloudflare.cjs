@@ -15,6 +15,9 @@ const pages = fs.readdirSync(root).filter(name =>
   name.endsWith('.html') && !name.startsWith('google') && !skip.has(name)
 );
 pages.push(...fs.readdirSync(path.join(root, 'app')).filter(name => name.endsWith('.html')).map(name => 'app/' + name));
+// Destinazione diretta delle Storie Instagram: deve registrare anche l'ingresso
+// che non passa dalla home o dalla pagina dei collegamenti del profilo.
+pages.push('strumenti/costo-spesa-settimanale.html');
 // Il calcolatore tratta dati finanziari nel browser e non usa tracciamento.
 const calculator = 'calcolatore-pensione-italia-estero.html';
 const excluded = [];
