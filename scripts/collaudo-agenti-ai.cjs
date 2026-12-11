@@ -50,6 +50,13 @@ async function checkLayout(page, label){
     const errors=[];page.on('pageerror',error=>errors.push(String(error)));
     assert.equal((await page.goto(base+file)).status(),200);
     await page.locator('.perme-lettura').waitFor({state:'visible'});
+    await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
+    const accessibility=await page.evaluate(async()=>{
+      const result=await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}});
+      return result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}));
+    });
+    assert.deepEqual(accessibility,[],'Controllo automatico accessibilità della guida');
+    record('Accessibilità automatizzata axe WCAG',{violations:0,notACertification:true});
     assert.equal(await page.locator('h1').count(),1);
     assert.equal(await page.locator('section.lab').count(),7);
     assert.equal(await page.locator('h3').filter({hasText:/^Lezione /}).count(),21);
