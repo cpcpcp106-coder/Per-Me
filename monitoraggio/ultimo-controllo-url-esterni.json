@@ -1,5 +1,5 @@
 {
-  "date_utc": "2026-12-12T08:13:59.958855+00:00",
+  "date_utc": "2026-12-12T08:18:23.434060+00:00",
   "scope": {
     "pages": 202,
     "unique_external_urls": 1200,
@@ -8,8 +8,8 @@
   "counts": {
     "raggiungibile": 1004,
     "bloccato_o_riservato": 143,
-    "non_verificato_trasporto": 51,
-    "errore_http": 2
+    "non_verificato_trasporto": 52,
+    "errore_http": 1
   },
   "results": [
     {
@@ -407,8 +407,9 @@
     },
     {
       "url": "https://conciliaweb.agcom.it/conciliaweb/cliente/index.htm?lang=it",
-      "status": "errore_http",
-      "http": 502,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://conciliaweb.agcom.it/conciliaweb/cliente/index.htm?lang=it",
       "pages": [
         "debiti-guida-07-banche-bollette.html"
       ]
@@ -1220,7 +1221,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
@@ -1229,7 +1230,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1238,7 +1239,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
@@ -1248,7 +1249,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "pages": [
         "dieta-mediterranea-scientifica.html"
@@ -1257,7 +1258,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1266,7 +1267,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -1275,7 +1276,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "pages": [
         "pizza-napoletana-con-licoli.html",
@@ -1285,7 +1286,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "pages": [
         "pizza-napoletana-con-licoli.html"
@@ -2542,7 +2543,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1597632605:1797063200025091",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1209881483:1797063469606830",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -2672,9 +2673,8 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/trigger-finger/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.orthoinfo.org/bodypart/hand-wrist/trigger-finger/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -6832,7 +6832,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=b27688a5-5caf-4b8a-a76f-aba0268f6d54&ssb=81423221658&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=cef0843e-dcxq-4938-ba0e-317df397a7f8&ssk=botmanager_support@radware.com&ssm=21608539916186269105378870131904&ssn=5e3abaa89b7ce296e18b719948f9cb45cad1be5e54cd-e558-46e6-b95511&sso=2321f849-ca6763ddaff7b99feb7a03388dbb7334fd2e0e34811b1d54&ssp=22507715071797036703179706087562031&ssq=26447366322111873047363221243602138294573&ssr=MTcyLjEzNC4yMTkuMTk3&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwY2YxMTZmNzktMWI0Ni00OTA3LWI2ODQtNDA2YThiMjBjZWEzMS0xNzk3MDYzMjIxMzE3MC0wMTExOTc1YWY4OWNlN2YwNzgyMTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGJlNWU1NGNkLWU1NTgtNDZlNi1iODQ5LWNhNjc2M2RkYWZmNzEtMTc5NzA2MzIyMTMxNzAtMDA1MTI0ZTlmZTE3NGJjMTJmYzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=6e779351-3474-4f10-9d51-b6990f9a7098&ssb=05084281286&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=087888d0-dcxq-463d-9525-165d633f797f&ssk=botmanager_support@radware.com&ssm=39850695790703204101615651088453&ssn=9f579a9b1b2fe39c5aceff8d5eb05f3934333720de2c-bd1f-48d4-98f504&sso=9432820f-ace92354b0986632929bc2a1e766254a6067f795e063cf3b&ssp=50969169351797032082179703828224652&ssq=48428636348633444519563486869135934473970&ssr=NTEuOC4xNDYuMjA5&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNzc2NWFmNTItNzQzOC00Y2UyLTk1YzUtYWQ4MjQwYjkyM2ZjMS0xNzk3MDYzNDg2NDM4MC0wMTE0Zjk5NjRmMDhhZTY1Nzk3MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDM3MjBkZTJjLWJkMWYtNDhkNC05MjBmLWFjZTkyMzU0YjA5ODEtMTc5NzA2MzQ4NjQzODAtMDA1MDIxZGJmZjUyYjZlZmJmZjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -10012,9 +10012,8 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
@@ -12743,8 +12742,9 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
       "pages": [
         "tutor-ai.html"
       ]

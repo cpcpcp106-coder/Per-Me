@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-12T08:09:50.805Z",
+  "checked_at_utc": "2026-12-12T08:14:27.079Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -159,10 +159,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "179 pagine salvate per la lettura offline · controllo online 12 dic, 08:11.",
+        "status": "179 pagine salvate per la lettura offline · controllo online 12 dic, 08:15.",
         "stored": {
           "guides": 179,
-          "updated": "2026-12-12T08:11:00.091Z",
+          "updated": "2026-12-12T08:15:42.831Z",
           "bytes": 3419490,
           "includesNew09": true
         }
@@ -1266,7 +1266,7 @@
     {
       "page": "gradimento.html",
       "violations": [],
-      "passes": 22,
+      "passes": 23,
       "incomplete": 0
     },
     {
