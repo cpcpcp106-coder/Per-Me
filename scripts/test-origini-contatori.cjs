@@ -59,14 +59,15 @@ test('Il canale WhatsApp mantiene totale e dettaglio, senza attribuzione Pintere
  assert.equal(result.hits.filter(u=>u.includes('origine-pinterest-')).length,0);
 });
 
-for(const [medium,detail] of [['profile','profilo'],['story','storia'],['%20PROFILE%20','profilo']])
+for(const [medium,detail] of [['profile','profilo'],['story','storia'],['%20PROFILE%20','profilo'],['channel','canale']])
 test('Instagram '+medium+': una visita, un totale e il solo dettaglio corretto',()=>{
  const result=simulate({query:'?utm_source=instagram&utm_medium='+medium+'&utm_campaign=instagram_perme_20261211'});
  assert.equal(result.hits.length,3);
  assert.equal(result.hits.filter(u=>u.includes('perme-visite-dal-')).length,1);
  assert.equal(result.hits.filter(u=>u.includes('perme-origine-instagram-')).length,1);
  assert.equal(result.hits.filter(u=>u.includes('perme-instagram-'+detail+'-')).length,1);
- assert.equal(result.hits.filter(u=>u.includes('perme-instagram-'+(detail==='profilo'?'storia':'profilo')+'-')).length,0);
+ for(const other of ['profilo','storia','canale'].filter(item=>item!==detail))
+  assert.equal(result.hits.filter(u=>u.includes('perme-instagram-'+other+'-')).length,0);
 });
 
 test('Il passaggio dalla pagina Instagram a una guida non aggiunge una seconda visita',()=>{
@@ -76,7 +77,7 @@ test('Il passaggio dalla pagina Instagram a una guida non aggiunge una seconda v
  assert.equal(next.hits.length,0);
 });
 
-for(const query of ['?utm_source=instagram&utm_medium=bio','?utm_source=instagram&utm_medium=channel','?utm_source=facebook&utm_medium=story','?utm_source=whatsapp&utm_medium=profile'])
+for(const query of ['?utm_source=instagram&utm_medium=bio','?utm_source=facebook&utm_medium=story','?utm_source=whatsapp&utm_medium=profile'])
 test('Nessun dettaglio Instagram assegnato a un medium o una provenienza diversi: '+query,()=>{
  const result=simulate({query});
  assert.equal(result.hits.length,2);

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Le guide viste su Instagram | Per Me</title>
-  <meta name="description" content="Apri subito gli strumenti di Per Me visti su Instagram: calcola la spesa, confronta i costi quotidiani e scopri il manuale sugli agenti AI. Gratis, senza registrazione.">
+  <meta name="description" content="Ritrova le guide di Per Me viste su Instagram: spesa, risparmio, agenti AI, agenda, lettere, menù e lettura senza Internet. Gratis, senza registrazione.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://cpcpcp106-coder.github.io/Per-Me/instagram.html">
   <link rel="icon" type="image/png" sizes="192x192" href="app/icon-192.png">
@@ -14,7 +14,8 @@
   <meta property="og:description" content="Spesa, risparmio e agenti AI: scegli lo strumento gratuito che ti serve.">
   <meta property="og:url" content="https://cpcpcp106-coder.github.io/Per-Me/instagram.html">
   <meta property="og:image" content="https://cpcpcp106-coder.github.io/Per-Me/assets/digitale-documenti-originale.webp">
-  <script defer src="analytics.js?v=4-20261211-ig"></script>
+  <script defer src="analytics.js?v=5-20261212-ig"></script>
+  <script defer src="instagram.js?v=1-20261212"></script>
   <style>
     .instagram-entry{font-size:max(20px,1.1rem);line-height:1.6}
     .instagram-entry header .top{justify-content:center;min-height:100px;padding-block:8px}
@@ -23,18 +24,25 @@
     .instagram-entry main.wrap{max-width:760px;padding-top:20px;padding-bottom:32px}
     .instagram-entry h1{font-size:clamp(1.7rem,6vw,2.1rem);line-height:1.25;margin:0 0 12px}
     .instagram-entry main p{margin:0 0 18px}
+    .instagram-entry h2{font-size:clamp(1.3rem,5vw,1.6rem);line-height:1.3;margin:28px 0 12px}
     .instagram-choices{display:grid;grid-template-columns:1fr;gap:12px;margin:0 0 26px}
     .instagram-choices a{font-size:max(20px,1.1rem)}
     .instagram-choices a,.instagram-choices a:visited,.instagram-choices a:hover,.instagram-choices a:focus-visible{display:flex;flex-direction:column;justify-content:center;min-height:74px;width:100%;padding:14px 18px;border:2px solid #234438;border-radius:10px;background:#234438;color:#fff;text-decoration:none;line-height:1.35;overflow-wrap:anywhere}
     .instagram-choices strong{font-size:max(22px,1.14rem)}
-    .instagram-choices span{margin-top:5px;font-size:max(19px,1rem)}
+    .instagram-choices span{margin-top:5px;font-size:max(20px,1rem)}
+    .instagram-secondary a,.instagram-secondary a:visited,.instagram-secondary a:hover,.instagram-secondary a:focus-visible{background:#fff;color:#234438}
     .instagram-choices a:focus-visible,.instagram-more a:focus-visible{outline:4px solid #9a5700;outline-offset:4px}
     .instagram-more{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 24px}
-    .instagram-more a,.instagram-more a:visited,.instagram-more a:hover,.instagram-more a:focus-visible{display:flex;align-items:center;justify-content:center;min-height:56px;width:100%;padding:12px 16px;border:2px solid #234438;border-radius:9px;background:#234438;color:#fff;font-size:1.08rem;font-weight:750;line-height:1.45;text-align:center;text-decoration:none;overflow-wrap:anywhere}
+    .instagram-more a,.instagram-more a:visited,.instagram-more a:hover,.instagram-more a:focus-visible{display:flex;align-items:center;justify-content:center;min-height:56px;width:100%;padding:12px 16px;border:2px solid #234438;border-radius:9px;background:#234438;color:#fff;font-size:max(20px,1.08rem);font-weight:750;line-height:1.45;text-align:center;text-decoration:none;overflow-wrap:anywhere}
     .instagram-photo{margin:24px 0 0}
     .instagram-photo img{display:block;width:100%;height:auto;border-radius:10px}
-    .instagram-photo figcaption{margin-top:8px;color:#30463c;font-size:1rem;line-height:1.5}
+    .instagram-photo figcaption{margin-top:8px;color:#30463c;font-size:max(20px,1rem);line-height:1.5}
     .instagram-entry main,.instagram-entry footer{overflow-wrap:anywhere;min-width:0}
+    .instagram-entry .footer-segui{font-size:max(20px,1rem);padding:0;margin:0 0 20px;border:0}
+    .instagram-entry .footer-segui>p{display:none}
+    .instagram-entry .footer-segui .segui-links{display:block}
+    .instagram-entry .footer-segui .segui-links a,.instagram-entry .footer-segui .segui-links a:visited,.instagram-entry .footer-segui .segui-links a:hover,.instagram-entry .footer-segui .segui-links a:focus-visible{min-height:48px;width:auto;padding:8px 0;border:0;background:transparent;color:#fff7e8!important;font-size:max(20px,1rem);font-weight:600;text-align:left;text-decoration:underline}
+    .instagram-entry .footer-info{font-size:max(20px,1rem)}
     @media(min-width:600px){.instagram-more a{width:auto;flex:1}}
   </style>
 </head>
@@ -45,22 +53,44 @@
     <h1>Le guide viste su Instagram</h1>
     <p>Scegli cosa vuoi fare. Le guide di Per Me sono gratuite e senza registrazione.</p>
     <nav class="instagram-choices" aria-label="Guide e strumenti visti su Instagram">
-      <a href="strumenti/costo-spesa-settimanale.html?utm_source=instagram&amp;utm_medium=profile&amp;utm_campaign=instagram_perme_20261211&amp;utm_content=spesa">
+      <a data-instagram-guide="spesa" data-perme-event="instagram-spesa" href="strumenti/costo-spesa-settimanale.html?utm_source=instagram&amp;utm_medium=profile&amp;utm_campaign=instagram_perme_20261212&amp;utm_content=spesa">
         <strong>Calcola la tua spesa</strong>
         <span>Quantità, confezioni e totale settimanale.</span>
       </a>
-      <a href="spendere-meno-vivere-meglio.html?utm_source=instagram&amp;utm_medium=profile&amp;utm_campaign=instagram_perme_20261211&amp;utm_content=risparmio">
+      <a data-instagram-guide="risparmio" data-perme-event="instagram-risparmio" href="spendere-meno-vivere-meglio.html?utm_source=instagram&amp;utm_medium=profile&amp;utm_campaign=instagram_perme_20261212&amp;utm_content=risparmio">
         <strong>Spendere meno, vivere meglio</strong>
         <span>Confronta telefono, spesa e bollette.</span>
       </a>
-      <a href="agenti-ai-incarichi-risultati.html?utm_source=instagram&amp;utm_medium=profile&amp;utm_campaign=instagram_perme_20261211&amp;utm_content=agenti_ai">
-        <strong>Usa gli agenti AI</strong>
+      <a data-instagram-guide="agenti_ai" data-perme-event="instagram-agenti-ai" href="agenti-ai-incarichi-risultati.html?utm_source=instagram&amp;utm_medium=profile&amp;utm_campaign=instagram_perme_20261212&amp;utm_content=agenti_ai">
+        <strong>Apri il manuale sugli agenti AI</strong>
         <span>Intelligenza artificiale: manuale e incarichi pronti.</span>
       </a>
     </nav>
+    <h2 id="altre-guide-instagram">Altre guide dei post</h2>
+    <nav class="instagram-choices instagram-secondary" aria-labelledby="altre-guide-instagram">
+      <a data-instagram-guide="agenda" data-perme-event="instagram-agenda" href="agenda-personale.html?utm_source=instagram&amp;utm_medium=profile&amp;utm_campaign=instagram_perme_20261212&amp;utm_content=agenda">
+        <strong>Organizza gli impegni nell’agenda</strong>
+        <span>Appuntamenti e scadenze da ritrovare sul tuo dispositivo.</span>
+      </a>
+      <a data-instagram-guide="lettere" data-perme-event="instagram-lettere" href="un-passo-alla-volta.html?utm_source=instagram&amp;utm_medium=profile&amp;utm_campaign=instagram_perme_20261212&amp;utm_content=lettere">
+        <strong>Una lettera poco chiara?</strong>
+        <span>Apri «Un passo alla volta» e scegli la comunicazione che non capisci.</span>
+      </a>
+      <a data-instagram-guide="menu" data-perme-event="instagram-menu" href="menu-mediterraneo-14-20-dicembre-2026.html?utm_source=instagram&amp;utm_medium=profile&amp;utm_campaign=instagram_perme_20261212&amp;utm_content=menu">
+        <strong>Menù mediterraneo 14–20 dicembre</strong>
+        <span>Ricette, quantità e lista della spesa per una persona.</span>
+      </a>
+      <a data-instagram-guide="offline" data-perme-event="instagram-offline" href="per-me-guide-offline-cerca-preferiti.html?utm_source=instagram&amp;utm_medium=profile&amp;utm_campaign=instagram_perme_20261212&amp;utm_content=offline">
+        <strong>Ritrova le guide senza Internet</strong>
+        <span>Salva prima i testi, poi cerca le guide e le preferite.</span>
+      </a>
+      <a data-instagram-guide="aiutami" data-perme-event="instagram-aiutami" href="aiutami-ad-aiutarti.html?utm_source=instagram&amp;utm_medium=profile&amp;utm_campaign=instagram_perme_20261212&amp;utm_content=aiutami">
+        <strong>Aiutami ad aiutarti</strong>
+        <span>Prepara una richiesta con passi concreti per una persona di fiducia.</span>
+      </a>
+    </nav>
     <nav class="instagram-more" aria-label="Altri accessi a Per Me">
-      <a href="./?utm_source=instagram&amp;utm_medium=profile&amp;utm_campaign=instagram_perme_20261211&amp;utm_content=tutte_le_guide">Tutte le guide</a>
-      <a href="https://www.facebook.com/PerMeGuide/" target="_blank" rel="noopener noreferrer">Pagina Facebook Per Me Guide</a>
+      <a data-instagram-guide="tutte_le_guide" href="./?utm_source=instagram&amp;utm_medium=profile&amp;utm_campaign=instagram_perme_20261212&amp;utm_content=tutte_le_guide">Tutte le guide</a>
     </nav>
     <figure class="instagram-photo">
       <img src="assets/digitale-documenti-originale.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Un uomo adulto usa il telefono accanto a un portatile e a cartelle ordinate.">

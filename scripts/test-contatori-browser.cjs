@@ -89,10 +89,12 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
     t=await contextWithMock();
     const page=await t.ctx.newPage();
     await page.goto(site+'index.html'+query,{waitUntil:'domcontentloaded',timeout:35000,...(referrer?{referer:referrer}:{})});
-    await awaitHits(t.hits,channel?3:2);
+    const instagramChannel=source==='instagram'&&new URLSearchParams(query.slice(1)).get('utm_medium')==='channel';
+    await awaitHits(t.hits,(channel||instagramChannel)?3:2);
     const count=t.hits.filter(u=>u.includes('perme-origine-'+source+'-dal-')).length;
     const channelHits=t.hits.filter(u=>u.includes('perme-canale-whatsapp-dal-20261120-')).length;
-    row('source_'+source+(channel?'_canale':''),t.hits.length===(channel?3:2)&&count===1&&channelHits===(channel?1:0),{hits:t.hits});
+    const instagramChannelHits=t.hits.filter(u=>u.includes('perme-instagram-canale-dal-20261212-')).length;
+    row('source_'+source+(channel||instagramChannel?'_canale':''),t.hits.length===((channel||instagramChannel)?3:2)&&count===1&&channelHits===(channel?1:0)&&instagramChannelHits===(instagramChannel?1:0),{hits:t.hits});
     await t.ctx.close();
   }
 
@@ -321,9 +323,9 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
             campaign:u.searchParams.get('utm_campaign')};
         })
       }));
-      row('instagram_entry_width_'+width,state.scrollWidth<=state.width+1&&state.choices.length===3&&
+      row('instagram_entry_width_'+width,state.scrollWidth<=state.width+1&&state.choices.length===8&&
         state.choices.every(c=>c.height>=56&&c.left>=0&&c.right<=state.width+1&&c.font>=18&&
-          c.source==='instagram'&&c.medium==='profile'&&c.campaign==='instagram_perme_20261211'),state);
+          c.source==='instagram'&&c.medium==='profile'&&c.campaign==='instagram_perme_20261212'),state);
       await entry.evaluate(()=>document.documentElement.style.fontSize=
         (parseFloat(getComputedStyle(document.documentElement).fontSize)*2)+'px');
       row('instagram_entry_text_200_'+width,await entry.evaluate(()=>

@@ -1,5 +1,125 @@
 <!doctype html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>Conteggi Per Me</title><link rel="icon" type="image/png" sizes="192x192" href="app/icon-192.png"><link rel="icon" type="image/png" sizes="512x512" href="app/icon-512.png"><link rel="apple-touch-icon" sizes="192x192" href="app/icon-192.png"><meta name="theme-color" content="#492d1e"><style>body{font:22px/1.5 system-ui,sans-serif;max-width:700px;padding:22px;margin:auto;color:#173027;background:#f5f7f3}h1{font-size:1.8rem}section{background:#fff;border:2px solid #2c4f3b;padding:20px;margin:20px 0;border-radius:12px}h2{font-size:1.15rem}img{display:block;max-width:100%;height:auto;min-height:34px}a{display:block;padding:16px;background:#234534;color:white;border-radius:10px;text-align:center;font-weight:700}.note{font-size:.8rem}.count-status{font-size:1rem;color:#173027;font-weight:650;line-height:1.5;min-height:34px;margin:12px 0 0}.count-status[hidden],.count-image[hidden]{display:none}.service-note{font-size:.82rem;line-height:1.45}.count-value{display:block;font-size:clamp(1.8rem,7vw,3.1rem);font-weight:800;overflow-wrap:anywhere;min-height:65px}.count-value.failed{font-size:1rem;line-height:1.6;font-weight:600}button{display:block;width:100%;padding:16px;background:#234534;color:white;border:0;border-radius:10px;font:inherit;font-weight:750;cursor:pointer}button:disabled{opacity:.75}button:focus-visible{outline:3px solid #9b5429;outline-offset:3px}#status{font-size:.8rem;min-height:34px}</style></head><body><h1>Per Me - Conteggi</h1><p>Conteggi degli eventi dal 18 ottobre 2026. Per aggiornarli serve Internet.</p><section><h2>Aperture registrate</h2><output id="visite" class="count-value" aria-live="polite">Caricamento…</output></section><section><h2>Eventi di installazione rilevati</h2><output id="installazioni" class="count-value" aria-live="polite">Caricamento…</output><p class="note">Segnali appinstalled, non dispositivi unici. Su Android il segnale può precedere il completamento.</p></section><section><h2>Primi avvii autonomi osservati</h2><output id="primi-avvii" class="count-value" aria-live="polite">Caricamento…</output><p class="note">Nuova serie dalla pubblicazione della correzione: comprende anche app già installate, una volta per archivio locale conservato. Non sommare agli eventi di installazione.</p></section><section><h2>Da dove arrivano le visite</h2><p>Instagram e dettaglio dei link del canale WhatsApp dal 20 novembre; Pinterest dal 22 novembre 2026.</p><h3>Facebook</h3><output id="facebook" class="count-value" aria-live="polite">Caricamento…</output><h3>Instagram</h3><output id="instagram" class="count-value" aria-live="polite">Caricamento…</output><h4>Di cui dai link del profilo Instagram</h4><output id="instagram-profilo" class="count-value" aria-live="polite">N/D</output><h4>Di cui dai link delle Storie Instagram</h4><output id="instagram-storia" class="count-value" aria-live="polite">N/D</output><p class="note">Dettagli dall’attivazione dell’11 dicembre 2026, già compresi nel totale Instagram: non sommarli. Riconoscono i link preparati per profilo e Storie, anche se inoltrati. Non ricostruiscono gli accessi passati. N/D indica un dato non disponibile, non zero.</p><h3>Pinterest</h3><output id="pinterest" class="count-value" aria-live="polite">Caricamento…</output><h3>WhatsApp, totale</h3><output id="whatsapp" class="count-value" aria-live="polite">Caricamento…</output><h3>Di cui dai link del canale</h3><output id="whatsapp-canale" class="count-value" aria-live="polite">Caricamento…</output><h3>Google</h3><output id="google" class="count-value" aria-live="polite">Caricamento…</output><h3>Altri siti e collegamenti</h3><output id="altri" class="count-value" aria-live="polite">Caricamento…</output><h3>Diretto o origine sconosciuta</h3><output id="sconosciuta" class="count-value" aria-live="polite">Caricamento…</output><p class="note">Il dettaglio del canale è già compreso in WhatsApp, totale. Riconosce i link preparati per il canale, anche se inoltrati altrove. Le provenienze sono indicative: servono un link contrassegnato o un sito di partenza riconoscibile. Pinterest riconosce le aperture dei link alle guide dal 22 novembre 2026, anche se inoltrati altrove. Non misurano follower, iscritti o visualizzazioni dei post e non ricostruiscono gli accessi passati.</p></section><button type="button" id="refresh">Aggiorna i conteggi</button><p id="status" role="status" aria-live="polite">Verifica del servizio in corso…</p><p class="note"><strong>Nuovo periodo di rilevazione:</strong> i conteggi precedenti al cambio di servizio non sono inclusi e non sono ancora recuperabili. I numeri indicano eventi registrati, non persone uniche. Leggere questa pagina non aumenta i valori. I dati sono consultabili presso il fornitore esterno, che può ricevere dati tecnici della connessione.</p>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <title>Conteggi Per Me</title>
+  <link rel="icon" type="image/png" sizes="192x192" href="app/icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="app/icon-512.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="app/icon-192.png">
+  <meta name="theme-color" content="#492d1e">
+  <style>
+    body{font:22px/1.55 system-ui,sans-serif;max-width:760px;padding:22px;margin:auto;color:#173027;background:#f5f7f3;overflow-wrap:anywhere}
+    h1{font-size:clamp(28px,6vw,36px);line-height:1.25}
+    section{background:#fff;border:2px solid #2c4f3b;padding:20px;margin:20px 0;border-radius:12px}
+    h2{font-size:26px;line-height:1.35}
+    h3,h4{font-size:22px;line-height:1.4;margin-bottom:8px}
+    a{display:block;min-height:52px;padding:16px;background:#234534;color:#fff;border-radius:10px;text-align:center;font-weight:700;overflow-wrap:anywhere}
+    .note,.service-note{font-size:20px;line-height:1.55}
+    .count-status{font-size:22px;color:#173027;font-weight:650;line-height:1.5;min-height:34px;margin:12px 0 0}
+    .count-status[hidden],.count-image[hidden]{display:none}
+    .count-value{display:block;font-size:clamp(32px,7vw,50px);font-weight:800;overflow-wrap:anywhere;min-height:65px}
+    .count-value.failed{font-size:20px;line-height:1.6;font-weight:600}
+    button{display:block;width:100%;min-height:56px;padding:16px;background:#234534;color:#fff;border:0;border-radius:10px;font:inherit;font-weight:750;cursor:pointer}
+    button:disabled{opacity:.75}
+    button:focus-visible,a:focus-visible{outline:3px solid #9b5429;outline-offset:3px}
+    #status{font-size:20px;min-height:34px}
+    @media(max-width:420px){body{padding:16px}section{padding:16px}}
+  </style>
+</head>
+<body>
+  <h1>Per Me — Conteggi</h1>
+  <p>Conteggi degli eventi dal 18 ottobre 2026. Per aggiornarli serve Internet.</p>
+
+  <section>
+    <h2>Aperture registrate</h2>
+    <output id="visite" class="count-value" aria-live="polite">Caricamento…</output>
+    <p class="note">Al massimo una registrazione tentata ogni 30 minuti per archivio del browser. Sono esclusi il browser del curatore, le aperture offline e l’uso come app autonoma. Non sono persone uniche.</p>
+  </section>
+  <section>
+    <h2>Eventi di installazione rilevati</h2>
+    <output id="installazioni" class="count-value" aria-live="polite">Caricamento…</output>
+    <p class="note">Segnali appinstalled, non dispositivi unici. Su Android il segnale può precedere il completamento.</p>
+  </section>
+  <section>
+    <h2>Primi avvii autonomi osservati</h2>
+    <output id="primi-avvii" class="count-value" aria-live="polite">Caricamento…</output>
+    <p class="note">Nuova serie dalla pubblicazione della correzione: comprende anche app già installate, una volta per archivio locale conservato. Non sommare agli eventi di installazione.</p>
+  </section>
+
+  <section id="provenienze">
+    <h2>Da dove arrivano le visite</h2>
+    <p>Instagram e dettaglio dei link del canale WhatsApp dal 20 novembre; Pinterest dal 22 novembre 2026.</p>
+    <h3>Facebook</h3>
+    <output id="facebook" class="count-value" aria-live="polite">Caricamento…</output>
+    <h3>Instagram, totale</h3>
+    <output id="instagram" class="count-value" aria-live="polite">Caricamento…</output>
+    <h4>Di cui dai link del profilo Instagram</h4>
+    <output id="instagram-profilo" class="count-value" aria-live="polite">N/D</output>
+    <h4>Di cui dai link delle Storie Instagram</h4>
+    <output id="instagram-storia" class="count-value" aria-live="polite">N/D</output>
+    <h4>Di cui dai link del canale Instagram</h4>
+    <output id="instagram-canale" class="count-value" aria-live="polite">N/D</output>
+    <p class="note">Profilo e Storie dall’attivazione dell’11 dicembre 2026; canale dalla pubblicazione della correzione del 12 dicembre 2026. Sono sottoinsiemi già compresi nel totale Instagram: non sommarli. Riconoscono i link contrassegnati per quella posizione, anche se inoltrati. Non ricostruiscono gli accessi passati. N/D indica un dato non disponibile, non zero.</p>
+    <h3>Pinterest</h3>
+    <output id="pinterest" class="count-value" aria-live="polite">Caricamento…</output>
+    <h3>WhatsApp, totale</h3>
+    <output id="whatsapp" class="count-value" aria-live="polite">Caricamento…</output>
+    <h4>Di cui dai link del canale WhatsApp</h4>
+    <output id="whatsapp-canale" class="count-value" aria-live="polite">Caricamento…</output>
+    <h3>Google</h3>
+    <output id="google" class="count-value" aria-live="polite">Caricamento…</output>
+    <h3>Altri siti e collegamenti</h3>
+    <output id="altri" class="count-value" aria-live="polite">Caricamento…</output>
+    <h3>Diretto o origine sconosciuta</h3>
+    <output id="sconosciuta" class="count-value" aria-live="polite">Caricamento…</output>
+    <p class="note">Il dettaglio del canale WhatsApp è già compreso nel relativo totale. Le provenienze sono indicative: servono un link contrassegnato o un sito di partenza riconoscibile. Non misurano follower, iscritti o visualizzazioni dei post. Le aperture con origine sconosciuta non possono essere attribuite a Instagram a posteriori.</p>
+  </section>
+
+  <section id="scelte-instagram">
+    <h2>Scelte nella pagina Instagram</h2>
+    <p>Quale collegamento viene scelto nella pagina «Le guide viste su Instagram». Queste azioni sono distinte dalle aperture del sito.</p>
+    <h3>Calcola la tua spesa</h3>
+    <output id="instagram-spesa" class="count-value" aria-live="polite">N/D</output>
+    <h3>Spendere meno, vivere meglio</h3>
+    <output id="instagram-risparmio" class="count-value" aria-live="polite">N/D</output>
+    <h3>Usa gli agenti AI</h3>
+    <output id="instagram-agenti-ai" class="count-value" aria-live="polite">N/D</output>
+    <h3>Agenda personale</h3>
+    <output id="instagram-agenda" class="count-value" aria-live="polite">N/D</output>
+    <h3>Ho ricevuto una lettera</h3>
+    <output id="instagram-lettere" class="count-value" aria-live="polite">N/D</output>
+    <h3>Menù mediterraneo</h3>
+    <output id="instagram-menu" class="count-value" aria-live="polite">N/D</output>
+    <h3>Guide senza Internet</h3>
+    <output id="instagram-offline" class="count-value" aria-live="polite">N/D</output>
+    <h3>Aiutami ad aiutarti</h3>
+    <output id="instagram-aiutami" class="count-value" aria-live="polite">N/D</output>
+    <p class="note">Nuove serie dalla pubblicazione del 12 dicembre 2026. Un clic indica una scelta del collegamento: non conferma che la pagina sia stata caricata o letta. Non sommare queste azioni agli ingressi.</p>
+  </section>
+
+  <section id="azioni-spesa">
+    <h2>Uso del calcolatore della spesa</h2>
+    <h3>Calcoli validi con dati inseriti</h3>
+    <output id="spesa-calcolo-valido" class="count-value" aria-live="polite">N/D</output>
+    <h3>Prove con i dati dimostrativi</h3>
+    <output id="spesa-calcolo-esempio" class="count-value" aria-live="polite">N/D</output>
+    <p class="note">Nuove serie dalla pubblicazione del 12 dicembre 2026. Si registra soltanto il tipo di azione dopo un calcolo valido; le prove dimostrative restano separate. Non sono persone uniche, acquisti o risparmio ottenuto. Non sommare agli ingressi. Nomi degli alimenti, quantità, prezzi e risultati del modulo non vengono inviati al contatore.</p>
+  </section>
+
+  <section>
+    <h2>Come leggere le nuove azioni</h2>
+    <p class="note">Per ciascun tipo di azione si tenta al massimo una registrazione ogni 30 minuti nello stesso archivio del browser. Se l’archivio locale è bloccato, si usa la sessione della sola scheda; se entrambi non sono scrivibili, l’azione non viene inviata. Cancellare gli archivi può consentire nuovi conteggi. Sono esclusi curatore, offline e app autonoma.</p>
+    <p class="note">L’invio è un tentativo: una risposta persa o un problema di rete può impedire di sapere se il servizio ha registrato l’azione. Gli invii non vengono ripetuti automaticamente. I valori qui mostrati sono quelli restituiti dal fornitore; N/D e gli errori non equivalgono a zero.</p>
+  </section>
+
+  <button type="button" id="refresh">Aggiorna i conteggi</button>
+  <p id="status" role="status" aria-live="polite">Verifica del servizio in corso…</p>
+  <p class="note"><strong>Nuovo periodo di rilevazione:</strong> i conteggi precedenti al cambio di servizio non sono inclusi e non sono ancora recuperabili. Leggere questa pagina non aumenta i valori. I dati sono consultabili presso il fornitore esterno, che può ricevere dati tecnici della connessione.</p>
+  <p><a href="metodo.html#privacy">Statistiche e privacy</a></p>
+
 <script>
 (() => {
   'use strict';
@@ -12,12 +132,23 @@
     ['instagram','perme-origine-instagram-dal-20261120-43bcc26da793'],
     ['instagram-profilo','perme-instagram-profilo-dal-20261211-43bcc26da793'],
     ['instagram-storia','perme-instagram-storia-dal-20261211-43bcc26da793'],
+    ['instagram-canale','perme-instagram-canale-dal-20261212-43bcc26da793'],
     ['pinterest','perme-origine-pinterest-dal-20261122-43bcc26da793'],
     ['whatsapp','perme-origine-whatsapp-dal-20261115-43bcc26da793'],
     ['whatsapp-canale','perme-canale-whatsapp-dal-20261120-43bcc26da793'],
     ['google','perme-origine-google-dal-20261023-43bcc26da793'],
     ['altri','perme-origine-altri-dal-20261023-43bcc26da793'],
-    ['sconosciuta','perme-origine-sconosciuta-dal-20261023-43bcc26da793']
+    ['sconosciuta','perme-origine-sconosciuta-dal-20261023-43bcc26da793'],
+    ['instagram-spesa','perme-azione-instagram-spesa-dal-20261212-43bcc26da793'],
+    ['instagram-risparmio','perme-azione-instagram-risparmio-dal-20261212-43bcc26da793'],
+    ['instagram-agenti-ai','perme-azione-instagram-agenti-ai-dal-20261212-43bcc26da793'],
+    ['instagram-agenda','perme-azione-instagram-agenda-dal-20261212-43bcc26da793'],
+    ['instagram-lettere','perme-azione-instagram-lettere-dal-20261212-43bcc26da793'],
+    ['instagram-menu','perme-azione-instagram-menu-dal-20261212-43bcc26da793'],
+    ['instagram-offline','perme-azione-instagram-offline-dal-20261212-43bcc26da793'],
+    ['instagram-aiutami','perme-azione-instagram-aiutami-dal-20261212-43bcc26da793'],
+    ['spesa-calcolo-valido','perme-azione-spesa-calcolo-valido-dal-20261212-43bcc26da793'],
+    ['spesa-calcolo-esempio','perme-azione-spesa-calcolo-esempio-dal-20261212-43bcc26da793']
   ];
   const button=document.getElementById('refresh');
   const status=document.getElementById('status');
@@ -66,4 +197,6 @@
   button.addEventListener('click',refresh);
   refresh();
 })();
-</script></body></html>
+</script>
+</body>
+</html>

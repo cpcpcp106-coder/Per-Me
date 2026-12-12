@@ -29,6 +29,21 @@
   // I tag riconoscono i link preparati per profilo e Storie, anche se inoltrati.
   const INSTAGRAM_PROFILE_KEY = 'perme-instagram-profilo-dal-20261211-43bcc26da793';
   const INSTAGRAM_STORY_KEY = 'perme-instagram-storia-dal-20261211-43bcc26da793';
+  const INSTAGRAM_CHANNEL_KEY = 'perme-instagram-canale-dal-20261212-43bcc26da793';
+  // Azioni aggregate distinte dalle visite. Solo questi nomi fissi sono ammessi:
+  // nessun testo, importo, ingrediente, URL o parametro del modulo è trasmesso.
+  const INTERACTION_KEYS = Object.freeze({
+    'instagram-spesa': 'perme-azione-instagram-spesa-dal-20261212-43bcc26da793',
+    'instagram-risparmio': 'perme-azione-instagram-risparmio-dal-20261212-43bcc26da793',
+    'instagram-agenti-ai': 'perme-azione-instagram-agenti-ai-dal-20261212-43bcc26da793',
+    'instagram-agenda': 'perme-azione-instagram-agenda-dal-20261212-43bcc26da793',
+    'instagram-lettere': 'perme-azione-instagram-lettere-dal-20261212-43bcc26da793',
+    'instagram-menu': 'perme-azione-instagram-menu-dal-20261212-43bcc26da793',
+    'instagram-offline': 'perme-azione-instagram-offline-dal-20261212-43bcc26da793',
+    'instagram-aiutami': 'perme-azione-instagram-aiutami-dal-20261212-43bcc26da793',
+    'spesa-calcolo-valido': 'perme-azione-spesa-calcolo-valido-dal-20261212-43bcc26da793',
+    'spesa-calcolo-esempio': 'perme-azione-spesa-calcolo-esempio-dal-20261212-43bcc26da793'
+  });
 
   function sourceForVisit() {
     const qs = new URL(location.href).searchParams;
@@ -102,6 +117,12 @@
       'il dato di esclusione.';
     document.querySelector('main')?.prepend(message);
   }
+  const standalone = window.matchMedia?.('(display-mode: standalone)').matches ||
+                     navigator.standalone === true;
+  // true significa soltanto che è iniziato un tentativo di registrazione,
+  // non che il servizio abbia confermato il conteggio. API disponibile anche
+  // nei browser esclusi, dove restituisce false senza inviare richieste.
+  window.PerMeAnalytics = Object.freeze({ trackInteraction });
   if (isOwner) return;
 
   // Cloudflare Web Analytics: manual snippet from the site's owner.
@@ -131,10 +152,51 @@
     return true; // Tentativo di registrazione, non un evento confermato.
   }
 
+  function claimInteraction(action, now) {
+    const key = 'per-me-interazione-30min-v1:' + action;
+    function claim(storage) {
+      const raw = storage.getItem(key);
+      const last = raw === null ? NaN : Number(raw);
+      // Un orologio riportato indietro non riabilita subito lo stesso evento.
+      if (Number.isFinite(last) && now - last < VISIT_INTERVAL_MS) return false;
+      storage.setItem(key, String(now));
+      if (storage.getItem(key) !== String(now)) throw Error('Archivio non disponibile');
+      return true;
+    }
+    try { return claim(localStorage); } catch (_) {}
+    // Ripiego limitato alla scheda corrente, senza identificatori personali.
+    try { return claim(sessionStorage); } catch (_) {}
+    // Senza un archivio scrivibile non inviare nuovi eventi: evita ripetizioni
+    // non limitabili tra le pagine. Nessuna coda né recupero a posteriori.
+    return false;
+  }
+
+  function trackInteraction(action) {
+    if (typeof action !== 'string' ||
+        !Object.prototype.hasOwnProperty.call(INTERACTION_KEYS, action) ||
+        isOwner || window.matchMedia?.('(display-mode: standalone)').matches ||
+        navigator.standalone === true || !navigator.onLine) return false;
+    if (!claimInteraction(action, Date.now())) return false;
+    try {
+      return track('azione-' + action, INTERACTION_KEYS[action]);
+    } catch (_) {
+      // Anche un esito sincrono incerto resta marcato: nessun reinvio automatico.
+      return false;
+    }
+  }
+
+  document.addEventListener?.('click', event => {
+    if (!event.isTrusted || event.defaultPrevented ||
+        (typeof event.button === 'number' && event.button !== 0)) return;
+    const target = event.target;
+    const element = target && typeof target.closest === 'function' ?
+      target : target?.parentElement;
+    const choice = element?.closest?.('[data-perme-event]');
+    if (choice) trackInteraction(choice.getAttribute('data-perme-event'));
+  });
+
   // Una visita al massimo ogni 30 minuti per lo stesso browser.
   // L'uso come app installata non conta come visita al sito.
-  const standalone = window.matchMedia?.('(display-mode: standalone)').matches ||
-                     navigator.standalone === true;
   let attemptedThisPage = false;
 
   function visit() {
@@ -165,6 +227,8 @@
         track('instagram-profilo', INSTAGRAM_PROFILE_KEY);
       if (source === 'instagram' && medium === 'story')
         track('instagram-storia', INSTAGRAM_STORY_KEY);
+      if (source === 'instagram' && medium === 'channel')
+        track('instagram-canale', INSTAGRAM_CHANNEL_KEY);
     }
   }
 
