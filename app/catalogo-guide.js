@@ -18,7 +18,8 @@ window.PerMeCatalogo = (() => {
     ['tutor-ai.html', 'Tutor AI essenziale'],
     ['diabete-tipo-2.html', 'Diabete tipo 2'],
     ['dieta-mediterranea-scientifica.html', 'Dieta mediterranea scientifica'],
-    ['lievito-madre.html', 'Pasta madre e LI.CO.LI.']
+    ['lievito-madre.html', 'Pasta madre e LI.CO.LI.'],
+    ['occhio-alle-truffe.html', 'Occhio alle truffe']
   ]);
   const ricette = 'dieta-mediterranea-ricette.html';
   const escluse = new Set(['index.html', 'metodo.html', 'monitoraggio.html', 'chi-siamo.html']);

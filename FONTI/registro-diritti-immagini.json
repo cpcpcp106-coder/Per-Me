@@ -1,6 +1,6 @@
 {
   "scope": "Per Me",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-12",
   "rule": "Per Me usa immagini create o elaborate con ChatGPT per il progetto (origini dichiarate dall'autore) e fotografie stock Pexels/Unsplash con licenza gratuita. Nessun abbonamento o acquisto immagini. Le nuove immagini devono avere fonte documentata prima della pubblicazione.",
   "stock": [
     {
@@ -632,7 +632,7 @@
       "provenance_evidence": "Generazione del 17 novembre 2026 da una descrizione testuale per la Guida 09, originale exec-aa3033cb-67d5-4a4e-80fd-188b8c1616c6.png. Chiavi, penna e cartellina in un appartamento.",
       "license_or_ownership": "Output ChatGPT originale senza immagini di terzi. Condizioni d’uso OpenAI per l’Europa: https://openai.com/it-IT/policies/terms-of-use/",
       "source_history_verified": true,
-      "used_in": "agevolazioni-guida-09-locazioni-abitative.html"
+      "used_in": "agevolazioni-guida-09-locazioni-abitative.html; truffe-polizze-contraffatte.html"
     },
     {
       "file": "app/icon-192.png",
@@ -762,7 +762,8 @@
       "origin": "Generata o elaborata con ChatGPT per il progetto Per Me (secondo conferma esplicita del responsabile del progetto)",
       "origin_evidence": "Dichiarazione diretta del responsabile del progetto del 15 ottobre 2026; non verificata una per una la chat originale di generazione",
       "license_or_ownership": "Output ChatGPT: diritti dell'utente nei confronti di OpenAI ai sensi dei Termini d'uso, nei limiti del diritto applicabile e di eventuali diritti terzi",
-      "source_history_verified": false
+      "source_history_verified": false,
+      "used_in": "truffe-specchietto-falso-incidente.html"
     },
     {
       "file": "assets/debiti-guida-07-verifica-contatori.webp",
@@ -1222,7 +1223,8 @@
       "origin": "Immagine generata con intelligenza artificiale, preparata per la rubrica Tutor AI del progetto Per Me.",
       "provenance_evidence": "https://github.com/cpcpcp106-coder/Per-Me/commit/dd6aff00f3e7a9718192233fe99538cfecc1d1f2",
       "license_or_ownership": "Immagine preparata per Per Me e archiviata nel repository, senza indicazione di fonte stock. Diritti e storia della generazione non revisionati indipendentemente.",
-      "source_history_verified": false
+      "source_history_verified": false,
+      "used_in": "truffe-finta-perizia-gioielli.html"
     },
     {
       "file": "assets/tutor-ai-confronto-originale.webp",
@@ -1412,7 +1414,7 @@
       "provenance_evidence": "Generazione eseguita in questa sessione Work del 10 novembre 2026; output originale exec-593d356e-4da0-4cc1-87a9-6a7d834d4295.png. Scena e impronta pubblicate in FONTI/immagini-completamento-guide-2026-11-10.json.",
       "license_or_ownership": "Output generato per il titolare del progetto tramite ChatGPT; utilizzo illustrativo secondo i termini del servizio applicabili. Nessun materiale esterno fornito come riferimento e nessuna licenza stock acquistata. Non costituisce certificazione di esclusività o di diritti di terzi.",
       "source_history_verified": true,
-      "used_in": "lavoro-guida-13-cercare-lavoro-dopo-50-anni.html"
+      "used_in": "lavoro-guida-13-cercare-lavoro-dopo-50-anni.html; truffe-lavoro-online-anticipi.html"
     },
     {
       "file": "assets/salute-guida-06-dimissione-ospedale-ritorno-casa-originale.webp",
@@ -1537,7 +1539,7 @@
       "provenance_evidence": "Output originale ImageGen della sessione del 15 novembre 2026, exec-80162b0e-5ccc-4845-914b-097b54de5707.png.",
       "license_or_ownership": "Output originale per Per Me secondo le condizioni ChatGPT. Generato da descrizione testuale senza immagini di terzi.",
       "source_history_verified": true,
-      "used_in": "pensionati-estero-budget.html"
+      "used_in": "pensionati-estero-budget.html; truffe-falsi-investimenti.html"
     },
     {
       "file": "assets/pensionati-estero-pratiche.webp",
@@ -1547,7 +1549,7 @@
       "provenance_evidence": "Output originale ImageGen della sessione del 15 novembre 2026, exec-c02d1d20-e86b-494a-bdf4-bc6bccb5bdc6.png.",
       "license_or_ownership": "Output originale per Per Me secondo le condizioni ChatGPT. Generato da descrizione testuale senza immagini di terzi.",
       "source_history_verified": true,
-      "used_in": "pensionati-estero-trasferimento.html"
+      "used_in": "pensionati-estero-trasferimento.html; truffe-falso-recupero-fondi.html"
     },
     {
       "file": "assets/pensionati-estero-mete.webp",
@@ -1659,7 +1661,7 @@
       "provenance_evidence": "Output originale: generated_images/exec-9ed82304-4a5f-4bc2-b2c7-40053bb3181b.png. Prompt photorealistic-natural: uomo italiano di circa 65 anni che consulta servizi previdenziali sullo smartphone in casa; nessun testo, logo o interfaccia inventata. Risultato visionato nella sessione di creazione; impronta Git del WebP registrata.",
       "license_or_ownership": "Output creato per Per Me secondo le condizioni di ChatGPT e il diritto applicabile; nessuna immagine di terzi in ingresso.",
       "source_history_verified": true,
-      "used_in": "index.html, inps-mobile-5-novita.html"
+      "used_in": "index.html, inps-mobile-5-novita.html; truffe-falso-aggiornamento-io.html"
     },
     {
       "file": "assets/diabete-guida-20-colloquio-fegato-originale.webp",
@@ -1720,7 +1722,7 @@
       "provenance_evidence": "Generazione osservata in questa sessione; originale exec-fd80cace-02f7-4319-a435-b6368c97a357.png. Nessuna immagine di riferimento. Prompt e impronte in FONTI/caregiver-immagini-2026-11-23.json.",
       "license_or_ownership": "Output creato per Per Me con ChatGPT, secondo le condizioni del servizio e il diritto applicabile; nessuna immagine di terzi in ingresso. Non è attestata esclusività rispetto ad altri output AI.",
       "source_history_verified": true,
-      "used_in": "caregiver-familiari-anziani-disabilita-legge-104.html"
+      "used_in": "caregiver-familiari-anziani-disabilita-legge-104.html; truffe-sentimentali-ricatti.html"
     },
     {
       "file": "assets/caregiver-fvg-sollievo-originale.webp",
@@ -1750,7 +1752,7 @@
       "provenance_evidence": "Generazione osservata in questa sessione; originale exec-882f20b3-71ae-4627-99a7-26c7904a67a0.png, senza immagini di riferimento. Prompt e impronte in FONTI/send-indebiti-immagine-2026-11-24.json.",
       "license_or_ownership": "Output creato per Per Me con ChatGPT secondo le condizioni del servizio e il diritto applicabile; nessun materiale di terzi in ingresso. Non è attestata esclusività rispetto ad altri output AI.",
       "source_history_verified": true,
-      "used_in": "inps-send-indebiti-notifiche-2027.html, index.html e annunci social, pensione-cumulo-organizzazioni-internazionali.html, contributi-colf-badanti-pagamenti-2026.html"
+      "used_in": "inps-send-indebiti-notifiche-2027.html, index.html e annunci social, pensione-cumulo-organizzazioni-internazionali.html, contributi-colf-badanti-pagamenti-2026.html; truffe-inps-documenti-prestazione.html"
     },
     {
       "file": "assets/inps-send-indebiti-originale.jpg",
@@ -1790,7 +1792,7 @@
       "provenance_evidence": "Generazione osservata nella sessione Per Me; originale exec-c12af2b4-b27a-482e-bde9-0ec5ce8e41eb.png. Specifiche, impronte e controllo visivo in FONTI/digitale-immagini-2026-11-25.json.",
       "license_or_ownership": "Output creato per Per Me con ChatGPT secondo le condizioni del servizio e il diritto applicabile; nessun materiale di terzi in ingresso. Non è attestata esclusività rispetto ad altri output AI.",
       "source_history_verified": true,
-      "used_in": "digitale-telefono-leggibile.html"
+      "used_in": "digitale-telefono-leggibile.html; truffe-whatsapp-prestito-urgente.html"
     },
     {
       "file": "assets/digitale-spid-cie-originale.webp",
@@ -1800,7 +1802,7 @@
       "provenance_evidence": "Generazione osservata nella sessione Per Me; originale exec-f60650a4-7de5-49ad-ae1e-02370b1e11f0.png. Specifiche, impronte e controllo visivo in FONTI/digitale-immagini-2026-11-25.json.",
       "license_or_ownership": "Output creato per Per Me con ChatGPT secondo le condizioni del servizio e il diritto applicabile; nessun materiale di terzi in ingresso. Non è attestata esclusività rispetto ad altri output AI.",
       "source_history_verified": true,
-      "used_in": "digitale-spid-cie-accesso-recupero.html"
+      "used_in": "digitale-spid-cie-accesso-recupero.html; truffe-falso-canone-spid.html"
     },
     {
       "file": "assets/digitale-quotidiano-rubrica-originale.webp",
@@ -1820,7 +1822,7 @@
       "provenance_evidence": "FONTI/acquisti-immagini-2026-11-26.json; originale exec-f6270243-c80d-48f1-b11f-450a5bf83574.png",
       "license_or_ownership": "Output creato per Per Me secondo le condizioni del servizio e il diritto applicabile; nessuna esclusività attestata rispetto ad altri output AI.",
       "source_history_verified": true,
-      "used_in": "acquisti-recesso-resi-rimborsi.html, acquisti-contratti.html, index.html"
+      "used_in": "acquisti-recesso-resi-rimborsi.html, acquisti-contratti.html, index.html; truffe-falso-pacco-consegna.html"
     },
     {
       "file": "assets/acquisti-garanzia-originale.webp",
@@ -1830,7 +1832,7 @@
       "provenance_evidence": "FONTI/acquisti-immagini-2026-11-26.json; originale exec-84b34b2f-b2d5-47ec-ab65-09750cb026a6.png",
       "license_or_ownership": "Output creato per Per Me secondo le condizioni del servizio e il diritto applicabile; nessuna esclusività attestata rispetto ad altri output AI.",
       "source_history_verified": true,
-      "used_in": "acquisti-garanzia-prodotto-difettoso.html"
+      "used_in": "acquisti-garanzia-prodotto-difettoso.html; truffe-acquisti-social-merce-mai-arrivata.html"
     },
     {
       "file": "assets/inps-contatti-originale.webp",
@@ -1840,7 +1842,7 @@
       "provenance_evidence": "FONTI/inps-contatti-immagine-2026-11-26.json; originale exec-065c9207-6221-4693-b3a2-86afcbd62d61.png",
       "license_or_ownership": "Output creato per Per Me secondo le condizioni del servizio e il diritto applicabile; nessun materiale di terzi fornito, nessuna esclusività attestata rispetto ad altri output AI.",
       "source_history_verified": true,
-      "used_in": "inps-contatti-telefono-richieste-appuntamenti.html, index.html"
+      "used_in": "inps-contatti-telefono-richieste-appuntamenti.html, index.html; truffe-finto-carabiniere-incidente.html"
     },
     {
       "file": "assets/inps-contatti-originale.jpg",
@@ -1860,7 +1862,7 @@
       "provenance_evidence": "FONTI/gestione-separata-immagine-2026-11-26.json; originale exec-fefaf6f9-076f-4908-bb04-28f827ebbf6c.png",
       "license_or_ownership": "Output generato per Per Me; uso secondo le condizioni del servizio e la legge applicabile. Nessuna esclusività rispetto ad altri output AI o approvazione INPS attestata.",
       "source_history_verified": true,
-      "used_in": "gestione-separata-rimborso-contributi-massimale.html; index.html"
+      "used_in": "gestione-separata-rimborso-contributi-massimale.html; index.html; truffe-falsi-rimborsi-inps-tari.html"
     },
     {
       "file": "assets/gestione-separata-rimborso-originale.jpg",
@@ -1880,7 +1882,7 @@
       "provenance_evidence": "FONTI/fisco-immagini-2026-11-27.json; originale exec-266a88a3-834d-41d0-8dcd-f43921727349.png",
       "license_or_ownership": "Output creato per Per Me secondo le condizioni del servizio e il diritto applicabile.",
       "source_history_verified": true,
-      "used_in": "fisco-730-precompilato-controlli.html; fisco-semplice.html; index.html; annuncio Facebook"
+      "used_in": "fisco-730-precompilato-controlli.html; fisco-semplice.html; index.html; annuncio Facebook; truffe-prestiti-inesistenti.html"
     },
     {
       "file": "assets/fisco-f24-ricevuta-originale.webp",
@@ -1890,7 +1892,7 @@
       "provenance_evidence": "FONTI/fisco-immagini-2026-11-27.json; originale exec-24f74d75-5ac3-48e0-bfa8-b33ba913ff5b.png",
       "license_or_ownership": "Output creato per Per Me secondo le condizioni del servizio e il diritto applicabile.",
       "source_history_verified": true,
-      "used_in": "fisco-f24-verifica-pagamento.html"
+      "used_in": "fisco-f24-verifica-pagamento.html; truffe-iban-contraffatto.html"
     },
     {
       "file": "assets/digitale-io-pagopa-originale.webp",
@@ -1900,7 +1902,7 @@
       "provenance_evidence": "FONTI/digitale-completamento-immagini-2026-11-27.json; originale exec-39079e98-46e8-4c66-a2f9-724a1ab07eab.png",
       "license_or_ownership": "Output creato per Per Me secondo le condizioni del servizio e il diritto applicabile; nessun materiale di terzi fornito e nessuna esclusività attestata rispetto ad altri output AI.",
       "source_history_verified": true,
-      "used_in": "digitale-io-pagopa-avvisi-ricevute.html; index.html"
+      "used_in": "digitale-io-pagopa-avvisi-ricevute.html; index.html; truffe-marketplace-falso-pagamento-sicuro.html"
     },
     {
       "file": "assets/digitale-documenti-originale.webp",
@@ -1910,7 +1912,7 @@
       "provenance_evidence": "FONTI/digitale-completamento-immagini-2026-11-27.json; originale exec-0500ca6a-9754-4f52-82e1-cb7b6901c7e6.png",
       "license_or_ownership": "Output creato per Per Me secondo le condizioni del servizio e il diritto applicabile; nessun materiale di terzi fornito e nessuna esclusività attestata rispetto ad altri output AI.",
       "source_history_verified": true,
-      "used_in": "digitale-documenti-telefono-pdf-allegati.html; instagram.html"
+      "used_in": "digitale-documenti-telefono-pdf-allegati.html; instagram.html; truffe-furto-identita-conti-prestiti.html"
     },
     {
       "file": "assets/digitale-sicurezza-originale.webp",
@@ -1920,7 +1922,7 @@
       "provenance_evidence": "FONTI/digitale-completamento-immagini-2026-11-27.json; originale exec-0d031f8e-8994-41e4-9d62-29aa5f03973e.png",
       "license_or_ownership": "Output creato per Per Me secondo le condizioni del servizio e il diritto applicabile; nessun materiale di terzi fornito e nessuna esclusività attestata rispetto ad altri output AI.",
       "source_history_verified": true,
-      "used_in": "digitale-sicurezza-messaggi-accessi.html"
+      "used_in": "digitale-sicurezza-messaggi-accessi.html; truffe-falso-operatore-banca-conto-sicuro.html; occhio-alle-truffe.html; index.html"
     },
     {
       "file": "assets/casa-luce-contrasti-originale.webp",
@@ -1940,7 +1942,7 @@
       "provenance_evidence": "FONTI/casa-autonomia-immagini-2026-11-28.json; originale exec-9c4f788c-f7b4-4ac5-b46a-79659d2f5094.png",
       "license_or_ownership": "Output creato per Per Me secondo le condizioni del servizio e il diritto applicabile.",
       "source_history_verified": true,
-      "used_in": "casa-perdita-acqua-rubinetti.html"
+      "used_in": "casa-perdita-acqua-rubinetti.html; truffe-falso-tecnico-casa.html"
     },
     {
       "file": "assets/cultura-biblioteca-originale.webp",
@@ -1950,7 +1952,7 @@
       "provenance_evidence": "FONTI/relazioni-cultura-immagini-2026-11-29.json; originale exec-363aa0e0-91a1-4fc1-abe5-2d210c9ce617.png",
       "license_or_ownership": "Output creato per Per Me secondo le condizioni del servizio e il diritto applicabile.",
       "source_history_verified": true,
-      "used_in": "cultura-biblioteca-prestito-gruppi.html; relazioni-cultura-tempo-libero.html; index.html; annuncio Facebook"
+      "used_in": "cultura-biblioteca-prestito-gruppi.html; relazioni-cultura-tempo-libero.html; index.html; annuncio Facebook; truffe-falsa-beneficenza.html"
     },
     {
       "file": "assets/cultura-museo-originale.webp",
@@ -1970,7 +1972,7 @@
       "provenance_evidence": "FONTI/viaggi-partenze-immagini-2026-11-30.json; originale exec-6729c91d-180f-4037-a2b4-900e66bad2e9.png",
       "license_or_ownership": "Output creato per Per Me secondo le condizioni del servizio e il diritto applicabile.",
       "source_history_verified": true,
-      "used_in": "viaggi-costo-soggiorno-breve.html; viaggi-piccole-partenze.html; index.html; annuncio Facebook"
+      "used_in": "viaggi-costo-soggiorno-breve.html; viaggi-piccole-partenze.html; index.html; annuncio Facebook; truffe-case-vacanza-inesistenti.html"
     },
     {
       "file": "assets/viaggi-treno-originale.webp",
@@ -2020,7 +2022,7 @@
       "provenance_evidence": "Generazione da prompt di testo senza immagini di riferimento; soggetti immaginari. SHA-256 del PNG originale: 4e72d88b7c747631871fa84e12562826f63f8c7aa04a60e1a44a3fd0a018f203. SHA-256 del WebP pubblicato: d5ae2f9e522231023299a4ac238744b7f9750e88a6d040039097431c8b1ba373.",
       "license_or_ownership": "Output creato per Per Me con ChatGPT, secondo le condizioni del servizio e il diritto applicabile. Nessun materiale di terzi in ingresso.",
       "source_history_verified": true,
-      "used_in": "index.html#condividi-una-guida; annunci social"
+      "used_in": "index.html#condividi-una-guida; annunci social; truffe-voto-whatsapp-furto-account.html"
     },
     {
       "file": "assets/per-me-presentazione-enrico-2026-12-04.webp",
@@ -2081,7 +2083,7 @@
       "provenance_evidence": "FONTI/risparmio-immagini-2026-12-10.json; originale exec-15ac6045-488d-4f2e-b6ae-87791be23067.png; SHA-256 4f8492ba35afc0f63cdde1a33ca967083a4c11ce0d22773fcf55a02a38663a2a",
       "license_or_ownership": "Output creato per Per Me secondo le condizioni del servizio e il diritto applicabile. Nessun input fotografico di terzi; persone immaginarie.",
       "source_history_verified": true,
-      "used_in": "risparmio-telefono-internet.html"
+      "used_in": "risparmio-telefono-internet.html; truffe-bancomat-falso-acquirente.html"
     },
     {
       "file": "assets/risparmio-spesa-2026-12-10.webp",
@@ -2101,7 +2103,7 @@
       "provenance_evidence": "FONTI/risparmio-immagini-2026-12-10.json; originale exec-4d8066a6-caf0-4e1f-93f1-0e3f2b6e354d.png; SHA-256 032cf4b5e2958c15f4533000e705a70bc6cf8f14735be0cb17b7c755bd5ba738",
       "license_or_ownership": "Output creato per Per Me secondo le condizioni del servizio e il diritto applicabile. Nessun input fotografico di terzi; persone immaginarie.",
       "source_history_verified": true,
-      "used_in": "risparmio-bollette.html"
+      "used_in": "risparmio-bollette.html; truffe-false-multe-pedaggi.html"
     },
     {
       "file": "assets/agenti-ai-incarichi-illustrazione-2026-12-11.webp",
