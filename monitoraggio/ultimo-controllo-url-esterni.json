@@ -1,13 +1,13 @@
 {
-  "date_utc": "2026-12-12T17:50:10.184767+00:00",
+  "date_utc": "2026-12-12T17:54:57.061503+00:00",
   "scope": {
     "pages": 229,
     "unique_external_urls": 1292,
     "occurrences": 3992
   },
   "counts": {
-    "raggiungibile": 1102,
-    "non_verificato_trasporto": 42,
+    "raggiungibile": 1105,
+    "non_verificato_trasporto": 39,
     "bloccato_o_riservato": 146,
     "errore_http": 2
   },
@@ -1475,7 +1475,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
@@ -1484,7 +1484,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1493,7 +1493,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
@@ -1503,7 +1503,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "pages": [
         "dieta-mediterranea-scientifica.html"
@@ -1512,7 +1512,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1521,7 +1521,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -1530,7 +1530,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "pages": [
         "pizza-napoletana-con-licoli.html",
@@ -1540,7 +1540,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "pages": [
         "pizza-napoletana-con-licoli.html"
@@ -2897,7 +2897,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S137658731:1797097761843091",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S639342899:1797098056738322",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -5156,8 +5156,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
       "pages": [
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
@@ -5176,8 +5177,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/2694929/Comunicato_AIFA_4-2025.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/documents/20142/2694929/Comunicato_AIFA_4-2025.pdf",
       "pages": [
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html",
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html"
@@ -5195,8 +5197,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/en/-/chiusura-registro-di-monitoraggio-xiapex",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/en/-/chiusura-registro-di-monitoraggio-xiapex",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -6996,7 +6999,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=6f9ca741-7beb-4734-89b1-8f946f8116ef&ssb=38681233192&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=a317a077-ch6v-486d-865a-16714ed629b6&ssk=botmanager_support@radware.com&ssm=24447105673297728107309230023458&ssn=d8daf80a9b1c8ed464858dfcca716c0214575e9f2ba3-22e5-4048-a96e93&sso=99f53fc0-9e1b39df2e23afdc77f1dd21d9b1590e6075198320befc76&ssp=31189752431797090676179700730671373&ssq=66054719779652308030197796142168284238323&ssr=MjAuMTE1Ljk1LjEzMg==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNjZjZTMzNDYtZjBlYi00MDAzLTg3MDktNTE5MjhlMWM3NzM0MS0xNzk3MDk3Nzk2MDAzMC0wMTE2NmFkODEwZjBhYWQxM2ZiMTAiLCJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDVlOWYyYmEzLTIyZTUtNDA0OC1hZmMwLTllMWIzOWRmMmUyMzEtMTc5NzA5Nzc5NjAwMzAtMDA1OTMwMGEwNmU2MWQ4OWUyYzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=b21af0a4-8bd4-46ee-9db2-69dae1cb4946&ssb=85256296918&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=23848124-ch6v-4ab6-853d-4a5805d610cf&ssk=botmanager_support@radware.com&ssm=65735771526736898108627538315221&ssn=16dfdfa793d89de1c48ca2fe8f4e2c42ca89f0fc8d47-0133-4edc-a26e4b&sso=06dfa018-26f54f77d92c89205175f3ada25f57fa08a4893ae12dfe6e&ssp=80076941091797005060179704786120244&ssq=36233069808340377782498083662425177498591&ssr=MjAuMjQ2LjU1LjE4OQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwOTNiMWYyYjktMWZmOC00NTdjLTg5NTUtOGI2OGNiZTA0ZDg0MS0xNzk3MDk4MDgzMTM3MC0wMTFjZWNhYWFlNjRhZjAzODk0MTAiLCJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMGYwZmM4ZDQ3LTAxMzMtNGVkYy1hMDE4LTI2ZjU0Zjc3ZDkyYzEtMTc5NzA5ODA4MzEzNzAtMDA1NmI3ZGZkOWIwNTQ2YTllOTEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -7544,7 +7547,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=399d257d-2e47-4655-9437-c8c35c139bca&ssb=40335251074&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=ceac2b34-dcxq-4614-ab16-cbafd9a96fbc&ssk=botmanager_support@radware.com&ssm=97574447621332910107052223536633&ssn=fc9990f5f72b5a3bdc2fa9968af70400bcdaeccbdba7-aea1-4214-914aa5&sso=2c572ccc-a1560eb8897ca87f8d02e5624ee800752b49f22144998a98&ssp=28888689181797044731179700466170742&ssq=16423259778088546500597780539609243006287&ssr=MjAuMTE1Ljk1LjEzMg==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMDRiMWFhN2ItMjY4Yy00NGMzLTlmMjctNDJiMzVlMjFmOTQ1MS0xNzk3MDk3NzgwOTM3MC0wMTE0OGE0NjQxZDk0ZjkwMjVjMTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGVjY2JkYmE3LWFlYTEtNDIxNC05Y2NjLWExNTYwZWI4ODk3YzEtMTc5NzA5Nzc4MDkzNzAtMDA1ZDM3MDk0ODBjM2Q2M2ZkYTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=0d652392-8e65-45ec-8f84-e75778f03ce3&ssb=90828270648&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=ace6b6b3-dcxq-4bd9-b64d-50e0b5912ce1&ssk=botmanager_support@radware.com&ssm=65276118494760922103382822594458&ssn=7ca4031da093f4bb090818e5b66f6c65b31ab0fcd375-f79f-4114-be0320&sso=8c35dece-7cfa84074a7d943713f46d05c8f175013fa2e609c0d65b95&ssp=01020693651797010998179709522132454&ssq=35035159807127647491798071432163695791835&ssr=MjAuMjQ2LjU1LjE4OQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMTZiMzBlYzgtZTVjYi00M2M2LTk5MmMtYmIxMzlhMWQwOTI4MS0xNzk3MDk4MDcxNDk5MC0wMTE5ZDM1NTU2NTliOWRmN2E2MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGIwZmNkMzc1LWY3OWYtNDExNC1iZWNlLTdjZmE4NDA3NGE3ZDEtMTc5NzA5ODA3MTQ5OTAtMDA1YjRhMzYyNjZhNjNiYjMxNTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
