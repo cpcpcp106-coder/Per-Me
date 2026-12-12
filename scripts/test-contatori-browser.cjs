@@ -264,9 +264,10 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
       key.includes('origine-instagram')?13:
       key.includes('origine-pinterest')?17:
       key.includes('canale-whatsapp')?8:key.includes('origine-whatsapp')?21:101;
-    return route.fulfill({status:missingInstagram&&/(?:origine-(instagram|pinterest)|instagram-(profilo|storia))/.test(key)?404:200,
+    const absent=missingInstagram&&/(?:origine-(instagram|pinterest)|instagram-(profilo|storia))/.test(key);
+    return route.fulfill({status:absent?404:200,
       contentType:'application/json',headers:{'Access-Control-Allow-Origin':'*'},
-      body:JSON.stringify({value})});
+      body:JSON.stringify(absent?{error:"Key not found"}:{value})});
   });
   try{
     const base='http://127.0.0.1:'+server.address().port+'/Per-Me/';
@@ -343,6 +344,7 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
     await entry.close();
     const panel=await panelCtx.newPage();
     await panel.goto(base+'contatori-personali/',{waitUntil:'networkidle'});
+    await panel.waitForFunction(()=>!document.getElementById('refresh').disabled);
     row('social_panel_values',await panel.locator('#instagram').innerText()==='13'&&
       await panel.locator('#instagram-profilo').innerText()==='4'&&
       await panel.locator('#instagram-storia').innerText()==='2'&&
@@ -366,6 +368,7 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
     await panel.waitForFunction(()=>!document.getElementById('refresh').disabled);
     await panel.evaluate(()=>navigator.serviceWorker.ready);
     await panel.reload({waitUntil:'networkidle'});
+    await panel.waitForFunction(()=>!document.getElementById('refresh').disabled);
     const controller=await panel.evaluate(()=>Boolean(navigator.serviceWorker.controller));
     row('counter_service_worker_ready',controller,{});
     offline=true;await panelCtx.setOffline(true);
@@ -379,6 +382,7 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
     await panelCtx.setOffline(false);offline=false;
     await panel.goto(base+'contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html',{
       waitUntil:'networkidle'});
+    await panel.waitForFunction(()=>!document.getElementById('refresh').disabled);
     row('legacy_panel_social_values',await panel.locator('#instagram').innerText()==='13'&&
       await panel.locator('#instagram-profilo').innerText()==='4'&&
       await panel.locator('#instagram-storia').innerText()==='2'&&

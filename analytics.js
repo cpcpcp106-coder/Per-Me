@@ -52,9 +52,11 @@
     if (campaign === 'whatsapp') return 'whatsapp';
     if (campaign === 'instagram' || campaign === 'ig') return 'instagram';
     if (campaign === 'pinterest') return 'pinterest';
-    if (campaign === 'facebook' || campaign === 'fb' || qs.has('fbclid')) return 'facebook';
-    if (campaign === 'google' || qs.has('gclid')) return 'google';
+    if (campaign === 'facebook' || campaign === 'fb') return 'facebook';
+    if (campaign === 'google') return 'google';
     if (campaign) return 'altri';
+    if (qs.has('fbclid')) return 'facebook';
+    if (qs.has('gclid')) return 'google';
 
     try {
       if (!document.referrer) return 'sconosciuta';
@@ -199,18 +201,45 @@
   // L'uso come app installata non conta come visita al sito.
   let attemptedThisPage = false;
 
+  // Un rifiuto del browser prima di acquisire il lock non deve perdere l'evento.
+  // Se invece il callback è già iniziato non va mai ripetuto.
+  function withLock(name, fn) {
+    let started = false;
+    function runOnce() {
+      if (started) return;
+      started = true;
+      return fn();
+    }
+    try {
+      if (navigator.locks?.request) {
+        navigator.locks.request(name, runOnce).catch(runOnce);
+        return;
+      }
+    } catch (_) { /* Accesso ai lock bloccato dal browser. */ }
+    runOnce();
+  }
+
+  function reserveVisit(storage, now) {
+    const last = Number(storage.getItem(VISIT_TIME_KEY)) || 0;
+    if (now - last < VISIT_INTERVAL_MS && now >= last) return false;
+    storage.setItem(VISIT_TIME_KEY, String(now));
+    return true;
+  }
+
   function visit() {
     if (standalone || attemptedThisPage || !navigator.onLine) return;
+    withLock(VISIT_TIME_KEY, countVisit);
+  }
+
+  function countVisit() {
+    if (attemptedThisPage || !navigator.onLine) return;
     const now = Date.now();
     try {
-      const last = Number(localStorage.getItem(VISIT_TIME_KEY)) || 0;
-      if (now - last < VISIT_INTERVAL_MS && now >= last) return;
-      localStorage.setItem(VISIT_TIME_KEY, String(now));
+      if (!reserveVisit(localStorage, now)) return;
     } catch (_) {
       try {
-        if (sessionStorage.getItem(VISIT_TIME_KEY)) return;
-        sessionStorage.setItem(VISIT_TIME_KEY, String(now));
-      } catch (_) {}
+        if (!reserveVisit(sessionStorage, now)) return;
+      } catch (_) { /* Senza archivio si protegge la sola pagina corrente. */ }
     }
     attemptedThisPage = track('visita', VISITS_KEY);
     if (attemptedThisPage) {
@@ -252,11 +281,32 @@
     // Serializza le operazioni tra finestre dello stesso archivio dove Web Locks è disponibile.
     // Senza Web Locks, la protezione localStorage è best effort.
     function locked(fn) {
-      if (navigator.locks?.request) {
-        navigator.locks.request('per-me-install-metrics-v1', fn).catch(() => {});
-      } else fn();
+      withLock('per-me-install-metrics-v1', fn);
     }
-    function flush() {
+    // Anche con onLine=true la pagina può provenire dalla cache senza rete.
+    // Verifica la rete solo se ci sono eventi in attesa, senza incrementare.
+    let checking=false, retryTimer, delay=5000;
+    async function flush() {
+      if (checking || !navigator.onLine || !(pendingInMemory ||
+          get(INSTALL_PENDING)==='pending' || get(FIRST_STATE)==='pending')) return;
+      if (navigator.serviceWorker?.controller) {
+        checking=true;
+        clearTimeout(retryTimer);
+        const controller=new AbortController();
+        const timer=setTimeout(()=>controller.abort(),6000);
+        try {
+          const res=await fetch(ROOT+'analytics.js',{method:'HEAD',cache:'no-store',
+            credentials:'omit',referrerPolicy:'no-referrer',signal:controller.signal});
+          if(!res.ok)throw Error('Rete non confermata');
+          delay=5000;
+        } catch (_) {
+          if(delay<=60000){
+            retryTimer=setTimeout(()=>locked(observe),delay);
+            delay*=2;
+          }
+          return;
+        } finally {clearTimeout(timer);checking=false;}
+      }
       if (!navigator.onLine) return;
       if (pendingInMemory || get(INSTALL_PENDING) === 'pending') {
         // Marca prima della richiesta: un esito HTTP incerto non viene ritentato.
@@ -273,17 +323,18 @@
       if (mode.matches || navigator.standalone === true) {
         if (get(FIRST_STATE) === null) put(FIRST_STATE, 'pending');
       }
-      flush();
+      return flush();
     }
     window.addEventListener('appinstalled', () => {
       if (installSeen) return;
       installSeen = true;
       locked(() => {
         if (!put(INSTALL_PENDING, 'pending')) pendingInMemory = true;
-        flush();
+        return flush();
       });
     });
     window.addEventListener('online', () => locked(observe));
+    document.addEventListener?.('visibilitychange',()=>{if(!document.hidden)locked(observe);});
     mode.addEventListener?.('change', () => locked(observe));
     locked(observe);
   }

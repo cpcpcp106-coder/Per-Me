@@ -1,4 +1,4 @@
-const CACHE='perme-reader-v49-20261212-instagram';
+const CACHE='perme-reader-v50-20261212-contatori';
 const SHELL=['./','./index.html','./app.css?v=15','./catalogo-guide.js?v=12','./main.js?v=26','../analytics.js?v=4','../analytics.js?v=5-20261212-ig','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
 const MENU='./menu-mediterraneo.html';
 const MENU_ASSETS=['./menu-mediterraneo.css?v=1','./menu-mediterraneo.js?v=1','./ricette-mediterranee.js?v=1','../assets/logo-per-me.png','../assets/dieta-menu-spesa-originale.webp'];

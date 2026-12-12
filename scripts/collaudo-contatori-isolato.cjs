@@ -7,8 +7,8 @@ let count=0;function check(name,condition){assert.ok(condition,name);console.log
 const server=http.createServer((req,res)=>{
  const url=new URL(req.url,'http://127.0.0.1'),p=url.pathname;
  const end=(status,body,type='text/plain')=>{res.writeHead(status,{'Content-Type':type,'Cache-Control':'no-store','Access-Control-Allow-Origin':'*'});res.end(body)};
- if(p.startsWith('/mock/hit/')){const k=decodeURIComponent(p.split('/').pop());hits.push(k);values.set(k,(values.get(k)||0)+1);return end(200,JSON.stringify({value:values.get(k)}),'application/json')}
- if(p.startsWith('/mock/get/')){const k=decodeURIComponent(p.split('/').pop());return end(k===errorKey?503:values.has(k)?200:404,JSON.stringify({value:values.get(k)}),'application/json')}
+ if(p.startsWith('/mock/hit/')){const k=decodeURIComponent(p.split('/').pop());hits.push(k);values.set(k,(values.get(k)||0)+1);return end(200,JSON.stringify({key:k,value:values.get(k)}),'application/json')}
+ if(p.startsWith('/mock/get/')){const k=decodeURIComponent(p.split('/').pop());return end(k===errorKey?503:values.has(k)?200:404,JSON.stringify(values.has(k)?{key:k,value:values.get(k)}:{error:"Key not found"}),'application/json')}
  if(!p.startsWith('/Per-Me/'))return end(404,'');
  let file=path.resolve(root,p.slice('/Per-Me/'.length));if(p.endsWith('/'))file=path.join(file,'index.html');
  if(!file.startsWith(root+path.sep))return end(403,'');
@@ -34,7 +34,7 @@ const server=http.createServer((req,res)=>{
  let c=await ctx(),p=await c.newPage();
  await p.goto(base+'app/',{waitUntil:'domcontentloaded'});
  await p.waitForFunction(()=>!!navigator.serviceWorker.controller);
- check('native service worker active',await p.evaluate(()=>caches.keys().then(k=>k.includes('perme-reader-v46-20261208-install-metrics'))));
+ check('native service worker active',await p.evaluate(expected=>caches.keys().then(k=>k.includes(expected)),fs.readFileSync(path.join(root,'app/sw.js'),'utf8').match(/const CACHE='([^']+)'/)[1]));
  check('analytics in native cache',await p.evaluate(()=>caches.match(new URL('../analytics.js?v=4',location.href)).then(Boolean)));
  await wait(()=>n(V)===1);
  check('browser visit recorded, no install',n(I)===0&&n(F)===0);

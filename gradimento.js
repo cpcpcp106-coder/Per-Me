@@ -23,18 +23,41 @@ async function counter(actionName,p,readOnly){
    method:'GET',mode:'cors',credentials:'omit',cache:'no-store',
    referrerPolicy:'no-referrer',signal:controller.signal
   });
-  if(readOnly&&response.status===404)return 0;
+  if(readOnly&&response.status===404){
+   const missing=await response.json();
+   if(missing?.error==='Key not found')return null;
+   throw Error('Risposta 404 inattesa');
+  }
   if(!response.ok)throw Error('Servizio di voto HTTP '+response.status);
-  const data=await response.json(),n=Number(data.value);
-  if(!Number.isSafeInteger(n)||n<0)throw Error('Valore del contatore non valido');
+  const data=await response.json(),raw=data?.value;
+  if((data?.key!==undefined&&data.key!==counterKey)||data?.error||
+     !(typeof raw==='number'||(typeof raw==='string'&&/^\d+$/.test(raw))))
+    throw Error('Risposta non valida');
+  const n=Number(raw);
+  if(!Number.isSafeInteger(n)||n<(readOnly?0:1))throw Error('Valore del contatore non valido');
   return n;
  }finally{clearTimeout(timer)}
 }
+// Un unico avvio ogni 110 ms per pagina, anche dopo una pausa o una scheda sospesa.
+let nextRead=0;
 async function detail(p){
- const counts=await Promise.all(stars.map(n=>counter(action(n),p,true)));
- const total=counts.reduce((a,b)=>a+b,0);
- const starTotal=counts.reduce((a,b,i)=>a+b*(i+1),0);
- return {counts,total,starTotal,mean:total?starTotal/total:null};
+ const reads=[];
+ for(const n of stars){
+  while(performance.now()<nextRead)
+   await new Promise(resolve=>setTimeout(resolve,Math.ceil(nextRead-performance.now())));
+  nextRead=performance.now()+110;
+  reads.push(counter(action(n),p,true).catch(()=>undefined));
+ }
+ const counts=await Promise.all(reads);
+ const available=counts.filter(Number.isSafeInteger);
+ const total=available.reduce((a,b)=>a+b,0);
+ const starTotal=counts.reduce((a,b,i)=>a+(b??0)*(i+1),0);
+ if(!Number.isSafeInteger(starTotal))return {error:true};
+ const missing=counts.filter(n=>n===null).length;
+ const errors=counts.length-available.length-missing;
+ const complete=available.length===stars.length;
+ return {total,starTotal,missing,errors,complete,known:available.length,
+  mean:complete&&total?starTotal/total:null};
 }
 function mount(host,p){
  if(!host||!valid(p))return;
@@ -79,37 +102,77 @@ async function ranking(){
   const res=await fetch(new URL('gradimento-articoli.json',root),{cache:'no-store'});
   if(!res.ok)throw Error('Catalogo');
   const data=await res.json();if(!Array.isArray(data))throw Error('Catalogo');
-  rows=data.filter(x=>x&&valid(x.path)&&typeof x.title==='string').map(x=>({...x,total:null,starTotal:null,mean:null,error:false}));
+  rows=data.filter(x=>x&&valid(x.path)&&typeof x.title==='string').map(x=>({path:x.path,title:x.title,category:x.category}));
  }catch(_){report('Non riesco a caricare gli articoli. Controlla la connessione.');return}
- let next=0,done=0;
- async function worker(){
-  while(next<rows.length){
-   const row=rows[next++];
-   try{
-    // Leggere tutte le cinque categorie: "any" non equivale al totale delle stelle.
-    const d=await detail(row.path);
-    row.total=d.total;
-    row.starTotal=d.starTotal;
-    row.mean=d.mean;
-   }catch(_){row.error=true}
-   done++;report('Caricamento: '+done+' di '+rows.length+' articoli…');
-  }
+ if(!rows.length){report('Nessun articolo disponibile.');return}
+ const button=document.querySelector('[data-gradimento-avvia]');
+ if(!button){report('Ricarica la pagina per usare la nuova classifica.');return}
+ const completeList=document.createElement('ol'),partialList=document.createElement('ul');
+ const groups=[completeList,partialList];
+ for(const list of groups){
+  const heading=document.createElement('h2');
+  heading.textContent=list===completeList?'Classifica con dati completi':'Fuori classifica · dati incompleti';
+  list.className='perme-ranking-list';
+  list.hidden=heading.hidden=true;
+  target.append(heading,list);
  }
- await Promise.all(Array.from({length:Math.min(4,rows.length)},()=>worker()));
- rows.sort((a,b)=>(Number(a.error)-Number(b.error))||(b.starTotal||0)-(a.starTotal||0)||(b.mean||0)-(a.mean||0)||(b.total||0)-(a.total||0)||a.title.localeCompare(b.title,'it'));
- const list=document.createElement('ol');list.className='perme-ranking-list';
- rows.forEach(r=>{
-  const li=document.createElement('li'),box=document.createElement('article'),a=document.createElement('a'),cat=document.createElement('p'),vote=document.createElement('p');
-  a.href=new URL(r.path,root).href;a.textContent=r.title;cat.textContent=r.category;vote.className='perme-ranking-score';
-  vote.textContent=r.error?'Conteggio non disponibile':r.total===0?'★ 0 stelle totali · 0 clic':
-   '★ '+r.starTotal.toLocaleString('it-IT')+(r.starTotal===1?' stella totale':' stelle totali')+
-   ' · '+r.total.toLocaleString('it-IT')+(r.total===1?' clic':' clic')+
-   ' · Media '+r.mean.toFixed(1).replace('.',',')+' / 5';
-  box.append(a,cat,vote);li.append(box);list.append(li);
+ const fmt=n=>n.toLocaleString('it-IT');
+ function score(row){
+  if(row.error)return 'Conteggio non valido.';
+  const sum=fmt(row.starTotal)+(row.starTotal===1?' stella':' stelle')+' · '+fmt(row.total)+' clic';
+  if(row.complete)return sum+(row.mean===null?'':' · Media '+row.mean.toFixed(1).replace('.',',')+' / 5');
+  const reason=[];
+  if(row.missing)reason.push('contatori assenti: '+row.missing);
+  if(row.errors)reason.push('errori di lettura: '+row.errors);
+  return (row.known?'Subtotale su '+row.known+' di 5 contatori · '+sum:'Dati non disponibili')+
+   ' ('+reason.join(', ')+').';
+ }
+ const sorted=[];
+ function add(row){
+  const list=row.complete?completeList:partialList;
+  list.hidden=list.previousElementSibling.hidden=false;
+  const li=document.createElement('li'),box=document.createElement('article');
+  const a=document.createElement('a'),cat=document.createElement('p'),vote=document.createElement('p');
+  a.href=new URL(row.path,root).href;a.textContent=row.title;
+  cat.textContent=row.category;vote.className='perme-ranking-score';vote.textContent=score(row);
+  box.append(a,cat,vote);li.append(box);
+  if(!row.complete){list.append(li);return}
+  const index=sorted.findIndex(r=>row.starTotal>r.starTotal||
+   (row.starTotal===r.starTotal&&(row.mean??0)>(r.mean??0)));
+  if(index<0){sorted.push(row);list.append(li)}
+  else{sorted.splice(index,0,row);list.insertBefore(li,list.children[index])}
+ }
+ let done=0,running=false,paused=false,failed=false;
+ const progress=()=>done+' di '+rows.length+' articoli verificati. Dati completi per '+sorted.length+
+  ', incompleti per '+(done-sorted.length)+'.';
+ report(rows.length+' articoli. Puoi leggere i primi risultati mentre il controllo prosegue.');
+ button.hidden=false;
+ button.addEventListener('click',async()=>{
+  if(running){
+   paused=true;button.disabled=true;report('Termino l’articolo in corso…');return;
+  }
+  if(done===rows.length){
+   for(const list of groups){list.replaceChildren();list.hidden=list.previousElementSibling.hidden=true}
+   sorted.length=0;done=0;
+  }
+  running=true;paused=false;failed=false;button.textContent='Metti in pausa';
+  report('Controllo in corso. '+progress());
+  try{
+   while(done<rows.length&&!paused){
+    const entry=rows[done];
+    const row={...entry,...await detail(entry.path)};
+    add(row);done++;
+    if(done===1||done%5===0)report('Controllo in corso. '+progress());
+    if(row.errors===5||!navigator.onLine)paused=failed=true;
+   }
+  }finally{
+   running=false;button.disabled=false;
+   const finished=done===rows.length;
+   button.textContent=finished?'Aggiorna la classifica':'Riprendi il controllo';
+   report((finished?'Controllo terminato. ':failed?'Letture fallite. Controllo sospeso. ':'In pausa. ')+progress());
+
+  }
  });
- target.replaceChildren(list);
- const errors=rows.filter(r=>r.error).length;
- report(rows.length+' articoli in classifica'+(errors?' · '+errors+(errors===1?' conteggio non disponibile.':' conteggi non disponibili.') :'.'));
 }
 function whatsappLink(page,title){
  const guide=new URL(page,root);

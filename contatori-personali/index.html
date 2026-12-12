@@ -38,7 +38,15 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
 .origin-row span{min-width:0;overflow-wrap:anywhere}
 .origin-detail{padding-left:14px;font-size:1.08rem;font-weight:500}
 .origin-detail output{font-size:clamp(1.8rem,8vw,2.35rem)}
-@media(min-width:480px){.stats{grid-template-columns:1fr 1fr}.metric{padding:28px 12px}.metric output{font-size:clamp(3.1rem,9vw,5.1rem)}}
+@media(min-width:480px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.metric{padding:28px 12px}.metric output{font-size:clamp(3.1rem,9vw,5.1rem)}}
+main,.stats,.metric,.origins,.origin-row output{min-width:0;overflow-wrap:anywhere}
+.origin-row{flex-wrap:wrap;row-gap:6px}
+.origin-row span{flex:1 1 8rem}
+.origin-row output{max-width:100%;margin-left:auto}
+.freshness{display:block;flex:0 0 100%;font-size:1.04rem;line-height:1.45;color:#69390b;font-weight:650}
+.freshness:empty{display:none}
+#status{border-left:4px solid #254236;padding-left:12px}
+@media(max-width:360px){body{padding:18px 12px}.metric output{font-size:clamp(2rem,16vw,4rem)}}
 </style>
 </head>
 <body>
@@ -46,51 +54,52 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
 <div class="brand"><img src="../app/icon-192.png" alt="">Per Me</div>
 <h1>I miei contatori</h1>
 <p class="subtitle">Dati tecnici dal 18 ottobre 2026. Le aperture non dimostrano quante persone esterne abbiano visitato Per Me.</p>
+<p id="status" role="status" aria-live="polite" aria-atomic="true">Caricamento in corso…</p>
 <section class="stats" aria-label="Valori dei contatori">
- <div class="metric"><h2>Aperture registrate (non lettori verificati)</h2><output id="visite" aria-live="polite">—</output></div>
- <div class="metric"><h2>Eventi di installazione rilevati</h2><output id="installazioni" aria-live="polite">—</output></div>
- <div class="metric"><h2>Primi avvii autonomi osservati</h2><output id="primi-avvii" aria-live="polite">—</output></div>
+ <div class="metric"><h2 id="label-visite">Aperture registrate (non lettori verificati)</h2><output id="visite" aria-live="off" aria-labelledby="label-visite" aria-describedby="state-visite">—</output><small class="freshness" id="state-visite"></small></div>
+ <div class="metric"><h2 id="label-installazioni">Eventi di installazione rilevati</h2><output id="installazioni" aria-live="off" aria-labelledby="label-installazioni" aria-describedby="state-installazioni">—</output><small class="freshness" id="state-installazioni"></small></div>
+ <div class="metric"><h2 id="label-primi-avvii">Primi avvii autonomi osservati</h2><output id="primi-avvii" aria-live="off" aria-labelledby="label-primi-avvii" aria-describedby="state-primi-avvii">—</output><small class="freshness" id="state-primi-avvii"></small></div>
 </section>
 <section class="origins" aria-labelledby="origini-title">
  <h2 id="origini-title">Da dove arrivano le visite</h2>
  <p>Le aperture si contano dal 18 ottobre 2026, le provenienze dal 23 ottobre. I totali possono differire.</p>
  <p class="period">Conteggi per provenienza dal 23 ottobre 2026. WhatsApp dal 15 novembre; Instagram e dettaglio dei link del canale WhatsApp dal 20 novembre; Pinterest dal 22 novembre 2026.</p>
- <div class="origin-row"><span>Facebook</span><output id="facebook" aria-live="polite">—</output></div>
- <div class="origin-row"><span>Instagram</span><output id="instagram" aria-live="polite">—</output></div>
- <div class="origin-row origin-detail"><span>Di cui dai link del profilo</span><output id="instagram-profilo" aria-live="polite">N/D</output></div>
- <div class="origin-row origin-detail"><span>Di cui dai link delle Storie</span><output id="instagram-storia" aria-live="polite">N/D</output></div>
- <div class="origin-row origin-detail"><span>Di cui dai link del canale Instagram</span><output id="instagram-canale" aria-live="polite">N/D</output></div>
- <div class="origin-row"><span>Pinterest</span><output id="pinterest" aria-live="polite">—</output></div>
- <div class="origin-row"><span>WhatsApp, totale</span><output id="whatsapp" aria-live="polite">—</output></div>
- <div class="origin-row origin-detail"><span>Di cui dai link del canale</span><output id="whatsapp-canale" aria-live="polite">—</output></div>
- <div class="origin-row"><span>Google</span><output id="google" aria-live="polite">—</output></div>
- <div class="origin-row"><span>Altri siti e collegamenti</span><output id="altri" aria-live="polite">—</output></div>
- <div class="origin-row"><span>Diretto o origine sconosciuta</span><output id="sconosciuta" aria-live="polite">—</output></div>
+ <div class="origin-row"><span id="label-facebook">Facebook</span><output id="facebook" aria-live="off" aria-labelledby="label-facebook" aria-describedby="state-facebook">—</output><small class="freshness" id="state-facebook"></small></div>
+ <div class="origin-row"><span id="label-instagram">Instagram</span><output id="instagram" aria-live="off" aria-labelledby="label-instagram" aria-describedby="state-instagram">—</output><small class="freshness" id="state-instagram"></small></div>
+ <div class="origin-row origin-detail"><span id="label-instagram-profilo">Di cui dai link del profilo</span><output id="instagram-profilo" aria-live="off" aria-labelledby="label-instagram-profilo" aria-describedby="state-instagram-profilo">N/D</output><small class="freshness" id="state-instagram-profilo"></small></div>
+ <div class="origin-row origin-detail"><span id="label-instagram-storia">Di cui dai link delle Storie</span><output id="instagram-storia" aria-live="off" aria-labelledby="label-instagram-storia" aria-describedby="state-instagram-storia">N/D</output><small class="freshness" id="state-instagram-storia"></small></div>
+ <div class="origin-row origin-detail"><span id="label-instagram-canale">Di cui dai link del canale Instagram</span><output id="instagram-canale" aria-live="off" aria-labelledby="label-instagram-canale" aria-describedby="state-instagram-canale">N/D</output><small class="freshness" id="state-instagram-canale"></small></div>
+ <div class="origin-row"><span id="label-pinterest">Pinterest</span><output id="pinterest" aria-live="off" aria-labelledby="label-pinterest" aria-describedby="state-pinterest">—</output><small class="freshness" id="state-pinterest"></small></div>
+ <div class="origin-row"><span id="label-whatsapp">WhatsApp, totale</span><output id="whatsapp" aria-live="off" aria-labelledby="label-whatsapp" aria-describedby="state-whatsapp">—</output><small class="freshness" id="state-whatsapp"></small></div>
+ <div class="origin-row origin-detail"><span id="label-whatsapp-canale">Di cui dai link del canale</span><output id="whatsapp-canale" aria-live="off" aria-labelledby="label-whatsapp-canale" aria-describedby="state-whatsapp-canale">—</output><small class="freshness" id="state-whatsapp-canale"></small></div>
+ <div class="origin-row"><span id="label-google">Google</span><output id="google" aria-live="off" aria-labelledby="label-google" aria-describedby="state-google">—</output><small class="freshness" id="state-google"></small></div>
+ <div class="origin-row"><span id="label-altri">Altri siti e collegamenti</span><output id="altri" aria-live="off" aria-labelledby="label-altri" aria-describedby="state-altri">—</output><small class="freshness" id="state-altri"></small></div>
+ <div class="origin-row"><span id="label-sconosciuta">Diretto o origine sconosciuta</span><output id="sconosciuta" aria-live="off" aria-labelledby="label-sconosciuta" aria-describedby="state-sconosciuta">—</output><small class="freshness" id="state-sconosciuta"></small></div>
 </section>
 <section class="origins" aria-labelledby="scelte-instagram-title">
  <h2 id="scelte-instagram-title">Scelte nella pagina Instagram</h2>
  <p class="period">Nuove serie dalla pubblicazione del 12 dicembre 2026. Si conta la scelta del collegamento nella pagina «Le guide viste su Instagram», non l’avvenuta lettura. Non sommare queste azioni agli ingressi.</p>
- <div class="origin-row"><span>Calcola la tua spesa</span><output id="instagram-spesa" aria-live="polite">N/D</output></div>
- <div class="origin-row"><span>Spendere meno, vivere meglio</span><output id="instagram-risparmio" aria-live="polite">N/D</output></div>
- <div class="origin-row"><span>Usa gli agenti AI</span><output id="instagram-agenti-ai" aria-live="polite">N/D</output></div>
- <div class="origin-row"><span>Agenda personale</span><output id="instagram-agenda" aria-live="polite">N/D</output></div>
- <div class="origin-row"><span>Ho ricevuto una lettera</span><output id="instagram-lettere" aria-live="polite">N/D</output></div>
- <div class="origin-row"><span>Menù mediterraneo</span><output id="instagram-menu" aria-live="polite">N/D</output></div>
- <div class="origin-row"><span>Guide senza Internet</span><output id="instagram-offline" aria-live="polite">N/D</output></div>
- <div class="origin-row"><span>Aiutami ad aiutarti</span><output id="instagram-aiutami" aria-live="polite">N/D</output></div>
+ <div class="origin-row"><span id="label-instagram-spesa">Calcola la tua spesa</span><output id="instagram-spesa" aria-live="off" aria-labelledby="label-instagram-spesa" aria-describedby="state-instagram-spesa">N/D</output><small class="freshness" id="state-instagram-spesa"></small></div>
+ <div class="origin-row"><span id="label-instagram-risparmio">Spendere meno, vivere meglio</span><output id="instagram-risparmio" aria-live="off" aria-labelledby="label-instagram-risparmio" aria-describedby="state-instagram-risparmio">N/D</output><small class="freshness" id="state-instagram-risparmio"></small></div>
+ <div class="origin-row"><span id="label-instagram-agenti-ai">Usa gli agenti AI</span><output id="instagram-agenti-ai" aria-live="off" aria-labelledby="label-instagram-agenti-ai" aria-describedby="state-instagram-agenti-ai">N/D</output><small class="freshness" id="state-instagram-agenti-ai"></small></div>
+ <div class="origin-row"><span id="label-instagram-agenda">Agenda personale</span><output id="instagram-agenda" aria-live="off" aria-labelledby="label-instagram-agenda" aria-describedby="state-instagram-agenda">N/D</output><small class="freshness" id="state-instagram-agenda"></small></div>
+ <div class="origin-row"><span id="label-instagram-lettere">Ho ricevuto una lettera</span><output id="instagram-lettere" aria-live="off" aria-labelledby="label-instagram-lettere" aria-describedby="state-instagram-lettere">N/D</output><small class="freshness" id="state-instagram-lettere"></small></div>
+ <div class="origin-row"><span id="label-instagram-menu">Menù mediterraneo</span><output id="instagram-menu" aria-live="off" aria-labelledby="label-instagram-menu" aria-describedby="state-instagram-menu">N/D</output><small class="freshness" id="state-instagram-menu"></small></div>
+ <div class="origin-row"><span id="label-instagram-offline">Guide senza Internet</span><output id="instagram-offline" aria-live="off" aria-labelledby="label-instagram-offline" aria-describedby="state-instagram-offline">N/D</output><small class="freshness" id="state-instagram-offline"></small></div>
+ <div class="origin-row"><span id="label-instagram-aiutami">Aiutami ad aiutarti</span><output id="instagram-aiutami" aria-live="off" aria-labelledby="label-instagram-aiutami" aria-describedby="state-instagram-aiutami">N/D</output><small class="freshness" id="state-instagram-aiutami"></small></div>
 </section>
 <section class="origins" aria-labelledby="azioni-spesa-title">
  <h2 id="azioni-spesa-title">Uso del calcolatore della spesa</h2>
  <p class="period">Nuove serie dalla pubblicazione del 12 dicembre 2026. Si registra soltanto il tipo di azione dopo un calcolo valido. Le prove dimostrative sono separate dai calcoli con dati inseriti.</p>
- <div class="origin-row"><span>Calcoli validi con dati inseriti</span><output id="spesa-calcolo-valido" aria-live="polite">N/D</output></div>
- <div class="origin-row"><span>Prove con i dati dimostrativi</span><output id="spesa-calcolo-esempio" aria-live="polite">N/D</output></div>
+ <div class="origin-row"><span id="label-spesa-calcolo-valido">Calcoli validi con dati inseriti</span><output id="spesa-calcolo-valido" aria-live="off" aria-labelledby="label-spesa-calcolo-valido" aria-describedby="state-spesa-calcolo-valido">N/D</output><small class="freshness" id="state-spesa-calcolo-valido"></small></div>
+ <div class="origin-row"><span id="label-spesa-calcolo-esempio">Prove con i dati dimostrativi</span><output id="spesa-calcolo-esempio" aria-live="off" aria-labelledby="label-spesa-calcolo-esempio" aria-describedby="state-spesa-calcolo-esempio">N/D</output><small class="freshness" id="state-spesa-calcolo-esempio"></small></div>
  <p class="period">Non sono persone uniche, acquisti o risparmio ottenuto. Non sommare agli ingressi. Alimenti, quantità, prezzi e risultati del modulo non vengono inviati al contatore.</p>
 </section>
 <button type="button" id="refresh">Aggiorna i numeri</button>
 <button type="button" id="install" hidden>Installa Contatori Per Me</button>
-<p id="status" role="status" aria-live="polite">Caricamento in corso…</p>
+
 <div class="info">
- <p><strong>Attenzione:</strong> il totale delle aperture non misura i lettori reali. Può includere nostre prove, sessioni automatiche e visite ripetute; non sappiamo quante aperture siano di persone esterne.</p><p>Leggere questo pannello non aumenta i contatori.</p>
+ <p><strong>Attenzione:</strong> il totale delle aperture non misura i lettori reali. Può includere nostre prove, sessioni automatiche e visite ripetute; non sappiamo quante aperture siano di persone esterne.</p><p>Leggere questo pannello non aumenta i contatori. Installarlo sul telefono non conta come installazione dell’app delle guide.</p>
  <p><strong>Installazioni e primi avvii:</strong> sono due segnali distinti, da non sommare. Il primo avvio osservato può riguardare app già installate e viene rilevato una volta per archivio locale conservato. Un trattino indica un dato non disponibile, non zero.</p>
  <p><strong>Provenienze indicative:</strong> Facebook, Instagram, Pinterest, WhatsApp e Google vengono riconosciuti dal sito di partenza o dai parametri del collegamento. Se un'app o un browser non comunica la provenienza e il link non è contrassegnato, l'apertura finisce nella voce «Diretto o origine sconosciuta». «Google» non indica necessariamente un clic da ricerca organica.</p>
  <p><strong>Dettagli Instagram:</strong> profilo e Storie dall’attivazione dell’11 dicembre 2026; canale dalla pubblicazione della correzione del 12 dicembre 2026. Sono già compresi nel totale Instagram e non vanno sommati. Riconoscono i link contrassegnati per quei percorsi, anche se inoltrati, senza ricostruire gli accessi precedenti. N/D significa dato non disponibile, non zero.</p>
@@ -99,7 +108,7 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
  <p><strong>Pinterest dal 22 novembre 2026:</strong> conta le aperture riconosciute dei link alle guide, anche se inoltrati altrove. Non misura le visualizzazioni o i salvataggi dei post su Pinterest e non recupera le aperture precedenti, già classificate in altre voci.</p>
  <p><strong>WhatsApp, totale</strong> comprende chat, condivisioni, Stato e canale quando riconoscibili. Il dettaglio «Di cui dai link del canale» è già compreso nel totale WhatsApp: non va sommato di nuovo. Riconosce i link preparati per il canale, anche quando vengono inoltrati altrove.</p>
  <p>I nuovi conteggi non ricostruiscono gli accessi passati e non misurano follower, iscritti o visualizzazioni dei post. Totale, provenienza e dettagli dei link richiedono registrazioni separate: i numeri possono differire se una richiesta fallisce.</p>
- <p>Per vedere gli aggiornamenti serve Internet. Se la connessione manca, vengono mostrati soltanto gli ultimi valori salvati sul dispositivo, quando disponibili.</p>
+ <p>Per vedere gli aggiornamenti serve Internet. Se la connessione manca, ogni dato salvato sul dispositivo è indicato come precedente. N/D significa che il dato non è disponibile.</p>
  <p><strong>Nuova serie dal 18 ottobre 2026:</strong> i contatori del precedente fornitore sono attualmente irraggiungibili e non vengono sommati o stimati. Il servizio alternativo è quello utilizzato anche per le stelle; come ogni servizio web esterno può trattare dati tecnici di rete.</p>
  <p>Questa pagina non compare nella navigazione pubblica di Per Me. I conteggi restano però tecnicamente accessibili tramite il servizio esterno senza password.</p>
 </div>
@@ -143,27 +152,9 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
   opt.searchParams.delete('perme_escludimi');
   try{history.replaceState(history.state,'',opt.pathname+opt.search+opt.hash);}catch(_){}
  }
- const format=n=>n.toLocaleString('it-IT');
- const show=(id,n)=>{$(id).textContent=format(n);};
  const storedKey='perme-contatori-salvati-v5-install-metrics';
  const oldKey='perme-contatori-salvati-v4-origini-20261023';
- try{
-  const current=localStorage.getItem(storedKey);
-  const last=JSON.parse(current||localStorage.getItem(oldKey)||'null');
-  if(last){
-   for(const [,,id] of items){
-    if(Number.isSafeInteger(last[id])&&(current?last[id]>=0:last[id]>0))show(id,last[id]);
-   }
-   if(last.at){$('status').textContent='Ultima lettura salvata: '+new Date(last.at).toLocaleString('it-IT')+'. Aggiorno online…';}
-  }
- }catch(_){}
- let working=false;
- async function refresh(){
-  if(working)return;
-  working=true;
-  $('refresh').disabled=true;
-  $('status').textContent='Aggiornamento dei contatori in corso…';
-  const labels={
+ const labels={
    'visite':'aperture registrate',
    'installazioni':'installazioni',
    'primi-avvii':'primi avvii',
@@ -189,36 +180,96 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
    'spesa-calcolo-valido':'calcoli validi con dati inseriti',
    'spesa-calcolo-esempio':'prove con i dati dimostrativi'
   };
-  const numbers={},results=await Promise.allSettled(items.map(async ([action,key,id])=>{
-   const endpoint=ROOT+encodeURIComponent(key)+'?refresh='+Date.now()+'-'+Math.random().toString(36).slice(2);
-   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),14000);
-   try{
-    const resp=await fetch(endpoint,{method:'GET',mode:'cors',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:controller.signal});
-    if(resp.status===404){numbers[id]=null;$(id).textContent=id.startsWith('instagram-')||id.startsWith('spesa-calcolo-')?'N/D':'—';return 'missing';}
-    if(!resp.ok)throw Error('HTTP '+resp.status);
-    const data=await resp.json(),raw=data.value;
-    if(typeof raw!=='number' && !(typeof raw==='string' && /^\d+$/.test(raw)))throw Error('Conteggio non valido');
-    const n=Number(raw);
-    if(!Number.isSafeInteger(n)||n<0)throw Error('Conteggio non valido');
-    numbers[id]=n;show(id,n);
-   }finally{clearTimeout(timer);}
-  }));
-  const errors=results.filter(x=>x.status==='rejected').length;
-  const absent=items.map((item,i)=>results[i].status==='fulfilled'&&results[i].value==='missing'?item[2]:null).filter(Boolean);
-  const missing=absent.length;
-  const note=missing?' Dati non disponibili per '+absent.map(id=>labels[id]||id).join(', ')+'. Il servizio non trova questi contatori (HTTP 404). Può succedere prima del primo evento registrato. N/D e il trattino non indicano zero.':'';
-  if(!errors){
-   const at=new Date().toISOString();
-   $('status').textContent='Aggiornato alle '+new Date(at).toLocaleString('it-IT')+'.'+note;
-   try{localStorage.setItem(storedKey,JSON.stringify({...numbers,at}));}catch(_){}
-  }else{
-   $('status').textContent='Impossibile aggiornare '+(errors===items.length?'tutti i contatori.':errors+' contatori.')
-     +' Controlla la connessione e premi «Aggiorna i numeri». I valori mostrati, se presenti, potrebbero non essere aggiornati.'+note;
+ const saved={times:{}};
+ const dateText=at=>new Date(at).toLocaleString('it-IT');
+ function display(id,reason='',missing=false){
+  const available=Number.isSafeInteger(saved[id]);
+  const text=available?saved[id].toLocaleString('it-IT'):'';
+  $(id).textContent=available&&!missing?text:(id.startsWith('instagram-')||id.startsWith('spesa-calcolo-')?'N/D':'—');
+  const date=saved.times[id];
+  const old=available?'Ultimo dato'+(missing?' '+text:'')+(date?' del '+dateText(date):' salvato')+'. ':'';
+  $('state-'+id).textContent=reason?old+reason:'';
+ }
+ try{
+  const current=localStorage.getItem(storedKey);
+  const last=JSON.parse(current||localStorage.getItem(oldKey)||'null');
+  if(last){
+   for(const [,,id] of items){
+    if(!Number.isSafeInteger(last[id])||last[id]<0||(!current&&last[id]===0))continue;
+    saved[id]=last[id];
+    const at=last.times?last.times[id]:last.at;
+    if(typeof at==='string'&&Number.isFinite(Date.parse(at)))saved.times[id]=at;
+    display(id,'Verifica in corso.');
+   }
   }
-  working=false;$('refresh').disabled=false;
+ }catch(_){}
+ let working=false,nextRead=0;
+ const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+ async function read(key){
+  const endpoint=ROOT+encodeURIComponent(key)+'?refresh='+Date.now()+'-'+Math.random().toString(36).slice(2);
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),14000);
+  try{
+   const resp=await fetch(endpoint,{method:'GET',mode:'cors',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:controller.signal});
+   if(!resp.ok&&resp.status!==404)throw Error('HTTP '+resp.status);
+   const data=await resp.json().catch(()=>null);
+   if(resp.status===404){
+    if(data&&typeof data==='object'&&(!('key' in data)||data.key===key)&&typeof data.error==='string'&&/^key not found[.]?$/i.test(data.error.trim()))return null;
+    return 'unknown404';
+   }
+   if(!data||typeof data!=='object'||Array.isArray(data)||('key' in data&&data.key!==key))throw Error('Risposta inattesa');
+   const raw=data.value;
+   if(data.error||(typeof raw!=='number'&&!(typeof raw==='string'&&/^\d+$/.test(raw))))throw Error('Conteggio non valido');
+   const n=Number(raw);
+   if(!Number.isSafeInteger(n)||n<0)throw Error('Conteggio non valido');
+   return n;
+  }finally{clearTimeout(timer);}
+ }
+ async function refresh(){
+  if(working)return;
+  working=true;
+  $('refresh').disabled=true;
+  $('status').textContent='Aggiornamento dei contatori in corso…';
+  try{
+   const results=[];
+   for(let i=0;i<items.length;i+=7){
+    const delay=nextRead-Date.now();
+    if(delay>0)await pause(delay);
+    const group=await Promise.allSettled(items.slice(i,i+7).map(async ([,key,id])=>{
+    try{
+     const n=await read(key);
+     if(n===null){display(id,'Contatore non trovato.',true);return 'missing';}
+     if(n==='unknown404'){display(id,'Risposta HTTP 404 non riconosciuta.',true);return 'unknown404';}
+     saved[id]=n;
+     saved.times[id]=new Date().toISOString();
+     display(id);
+     return 'ok';
+    }catch(error){
+     display(id,navigator.onLine===false?'Senza connessione.':'Lettura non riuscita.');
+     throw error;
+    }
+    }));
+    results.push(...group);
+    nextRead=Date.now()+1100;
+   }
+   const names=predicate=>items.filter((_,i)=>predicate(results[i])).map(([, ,id])=>labels[id]).join(', ');
+   const missing=names(r=>r.value==='missing');
+   const errors=names(r=>r.status==='rejected'||r.value==='unknown404');
+   const count=results.filter(r=>r.value==='ok').length;
+   const at=new Date().toISOString();
+   let note=count?'Aggiornati '+count+' contatori su '+items.length+' il '+dateText(at)+'.':'Impossibile aggiornare i contatori.';
+   if(missing)note+=' Il servizio non trova questi contatori (HTTP 404) — '+missing+'. Può succedere prima del primo evento registrato.';
+   if(errors)note+=navigator.onLine===false?' Connessione assente.':' Impossibile aggiornare '+errors+'.';
+   if(missing||errors)note+=' I dati precedenti sono segnalati accanto al numero. N/D e il trattino non indicano zero.';
+   if(count){
+    try{localStorage.setItem(storedKey,JSON.stringify({...saved,at}));}
+    catch(_){note+=' Impossibile salvare i nuovi dati per la lettura senza Internet.';}
+   }
+   $('status').textContent=note;
+  }finally{working=false;$('refresh').disabled=false;}
  }
  $('refresh').addEventListener('click',refresh);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
+ window.addEventListener('online',refresh);
  let installPrompt=null;
  window.addEventListener('beforeinstallprompt',event=>{
   event.preventDefault();installPrompt=event;$('install').hidden=false;

@@ -97,7 +97,9 @@ for(const b of document.querySelectorAll('[data-riscontro-passo]'))b.addEventLis
  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),10000);
  try{
   const res=await fetch('https://countapi.mileshilliard.com/api/v1/hit/perme-20261205-passo-'+type,{method:'GET',mode:'cors',credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',signal:ctrl.signal});
-  if(!res.ok)throw Error('HTTP '+res.status);const n=Number((await res.json()).value);if(!Number.isSafeInteger(n)||n<0)throw Error('risposta');
+  if(!res.ok)throw Error('HTTP '+res.status);const raw=(await res.json()).value;
+  if(typeof raw!=='number' && !(typeof raw==='string' && /^[0-9]+$/.test(raw)))throw Error('risposta');
+  const n=Number(raw);if(!Number.isSafeInteger(n)||n<1)throw Error('risposta');
   sent=true;el('riscontro-stato').textContent='Riscontro registrato. Grazie per aver aiutato Per Me.';
  }catch(e){el('riscontro-stato').textContent='Invio non confermato. Puoi scrivere alla Pagina Per Me; un nuovo clic potrebbe contare due volte.';}
  finally{clearTimeout(timer);sending=false;if(!sent)buttons.forEach(x=>x.disabled=false);}

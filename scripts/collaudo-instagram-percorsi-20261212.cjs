@@ -116,7 +116,7 @@ async function virtualContext(options = {}) {
       t.reads.push(record); network.mockReads++;
       const status = t.failReads ? 503 : t.missing.has(key) ? 404 : 200;
       return route.fulfill({ status, contentType: 'application/json', headers,
-        body: JSON.stringify(status === 200 ? { value: t.values.has(key) ? t.values.get(key) : 17 } : {}) });
+        body: JSON.stringify(status === 200 ? { value: t.values.has(key) ? t.values.get(key) : 17 } : status===404 ? {error:"Key not found"} : {}) });
     }
     if (url.hostname === 'static.cloudflareinsights.com') {
       network.blockedExternal++;
@@ -238,9 +238,15 @@ async function offlineApp() {
     assert.ok(cached.length > 0 && cached.every(item => item.cached), JSON.stringify(cached));
     const before = hits.length;
     await ctx.setOffline(true);
+    // Chromium può ripristinare navigator.onLine al reload anche senza rete.
+    // Imposta anche il segnale di sistema e verifica il blocco con una richiesta non in cache.
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForFunction(() => window.PerMeAnalytics?.trackInteraction);
-    assert.equal(await page.evaluate(() => navigator.onLine), false);
+    const cdp=await ctx.newCDPSession(page);
+    await cdp.send('Network.enable');
+    await cdp.send('Network.overrideNetworkState',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
+    await page.waitForFunction(()=>navigator.onLine===false,undefined,{timeout:3000});
+    assert.equal(await page.evaluate(()=>fetch('../analytics.js',{method:'HEAD',cache:'no-store'}).then(()=>true,()=>false)),false);
     assert.ok(await page.locator('h1').isVisible());
     assert.equal(await page.evaluate(() => window.PerMeAnalytics.trackInteraction('spesa-calcolo-valido')), false);
     await pause(100); assert.equal(hits.length, before);

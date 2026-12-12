@@ -137,24 +137,40 @@
   next();
  }
  function validPath(path) { return /^[a-z0-9-]+\.html$/.test(path); }
+ const stepTypes = Object.freeze({utile: 'Passo utile compiuto', ostacolo: 'Ostacolo incontrato'});
+ const stepPage = 'un-passo-alla-volta.html';
  async function reportCounter(path, type, readOnly) {
-  if (!validPath(path) || !Object.hasOwn(reportTypes, type)) throw Error('Segnalazione non valida');
-  const key = 'perme-20261120-riscontro-' + type + '-' + path.replace(/\.html$/, '');
+  const step = readOnly && path === stepPage && Object.hasOwn(stepTypes, type);
+  if (!validPath(path) || (!step && !Object.hasOwn(reportTypes, type))) throw Error('Segnalazione non valida');
+  const key = step ? 'perme-20261205-passo-' + type : 'perme-20261120-riscontro-' + type + '-' + path.replace(/\.html$/, '');
   const controller = new AbortController(), timer = setTimeout(() => controller.abort(), 10000);
   try {
    const response = await fetch('https://countapi.mileshilliard.com/api/v1/' + (readOnly ? 'get/' : 'hit/') + encodeURIComponent(key), {
     method: 'GET', credentials: 'omit', mode: 'cors', cache: 'no-store', referrerPolicy: 'no-referrer', signal: controller.signal
    });
-   if (readOnly && response.status === 404) return 0;
+   if (readOnly && response.status === 404) return null;
    if (!response.ok) throw Error('Contatore non disponibile');
-   const value = Number((await response.json()).value);
-   if (!Number.isSafeInteger(value) || value < 0) throw Error('Risposta non valida');
+   const raw = (await response.json()).value;
+   if (typeof raw !== 'number' && !(typeof raw === 'string' && /^[0-9]+$/.test(raw))) throw Error('Risposta non valida');
+   const value = Number(raw);
+   if (!Number.isSafeInteger(value) || value < (readOnly ? 0 : 1)) throw Error('Risposta non valida');
    return value;
   } finally { clearTimeout(timer); }
  }
  async function readReports(path) {
-  const values = await Promise.all(Object.keys(reportTypes).map(type => reportCounter(path, type, true)));
-  return Object.fromEntries(Object.keys(reportTypes).map((type, i) => [type, values[i]]));
+  const types = Object.keys(reportTypes);
+  if (path === stepPage) types.push(...Object.keys(stepTypes));
+  const result = {};
+  let failures = 0;
+  // Al massimo tre letture in parallelo, solo per la pagina selezionata.
+  for (let i = 0; i < types.length; i += 3) {
+   await Promise.all(types.slice(i, i + 3).map(async type => {
+    try { result[type] = await reportCounter(path, type, true); }
+    catch (_) { failures++; result[type] = null; }
+   }));
+  }
+  if (failures === types.length) throw Error('Contatori non disponibili');
+  return result;
  }
  function mountFeedback(content, path, title) {
   if (!validPath(path) || content.querySelector('.perme-riscontro')) return;
@@ -244,7 +260,7 @@
   toolbars.add(ui); renderScale(); updateSpeechButtons(); if(options.feedback!==false)mountFeedback(content, path, title);
  }
  window.addEventListener('pagehide', stop);
- window.PerMeLettura = Object.freeze({mount, stop, readReports, reportTypes});
+ window.PerMeLettura = Object.freeze({mount, stop, readReports, reportTypes, stepTypes});
  function boot() {
   const article = document.querySelector('main article:not(#reader-content)');
   if (article) mount(article);

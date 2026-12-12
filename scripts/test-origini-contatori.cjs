@@ -8,18 +8,18 @@ const vm=require('node:vm');
 const source=fs.readFileSync(path.join(__dirname,'..','analytics.js'),'utf8');
 const root='https://cpcpcp106-coder.github.io/Per-Me/';
 
-function simulate({query='',referrer='',owner=false,cookie='',online=true,standalone=false,last=0,origin=root,storage=null}={}){
+function simulate({query='',referrer='',owner=false,cookie='',online=true,standalone=false,last=0,origin=root,storage=null,sessionOnly=false,locks,app=false}={}){
  const events={},hits=[],appended=[],store=storage||new Map();
  if(owner)store.set('per-me-non-contare-questo-browser','1');
  if(last)store.set('per-me-ultima-visita-30min-v1',String(last));
  const location=new URL(origin+query);
- const navigator={onLine:online};
+ const navigator={onLine:online,locks};
  const env={URL,Date,Math,location,navigator,console,
-  localStorage:{getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v)},
-  sessionStorage:{getItem:()=>null,setItem(){}},
+  localStorage:sessionOnly?undefined:{getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v)},
+  sessionStorage:{getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v)},
   history:{state:null,replaceState(){}},
   document:{referrer,cookie,head:{appendChild:x=>appended.push(x)},
-   createElement:()=>({style:{},setAttribute(){}}),querySelector:()=>({prepend(){}})},
+   createElement:()=>({style:{},setAttribute(){}}),querySelector:()=>app?{href:root+"app/manifest.webmanifest"}:{prepend(){}}},
   window:{matchMedia:()=>({matches:standalone}),addEventListener:(name,fn)=>{events[name]=fn;}},
   fetch:url=>{hits.push(url);return Promise.resolve({ok:true,json:()=>Promise.resolve({value:1})});}
  };
@@ -42,6 +42,9 @@ for(const [name,options,expected] of [
  ['Facebook conserva la propria attribuzione',{query:'?fbclid=esempio'},'facebook'],
  ['Google conserva la propria attribuzione',{query:'?utm_source=google'},'google'],
  ['referrer WhatsApp conserva la propria attribuzione',{referrer:'https://web.whatsapp.com/'},'whatsapp'],
+ ['campagna Google esplicita prevale su fbclid',{query:'?utm_source=google&fbclid=1'},'google'],
+ ['campagna esterna esplicita prevale su gclid',{query:'?utm_source=lettera&gclid=1'},'altri'],
+ ['gclid senza campagna identifica Google',{query:'?gclid=1'},'google'],
  ['accesso diretto resta sconosciuto',{},'sconosciuta']
 ])test(name,()=>{
  const result=simulate(options);
@@ -112,4 +115,38 @@ test('I pannelli leggono la stessa chiave Pinterest e non incrementano i contato
   assert.match(html,/perme-instagram-storia-dal-20261211-43bcc26da793/);
   assert.doesNotMatch(html,/api\/v1\/hit\//);
  }
+});
+
+test('Solo memoria di sessione: nuova apertura dopo 30 minuti, poi nessun doppione',()=>{
+ const options={sessionOnly:true,query:'?utm_source=instagram&utm_medium=story'};
+ const first=simulate({...options,last:Date.now()-31*60000});
+ assert.equal(first.hits.length,3);
+ assert.equal(simulate({...options,storage:first.store}).hits.length,0);
+});
+
+test('Due schede simultanee condividono la prenotazione della visita',async()=>{
+ const storage=new Map(),names=[];
+ let queue=Promise.resolve();
+ const locks={request(name,fn){names.push(name);return queue=queue.then(fn);}};
+ const a=simulate({storage,locks}),b=simulate({storage,locks});
+ await queue;
+ assert.equal(names.length,2);
+ assert.equal(names[0],names[1]);
+ assert.equal(a.hits.length+b.hits.length,2);
+});
+
+for(const [name,request] of [
+ ['eccezione immediata',()=>{throw Error('lock negato');}],
+ ['rifiuto asincrono',()=>Promise.reject(Error('lock negato'))],
+ ['rifiuto dopo esecuzione',(_,fn)=>{fn();return Promise.reject(Error('già eseguito'));}]
+])test('Web Locks, '+name+': un solo invio per visita, installazione e primo avvio',async()=>{
+ const options={locks:{request},app:true,origin:root+'app/'};
+ const page=simulate(options);
+ page.events.appinstalled();
+ const standalone=simulate({...options,standalone:true});
+ await new Promise(resolve=>setImmediate(resolve));
+ assert.equal(page.hits.filter(url=>url.includes('perme-installazioni-')).length,1);
+ assert.equal(page.hits.length,3);
+ assert.equal(standalone.hits.length,1);
+ assert.match(standalone.hits[0],/perme-primi-avvii-autonomi/);
 });
