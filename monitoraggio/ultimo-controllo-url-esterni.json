@@ -1,13 +1,13 @@
 {
-  "date_utc": "2026-12-12T08:03:01.220584+00:00",
+  "date_utc": "2026-12-12T08:13:59.958855+00:00",
   "scope": {
     "pages": 202,
     "unique_external_urls": 1200,
-    "occurrences": 3709
+    "occurrences": 3708
   },
   "counts": {
-    "raggiungibile": 1007,
-    "bloccato_o_riservato": 140,
+    "raggiungibile": 1004,
+    "bloccato_o_riservato": 143,
     "non_verificato_trasporto": 51,
     "errore_http": 2
   },
@@ -2542,7 +2542,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S237584490:1797062538298136",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1597632605:1797063200025091",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -6246,9 +6246,8 @@
     },
     {
       "url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html"
       ]
@@ -6833,7 +6832,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=94ec2202-8bdc-4363-bff0-517592848c6c&ssb=15900283773&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=da7b82ce-dcxq-41df-87fc-34cf6bf8d614&ssk=botmanager_support@radware.com&ssm=71698539779541800103786044789512&ssn=ffff0e11eb92a6c8186ef3cd151e28847161a798e987-07e6-4baf-b5c365&sso=68483e98-9426c2744001de40ca3fb6d049c402029f975bdd7aecc547&ssp=44603746491797065664179701705038304&ssq=81886286256353856093262563235097593495136&ssr=MjAuMTY5LjcxLjExMw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBhNzk4ZTk4Ny0wN2U2LTRiYWYtYmU5OC05NDI2YzI3NDQwMDExLTE3OTcwNjI1NjMwNzUwLTAwNTU3NmM1MjJiMDJlMjYzYzkxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGNiOGRlZDE3LTFiMWItNDgwMS1hY2U3LWIwZWVjMDcxMjQwZjEtMTc5NzA2MjU2MzA3NTAtMDExNzYwNDAxODMyYTdmZGQyNjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=b27688a5-5caf-4b8a-a76f-aba0268f6d54&ssb=81423221658&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=cef0843e-dcxq-4938-ba0e-317df397a7f8&ssk=botmanager_support@radware.com&ssm=21608539916186269105378870131904&ssn=5e3abaa89b7ce296e18b719948f9cb45cad1be5e54cd-e558-46e6-b95511&sso=2321f849-ca6763ddaff7b99feb7a03388dbb7334fd2e0e34811b1d54&ssp=22507715071797036703179706087562031&ssq=26447366322111873047363221243602138294573&ssr=MTcyLjEzNC4yMTkuMTk3&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwY2YxMTZmNzktMWI0Ni00OTA3LWI2ODQtNDA2YThiMjBjZWEzMS0xNzk3MDYzMjIxMzE3MC0wMTExOTc1YWY4OWNlN2YwNzgyMTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGJlNWU1NGNkLWU1NTgtNDZlNi1iODQ5LWNhNjc2M2RkYWZmNzEtMTc5NzA2MzIyMTMxNzAtMDA1MTI0ZTlmZTE3NGJjMTJmYzEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -7152,7 +7151,6 @@
         "inps-send-indebiti-notifiche-2027.html",
         "inps-send-indebiti-notifiche-2027.html",
         "inps-send-indebiti-notifiche-2027.html",
-        "instagram.html",
         "instagram.html",
         "instagram.html",
         "italia-turchia-previdenza-distacco-contributi.html",
@@ -10014,8 +10012,9 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
@@ -10477,18 +10476,16 @@
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "farine-quale-scegliere.html"
       ]
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -12746,9 +12743,8 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "tutor-ai.html"
       ]
