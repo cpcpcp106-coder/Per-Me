@@ -5,13 +5,17 @@ on:
     paths:
       - 'scripts/test-contatori-browser.cjs'
       - 'scripts/test-origini-contatori.cjs'
+      - 'scripts/collaudo-instagram-percorsi-20261212.cjs'
       - 'instagram.html'
+      - 'instagram.js'
       - 'strumenti/costo-spesa-settimanale.html'
       - '.github/workflows/test-contatori-browser.yml'
       - 'analytics.js'
+      - 'metodo.html'
       - 'contatori-personali/**'
       - 'contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html'
       - 'app/index.html'
+      - 'app/sw.js'
       - 'site/header.inc'
       - 'style.css'
       - 'index.html'
@@ -23,13 +27,17 @@ on:
     paths:
       - 'scripts/test-contatori-browser.cjs'
       - 'scripts/test-origini-contatori.cjs'
+      - 'scripts/collaudo-instagram-percorsi-20261212.cjs'
       - 'instagram.html'
+      - 'instagram.js'
       - 'strumenti/costo-spesa-settimanale.html'
       - '.github/workflows/test-contatori-browser.yml'
       - 'analytics.js'
+      - 'metodo.html'
       - 'contatori-personali/**'
       - 'contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html'
       - 'app/index.html'
+      - 'app/sw.js'
       - 'site/header.inc'
       - 'style.css'
       - 'index.html'
@@ -54,3 +62,5 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Simula lettore e nuova installazione senza incrementi reali
         run: node scripts/test-contatori-browser.cjs
+      - name: Collauda percorsi Instagram, azioni, accessibilita e offline senza rete esterna
+        run: node scripts/collaudo-instagram-percorsi-20261212.cjs

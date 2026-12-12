@@ -10,10 +10,10 @@
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" href="../app/icon-192.png">
 <style>
-:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f9f5ed;color:#39271c;color-scheme:light}
+:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:20px;background:#f9f5ed;color:#39271c;color-scheme:light}
 *{box-sizing:border-box}
-body{margin:0;padding:28px 18px 40px;min-height:100svh}
-main{max-width:580px;margin:auto}
+body{margin:0;padding:28px 18px 40px;min-height:100svh;overflow-wrap:anywhere}
+main{max-width:580px;min-width:0;margin:auto}
 .brand{display:flex;align-items:center;gap:13px;margin-bottom:29px;font-size:clamp(1.5rem,5vw,2rem);font-weight:800;color:#492d1e}
 .brand img{width:64px;height:64px}
 h1{font-size:clamp(2rem,7.5vw,2.8rem);line-height:1.14;margin:0 0 12px}
@@ -52,18 +52,39 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
  <div class="metric"><h2>Primi avvii autonomi osservati</h2><output id="primi-avvii" aria-live="polite">—</output></div>
 </section>
 <section class="origins" aria-labelledby="origini-title">
- <h2 id="origini-title">Da dove arrivano le visite</h2><p>Le aperture si contano dal 18 ottobre 2026, le provenienze dal 23 ottobre. I totali possono differire.</p>
+ <h2 id="origini-title">Da dove arrivano le visite</h2>
+ <p>Le aperture si contano dal 18 ottobre 2026, le provenienze dal 23 ottobre. I totali possono differire.</p>
  <p class="period">Conteggi per provenienza dal 23 ottobre 2026. WhatsApp dal 15 novembre; Instagram e dettaglio dei link del canale WhatsApp dal 20 novembre; Pinterest dal 22 novembre 2026.</p>
  <div class="origin-row"><span>Facebook</span><output id="facebook" aria-live="polite">—</output></div>
  <div class="origin-row"><span>Instagram</span><output id="instagram" aria-live="polite">—</output></div>
  <div class="origin-row origin-detail"><span>Di cui dai link del profilo</span><output id="instagram-profilo" aria-live="polite">N/D</output></div>
  <div class="origin-row origin-detail"><span>Di cui dai link delle Storie</span><output id="instagram-storia" aria-live="polite">N/D</output></div>
+ <div class="origin-row origin-detail"><span>Di cui dai link del canale Instagram</span><output id="instagram-canale" aria-live="polite">N/D</output></div>
  <div class="origin-row"><span>Pinterest</span><output id="pinterest" aria-live="polite">—</output></div>
  <div class="origin-row"><span>WhatsApp, totale</span><output id="whatsapp" aria-live="polite">—</output></div>
  <div class="origin-row origin-detail"><span>Di cui dai link del canale</span><output id="whatsapp-canale" aria-live="polite">—</output></div>
  <div class="origin-row"><span>Google</span><output id="google" aria-live="polite">—</output></div>
  <div class="origin-row"><span>Altri siti e collegamenti</span><output id="altri" aria-live="polite">—</output></div>
  <div class="origin-row"><span>Diretto o origine sconosciuta</span><output id="sconosciuta" aria-live="polite">—</output></div>
+</section>
+<section class="origins" aria-labelledby="scelte-instagram-title">
+ <h2 id="scelte-instagram-title">Scelte nella pagina Instagram</h2>
+ <p class="period">Nuove serie dalla pubblicazione del 12 dicembre 2026. Si conta la scelta del collegamento nella pagina «Le guide viste su Instagram», non l’avvenuta lettura. Non sommare queste azioni agli ingressi.</p>
+ <div class="origin-row"><span>Calcola la tua spesa</span><output id="instagram-spesa" aria-live="polite">N/D</output></div>
+ <div class="origin-row"><span>Spendere meno, vivere meglio</span><output id="instagram-risparmio" aria-live="polite">N/D</output></div>
+ <div class="origin-row"><span>Usa gli agenti AI</span><output id="instagram-agenti-ai" aria-live="polite">N/D</output></div>
+ <div class="origin-row"><span>Agenda personale</span><output id="instagram-agenda" aria-live="polite">N/D</output></div>
+ <div class="origin-row"><span>Ho ricevuto una lettera</span><output id="instagram-lettere" aria-live="polite">N/D</output></div>
+ <div class="origin-row"><span>Menù mediterraneo</span><output id="instagram-menu" aria-live="polite">N/D</output></div>
+ <div class="origin-row"><span>Guide senza Internet</span><output id="instagram-offline" aria-live="polite">N/D</output></div>
+ <div class="origin-row"><span>Aiutami ad aiutarti</span><output id="instagram-aiutami" aria-live="polite">N/D</output></div>
+</section>
+<section class="origins" aria-labelledby="azioni-spesa-title">
+ <h2 id="azioni-spesa-title">Uso del calcolatore della spesa</h2>
+ <p class="period">Nuove serie dalla pubblicazione del 12 dicembre 2026. Si registra soltanto il tipo di azione dopo un calcolo valido. Le prove dimostrative sono separate dai calcoli con dati inseriti.</p>
+ <div class="origin-row"><span>Calcoli validi con dati inseriti</span><output id="spesa-calcolo-valido" aria-live="polite">N/D</output></div>
+ <div class="origin-row"><span>Prove con i dati dimostrativi</span><output id="spesa-calcolo-esempio" aria-live="polite">N/D</output></div>
+ <p class="period">Non sono persone uniche, acquisti o risparmio ottenuto. Non sommare agli ingressi. Alimenti, quantità, prezzi e risultati del modulo non vengono inviati al contatore.</p>
 </section>
 <button type="button" id="refresh">Aggiorna i numeri</button>
 <button type="button" id="install" hidden>Installa Contatori Per Me</button>
@@ -72,7 +93,9 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
  <p><strong>Attenzione:</strong> il totale delle aperture non misura i lettori reali. Può includere nostre prove, sessioni automatiche e visite ripetute; non sappiamo quante aperture siano di persone esterne.</p><p>Leggere questo pannello non aumenta i contatori.</p>
  <p><strong>Installazioni e primi avvii:</strong> sono due segnali distinti, da non sommare. Il primo avvio osservato può riguardare app già installate e viene rilevato una volta per archivio locale conservato. Un trattino indica un dato non disponibile, non zero.</p>
  <p><strong>Provenienze indicative:</strong> Facebook, Instagram, Pinterest, WhatsApp e Google vengono riconosciuti dal sito di partenza o dai parametri del collegamento. Se un'app o un browser non comunica la provenienza e il link non è contrassegnato, l'apertura finisce nella voce «Diretto o origine sconosciuta». «Google» non indica necessariamente un clic da ricerca organica.</p>
- <p><strong>Dettagli Instagram dall’attivazione dell’11 dicembre 2026:</strong> profilo e Storie sono già compresi nel totale Instagram e non vanno sommati. Riconoscono i link preparati per quei percorsi, anche se inoltrati, senza ricostruire gli accessi precedenti. N/D significa dato non disponibile, non zero.</p>
+ <p><strong>Dettagli Instagram:</strong> profilo e Storie dall’attivazione dell’11 dicembre 2026; canale dalla pubblicazione della correzione del 12 dicembre 2026. Sono già compresi nel totale Instagram e non vanno sommati. Riconoscono i link contrassegnati per quei percorsi, anche se inoltrati, senza ricostruire gli accessi precedenti. N/D significa dato non disponibile, non zero.</p>
+ <p><strong>Nuove azioni, separate dalle visite:</strong> per ciascun tipo si tenta al massimo una registrazione ogni 30 minuti nello stesso archivio del browser. Se l’archivio locale è bloccato si usa la sessione della sola scheda; se entrambi non sono scrivibili, l’azione non viene inviata. Cancellare gli archivi può consentire nuovi conteggi. Sono esclusi curatore, offline e app autonoma.</p>
+ <p><strong>Tentativi e conferme:</strong> un problema di rete o una risposta persa può impedire di sapere se il servizio ha registrato l’azione. Gli invii non vengono ripetuti automaticamente. I valori mostrati sono quelli restituiti dal fornitore; N/D e gli errori non equivalgono a zero.</p>
  <p><strong>Pinterest dal 22 novembre 2026:</strong> conta le aperture riconosciute dei link alle guide, anche se inoltrati altrove. Non misura le visualizzazioni o i salvataggi dei post su Pinterest e non recupera le aperture precedenti, già classificate in altre voci.</p>
  <p><strong>WhatsApp, totale</strong> comprende chat, condivisioni, Stato e canale quando riconoscibili. Il dettaglio «Di cui dai link del canale» è già compreso nel totale WhatsApp: non va sommato di nuovo. Riconosce i link preparati per il canale, anche quando vengono inoltrati altrove.</p>
  <p>I nuovi conteggi non ricostruiscono gli accessi passati e non misurano follower, iscritti o visualizzazioni dei post. Totale, provenienza e dettagli dei link richiedono registrazioni separate: i numeri possono differire se una richiesta fallisce.</p>
@@ -80,7 +103,8 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
  <p><strong>Nuova serie dal 18 ottobre 2026:</strong> i contatori del precedente fornitore sono attualmente irraggiungibili e non vengono sommati o stimati. Il servizio alternativo è quello utilizzato anche per le stelle; come ogni servizio web esterno può trattare dati tecnici di rete.</p>
  <p>Questa pagina non compare nella navigazione pubblica di Per Me. I conteggi restano però tecnicamente accessibili tramite il servizio esterno senza password.</p>
 </div>
-<p><a href="../monitoraggio/riscontri.html" style="display:block;min-height:54px;padding:14px;font-weight:750">Leggi i problemi segnalati nelle guide (richiede Internet)</a></p></main>
+<p><a href="../monitoraggio/riscontri.html" style="display:block;min-height:54px;padding:14px;font-weight:750">Leggi i problemi segnalati nelle guide (richiede Internet)</a></p>
+<p><a href="../metodo.html#privacy" style="display:block;min-height:54px;padding:14px;font-weight:750">Statistiche e privacy</a></p></main>
 <script>
 (() => {
  'use strict';
@@ -94,12 +118,23 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
   ['origine-instagram','perme-origine-instagram-dal-20261120-43bcc26da793','instagram'],
   ['instagram-profilo','perme-instagram-profilo-dal-20261211-43bcc26da793','instagram-profilo'],
   ['instagram-storia','perme-instagram-storia-dal-20261211-43bcc26da793','instagram-storia'],
+  ['instagram-canale','perme-instagram-canale-dal-20261212-43bcc26da793','instagram-canale'],
   ['origine-pinterest','perme-origine-pinterest-dal-20261122-43bcc26da793','pinterest'],
   ['origine-whatsapp','perme-origine-whatsapp-dal-20261115-43bcc26da793','whatsapp'],
   ['canale-whatsapp','perme-canale-whatsapp-dal-20261120-43bcc26da793','whatsapp-canale'],
   ['origine-google','perme-origine-google-dal-20261023-43bcc26da793','google'],
   ['origine-altri','perme-origine-altri-dal-20261023-43bcc26da793','altri'],
-  ['origine-sconosciuta','perme-origine-sconosciuta-dal-20261023-43bcc26da793','sconosciuta']
+  ['origine-sconosciuta','perme-origine-sconosciuta-dal-20261023-43bcc26da793','sconosciuta'],
+  ['instagram-spesa','perme-azione-instagram-spesa-dal-20261212-43bcc26da793','instagram-spesa'],
+  ['instagram-risparmio','perme-azione-instagram-risparmio-dal-20261212-43bcc26da793','instagram-risparmio'],
+  ['instagram-agenti-ai','perme-azione-instagram-agenti-ai-dal-20261212-43bcc26da793','instagram-agenti-ai'],
+  ['instagram-agenda','perme-azione-instagram-agenda-dal-20261212-43bcc26da793','instagram-agenda'],
+  ['instagram-lettere','perme-azione-instagram-lettere-dal-20261212-43bcc26da793','instagram-lettere'],
+  ['instagram-menu','perme-azione-instagram-menu-dal-20261212-43bcc26da793','instagram-menu'],
+  ['instagram-offline','perme-azione-instagram-offline-dal-20261212-43bcc26da793','instagram-offline'],
+  ['instagram-aiutami','perme-azione-instagram-aiutami-dal-20261212-43bcc26da793','instagram-aiutami'],
+  ['spesa-calcolo-valido','perme-azione-spesa-calcolo-valido-dal-20261212-43bcc26da793','spesa-calcolo-valido'],
+  ['spesa-calcolo-esempio','perme-azione-spesa-calcolo-esempio-dal-20261212-43bcc26da793','spesa-calcolo-esempio']
  ];
  const opt=new URL(location.href);
  if(opt.searchParams.get('perme_escludimi')==='1'){
@@ -128,13 +163,38 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
   working=true;
   $('refresh').disabled=true;
   $('status').textContent='Aggiornamento dei contatori in corso…';
-  const labels={'installazioni':'installazioni','primi-avvii':'primi avvii','instagram-storia':'link delle Storie Instagram','instagram-profilo':'link del profilo Instagram','whatsapp-canale':'link del canale WhatsApp','sconosciuta':'origine diretta o sconosciuta'};
+  const labels={
+   'visite':'aperture registrate',
+   'installazioni':'installazioni',
+   'primi-avvii':'primi avvii',
+   'facebook':'Facebook',
+   'instagram':'Instagram, totale',
+   'instagram-storia':'link delle Storie Instagram',
+   'instagram-profilo':'link del profilo Instagram',
+   'instagram-canale':'link del canale Instagram',
+   'pinterest':'Pinterest',
+   'whatsapp':'WhatsApp, totale',
+   'whatsapp-canale':'link del canale WhatsApp',
+   'google':'Google',
+   'altri':'altri siti e collegamenti',
+   'sconosciuta':'origine diretta o sconosciuta',
+   'instagram-spesa':'scelta «Calcola la tua spesa»',
+   'instagram-risparmio':'scelta «Spendere meno, vivere meglio»',
+   'instagram-agenti-ai':'scelta «Usa gli agenti AI»',
+   'instagram-agenda':'scelta «Agenda personale»',
+   'instagram-lettere':'scelta «Ho ricevuto una lettera»',
+   'instagram-menu':'scelta «Menù mediterraneo»',
+   'instagram-offline':'scelta «Guide senza Internet»',
+   'instagram-aiutami':'scelta «Aiutami ad aiutarti»',
+   'spesa-calcolo-valido':'calcoli validi con dati inseriti',
+   'spesa-calcolo-esempio':'prove con i dati dimostrativi'
+  };
   const numbers={},results=await Promise.allSettled(items.map(async ([action,key,id])=>{
    const endpoint=ROOT+encodeURIComponent(key)+'?refresh='+Date.now()+'-'+Math.random().toString(36).slice(2);
    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),14000);
    try{
     const resp=await fetch(endpoint,{method:'GET',mode:'cors',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:controller.signal});
-    if(resp.status===404){numbers[id]=null;$(id).textContent=id.startsWith('instagram-')?'N/D':'—';return 'missing';}
+    if(resp.status===404){numbers[id]=null;$(id).textContent=id.startsWith('instagram-')||id.startsWith('spesa-calcolo-')?'N/D':'—';return 'missing';}
     if(!resp.ok)throw Error('HTTP '+resp.status);
     const data=await resp.json(),raw=data.value;
     if(typeof raw!=='number' && !(typeof raw==='string' && /^\d+$/.test(raw)))throw Error('Conteggio non valido');
@@ -144,7 +204,7 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
    }finally{clearTimeout(timer);}
   }));
   const errors=results.filter(x=>x.status==='rejected').length;
-  const absent=items.map((item,i)=>results[i].value==='missing'?item[2]:null).filter(Boolean);
+  const absent=items.map((item,i)=>results[i].status==='fulfilled'&&results[i].value==='missing'?item[2]:null).filter(Boolean);
   const missing=absent.length;
   const note=missing?' Dati non disponibili per '+absent.map(id=>labels[id]||id).join(', ')+'. Il servizio non trova questi contatori (HTTP 404). Può succedere prima del primo evento registrato. N/D e il trattino non indicano zero.':'';
   if(!errors){
