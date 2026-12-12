@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-12T09:22:42.230511+00:00",
+  "date_utc": "2026-12-12T17:50:10.184767+00:00",
   "scope": {
-    "pages": 202,
-    "unique_external_urls": 1217,
-    "occurrences": 3734
+    "pages": 229,
+    "unique_external_urls": 1292,
+    "occurrences": 3992
   },
   "counts": {
-    "raggiungibile": 950,
+    "raggiungibile": 1102,
+    "non_verificato_trasporto": 42,
     "bloccato_o_riservato": 146,
-    "non_verificato_trasporto": 117,
-    "errore_http": 4
+    "errore_http": 2
   },
   "results": [
     {
@@ -171,7 +171,8 @@
       "status": "bloccato_o_riservato",
       "http": 403,
       "pages": [
-        "digitale-io-pagopa-avvisi-ricevute.html"
+        "digitale-io-pagopa-avvisi-ricevute.html",
+        "truffe-falso-aggiornamento-io.html"
       ]
     },
     {
@@ -259,7 +260,16 @@
       "status": "bloccato_o_riservato",
       "http": 403,
       "pages": [
-        "digitale-sicurezza-messaggi-accessi.html"
+        "digitale-sicurezza-messaggi-accessi.html",
+        "truffe-false-multe-pedaggi.html"
+      ]
+    },
+    {
+      "url": "https://assistenza.pagopa.gov.it/hc/it/articles/36354430632721-Come-segnalare-un-tentativo-di-truffa",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "truffe-false-multe-pedaggi.html"
       ]
     },
     {
@@ -268,6 +278,30 @@
       "http": 403,
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
+      ]
+    },
+    {
+      "url": "https://assistenza.subito.it/hc/it/articles/17109269027484-Attenzione-alle-truffe-e-a-link-sospetti-in-chat",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "truffe-marketplace-falso-pagamento-sicuro.html"
+      ]
+    },
+    {
+      "url": "https://assistenza.subito.it/hc/it/articles/360000541857-Truffa-Sportello-Bancomat",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "truffe-bancomat-falso-acquirente.html"
+      ]
+    },
+    {
+      "url": "https://assistenza.subito.it/hc/it/articles/360001165525-Phishing",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "truffe-marketplace-falso-pagamento-sicuro.html"
       ]
     },
     {
@@ -386,7 +420,89 @@
       "http": 200,
       "final_url": "https://cert-agid.gov.it/news/falso-avviso-di-consegna-una-nuova-campagna-di-smishing-colpisce-gli-utenti-di-poste-italiane/",
       "pages": [
+        "truffe-falso-pacco-consegna.html",
         "tutor-ai.html"
+      ]
+    },
+    {
+      "url": "https://cert-agid.gov.it/news/falso-rimborso-tari-sfruttato-nelle-nuove-campagne-di-phishing-ai-danni-di-pagopa/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cert-agid.gov.it/news/falso-rimborso-tari-sfruttato-nelle-nuove-campagne-di-phishing-ai-danni-di-pagopa/",
+      "pages": [
+        "truffe-falsi-rimborsi-inps-tari.html"
+      ]
+    },
+    {
+      "url": "https://cert-agid.gov.it/news/malware-mirax-veicolato-in-italia-tramite-falso-domini-di-agenzia-delle-entrate-e-finto-aggiornamento-app-io/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cert-agid.gov.it/news/malware-mirax-veicolato-in-italia-tramite-falso-domini-di-agenzia-delle-entrate-e-finto-aggiornamento-app-io/",
+      "pages": [
+        "truffe-falso-aggiornamento-io.html"
+      ]
+    },
+    {
+      "url": "https://cert-agid.gov.it/news/phishing-a-tema-spid-in-corso/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cert-agid.gov.it/news/phishing-a-tema-spid-in-corso/",
+      "pages": [
+        "truffe-falso-canone-spid.html"
+      ]
+    },
+    {
+      "url": "https://cert-agid.gov.it/news/phishing-ai-danni-di-inps-falso-rimborso-per-ricalcolo-contributi-fiscali/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cert-agid.gov.it/news/phishing-ai-danni-di-inps-falso-rimborso-per-ricalcolo-contributi-fiscali/",
+      "pages": [
+        "truffe-falsi-rimborsi-inps-tari.html"
+      ]
+    },
+    {
+      "url": "https://cert-agid.gov.it/news/si-diffonde-la-truffa-whatsapp-prestami-dei-soldi-attenti-anche-alle-sessioni-attive/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cert-agid.gov.it/news/si-diffonde-la-truffa-whatsapp-prestami-dei-soldi-attenti-anche-alle-sessioni-attive/",
+      "pages": [
+        "truffe-whatsapp-prestito-urgente.html"
+      ]
+    },
+    {
+      "url": "https://cert-agid.gov.it/news/smishing-a-tema-inps-come-comportarsi-in-caso-di-furto-dei-dati/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cert-agid.gov.it/news/smishing-a-tema-inps-come-comportarsi-in-caso-di-furto-dei-dati/",
+      "pages": [
+        "truffe-inps-documenti-prestazione.html"
+      ]
+    },
+    {
+      "url": "https://cert-agid.gov.it/news/smishing-a-tema-inps-implementata-verifica-documentale-tramite-intelligenza-artificiale/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cert-agid.gov.it/news/smishing-a-tema-inps-implementata-verifica-documentale-tramite-intelligenza-artificiale/",
+      "pages": [
+        "truffe-inps-documenti-prestazione.html"
+      ]
+    },
+    {
+      "url": "https://cert-agid.gov.it/news/smishing-a-tema-multe-sms-fraudolenti-sfruttano-il-nome-della-polizia-di-stato-per-richiedere-pagamenti-urgenti/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cert-agid.gov.it/news/smishing-a-tema-multe-sms-fraudolenti-sfruttano-il-nome-della-polizia-di-stato-per-richiedere-pagamenti-urgenti/",
+      "pages": [
+        "truffe-false-multe-pedaggi.html"
+      ]
+    },
+    {
+      "url": "https://cert-agid.gov.it/news/torna-la-truffa-della-ballerina-falsi-concorsi-su-whatsapp-per-sottrarre-gli-account/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cert-agid.gov.it/news/torna-la-truffa-della-ballerina-falsi-concorsi-su-whatsapp-per-sottrarre-gli-account/",
+      "pages": [
+        "truffe-voto-whatsapp-furto-account.html"
       ]
     },
     {
@@ -1220,6 +1336,33 @@
       ]
     },
     {
+      "url": "https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/bonifico-istantaneo/index.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/bonifico-istantaneo/index.html",
+      "pages": [
+        "truffe-iban-contraffatto.html"
+      ]
+    },
+    {
+      "url": "https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/truffe-nei-pagamenti-e-cybersicurezza/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/truffe-nei-pagamenti-e-cybersicurezza/",
+      "pages": [
+        "truffe-iban-contraffatto.html"
+      ]
+    },
+    {
+      "url": "https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/truffe-nei-pagamenti-e-cybersicurezza/index.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/truffe-nei-pagamenti-e-cybersicurezza/index.html",
+      "pages": [
+        "truffe-falsi-rimborsi-inps-tari.html"
+      ]
+    },
+    {
       "url": "https://economiapertutti.bancaditalia.it/aree-tematiche/prestiti/sovraindebitamento/index.html",
       "status": "raggiungibile",
       "http": 200,
@@ -1227,6 +1370,78 @@
       "pages": [
         "debiti-guida-07-banche-bollette.html",
         "debiti-guida-07-banche-bollette.html"
+      ]
+    },
+    {
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/come-proteggerti-dalla-truffa-sentimentale-sugli-investimenti/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/come-proteggerti-dalla-truffa-sentimentale-sugli-investimenti/",
+      "pages": [
+        "truffe-sentimentali-ricatti.html"
+      ]
+    },
+    {
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/cos-la-truffa-dell-emergenza-familiare-e-come-difenderci/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/cos-la-truffa-dell-emergenza-familiare-e-come-difenderci/",
+      "pages": [
+        "truffe-finto-carabiniere-incidente.html"
+      ]
+    },
+    {
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/entrano-in-vigore-nuove-regole-sui-bonifici-per-aiutarci-contro-le-truffe/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/entrano-in-vigore-nuove-regole-sui-bonifici-per-aiutarci-contro-le-truffe/",
+      "pages": [
+        "truffe-iban-contraffatto.html"
+      ]
+    },
+    {
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/i-consigli-della-polizia-di-stato-per-evitare-le-truffe-online-sulle-case-vacanza/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/i-consigli-della-polizia-di-stato-per-evitare-le-truffe-online-sulle-case-vacanza/",
+      "pages": [
+        "truffe-case-vacanza-inesistenti.html"
+      ]
+    },
+    {
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/operazioni-di-pagamento-non-autorizzate/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/operazioni-di-pagamento-non-autorizzate/",
+      "pages": [
+        "truffe-whatsapp-prestito-urgente.html"
+      ]
+    },
+    {
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/prestiti-dalla-banca-d-italia-come-funziona-la-nuova-truffa-e-come-proteggerti/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/prestiti-dalla-banca-d-italia-come-funziona-la-nuova-truffa-e-come-proteggerti/",
+      "pages": [
+        "truffe-prestiti-inesistenti.html"
+      ]
+    },
+    {
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/sicurezza-dei-pagamenti-elettronici-in-italia-cosa-ci-dicono-i-dati/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/sicurezza-dei-pagamenti-elettronici-in-italia-cosa-ci-dicono-i-dati/",
+      "pages": [
+        "truffe-falso-operatore-banca-conto-sicuro.html"
+      ]
+    },
+    {
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/truffe-attenzione-ai-deepfake/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/truffe-attenzione-ai-deepfake/",
+      "pages": [
+        "truffe-falsi-investimenti.html"
       ]
     },
     {
@@ -1260,7 +1475,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
@@ -1269,7 +1484,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1278,7 +1493,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
@@ -1288,7 +1503,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "pages": [
         "dieta-mediterranea-scientifica.html"
@@ -1297,7 +1512,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1306,7 +1521,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -1315,7 +1530,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "pages": [
         "pizza-napoletana-con-licoli.html",
@@ -1325,10 +1540,19 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "pages": [
         "pizza-napoletana-con-licoli.html"
+      ]
+    },
+    {
+      "url": "https://eures.europa.eu/how-spot-fraudulent-job-offers-and-misinformation-2023-06-15_it",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://eures.europa.eu/how-spot-fraudulent-job-offers-and-misinformation-2023-06-15_it",
+      "pages": [
+        "truffe-lavoro-online-anticipi.html"
       ]
     },
     {
@@ -1358,6 +1582,15 @@
       "pages": [
         "acquisti-recesso-resi-rimborsi.html",
         "viaggi-costo-soggiorno-breve.html"
+      ]
+    },
+    {
+      "url": "https://europa.eu/youreurope/citizens/consumers/shopping/shopping-consumer-rights/index_it.htm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://europa.eu/youreurope/citizens/consumers/shopping/shopping-consumer-rights/index_it.htm",
+      "pages": [
+        "truffe-acquisti-social-merce-mai-arrivata.html"
       ]
     },
     {
@@ -1473,6 +1706,43 @@
       "final_url": "https://famiglia.governo.it/it/politiche-e-attivita/natalita-e-conciliazione/conciliazione-famiglia-lavoro/altri-strumenti/permessi-lavorativi-ex-legge-104-del-1992/",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
+      ]
+    },
+    {
+      "url": "https://faq.whatsapp.com/1131652977717250",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://faq.whatsapp.com/1131652977717250",
+      "pages": [
+        "truffe-voto-whatsapp-furto-account.html",
+        "truffe-whatsapp-prestito-urgente.html"
+      ]
+    },
+    {
+      "url": "https://faq.whatsapp.com/1920866721452534/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://faq.whatsapp.com/1920866721452534/?cms_platform=web",
+      "pages": [
+        "truffe-voto-whatsapp-furto-account.html"
+      ]
+    },
+    {
+      "url": "https://faq.whatsapp.com/378279804439436/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://faq.whatsapp.com/378279804439436/?cms_platform=web",
+      "pages": [
+        "truffe-voto-whatsapp-furto-account.html"
+      ]
+    },
+    {
+      "url": "https://faq.whatsapp.com/573786218075805",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://faq.whatsapp.com/573786218075805",
+      "pages": [
+        "truffe-whatsapp-prestito-urgente.html"
       ]
     },
     {
@@ -1712,16 +1982,18 @@
     },
     {
       "url": "https://igi.mai.gov.ro/en/residence-registration/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://igi.mai.gov.ro/en/residence-registration/",
       "pages": [
         "pensionati-estero-mete.html"
       ]
     },
     {
       "url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -2403,6 +2675,7 @@
         "metodo.html",
         "modelli-e-strumenti.html",
         "monitoraggio.html",
+        "occhio-alle-truffe.html",
         "ore-ferie-permessi-malattia-straordinari.html",
         "pane-500g-friggitrice-8-litri.html",
         "pasta-madre-solida-da-zero.html",
@@ -2445,6 +2718,32 @@
         "spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html",
         "stipendio-diminuito-cosa-controllare.html",
         "tangzhong-autolisi-biga-poolish.html",
+        "truffe-acquisti-social-merce-mai-arrivata.html",
+        "truffe-bancomat-falso-acquirente.html",
+        "truffe-case-vacanza-inesistenti.html",
+        "truffe-falsa-beneficenza.html",
+        "truffe-false-multe-pedaggi.html",
+        "truffe-falsi-investimenti.html",
+        "truffe-falsi-rimborsi-inps-tari.html",
+        "truffe-falso-aggiornamento-io.html",
+        "truffe-falso-canone-spid.html",
+        "truffe-falso-operatore-banca-conto-sicuro.html",
+        "truffe-falso-pacco-consegna.html",
+        "truffe-falso-recupero-fondi.html",
+        "truffe-falso-tecnico-casa.html",
+        "truffe-finta-perizia-gioielli.html",
+        "truffe-finto-carabiniere-incidente.html",
+        "truffe-furto-identita-conti-prestiti.html",
+        "truffe-iban-contraffatto.html",
+        "truffe-inps-documenti-prestazione.html",
+        "truffe-lavoro-online-anticipi.html",
+        "truffe-marketplace-falso-pagamento-sicuro.html",
+        "truffe-polizze-contraffatte.html",
+        "truffe-prestiti-inesistenti.html",
+        "truffe-sentimentali-ricatti.html",
+        "truffe-specchietto-falso-incidente.html",
+        "truffe-voto-whatsapp-furto-account.html",
+        "truffe-whatsapp-prestito-urgente.html",
         "tutor-ai-android-primi-passi.html",
         "tutor-ai-conversazione-correzioni.html",
         "tutor-ai-privacy-truffe.html",
@@ -2598,7 +2897,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S639342899:1797067289046874",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S137658731:1797097761843091",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -2737,8 +3036,9 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/trigger-finger/",
-      "status": "errore_http",
-      "http": 520,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.orthoinfo.org/bodypart/hand-wrist/trigger-finger/",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -2916,12 +3216,34 @@
       ]
     },
     {
+      "url": "https://poliziadistato.it/articolo/pdf/3863ea1fa964100725560371",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://poliziadistato.it/articolo/pdf/3863ea1fa964100725560371",
+      "pages": [
+        "truffe-sentimentali-ricatti.html"
+      ]
+    },
+    {
       "url": "https://ppl.regione.fvg.it/public/News/2017/MANUALE%20PPL%20PANE_FVG.pdf",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://ppl.regione.fvg.it/public/News/2017/MANUALE%20PPL%20PANE_FVG.pdf",
       "pages": [
         "pasta-madre-solida-da-zero.html"
+      ]
+    },
+    {
+      "url": "https://procura-como.giustizia.it/it/denunce_querele_o_esposti.page",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://procura-como.giustizia.it/it/denunce_querele_o_esposti.page",
+      "pages": [
+        "truffe-falsa-beneficenza.html",
+        "truffe-falso-tecnico-casa.html",
+        "truffe-finta-perizia-gioielli.html",
+        "truffe-finto-carabiniere-incidente.html",
+        "truffe-specchietto-falso-incidente.html"
       ]
     },
     {
@@ -3085,6 +3407,69 @@
       "pages": [
         "diabete-guida-19-infezioni-vaccini-giorni-malattia.html",
         "diabete-guida-19-infezioni-vaccini-giorni-malattia.html"
+      ]
+    },
+    {
+      "url": "https://questure.poliziadistato.it/Biella/articolo/33386aeb29a3e82d5906615320",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://questure.poliziadistato.it/Biella/articolo/33386aeb29a3e82d5906615320",
+      "pages": [
+        "truffe-finta-perizia-gioielli.html"
+      ]
+    },
+    {
+      "url": "https://questure.poliziadistato.it/MassaCarrara/articolo/3001675407e349a50749478676",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://questure.poliziadistato.it/MassaCarrara/articolo/3001675407e349a50749478676",
+      "pages": [
+        "truffe-bancomat-falso-acquirente.html"
+      ]
+    },
+    {
+      "url": "https://questure.poliziadistato.it/Ravenna/articolo/33486a9d2d530b4cd864201974",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://questure.poliziadistato.it/Ravenna/articolo/33486a9d2d530b4cd864201974",
+      "pages": [
+        "truffe-falsa-beneficenza.html"
+      ]
+    },
+    {
+      "url": "https://questure.poliziadistato.it/Rieti/articolo/35856b04030290f2c124107991",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://questure.poliziadistato.it/Rieti/articolo/35856b04030290f2c124107991",
+      "pages": [
+        "truffe-acquisti-social-merce-mai-arrivata.html"
+      ]
+    },
+    {
+      "url": "https://questure.poliziadistato.it/it/Crotone/articolo/11466a35766e73f93686665438",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://questure.poliziadistato.it/it/Crotone/articolo/11466a35766e73f93686665438",
+      "pages": [
+        "truffe-falso-operatore-banca-conto-sicuro.html"
+      ]
+    },
+    {
+      "url": "https://questure.poliziadistato.it/it/Mantova/articolo/10226ae9c4345ff9a846767781",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://questure.poliziadistato.it/it/Mantova/articolo/10226ae9c4345ff9a846767781",
+      "pages": [
+        "truffe-sentimentali-ricatti.html"
+      ]
+    },
+    {
+      "url": "https://questure.poliziadistato.it/it/Roma/articolo/173369ba5469b9b87214142025",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://questure.poliziadistato.it/it/Roma/articolo/173369ba5469b9b87214142025",
+      "pages": [
+        "truffe-specchietto-falso-incidente.html"
       ]
     },
     {
@@ -3423,7 +3808,17 @@
       "http": 200,
       "final_url": "https://support.google.com/accounts/answer/6294825?hl=it",
       "pages": [
-        "digitale-sicurezza-messaggi-accessi.html"
+        "digitale-sicurezza-messaggi-accessi.html",
+        "truffe-marketplace-falso-pagamento-sicuro.html"
+      ]
+    },
+    {
+      "url": "https://support.google.com/accounts/answer/9924802?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/accounts/answer/9924802?co=GENIE.Platform%3DAndroid&hl=it",
+      "pages": [
+        "truffe-falso-aggiornamento-io.html"
       ]
     },
     {
@@ -3488,6 +3883,15 @@
       "final_url": "https://support.google.com/drive/answer/3145835?co=GENIE.Platform%3DAndroid&hl=it-IT",
       "pages": [
         "digitale-documenti-telefono-pdf-allegati.html"
+      ]
+    },
+    {
+      "url": "https://support.google.com/googleplay/answer/2812853?hl=it",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://support.google.com/googleplay/answer/2812853?hl=it",
+      "pages": [
+        "truffe-falso-aggiornamento-io.html"
       ]
     },
     {
@@ -3567,16 +3971,18 @@
     },
     {
       "url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
       "pages": [
         "dal-lordo-al-netto.html"
       ]
     },
     {
       "url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -3837,6 +4243,7 @@
         "metodo.html",
         "modelli-e-strumenti.html",
         "monitoraggio.html",
+        "occhio-alle-truffe.html",
         "ore-ferie-permessi-malattia-straordinari.html",
         "pane-500g-friggitrice-8-litri.html",
         "pasta-madre-solida-da-zero.html",
@@ -3879,6 +4286,32 @@
         "spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html",
         "stipendio-diminuito-cosa-controllare.html",
         "tangzhong-autolisi-biga-poolish.html",
+        "truffe-acquisti-social-merce-mai-arrivata.html",
+        "truffe-bancomat-falso-acquirente.html",
+        "truffe-case-vacanza-inesistenti.html",
+        "truffe-falsa-beneficenza.html",
+        "truffe-false-multe-pedaggi.html",
+        "truffe-falsi-investimenti.html",
+        "truffe-falsi-rimborsi-inps-tari.html",
+        "truffe-falso-aggiornamento-io.html",
+        "truffe-falso-canone-spid.html",
+        "truffe-falso-operatore-banca-conto-sicuro.html",
+        "truffe-falso-pacco-consegna.html",
+        "truffe-falso-recupero-fondi.html",
+        "truffe-falso-tecnico-casa.html",
+        "truffe-finta-perizia-gioielli.html",
+        "truffe-finto-carabiniere-incidente.html",
+        "truffe-furto-identita-conti-prestiti.html",
+        "truffe-iban-contraffatto.html",
+        "truffe-inps-documenti-prestazione.html",
+        "truffe-lavoro-online-anticipi.html",
+        "truffe-marketplace-falso-pagamento-sicuro.html",
+        "truffe-polizze-contraffatte.html",
+        "truffe-prestiti-inesistenti.html",
+        "truffe-sentimentali-ricatti.html",
+        "truffe-specchietto-falso-incidente.html",
+        "truffe-voto-whatsapp-furto-account.html",
+        "truffe-whatsapp-prestito-urgente.html",
         "tutor-ai-android-primi-passi.html",
         "tutor-ai-conversazione-correzioni.html",
         "tutor-ai-privacy-truffe.html",
@@ -3976,6 +4409,15 @@
       ]
     },
     {
+      "url": "https://www.acf.consob.it/-/attenzione-a-false-telefonate-e-e-mail-a-nome-acf-",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.acf.consob.it/-/attenzione-a-false-telefonate-e-e-mail-a-nome-acf-",
+      "pages": [
+        "truffe-falso-recupero-fondi.html"
+      ]
+    },
+    {
       "url": "https://www.acque.net/come-fare-per/faq-page/",
       "status": "raggiungibile",
       "http": 200,
@@ -4011,6 +4453,15 @@
       "pages": [
         "pensionati-estero-mete.html",
         "pensionati-estero-mete.html"
+      ]
+    },
+    {
+      "url": "https://www.agcm.it/media-e-comunicazione/dettaglio?id=68b36be6-24fe-4860-9545-425de67ae9c2",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agcm.it/media-e-comunicazione/dettaglio?id=68b36be6-24fe-4860-9545-425de67ae9c2",
+      "pages": [
+        "occhio-alle-truffe.html"
       ]
     },
     {
@@ -4640,6 +5091,24 @@
       ]
     },
     {
+      "url": "https://www.agid.gov.it/it/notizie/corso-una-nuova-campagna-di-phishing-tema-spid",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agid.gov.it/it/notizie/corso-una-nuova-campagna-di-phishing-tema-spid",
+      "pages": [
+        "truffe-falso-canone-spid.html"
+      ]
+    },
+    {
+      "url": "https://www.agid.gov.it/it/notizie/identita-digitale-attenzione-alle-truffe",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agid.gov.it/it/notizie/identita-digitale-attenzione-alle-truffe",
+      "pages": [
+        "truffe-inps-documenti-prestazione.html"
+      ]
+    },
+    {
       "url": "https://www.agid.gov.it/sites/agid/files/2024-07/Guida_dei_diritti_di_cittadinanza_digitale.pdf#page=18",
       "status": "raggiungibile",
       "http": 200,
@@ -4659,24 +5128,27 @@
     },
     {
       "url": "https://www.aifa.gov.it/-/aggiornamento-scheda-multifarmaco-di-monitoraggio-semplificato-intravitreali-anti-vegf_eydenzelt",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/-/aggiornamento-scheda-multifarmaco-di-monitoraggio-semplificato-intravitreali-anti-vegf_eydenzelt",
       "pages": [
         "diabete-guida-09-retinopatia-edema-maculare-vista.html"
       ]
     },
     {
       "url": "https://www.aifa.gov.it/-/diabete-mellito-2-nuove-posologie-semaglutide",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/-/diabete-mellito-2-nuove-posologie-semaglutide",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html"
       ]
     },
     {
       "url": "https://www.aifa.gov.it/-/metoclopramide-il-chmp-conferma-restrizioni-d-uso",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/-/metoclopramide-il-chmp-conferma-restrizioni-d-uso",
       "pages": [
         "diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html",
         "diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html"
@@ -4684,9 +5156,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
@@ -4724,9 +5195,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/en/-/chiusura-registro-di-monitoraggio-xiapex",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/en/-/chiusura-registro-di-monitoraggio-xiapex",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -4734,8 +5204,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/it/note-aifa",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/it/note-aifa",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html"
@@ -4743,8 +5214,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/moduli-segnalazione-reazioni-avverse",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/moduli-segnalazione-reazioni-avverse",
       "pages": [
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html"
@@ -4752,8 +5224,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-100",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/nota-100",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
@@ -4766,8 +5239,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-79",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/nota-79",
       "pages": [
         "diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html",
         "diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html"
@@ -4775,11 +5249,21 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-98",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/nota-98",
       "pages": [
         "diabete-guida-09-retinopatia-edema-maculare-vista.html",
         "diabete-guida-09-retinopatia-edema-maculare-vista.html"
+      ]
+    },
+    {
+      "url": "https://www.airbnb.it/help/article/209",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.airbnb.it/help/article/209",
+      "pages": [
+        "truffe-case-vacanza-inesistenti.html"
       ]
     },
     {
@@ -5786,6 +6270,15 @@
       ]
     },
     {
+      "url": "https://www.autostrade.it/it/campagna-phishing",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.autostrade.it/it/campagna-phishing",
+      "pages": [
+        "truffe-false-multe-pedaggi.html"
+      ]
+    },
+    {
       "url": "https://www.autostrade.it/it/servizi-al-cliente/pedaggio/come-si-calcola-il-pedaggio",
       "status": "raggiungibile",
       "http": 200,
@@ -5795,12 +6288,55 @@
       ]
     },
     {
+      "url": "https://www.bancaditalia.it/compiti/vigilanza/albi-elenchi/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/compiti/vigilanza/albi-elenchi/",
+      "pages": [
+        "truffe-prestiti-inesistenti.html"
+      ]
+    },
+    {
       "url": "https://www.bancaditalia.it/focus/cybersicurezza/truffe-cyber/",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.bancaditalia.it/focus/cybersicurezza/truffe-cyber/",
       "pages": [
-        "digitale-sicurezza-messaggi-accessi.html"
+        "digitale-sicurezza-messaggi-accessi.html",
+        "truffe-bancomat-falso-acquirente.html",
+        "truffe-case-vacanza-inesistenti.html",
+        "truffe-falsi-investimenti.html",
+        "truffe-falso-operatore-banca-conto-sicuro.html",
+        "truffe-falso-recupero-fondi.html",
+        "truffe-lavoro-online-anticipi.html",
+        "truffe-polizze-contraffatte.html",
+        "truffe-prestiti-inesistenti.html"
+      ]
+    },
+    {
+      "url": "https://www.bancaditalia.it/media/notizia/avviso-falsi-contratti-di-prestito-con-utilizzo-fraudolento-del-nome-della-banca-d-italia-e-di-suoi-esponenti/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/media/notizia/avviso-falsi-contratti-di-prestito-con-utilizzo-fraudolento-del-nome-della-banca-d-italia-e-di-suoi-esponenti/",
+      "pages": [
+        "truffe-prestiti-inesistenti.html"
+      ]
+    },
+    {
+      "url": "https://www.bancaditalia.it/media/notizie/2026/FRODI-E-TRUFFE-FINANZIARIE-ONLINE-NELL-ERA-DELL-INTELLIGENZA-ARTIFICIALE.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/media/notizie/2026/FRODI-E-TRUFFE-FINANZIARIE-ONLINE-NELL-ERA-DELL-INTELLIGENZA-ARTIFICIALE.pdf",
+      "pages": [
+        "truffe-marketplace-falso-pagamento-sicuro.html"
+      ]
+    },
+    {
+      "url": "https://www.bancaditalia.it/pubblicazioni/relazione-esposti/2026/en-relazione-sugli-esposti-sul-2025.pdf",
+      "status": "errore_http",
+      "http": 404,
+      "pages": [
+        "truffe-furto-identita-conti-prestiti.html"
       ]
     },
     {
@@ -5893,6 +6429,51 @@
       "pages": [
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html",
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html"
+      ]
+    },
+    {
+      "url": "https://www.carabinieri.it/in-vostro-aiuto/consigli/pillole-di-prevenzione/contro-le-truffe/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.carabinieri.it/in-vostro-aiuto/consigli/pillole-di-prevenzione/contro-le-truffe/",
+      "pages": [
+        "truffe-falso-tecnico-casa.html"
+      ]
+    },
+    {
+      "url": "https://www.carabinieri.it/in-vostro-aiuto/informazioni/comunicati-stampa/due-finti-carabinieri-e-una-perizia-sui-valori-di-una-anziana",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.carabinieri.it/in-vostro-aiuto/informazioni/comunicati-stampa/due-finti-carabinieri-e-una-perizia-sui-valori-di-una-anziana",
+      "pages": [
+        "truffe-finta-perizia-gioielli.html"
+      ]
+    },
+    {
+      "url": "https://www.carabinieri.it/in-vostro-aiuto/informazioni/comunicati-stampa/incaricata-di-svolgere-mansioni-on-line-ma-%C3%A8-una-truffa",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.carabinieri.it/in-vostro-aiuto/informazioni/comunicati-stampa/incaricata-di-svolgere-mansioni-on-line-ma-%C3%A8-una-truffa",
+      "pages": [
+        "truffe-lavoro-online-anticipi.html"
+      ]
+    },
+    {
+      "url": "https://www.carabinieri.it/in-vostro-aiuto/informazioni/comunicati-stampa/si-finge-carabiniere-e-truffa-un%27anziana.-recuperata-e-restituita-la-refurtiva.-un-arresto",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.carabinieri.it/in-vostro-aiuto/informazioni/comunicati-stampa/si-finge-carabiniere-e-truffa-un%27anziana.-recuperata-e-restituita-la-refurtiva.-un-arresto",
+      "pages": [
+        "truffe-finto-carabiniere-incidente.html"
+      ]
+    },
+    {
+      "url": "https://www.carabinieri.it/in-vostro-aiuto/informazioni/comunicati-stampa/una-manutenzione-fraudolenta-da-150-euro",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.carabinieri.it/in-vostro-aiuto/informazioni/comunicati-stampa/una-manutenzione-fraudolenta-da-150-euro",
+      "pages": [
+        "truffe-falso-tecnico-casa.html"
       ]
     },
     {
@@ -6130,7 +6711,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -6357,6 +6938,15 @@
       ]
     },
     {
+      "url": "https://www.commissariatodips.it/docs/Vademecum-Furto_identita_2022-_Ver1142022.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.commissariatodips.it/docs/Vademecum-Furto_identita_2022-_Ver1142022.pdf",
+      "pages": [
+        "truffe-furto-identita-conti-prestiti.html"
+      ]
+    },
+    {
       "url": "https://www.conferenzastatocitta.gov.it/home/approfondimenti/tematiche-di-interesse/il-piano-casa/il-piano-casa-dl-662026-convertito-con-modificazioni-dalla-legge-1162026/",
       "status": "raggiungibile",
       "http": 200,
@@ -6391,6 +6981,24 @@
       "final_url": "https://www.consap.it/fondo-di-sospensione-mutui-per-l-acquisto-della-prima-casa/procedura-e-modulistica/",
       "pages": [
         "debiti-guida-07-banche-bollette.html"
+      ]
+    },
+    {
+      "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
+      "pages": [
+        "truffe-falsi-investimenti.html"
+      ]
+    },
+    {
+      "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://validate.perfdrive.com/?ssa=6f9ca741-7beb-4734-89b1-8f946f8116ef&ssb=38681233192&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=a317a077-ch6v-486d-865a-16714ed629b6&ssk=botmanager_support@radware.com&ssm=24447105673297728107309230023458&ssn=d8daf80a9b1c8ed464858dfcca716c0214575e9f2ba3-22e5-4048-a96e93&sso=99f53fc0-9e1b39df2e23afdc77f1dd21d9b1590e6075198320befc76&ssp=31189752431797090676179700730671373&ssq=66054719779652308030197796142168284238323&ssr=MjAuMTE1Ljk1LjEzMg==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNjZjZTMzNDYtZjBlYi00MDAzLTg3MDktNTE5MjhlMWM3NzM0MS0xNzk3MDk3Nzk2MDAzMC0wMTE2NmFkODEwZjBhYWQxM2ZiMTAiLCJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDVlOWYyYmEzLTIyZTUtNDA0OC1hZmMwLTllMWIzOWRmMmUyMzEtMTc5NzA5Nzc5NjAwMzAtMDA1OTMwMGEwNmU2MWQ4OWUyYzEwIn0=",
+      "pages": [
+        "truffe-falso-recupero-fondi.html"
       ]
     },
     {
@@ -6474,6 +7082,15 @@
         "salute-guida-01-preparare-visita.html",
         "strumenti/costo-pasto-mediterraneo.html",
         "strumenti/costo-spesa-settimanale.html"
+      ]
+    },
+    {
+      "url": "https://www.credit-agricole.it/sicurezza/truffa-dei-like",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.credit-agricole.it/sicurezza/truffa-dei-like",
+      "pages": [
+        "truffe-lavoro-online-anticipi.html"
       ]
     },
     {
@@ -6927,7 +7544,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=ccfc0174-e878-40ca-a52c-b27c7a0ed313&ssb=94422202385&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=6c82d792-dcxq-4ead-af65-b90254b34cb7&ssk=botmanager_support@radware.com&ssm=57218565463538088109202722412997&ssn=e8e7fb361a1587476ae8b14f702b926fde340bce7fed-8d07-4784-8b5bef&sso=7f4e141d-b06564f220d10df6339af14803a6bd977563f1e758f78134&ssp=03873360661797065841179707383083963&ssq=66582296732200309508067322865044895093184&ssr=My40MS4yMTAuNzM=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwM2RkM2ExMzYtODRhZC00MmQwLWI4ODctMmFmZDQ0ZDgxMGJlMS0xNzk3MDY3MzIyODY1MC0wMTFmM2ViNTJmNjc5ZGZlYzY4MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDBiY2U3ZmVkLThkMDctNDc4NC04NDFkLWIwNjU2NGYyMjBkMTEtMTc5NzA2NzMyMjg2NTAtMDA1ZDgzZmRmMTIyNzU3Y2ViMDEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=399d257d-2e47-4655-9437-c8c35c139bca&ssb=40335251074&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=ceac2b34-dcxq-4614-ab16-cbafd9a96fbc&ssk=botmanager_support@radware.com&ssm=97574447621332910107052223536633&ssn=fc9990f5f72b5a3bdc2fa9968af70400bcdaeccbdba7-aea1-4214-914aa5&sso=2c572ccc-a1560eb8897ca87f8d02e5624ee800752b49f22144998a98&ssp=28888689181797044731179700466170742&ssq=16423259778088546500597780539609243006287&ssr=MjAuMTE1Ljk1LjEzMg==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMDRiMWFhN2ItMjY4Yy00NGMzLTlmMjctNDJiMzVlMjFmOTQ1MS0xNzk3MDk3NzgwOTM3MC0wMTE0OGE0NjQxZDk0ZjkwMjVjMTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGVjY2JkYmE3LWFlYTEtNDIxNC05Y2NjLWExNTYwZWI4ODk3YzEtMTc5NzA5Nzc4MDkzNzAtMDA1ZDM3MDk0ODBjM2Q2M2ZkYTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -6946,7 +7563,7 @@
       "url": "https://www.facebook.com/PerMeGuide",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide",
+      "final_url": "https://www.facebook.com/PerMeGuide",
       "pages": [
         "dieta-guida-01-modello-mediterraneo-diabete-evidenze.html",
         "dieta-guida-02-prevenzione-cardiovascolare-studi.html",
@@ -6972,7 +7589,7 @@
       "url": "https://www.facebook.com/PerMeGuide/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide%2F",
+      "final_url": "https://www.facebook.com/PerMeGuide/",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-contratti.html",
@@ -7303,6 +7920,8 @@
         "modelli-e-strumenti.html",
         "monitoraggio.html",
         "monitoraggio.html",
+        "occhio-alle-truffe.html",
+        "occhio-alle-truffe.html",
         "ore-ferie-permessi-malattia-straordinari.html",
         "ore-ferie-permessi-malattia-straordinari.html",
         "pane-500g-friggitrice-8-litri.html",
@@ -7423,6 +8042,58 @@
         "tangzhong-autolisi-biga-poolish.html",
         "tangzhong-autolisi-biga-poolish.html",
         "tangzhong-autolisi-biga-poolish.html",
+        "truffe-acquisti-social-merce-mai-arrivata.html",
+        "truffe-acquisti-social-merce-mai-arrivata.html",
+        "truffe-bancomat-falso-acquirente.html",
+        "truffe-bancomat-falso-acquirente.html",
+        "truffe-case-vacanza-inesistenti.html",
+        "truffe-case-vacanza-inesistenti.html",
+        "truffe-falsa-beneficenza.html",
+        "truffe-falsa-beneficenza.html",
+        "truffe-false-multe-pedaggi.html",
+        "truffe-false-multe-pedaggi.html",
+        "truffe-falsi-investimenti.html",
+        "truffe-falsi-investimenti.html",
+        "truffe-falsi-rimborsi-inps-tari.html",
+        "truffe-falsi-rimborsi-inps-tari.html",
+        "truffe-falso-aggiornamento-io.html",
+        "truffe-falso-aggiornamento-io.html",
+        "truffe-falso-canone-spid.html",
+        "truffe-falso-canone-spid.html",
+        "truffe-falso-operatore-banca-conto-sicuro.html",
+        "truffe-falso-operatore-banca-conto-sicuro.html",
+        "truffe-falso-pacco-consegna.html",
+        "truffe-falso-pacco-consegna.html",
+        "truffe-falso-recupero-fondi.html",
+        "truffe-falso-recupero-fondi.html",
+        "truffe-falso-tecnico-casa.html",
+        "truffe-falso-tecnico-casa.html",
+        "truffe-finta-perizia-gioielli.html",
+        "truffe-finta-perizia-gioielli.html",
+        "truffe-finto-carabiniere-incidente.html",
+        "truffe-finto-carabiniere-incidente.html",
+        "truffe-furto-identita-conti-prestiti.html",
+        "truffe-furto-identita-conti-prestiti.html",
+        "truffe-iban-contraffatto.html",
+        "truffe-iban-contraffatto.html",
+        "truffe-inps-documenti-prestazione.html",
+        "truffe-inps-documenti-prestazione.html",
+        "truffe-lavoro-online-anticipi.html",
+        "truffe-lavoro-online-anticipi.html",
+        "truffe-marketplace-falso-pagamento-sicuro.html",
+        "truffe-marketplace-falso-pagamento-sicuro.html",
+        "truffe-polizze-contraffatte.html",
+        "truffe-polizze-contraffatte.html",
+        "truffe-prestiti-inesistenti.html",
+        "truffe-prestiti-inesistenti.html",
+        "truffe-sentimentali-ricatti.html",
+        "truffe-sentimentali-ricatti.html",
+        "truffe-specchietto-falso-incidente.html",
+        "truffe-specchietto-falso-incidente.html",
+        "truffe-voto-whatsapp-furto-account.html",
+        "truffe-voto-whatsapp-furto-account.html",
+        "truffe-whatsapp-prestito-urgente.html",
+        "truffe-whatsapp-prestito-urgente.html",
         "tutor-ai-android-primi-passi.html",
         "tutor-ai-android-primi-passi.html",
         "tutor-ai-conversazione-correzioni.html",
@@ -7624,73 +8295,91 @@
       ]
     },
     {
+      "url": "https://www.garanteprivacy.it/web/guest/temi/cybersecurity/smishing",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.garanteprivacy.it/web/guest/temi/cybersecurity/smishing",
+      "pages": [
+        "truffe-falso-pacco-consegna.html"
+      ]
+    },
+    {
       "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.codiceRedazionale=009C0646&atto.dataPubblicazioneGazzetta=2009-10-28",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.codiceRedazionale=009C0646&atto.dataPubblicazioneGazzetta=2009-10-28",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=17G00092&art.dataPubblicazioneGazzetta=2017-06-09&art.flagTipoArticolo=1&art.idArticolo=18&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=17G00092&art.dataPubblicazioneGazzetta=2017-06-09&art.flagTipoArticolo=1&art.idArticolo=18&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
       "pages": [
         "pensionati-estero-mete.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=17G00092&art.dataPubblicazioneGazzetta=2017-06-09&art.flagTipoArticolo=1&art.idArticolo=19&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=17G00092&art.dataPubblicazioneGazzetta=2017-06-09&art.flagTipoArticolo=1&art.idArticolo=19&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
       "pages": [
         "pensionati-estero-mete.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26A06291&art.dataPubblicazioneGazzetta=2026-11-27&art.flagTipoArticolo=0&art.idArticolo=2&art.idGruppo=0&art.idSottoArticolo=5&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26A06291&art.dataPubblicazioneGazzetta=2026-11-27&art.flagTipoArticolo=0&art.idArticolo=2&art.idGruppo=0&art.idSottoArticolo=5&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00127&art.dataPubblicazioneGazzetta=2026-06-27&art.flagTipoArticolo=0&art.idArticolo=2&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00127&art.dataPubblicazioneGazzetta=2026-06-27&art.flagTipoArticolo=0&art.idArticolo=2&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=26G00191&art.idArticolo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-10-07&art.progressivo=0",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=26G00191&art.idArticolo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-10-07&art.progressivo=0",
       "pages": [
         "acquisti-garanzia-prodotto-difettoso.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=0&art.codiceRedazionale=17A02015&art.idArticolo=22&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2017-03-18&art.progressivo=0",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=0&art.codiceRedazionale=17A02015&art.idArticolo=22&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2017-03-18&art.progressivo=0",
       "pages": [
         "salute-guida-06-dimissione-ospedale-ritorno-casa.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.codiceRedazionale=25G00212&atto.dataPubblicazioneGazzetta=2025-12-30&atto.tipoProvvedimento=LEGGE",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.codiceRedazionale=25G00212&atto.dataPubblicazioneGazzetta=2025-12-30&atto.tipoProvvedimento=LEGGE",
       "pages": [
         "scadenze-del-mese.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=26A03507&atto.dataPubblicazioneGazzetta=2026-07-16&elenco30giorni=false",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=26A03507&atto.dataPubblicazioneGazzetta=2026-07-16&elenco30giorni=false",
       "pages": [
         "diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html",
         "diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html"
@@ -7698,8 +8387,9 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=25A03904&atto.dataPubblicazioneGazzetta=2025-07-11&tipoSerie=serie_generale&tipoVigenza=originario",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=25A03904&atto.dataPubblicazioneGazzetta=2025-07-11&tipoSerie=serie_generale&tipoVigenza=originario",
       "pages": [
         "agevolazioni-guida-07-patrocinio-spese-stato.html",
         "agevolazioni-guida-07-patrocinio-spese-stato.html"
@@ -7707,16 +8397,18 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/dettaglio/codici/codiceCivile",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/dettaglio/codici/codiceCivile",
       "pages": [
         "agevolazioni-guida-09-locazioni-abitative.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/gu/1978/07/29/211/sg/pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/gu/1978/07/29/211/sg/pdf",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-09-locazioni-abitative.html"
@@ -7724,8 +8416,9 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/gu/2026/08/24/195/so/32/sg/pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/gu/2026/08/24/195/so/32/sg/pdf",
       "pages": [
         "salute-guida-07-cup-prenotazioni-liste-attesa.html",
         "salute-guida-07-cup-prenotazioni-liste-attesa.html"
@@ -7733,32 +8426,36 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/1981/07/24/081U0388/sg",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/id/1981/07/24/081U0388/sg",
       "pages": [
         "pensionati-estero-mete.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/1998/02/18/098A1210/sg",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/id/1998/02/18/098A1210/sg",
       "pages": [
         "casa-luce-contrasti.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2001/05/22/001G0242/sg",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/id/2001/05/22/001G0242/sg",
       "pages": [
         "farine-quale-scegliere.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2016/01/13/16A00299/sg",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/id/2016/01/13/16A00299/sg",
       "pages": [
         "diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html",
         "diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html"
@@ -7766,24 +8463,27 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2017/03/15/17A01858/sg",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/id/2017/03/15/17A01858/sg",
       "pages": [
         "agevolazioni-guida-09-locazioni-abitative.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2024/07/31/24A04088/sg",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/id/2024/07/31/24A04088/sg",
       "pages": [
         "salute-guida-07-cup-prenotazioni-liste-attesa.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2024/09/27/24G00154/sg",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/id/2024/09/27/24G00154/sg",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html"
@@ -7791,8 +8491,9 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2025/02/20/25A01110/SG",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/id/2025/02/20/25A01110/SG",
       "pages": [
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html",
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html",
@@ -7801,8 +8502,9 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2025/07/11/25A03904/SG",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/id/2025/07/11/25A03904/SG",
       "pages": [
         "debiti-guida-09-a-chi-rivolgersi.html",
         "debiti-guida-09-a-chi-rivolgersi.html"
@@ -7810,8 +8512,9 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2025/12/22/25A06759/SG",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/id/2025/12/22/25A06759/SG",
       "pages": [
         "diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html",
         "diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html"
@@ -7819,8 +8522,9 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2026/06/27/26G00127/sg",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/id/2026/06/27/26G00127/sg",
       "pages": [
         "pensionati-estero-mete.html",
         "pensionati-estero-trasferimento.html"
@@ -7828,10 +8532,29 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2026/07/01/26G00130/sg",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/id/2026/07/01/26G00130/sg",
       "pages": [
         "agevolazioni-guida-07-patrocinio-spese-stato.html"
+      ]
+    },
+    {
+      "url": "https://www.gdf.gov.it/it/gdf-comunica/notizie-ed-eventi/comunicati-stampa/anno-2026/maggio/truffe-online-e-carte-di-credito-clonate",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gdf.gov.it/it/gdf-comunica/notizie-ed-eventi/comunicati-stampa/anno-2026/maggio/truffe-online-e-carte-di-credito-clonate",
+      "pages": [
+        "truffe-case-vacanza-inesistenti.html"
+      ]
+    },
+    {
+      "url": "https://www.gdf.gov.it/it/gdf-comunica/notizie-ed-eventi/comunicati-stampa/anno-2026/novembre/maxi-truffa-da-37-milioni-di-euro-su-investimenti-e-criptovalute",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gdf.gov.it/it/gdf-comunica/notizie-ed-eventi/comunicati-stampa/anno-2026/novembre/maxi-truffa-da-37-milioni-di-euro-su-investimenti-e-criptovalute",
+      "pages": [
+        "truffe-falsi-investimenti.html"
       ]
     },
     {
@@ -8036,8 +8759,9 @@
     },
     {
       "url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -9253,6 +9977,16 @@
       ]
     },
     {
+      "url": "https://www.inps.it/it/it/inps-comunica/dossier/vademecum-antitruffe/vademecum.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/dossier/vademecum-antitruffe/vademecum.html",
+      "pages": [
+        "truffe-falsi-rimborsi-inps-tari.html",
+        "truffe-inps-documenti-prestazione.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2021.12.assegno-mensile-di-invalidit-requisito-di-inattivit-lavorativa.html",
       "status": "raggiungibile",
       "http": 200,
@@ -9876,8 +10610,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -10013,6 +10748,7 @@
         "metodo.html",
         "modelli-e-strumenti.html",
         "monitoraggio.html",
+        "occhio-alle-truffe.html",
         "ore-ferie-permessi-malattia-straordinari.html",
         "pane-500g-friggitrice-8-litri.html",
         "pasta-madre-solida-da-zero.html",
@@ -10055,6 +10791,32 @@
         "spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html",
         "stipendio-diminuito-cosa-controllare.html",
         "tangzhong-autolisi-biga-poolish.html",
+        "truffe-acquisti-social-merce-mai-arrivata.html",
+        "truffe-bancomat-falso-acquirente.html",
+        "truffe-case-vacanza-inesistenti.html",
+        "truffe-falsa-beneficenza.html",
+        "truffe-false-multe-pedaggi.html",
+        "truffe-falsi-investimenti.html",
+        "truffe-falsi-rimborsi-inps-tari.html",
+        "truffe-falso-aggiornamento-io.html",
+        "truffe-falso-canone-spid.html",
+        "truffe-falso-operatore-banca-conto-sicuro.html",
+        "truffe-falso-pacco-consegna.html",
+        "truffe-falso-recupero-fondi.html",
+        "truffe-falso-tecnico-casa.html",
+        "truffe-finta-perizia-gioielli.html",
+        "truffe-finto-carabiniere-incidente.html",
+        "truffe-furto-identita-conti-prestiti.html",
+        "truffe-iban-contraffatto.html",
+        "truffe-inps-documenti-prestazione.html",
+        "truffe-lavoro-online-anticipi.html",
+        "truffe-marketplace-falso-pagamento-sicuro.html",
+        "truffe-polizze-contraffatte.html",
+        "truffe-prestiti-inesistenti.html",
+        "truffe-sentimentali-ricatti.html",
+        "truffe-specchietto-falso-incidente.html",
+        "truffe-voto-whatsapp-furto-account.html",
+        "truffe-whatsapp-prestito-urgente.html",
         "tutor-ai-android-primi-passi.html",
         "tutor-ai-conversazione-correzioni.html",
         "tutor-ai-privacy-truffe.html",
@@ -10079,6 +10841,15 @@
       "final_url": "https://www.interno.gov.it/it/numeri-utili",
       "pages": [
         "vivere-soli-dopo-60-anni.html"
+      ]
+    },
+    {
+      "url": "https://www.interno.gov.it/sites/default/files/2022-12/vademecum_truffe_prefettura_varese_e_forze_ordine.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.interno.gov.it/sites/default/files/2022-12/vademecum_truffe_prefettura_varese_e_forze_ordine.pdf",
+      "pages": [
+        "truffe-specchietto-falso-incidente.html"
       ]
     },
     {
@@ -10155,6 +10926,42 @@
         "agevolazioni-diritti.html",
         "diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html",
         "dieta-mediterranea-scientifica.html"
+      ]
+    },
+    {
+      "url": "https://www.ivass.it/consumatori/imparaconivass/guide/Guida_2_Difendiamoci_dalle_truffe_versione_web.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ivass.it/consumatori/imparaconivass/guide/Guida_2_Difendiamoci_dalle_truffe_versione_web.pdf",
+      "pages": [
+        "truffe-polizze-contraffatte.html"
+      ]
+    },
+    {
+      "url": "https://www.ivass.it/consumatori/proteggi/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ivass.it/consumatori/proteggi/",
+      "pages": [
+        "truffe-polizze-contraffatte.html"
+      ]
+    },
+    {
+      "url": "https://www.ivass.it/consumatori/siti-imprese-intermediari/index.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ivass.it/consumatori/siti-imprese-intermediari/index.html",
+      "pages": [
+        "truffe-polizze-contraffatte.html"
+      ]
+    },
+    {
+      "url": "https://www.ivass.it/media/comunicati/documenti/2026/ivcs850.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ivass.it/media/comunicati/documenti/2026/ivcs850.pdf",
+      "pages": [
+        "truffe-polizze-contraffatte.html"
       ]
     },
     {
@@ -10339,6 +11146,15 @@
       ]
     },
     {
+      "url": "https://www.lavoro.gov.it/notizie/pagine/il-registro-unico-nazionale-del-terzo-settore-runts-e-consultabile-dai-cittadini",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.lavoro.gov.it/notizie/pagine/il-registro-unico-nazionale-del-terzo-settore-runts-e-consultabile-dai-cittadini",
+      "pages": [
+        "truffe-falsa-beneficenza.html"
+      ]
+    },
+    {
       "url": "https://www.lavoro.gov.it/notizie/pagine/linee-guida-per-la-definizione-dei-modelli-organizzativi-omogenei-degli-ambiti-Territoriali-Sociali-per-l-attuazione-dei-LEPS",
       "status": "raggiungibile",
       "http": 200,
@@ -10470,8 +11286,9 @@
     },
     {
       "url": "https://www.malattierare.gov.it/malattie/dettaglio/9868",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.malattierare.gov.it/malattie/dettaglio/9868",
       "pages": [
         "diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html",
         "diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html"
@@ -11063,48 +11880,54 @@
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=1&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=11A01923&atto.dataPubblicazioneGazzetta=2011-02-14",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=1&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=11A01923&atto.dataPubblicazioneGazzetta=2011-02-14",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=2&atto.articolo.sottoArticolo=1&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=22G00114&atto.dataPubblicazioneGazzetta=2022-07-29",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=2&atto.articolo.sottoArticolo=1&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=22G00114&atto.dataPubblicazioneGazzetta=2022-07-29",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=2&atto.codiceRedazionale=086U0917&atto.dataPubblicazioneGazzetta=1986-12-31&dataVigenza=15%2F11%2F2026",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=2&atto.codiceRedazionale=086U0917&atto.dataPubblicazioneGazzetta=1986-12-31&dataVigenza=15%2F11%2F2026",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=3&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=15G00095&atto.dataPubblicazioneGazzetta=2015-06-24",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=3&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=15G00095&atto.dataPubblicazioneGazzetta=2015-06-24",
       "pages": [
         "ccnl-inquadramento-livello-superminimo.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=4&atto.articolo.sottoArticolo=1&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=22G00114&atto.dataPubblicazioneGazzetta=2022-07-29",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=4&atto.articolo.sottoArticolo=1&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=22G00114&atto.dataPubblicazioneGazzetta=2022-07-29",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=4&atto.codiceRedazionale=25G00213&atto.dataPubblicazioneGazzetta=2025-12-31",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=4&atto.codiceRedazionale=25G00213&atto.dataPubblicazioneGazzetta=2025-12-31",
       "pages": [
         "debiti-guida-03-cartella-errata.html",
         "debiti-guida-06-fermo-pignoramento.html"
@@ -11112,16 +11935,18 @@
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=003G0303&atto.dataPubblicazioneGazzetta=2003-10-02",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=003G0303&atto.dataPubblicazioneGazzetta=2003-10-02",
       "pages": [
         "inps-prestazione-sospesa-respinta-cosa-fare.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=084U0222&atto.dataPubblicazioneGazzetta=1984-06-16",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=084U0222&atto.dataPubblicazioneGazzetta=1984-06-16",
       "pages": [
         "aoi-invalidita-civile-differenze.html",
         "assegno-ordinario-invalidita-requisiti-conferma.html",
@@ -11130,24 +11955,27 @@
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=19G00007&atto.dataPubblicazioneGazzetta=2019-02-14&tipoDettaglio=vigente",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=19G00007&atto.dataPubblicazioneGazzetta=2019-02-14&tipoDettaglio=vigente",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=21G00252&atto.dataPubblicazioneGazzetta=2021-12-30&tipoDettaglio=vigente",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=21G00252&atto.dataPubblicazioneGazzetta=2021-12-30&tipoDettaglio=vigente",
       "pages": [
         "agevolazioni-guida-08-assegno-unico-aiuti-famiglie-2026.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/id/1953/01/27/053U0004/CONSOLIDATED",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/eli/id/1953/01/27/053U0004/CONSOLIDATED",
       "pages": [
         "ccnl-inquadramento-livello-superminimo.html",
         "controllare-cedolino-cassa-integrazione-solidarieta.html",
@@ -11157,8 +11985,9 @@
     },
     {
       "url": "https://www.normattiva.it/eli/id/1953/01/27/053U0004/CONSOLIDATED/20260628",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/eli/id/1953/01/27/053U0004/CONSOLIDATED/20260628",
       "pages": [
         "come-leggere-busta-paga.html",
         "stipendio-diminuito-cosa-controllare.html"
@@ -11166,16 +11995,18 @@
     },
     {
       "url": "https://www.normattiva.it/eli/id/1973/10/16/073U0602/CONSOLIDATED",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/eli/id/1973/10/16/073U0602/CONSOLIDATED",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/id/1982/05/31/082U0297/CONSOLIDATED",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/eli/id/1982/05/31/082U0297/CONSOLIDATED",
       "pages": [
         "lavoro-guida-09-ferie-tredicesima-tfr-cassa-integrazione.html",
         "lavoro-guida-12-tfr-pagamento-fondo-garanzia.html"
@@ -11183,32 +12014,36 @@
     },
     {
       "url": "https://www.normattiva.it/eli/id/1986/12/31/086U0917/CONSOLIDATED",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/eli/id/1986/12/31/086U0917/CONSOLIDATED",
       "pages": [
         "dal-lordo-al-netto.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/id/1988/11/07/088G0533/CONSOLIDATED/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/eli/id/1988/11/07/088G0533/CONSOLIDATED/",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/id/1998/12/15/098G0483/CONSOLIDATED/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/eli/id/1998/12/15/098G0483/CONSOLIDATED/",
       "pages": [
         "agevolazioni-guida-09-locazioni-abitative.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/id/2003/04/14/003G0091/CONSOLIDATED",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/eli/id/2003/04/14/003G0091/CONSOLIDATED",
       "pages": [
         "ore-ferie-permessi-malattia-straordinari.html",
         "stipendio-diminuito-cosa-controllare.html"
@@ -11216,8 +12051,9 @@
     },
     {
       "url": "https://www.normattiva.it/eli/id/2012/12/29/012G0252/CONSOLIDATED",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/eli/id/2012/12/29/012G0252/CONSOLIDATED",
       "pages": [
         "debiti-guida-03-cartella-errata.html",
         "debiti-guida-03-cartella-errata.html"
@@ -11225,40 +12061,45 @@
     },
     {
       "url": "https://www.normattiva.it/eli/id/2025/12/30/25G00212/ORIGINAL",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/eli/id/2025/12/30/25G00212/ORIGINAL",
       "pages": [
         "dal-lordo-al-netto.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/id/2026/07/03/26G00131/CONSOLIDATED",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/eli/id/2026/07/03/26G00131/CONSOLIDATED",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/id/2026/10/07/26G00191/ORIGINAL",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/eli/id/2026/10/07/26G00191/ORIGINAL",
       "pages": [
         "acquisti-garanzia-prodotto-difettoso.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/stato/DECRETO_LEGISLATIVO/2024/05/03/62/CONSOLIDATED",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/eli/stato/DECRETO_LEGISLATIVO/2024/05/03/62/CONSOLIDATED",
       "pages": [
         "verbale-invalidita-civile-legge-104-come-leggerlo.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/stato/LEGGE/1992/02/05/104/CONSOLIDATED",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/eli/stato/LEGGE/1992/02/05/104/CONSOLIDATED",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html"
@@ -11266,72 +12107,81 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2002-05-30;115~art76",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2002-05-30;115~art76",
       "pages": [
         "agevolazioni-guida-07-patrocinio-spese-stato.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-06-07;73~art3",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-06-07;73~art3",
       "pages": [
         "salute-guida-07-cup-prenotazioni-liste-attesa.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art119",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art119",
       "pages": [
         "salute-guida-08-patente-malattie-croniche-certificati.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art126",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art126",
       "pages": [
         "salute-guida-08-patente-malattie-croniche-certificati.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art10",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art10",
       "pages": [
         "lavoro-guida-09-ferie-tredicesima-tfr-cassa-integrazione.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206!vig=",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206!vig=",
       "pages": [
         "viaggi-costo-soggiorno-breve.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-09-14;148",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-09-14;148",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-09-14;148~art7",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-09-14;148~art7",
       "pages": [
         "lavoro-guida-08-pagamento-cassa-integrazione-inps-ritardi.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html",
@@ -11340,8 +12190,9 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art283",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art283",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html"
@@ -11349,8 +12200,9 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art67",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art67",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html",
@@ -11359,8 +12211,9 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art69",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art69",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html"
@@ -11368,16 +12221,18 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art70",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art70",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art74",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art74",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html"
@@ -11385,16 +12240,18 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1966-07-15;604~art6",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1966-07-15;604~art6",
       "pages": [
         "lavoro-guida-10-fine-rapporto-documenti-tutele.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990;241",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990;241",
       "pages": [
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html",
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html"
@@ -11402,8 +12259,9 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art545",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art545",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html",
         "debiti-guida-06-fermo-pignoramento.html"
@@ -11411,16 +12269,18 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art546",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art546",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art617",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art617",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html",
         "debiti-guida-06-fermo-pignoramento.html"
@@ -11451,6 +12311,15 @@
       "final_url": "https://www.oferteimobiliare.ro/indici-imobiliare/brasov",
       "pages": [
         "pensionati-estero-mete.html"
+      ]
+    },
+    {
+      "url": "https://www.organismo-am.it/consultazione-elenchi-registri-oam",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.organismo-am.it/consultazione-elenchi-registri-oam",
+      "pages": [
+        "truffe-prestiti-inesistenti.html"
       ]
     },
     {
@@ -11898,12 +12767,41 @@
       ]
     },
     {
+      "url": "https://www.poste.it/assistenza/faq-poste-id",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.poste.it/assistenza/faq-poste-id",
+      "pages": [
+        "truffe-falso-canone-spid.html"
+      ]
+    },
+    {
+      "url": "https://www.poste.it/assistenza/faq-spedizioni-e-consegne",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.poste.it/assistenza/faq-spedizioni-e-consegne",
+      "pages": [
+        "truffe-falso-pacco-consegna.html"
+      ]
+    },
+    {
       "url": "https://www.poste.it/posta-raccomandata/raccomandata/",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.poste.it/posta-raccomandata/raccomandata/",
       "pages": [
         "agevolazioni-guida-09-locazioni-abitative.html"
+      ]
+    },
+    {
+      "url": "https://www.poste.it/sicurezza-online/guide-per-operare-in-sicurezza/come-difendersi-dalle-truffe",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.poste.it/sicurezza-online/guide-per-operare-in-sicurezza/come-difendersi-dalle-truffe",
+      "pages": [
+        "truffe-acquisti-social-merce-mai-arrivata.html",
+        "truffe-bancomat-falso-acquirente.html",
+        "truffe-falso-pacco-consegna.html"
       ]
     },
     {
@@ -12723,7 +13621,8 @@
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html",
-        "digitale-spid-cie-accesso-recupero.html"
+        "digitale-spid-cie-accesso-recupero.html",
+        "truffe-falso-canone-spid.html"
       ]
     },
     {
@@ -12796,8 +13695,9 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
       "pages": [
         "tutor-ai.html"
       ]
@@ -12853,6 +13753,14 @@
       "error": "<urlopen error timed out>",
       "pages": [
         "casa-perdita-acqua-rubinetti.html"
+      ]
+    },
+    {
+      "url": "https://www.vigilfuoco.it/sites/default/files/2024-07/ita_vademecum.pdf#page=18",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
+        "truffe-falso-tecnico-casa.html"
       ]
     },
     {
@@ -13110,6 +14018,7 @@
         "metodo.html",
         "modelli-e-strumenti.html",
         "monitoraggio.html",
+        "occhio-alle-truffe.html",
         "ore-ferie-permessi-malattia-straordinari.html",
         "pane-500g-friggitrice-8-litri.html",
         "pasta-madre-solida-da-zero.html",
@@ -13152,6 +14061,32 @@
         "spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html",
         "stipendio-diminuito-cosa-controllare.html",
         "tangzhong-autolisi-biga-poolish.html",
+        "truffe-acquisti-social-merce-mai-arrivata.html",
+        "truffe-bancomat-falso-acquirente.html",
+        "truffe-case-vacanza-inesistenti.html",
+        "truffe-falsa-beneficenza.html",
+        "truffe-false-multe-pedaggi.html",
+        "truffe-falsi-investimenti.html",
+        "truffe-falsi-rimborsi-inps-tari.html",
+        "truffe-falso-aggiornamento-io.html",
+        "truffe-falso-canone-spid.html",
+        "truffe-falso-operatore-banca-conto-sicuro.html",
+        "truffe-falso-pacco-consegna.html",
+        "truffe-falso-recupero-fondi.html",
+        "truffe-falso-tecnico-casa.html",
+        "truffe-finta-perizia-gioielli.html",
+        "truffe-finto-carabiniere-incidente.html",
+        "truffe-furto-identita-conti-prestiti.html",
+        "truffe-iban-contraffatto.html",
+        "truffe-inps-documenti-prestazione.html",
+        "truffe-lavoro-online-anticipi.html",
+        "truffe-marketplace-falso-pagamento-sicuro.html",
+        "truffe-polizze-contraffatte.html",
+        "truffe-prestiti-inesistenti.html",
+        "truffe-sentimentali-ricatti.html",
+        "truffe-specchietto-falso-incidente.html",
+        "truffe-voto-whatsapp-furto-account.html",
+        "truffe-whatsapp-prestito-urgente.html",
         "tutor-ai-android-primi-passi.html",
         "tutor-ai-conversazione-correzioni.html",
         "tutor-ai-privacy-truffe.html",
