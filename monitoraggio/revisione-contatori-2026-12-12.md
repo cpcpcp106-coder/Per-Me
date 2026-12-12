@@ -14,3 +14,9 @@ Per le installazioni e il primo avvio, un controllo di rete senza incremento pre
 - Il catalogo di gradimento copre le 179 pagine che espongono il voto. I risultati incompleti sono separati dalla classifica. Il [monitoraggio](https://cpcpcp106-coder.github.io/Per-Me/monitoraggio/riscontri.html) include anche le due risposte specifiche di Un passo alla volta.
 
 Prove locali con dati simulati. Nessun azzeramento o incremento deliberato delle chiavi reali. Il [servizio esterno](https://countapi.mileshilliard.com/) espone chiavi pubbliche. I numeri sono indicativi e non sono una misura certificata di persone distinte.
+
+## Controllo dopo la pubblicazione
+
+La [revisione pubblicata](https://github.com/cpcpcp106-coder/Per-Me/commit/17c02466e6af903eb2222d6c90a2ddee059b47f0) ha superato localmente 41 prove sulle origini, 20 sull’app e i pannelli e 24 sui percorsi Instagram. Su Chromium il pannello è stato provato anche a 320 pixel con caratteri raddoppiati.
+
+Il 12 dicembre il servizio ha restituito 10 valori su 24. Aperture 921, Facebook 409, Instagram 11 (5 dal link profilo), WhatsApp 11 (7 dal link canale), Pinterest 1, Google 2, altre origini 12, diretto o sconosciuto 415. Per installazioni, primi avvii, Storie e le 11 nuove voci la risposta è stata HTTP 404 con chiave assente. Non si può dedurre se gli eventi siano mai avvenuti. I cinque riscontri di Un passo alla volta risultavano N/D. Nessun dato storico è stato sostituito.

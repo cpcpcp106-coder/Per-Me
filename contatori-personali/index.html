@@ -237,7 +237,7 @@ main,.stats,.metric,.origins,.origin-row output{min-width:0;overflow-wrap:anywhe
     const group=await Promise.allSettled(items.slice(i,i+7).map(async ([,key,id])=>{
     try{
      const n=await read(key);
-     if(n===null){display(id,'Contatore non trovato.',true);return 'missing';}
+     if(n===null){display(id,'Contatore assente (404).',true);return 'missing';}
      if(n==='unknown404'){display(id,'Risposta HTTP 404 non riconosciuta.',true);return 'unknown404';}
      saved[id]=n;
      saved.times[id]=new Date().toISOString();
@@ -252,14 +252,18 @@ main,.stats,.metric,.origins,.origin-row output{min-width:0;overflow-wrap:anywhe
     nextRead=Date.now()+1100;
    }
    const names=predicate=>items.filter((_,i)=>predicate(results[i])).map(([, ,id])=>labels[id]).join(', ');
-   const missing=names(r=>r.value==='missing');
+   const missing=results.filter(r=>r.value==='missing').length;
    const errors=names(r=>r.status==='rejected'||r.value==='unknown404');
    const count=results.filter(r=>r.value==='ok').length;
    const at=new Date().toISOString();
    let note=count?'Aggiornati '+count+' contatori su '+items.length+' il '+dateText(at)+'.':'Impossibile aggiornare i contatori.';
-   if(missing)note+=' Il servizio non trova questi contatori (HTTP 404) — '+missing+'. Può succedere prima del primo evento registrato.';
+   if(missing){
+    note+=' '+missing+(missing===1?' contatore assente':' contatori assenti')+' (HTTP 404).';
+    if(missing<=3)note+=' Voci interessate — '+names(r=>r.value==='missing')+'.';
+    note+=' Può accadere prima della prima registrazione.';
+   }
    if(errors)note+=navigator.onLine===false?' Connessione assente.':' Impossibile aggiornare '+errors+'.';
-   if(missing||errors)note+=' I dati precedenti sono segnalati accanto al numero. N/D e il trattino non indicano zero.';
+   if(missing||errors)note+=' N/D e il trattino indicano dati mancanti, non zero.';
    if(count){
     try{localStorage.setItem(storedKey,JSON.stringify({...saved,at}));}
     catch(_){note+=' Impossibile salvare i nuovi dati per la lettura senza Internet.';}
