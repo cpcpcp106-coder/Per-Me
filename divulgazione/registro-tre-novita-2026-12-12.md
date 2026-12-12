@@ -7,7 +7,7 @@ Le risorse erano già online e sono state verificate nel sito pubblico: [accessi
 | Facebook e Instagram | Annuncio «Guide più facili da trovare su Per Me» verificato nella riga Meta che indica entrambe le destinazioni, ID 122104536656542978. [Post Facebook](https://www.facebook.com/PerMeGuide/posts/122104536656542978), [profilo Instagram](https://www.instagram.com/permeguide/). Foto illustrativa del sito già registrata. È stato osservato anche un annuncio parallelo sullo stesso aggiornamento. |
 | Pinterest | [Pin verificato con link alla raccolta](https://it.pinterest.com/pin/269441990206555807/). |
 | YouTube | Le tre novità erano già visibili in [due post](https://www.youtube.com/post/UgkxsWfKi7m1AVLIFfu5sLB-kBjHLG94WgaO) [del canale Per Me Guide](https://www.youtube.com/post/UgkxAL_95to4xe9X8KTSarbg2vvuJVEO23hq). |
-| WhatsApp | Inviato a Enrico il materiale pronto da copiare. Il controllo automatico ha negato l’apertura di WhatsApp Web. Pubblicazione sul canale non verificata. |
+| WhatsApp | Riepilogo pubblicato da Enrico sul [canale Per Me](https://whatsapp.com/channel/0029VbDxWTg4dTnMxrqamP3J), come confermato in chat il 12 dicembre 2026. Collegamento diretto al singolo aggiornamento non disponibile. |
 | Storia Instagram | Generata una nuova grafica verticale di invito al canale con indicazione del profilo @permeguide. Nessuna pubblicazione della nuova grafica registrata. |
 
 ## Riscontri nei gruppi Facebook
