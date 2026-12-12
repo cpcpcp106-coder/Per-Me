@@ -52,7 +52,7 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
  <div class="metric"><h2>Primi avvii autonomi osservati</h2><output id="primi-avvii" aria-live="polite">—</output></div>
 </section>
 <section class="origins" aria-labelledby="origini-title">
- <h2 id="origini-title">Da dove arrivano le visite</h2>
+ <h2 id="origini-title">Da dove arrivano le visite</h2><p>Le aperture si contano dal 18 ottobre 2026, le provenienze dal 23 ottobre. I totali possono differire.</p>
  <p class="period">Conteggi per provenienza dal 23 ottobre 2026. WhatsApp dal 15 novembre; Instagram e dettaglio dei link del canale WhatsApp dal 20 novembre; Pinterest dal 22 novembre 2026.</p>
  <div class="origin-row"><span>Facebook</span><output id="facebook" aria-live="polite">—</output></div>
  <div class="origin-row"><span>Instagram</span><output id="instagram" aria-live="polite">—</output></div>
@@ -128,6 +128,7 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
   working=true;
   $('refresh').disabled=true;
   $('status').textContent='Aggiornamento dei contatori in corso…';
+  const labels={'installazioni':'installazioni','primi-avvii':'primi avvii','instagram-storia':'link delle Storie Instagram','instagram-profilo':'link del profilo Instagram','whatsapp-canale':'link del canale WhatsApp','sconosciuta':'origine diretta o sconosciuta'};
   const numbers={},results=await Promise.allSettled(items.map(async ([action,key,id])=>{
    const endpoint=ROOT+encodeURIComponent(key)+'?refresh='+Date.now()+'-'+Math.random().toString(36).slice(2);
    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),14000);
@@ -143,14 +144,16 @@ button:focus-visible{outline:4px solid #a66e36;outline-offset:3px}
    }finally{clearTimeout(timer);}
   }));
   const errors=results.filter(x=>x.status==='rejected').length;
-  const missing=results.filter(x=>x.status==='fulfilled'&&x.value==='missing').length;
+  const absent=items.map((item,i)=>results[i].value==='missing'?item[2]:null).filter(Boolean);
+  const missing=absent.length;
+  const note=missing?' Dati non disponibili per '+absent.map(id=>labels[id]||id).join(', ')+'. Il servizio non trova questi contatori (HTTP 404). Può succedere prima del primo evento registrato. N/D e il trattino non indicano zero.':'';
   if(!errors){
    const at=new Date().toISOString();
-   $('status').textContent=missing?'Contatori non trovati (HTTP 404): '+missing+'. N/D e il trattino non equivalgono a zero.':'Aggiornato alle '+new Date(at).toLocaleString('it-IT')+'.';
+   $('status').textContent='Aggiornato alle '+new Date(at).toLocaleString('it-IT')+'.'+note;
    try{localStorage.setItem(storedKey,JSON.stringify({...numbers,at}));}catch(_){}
   }else{
    $('status').textContent='Impossibile aggiornare '+(errors===items.length?'tutti i contatori.':errors+' contatori.')
-     +' Controlla la connessione e premi «Aggiorna i numeri». I valori mostrati, se presenti, potrebbero non essere aggiornati.';
+     +' Controlla la connessione e premi «Aggiorna i numeri». I valori mostrati, se presenti, potrebbero non essere aggiornati.'+note;
   }
   working=false;$('refresh').disabled=false;
  }
