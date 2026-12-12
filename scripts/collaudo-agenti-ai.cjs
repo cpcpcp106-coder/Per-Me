@@ -91,11 +91,14 @@ async function checkLayout(page, label){
       assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),expected);
     }
     record('Copia negli appunti reali del browser',{instructions:23});
-    const answer=page.locator('details.answer').first();await answer.locator('summary').click();
+    const answer=page.locator('details.answer').first();
+    if(await answer.evaluate(e=>e.open))await answer.locator('summary').click();
+    await answer.locator('summary').click();
     assert.equal(await answer.getAttribute('open'),'');
     record('Soluzione espandibile',{nativeDetails:true});
     const done=page.locator('[data-done]').last();await done.click();
     await page.reload();assert.equal(await done.getAttribute('aria-pressed'),'true');
+    assert.match(await page.locator('#progress-text').innerText(),/su 12\.$/);
     assert.ok((await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key)).done.length===1);
     await page.locator('.course-navigation a[href^="#laboratorio-"]').nth(11).click();
     const saved=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).last,key);
