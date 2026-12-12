@@ -9,7 +9,7 @@ state.done=Array.isArray(state.done)?state.done.filter(id=>ids.includes(id)):[];
 if(!ids.includes(state.last))state.last='';
 const status=document.getElementById('course-status');
 const save=()=>{try{localStorage.setItem(key,JSON.stringify(state));return true}catch{return false}};
-const paint=()=>{root.style.setProperty('--reading-size',state.size+'px');document.getElementById('progress-text').textContent=state.done.length+' laboratori segnati come completati su 7.';document.getElementById('resume-reading').hidden=!state.last;document.querySelectorAll('[data-done]').forEach(b=>{const done=state.done.includes(b.dataset.done);b.setAttribute('aria-pressed',String(done));b.textContent=done?'Laboratorio segnato come completato':'Segna il laboratorio come completato'});document.getElementById('smaller-text').disabled=state.size<=20;document.getElementById('bigger-text').disabled=state.size>=30};
+const paint=()=>{root.style.setProperty('--reading-size',state.size+'px');document.getElementById('progress-text').textContent=state.done.length+' laboratori segnati come completati su '+ids.length+'.';document.getElementById('resume-reading').hidden=!state.last;document.querySelectorAll('[data-done]').forEach(b=>{const done=state.done.includes(b.dataset.done);b.setAttribute('aria-pressed',String(done));b.textContent=done?'Laboratorio segnato come completato':'Segna il laboratorio come completato'});document.getElementById('smaller-text').disabled=state.size<=20;document.getElementById('bigger-text').disabled=state.size>=30};
 document.querySelectorAll('[data-enhance]').forEach(b=>b.hidden=false);
 paint();
 document.getElementById('bigger-text').addEventListener('click',()=>{state.size=Math.min(30,state.size+2);paint();save()});

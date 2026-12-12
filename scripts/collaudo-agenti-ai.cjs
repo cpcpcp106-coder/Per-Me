@@ -42,7 +42,7 @@ async function checkLayout(page, label){
     await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
     const origin='http://127.0.0.1:'+server.address().port;
     const base=origin+'/Per-Me/';
-    browser=await chromium.launch({headless:true,...(process.env.PERME_BROWSER_CHANNEL?{channel:process.env.PERME_BROWSER_CHANNEL}:{})});
+    browser=await chromium.launch({headless:true,...(process.env.PERME_BROWSER_EXECUTABLE?{executablePath:process.env.PERME_BROWSER_EXECUTABLE}:process.env.PERME_BROWSER_CHANNEL?{channel:process.env.PERME_BROWSER_CHANNEL}:{})});
     const context=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'allow'});
     await context.route('**/*',route=>route.request().url().startsWith(origin) ? route.continue() : route.abort());
     await context.grantPermissions(['clipboard-read','clipboard-write'],{origin});
@@ -58,12 +58,12 @@ async function checkLayout(page, label){
     assert.deepEqual(accessibility,[],'Controllo automatico accessibilità della guida');
     record('Accessibilità automatizzata axe WCAG',{violations:0,notACertification:true});
     assert.equal(await page.locator('h1').count(),1);
-    assert.equal(await page.locator('section.lab').count(),7);
-    assert.equal(await page.locator('h3').filter({hasText:/^Lezione /}).count(),21);
-    assert.equal(await page.locator('[data-copy]').count(),8);
+    assert.equal(await page.locator('section.lab').count(),12);
+    assert.equal(await page.locator('h3').filter({hasText:/^Lezione /}).count(),36);
+    assert.equal(await page.locator('[data-copy]').count(),23);
     const missing=await page.locator('a[href^="#"]').evaluateAll(links=>links.filter(a=>!document.getElementById(a.hash.slice(1))).map(a=>a.hash));
     assert.deepEqual(missing,[]);
-    record('Contenuto completo e indice navigabile',{labs:7,lessons:21,instructions:8});
+    record('Contenuto completo e indice navigabile',{labs:12,lessons:36,instructions:23});
     for(const width of [320,390,1280]){
       await page.setViewportSize({width,height:900});await checkLayout(page,'Layout '+width+'px');
       await page.locator('h1').scrollIntoViewIfNeeded();
@@ -90,14 +90,14 @@ async function checkLayout(page, label){
       await page.waitForFunction(()=>document.querySelector('#course-status').textContent.startsWith('Istruzione copiata'));
       assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),expected);
     }
-    record('Copia negli appunti reali del browser',{instructions:8});
+    record('Copia negli appunti reali del browser',{instructions:23});
     const answer=page.locator('details.answer').first();await answer.locator('summary').click();
     assert.equal(await answer.getAttribute('open'),'');
     record('Soluzione espandibile',{nativeDetails:true});
-    const done=page.locator('[data-done]').first();await done.click();
+    const done=page.locator('[data-done]').last();await done.click();
     await page.reload();assert.equal(await done.getAttribute('aria-pressed'),'true');
     assert.ok((await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key)).done.length===1);
-    await page.locator('.course-navigation a[href^="#laboratorio-"]').nth(2).click();
+    await page.locator('.course-navigation a[href^="#laboratorio-"]').nth(11).click();
     const saved=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).last,key);
     await page.reload();await page.locator('#resume-reading').click();
     assert.equal(await page.evaluate(()=>document.activeElement.closest('section.lab').id),saved);
@@ -117,8 +117,8 @@ async function checkLayout(page, label){
     await app.waitForFunction(()=>{try{return JSON.parse(localStorage.getItem('perme-app-offline-20261014')).guides.some(g=>g.path==='agenti-ai-incarichi-risultati.html')}catch{return false}},null,{timeout:120000});
     await app.locator('#search').fill('Agenti AI: dal primo incarico');
     await app.locator('.guide-card').filter({hasText:'Agenti AI: dal primo incarico al risultato controllato'}).click();
-    assert.equal(await app.locator('#reader-content h3').filter({hasText:/^Lezione /}).count(),21);
-    assert.equal(await app.locator('#reader-content pre').count(),8);
+    assert.equal(await app.locator('#reader-content h3').filter({hasText:/^Lezione /}).count(),36);
+    assert.equal(await app.locator('#reader-content pre').count(),23);
     const content=await app.locator('#reader-content').innerText();
     await app.evaluate(()=>navigator.serviceWorker.ready);
     await app.waitForFunction(()=>!!navigator.serviceWorker.controller);
@@ -128,7 +128,7 @@ async function checkLayout(page, label){
     assert.equal(await app.locator('#reader-title').innerText(),'Agenti AI: dal primo incarico al risultato controllato');
     assert.equal(await app.locator('#reader-content').innerText(),content);
     assert.match(await app.locator('#reader-warning').innerText(),/offline/i);
-    record('Nuova guida sincronizzata e riaperta nella PWA senza rete',{lessons:21,instructions:8,identicalText:true});
+    record('Nuova guida sincronizzata e riaperta nella PWA senza rete',{lessons:36,instructions:23,identicalText:true});
     assert.deepEqual(errors,[]);record('Nessun errore JavaScript nella guida',{count:0});
     await context.close();
   }catch(error){report.errors.push(String(error.stack||error));process.exitCode=1;
