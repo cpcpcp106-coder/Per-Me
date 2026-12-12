@@ -8,7 +8,7 @@ Le risorse erano già online e sono state verificate nel sito pubblico: [accessi
 | Pinterest | [Pin verificato con link alla raccolta](https://it.pinterest.com/pin/269441990206555807/). |
 | YouTube | Le tre novità erano già visibili in [due post](https://www.youtube.com/post/UgkxsWfKi7m1AVLIFfu5sLB-kBjHLG94WgaO) [del canale Per Me Guide](https://www.youtube.com/post/UgkxAL_95to4xe9X8KTSarbg2vvuJVEO23hq). |
 | WhatsApp | Riepilogo pubblicato da Enrico sul [canale Per Me](https://whatsapp.com/channel/0029VbDxWTg4dTnMxrqamP3J), come confermato in chat il 12 dicembre 2026. Collegamento diretto al singolo aggiornamento non disponibile. |
-| Storia Instagram | Generata una nuova grafica verticale di invito al canale con indicazione del profilo @permeguide. Nessuna pubblicazione della nuova grafica registrata. |
+| Storia Instagram | Pubblicata su @permeguide e [verificata attiva in Meta](https://business.facebook.com/latest/insights/object_insights/?asset_id=1075712805623980&business_id=1116645454603609&ir_qe_exposed=1&content_id=18093523196273711&nav_ref=bizweb_planner_weekly_view) il 12 dicembre alle 08:43 secondo l’orario dell’interfaccia. Anteprima verificata con grafica «Iscriviti al canale», indicazione di aprire @permeguide e toccare il canale nel profilo. L’adesivo con collegamento cliccabile non è stato applicato. |
 
 ## Riscontri nei gruppi Facebook
 
