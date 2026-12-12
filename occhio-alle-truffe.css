@@ -1,0 +1,18 @@
+
+.truffe-page{font-size:22px;line-height:1.65}.truffe-page .article{max-width:48rem;margin:auto}
+.truffe-page .lead{font-size:1.08em}.truffe-page .truffe-date,.truffe-page figcaption,.truffe-page .truffe-source{font-size:1em}
+.truffe-page h1{line-height:1.18}.truffe-page h2{line-height:1.3;margin-top:1.6em}.truffe-page h3{line-height:1.35}
+.truffe-page .truffe-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.truffe-card{border:1px solid #9db0a4;border-radius:12px;padding:22px;background:#fff;display:flex;flex-direction:column}
+.truffe-card h3{margin-top:0;font-size:1.12em}.truffe-card .truffe-button{margin-top:auto}
+.truffe-page .truffe-button,.truffe-page .truffe-button:visited,.truffe-page .truffe-button:hover,.truffe-page .truffe-button:focus-visible{display:flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:56px;padding:14px 20px;margin-block:16px;color:#fff!important;background:#234438;border:2px solid #234438;border-radius:9px;font-size:1.08em;line-height:1.4;text-align:center;text-decoration:none;font-weight:700}
+.truffe-page a:focus-visible,.truffe-page button:focus-visible{outline:4px solid #9b5600;outline-offset:4px}
+.truffe-page .truffe-example{background:#f5f2e9;border-left:5px solid #725b36;padding:18px 22px;margin:26px 0}
+.truffe-page .truffe-note{border:2px solid #899e90;padding:20px;border-radius:10px;background:#fff}
+.truffe-page .truffe-photo{margin:28px 0}.truffe-photo img{width:100%;height:auto;border-radius:10px}
+.truffe-page .truffe-toc a{display:block;min-height:44px;padding-block:10px}
+.truffe-page .fonti li{margin-block:18px;overflow-wrap:anywhere}.truffe-page .fonti{padding-left:1.3em}
+.truffe-page .truffe-related{margin-top:32px}.truffe-page .truffe-related a{display:block;min-height:44px;padding-block:10px}
+.truffe-page .editorial-info{font-size:1em}.truffe-page li{margin-block:12px}
+@media(max-width:700px){.truffe-page .truffe-grid{grid-template-columns:1fr}.truffe-page .wrap{padding-inline:18px}.truffe-card{padding:20px}.truffe-page h1{font-size:1.6em}.truffe-page h2{font-size:1.3em}.truffe-page .truffe-button{width:100%}}
+@media print{.truffe-page header,.truffe-page footer,.truffe-toc,.truffe-photo,.truffe-related,.truffe-button{display:none!important}.truffe-page{font-size:13pt}.truffe-page a{color:inherit}.truffe-card{break-inside:avoid}.truffe-page .truffe-grid{display:block}}
