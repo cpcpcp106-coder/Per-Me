@@ -27,8 +27,8 @@
 .manuale-ai figure.course-photo{margin:28px 0}
 .manuale-ai .course-photo img{width:100%;height:auto;max-height:430px;object-fit:cover;border-radius:12px;display:block}
 .manuale-ai .course-photo figcaption{font-size:max(1rem,.82em);line-height:1.6;margin-top:10px;color:#425147}
-.manuale-ai .exercise{border-left:5px solid #234438;background:#f1f5ef;padding:18px;margin-block:24px;border-radius:0 10px 10px 0}
-.manuale-ai .exercise pre{font:inherit;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 18px;user-select:text;-webkit-user-select:text}
+.manuale-ai .exercise,.manuale-ai .prompt{border-left:5px solid #234438;background:#f1f5ef;padding:18px;margin-block:24px;border-radius:0 10px 10px 0}
+.manuale-ai .exercise pre,.manuale-ai .prompt pre{font:inherit;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 18px;user-select:text;-webkit-user-select:text}
 .manuale-ai .exercise-label{font-size:.92em;font-weight:700;margin-bottom:12px}
 .manuale-ai .copy-state{font-weight:600;line-height:1.55;margin:14px 0 0}
 .manuale-ai .copy-state:empty{display:none}
@@ -41,5 +41,14 @@
 .manuale-ai .source-list li{margin-block:18px}
 .manuale-ai .preview-banner{background:#f1e4ce;color:#392d1c;padding:14px 20px;text-align:center;font-size:1.08rem}
 .manuale-ai .course-status{min-height:1.8em;font-size:.95em}
-@media(max-width:600px){.manuale-ai main.wrap{padding-inline:10px}.manuale-ai .article{padding:24px 16px}.manuale-ai .course-actions,.manuale-ai .reading-tools{flex-direction:column}.manuale-ai .course-button{width:100%}.manuale-ai .course-intro,.manuale-ai .course-navigation{padding:16px}.manuale-ai .exercise{padding:15px}.manuale-ai .answer{padding-inline:14px}.manuale-ai .course-photo img{max-height:none}.manuale-ai .brand-logo{width:82px;height:82px}}
-@media print{.manuale-ai header,.manuale-ai footer,.manuale-ai .course-actions,.manuale-ai .reading-tools,.manuale-ai .lesson-end,.manuale-ai .course-status,.manuale-ai .preview-banner,.manuale-ai .exercise button{display:none!important}.manuale-ai{--reading-size:14pt}.manuale-ai .article{max-width:none;padding:0;border:0;box-shadow:none}.manuale-ai .answer{display:block}.manuale-ai .answer>p{display:block}.manuale-ai section.lab{break-before:page}.manuale-ai h2,.manuale-ai h3,.manuale-ai h4{break-after:avoid}}
+@media(max-width:600px){.manuale-ai main.wrap{padding-inline:10px}.manuale-ai .article{padding:24px 16px}.manuale-ai .course-actions,.manuale-ai .reading-tools{flex-direction:column}.manuale-ai .course-button{width:100%}.manuale-ai .course-intro,.manuale-ai .course-navigation{padding:16px}.manuale-ai .exercise,.manuale-ai .prompt{padding:15px}.manuale-ai .answer{padding-inline:14px}.manuale-ai .course-photo img{max-height:none}.manuale-ai .brand-logo{width:82px;height:82px}}
+@media print{.manuale-ai header,.manuale-ai footer,.manuale-ai .course-actions,.manuale-ai .reading-tools,.manuale-ai .lesson-end,.manuale-ai .course-status,.manuale-ai .preview-banner,.manuale-ai .exercise button,.manuale-ai .prompt button{display:none!important}.manuale-ai{--reading-size:14pt}.manuale-ai .article{max-width:none;padding:0;border:0;box-shadow:none}.manuale-ai .answer{display:block}.manuale-ai .answer>p{display:block}.manuale-ai section.lab{break-before:page}.manuale-ai h2,.manuale-ai h3,.manuale-ai h4{break-after:avoid}}
+
+/* Il manuale unificato include schede di ripasso e glossari estesi. */
+.manuale-ai .article table{width:100%;table-layout:fixed;border-collapse:collapse;font:inherit;line-height:1.55;margin-block:22px}
+.manuale-ai .article th,.manuale-ai .article td{padding:12px;border:1px solid #809384;vertical-align:top;text-align:left;overflow-wrap:anywhere;white-space:normal}
+.manuale-ai .article th{background:#e8eee6;font-weight:700}
+.manuale-ai .article .table-wrap{max-width:100%}
+.manuale-ai .article dt{font-weight:700;margin-top:18px}
+.manuale-ai .article dd{margin:4px 0 16px;padding-left:14px}
+@media(max-width:600px){.manuale-ai .article th,.manuale-ai .article td{padding:8px}}
