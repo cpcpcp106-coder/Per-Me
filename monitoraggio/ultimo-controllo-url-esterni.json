@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-11T14:31:50.577022+00:00",
+  "date_utc": "2026-12-12T08:03:01.220584+00:00",
   "scope": {
     "pages": 202,
     "unique_external_urls": 1200,
     "occurrences": 3709
   },
   "counts": {
-    "raggiungibile": 1004,
-    "non_verificato_trasporto": 43,
-    "bloccato_o_riservato": 151,
+    "raggiungibile": 1007,
+    "bloccato_o_riservato": 140,
+    "non_verificato_trasporto": 51,
     "errore_http": 2
   },
   "results": [
@@ -88,9 +88,8 @@
     },
     {
       "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -408,9 +407,8 @@
     },
     {
       "url": "https://conciliaweb.agcom.it/conciliaweb/cliente/index.htm?lang=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://conciliaweb.agcom.it/conciliaweb/cliente/index.htm?lang=it",
+      "status": "errore_http",
+      "http": 502,
       "pages": [
         "debiti-guida-07-banche-bollette.html"
       ]
@@ -2544,7 +2542,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-737589172:1796999468713377",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S237584490:1797062538298136",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3830,8 +3828,9 @@
     },
     {
       "url": "https://www.aade.gr/egkyklioi-kai-apofaseis/1192-22-09-2026",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aade.gr/egkyklioi-kai-apofaseis/1192-22-09-2026",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -4594,9 +4593,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
@@ -4605,9 +4603,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/1810048/2023.10.25_NII_Creon-Creonipe_IT.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/documents/20142/1810048/2023.10.25_NII_Creon-Creonipe_IT.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html",
         "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html"
@@ -4615,9 +4612,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/2694929/Comunicato_AIFA_4-2025.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/documents/20142/2694929/Comunicato_AIFA_4-2025.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html",
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html"
@@ -4625,9 +4621,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/516919/nii_pioglitazone.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/documents/20142/516919/nii_pioglitazone.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html",
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html"
@@ -4635,9 +4630,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/en/-/chiusura-registro-di-monitoraggio-xiapex",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/en/-/chiusura-registro-di-monitoraggio-xiapex",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -4654,9 +4648,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/moduli-segnalazione-reazioni-avverse",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/moduli-segnalazione-reazioni-avverse",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html"
@@ -4678,9 +4671,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-79",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/nota-79",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html",
         "diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html"
@@ -5738,8 +5730,9 @@
     },
     {
       "url": "https://www.bennet.com/Categories/DISPENSA/PESCE-E-CARNE-IN-SCATOLA/SGOMBRI-E-SALMONE-IN-SCATOLA/FIL-SGOMBRO-NAT-DELIC-/p/P_2371508",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bennet.com/Categories/DISPENSA/PESCE-E-CARNE-IN-SCATOLA/SGOMBRI-E-SALMONE-IN-SCATOLA/FIL-SGOMBRO-NAT-DELIC-/p/P_2371508",
       "pages": [
         "spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html"
       ]
@@ -5790,8 +5783,9 @@
     },
     {
       "url": "https://www.canada.ca/en/grain-commission/services/science/methods/methods-tests-wheat.html",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.canada.ca/en/grain-commission/services/science/methods/methods-tests-wheat.html",
       "pages": [
         "farine-quale-scegliere.html"
       ]
@@ -5883,8 +5877,9 @@
     },
     {
       "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-hearing-loss.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-hearing-loss.html",
       "pages": [
         "diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html",
         "diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html"
@@ -5892,16 +5887,18 @@
     },
     {
       "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html",
       "pages": [
         "diabete-guida-18-cute-dermopatia-necrobiosi-infezioni.html"
       ]
     },
     {
       "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-immune-system.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-immune-system.html",
       "pages": [
         "diabete-guida-19-infezioni-vaccini-giorni-malattia.html",
         "diabete-guida-19-infezioni-vaccini-giorni-malattia.html",
@@ -5910,16 +5907,18 @@
     },
     {
       "url": "https://www.cdc.gov/diabetes/healthy-eating/carb-counting-manage-blood-sugar.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cdc.gov/diabetes/healthy-eating/carb-counting-manage-blood-sugar.html",
       "pages": [
         "farine-quale-scegliere.html"
       ]
     },
     {
       "url": "https://www.cdc.gov/diabetes/living-with/managing-sick-days.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cdc.gov/diabetes/living-with/managing-sick-days.html",
       "pages": [
         "diabete-guida-19-infezioni-vaccini-giorni-malattia.html",
         "diabete-guida-19-infezioni-vaccini-giorni-malattia.html"
@@ -5927,8 +5926,9 @@
     },
     {
       "url": "https://www.cdc.gov/diabetes/signs-symptoms/diabetes-and-your-skin.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cdc.gov/diabetes/signs-symptoms/diabetes-and-your-skin.html",
       "pages": [
         "diabete-guida-18-cute-dermopatia-necrobiosi-infezioni.html",
         "diabete-guida-18-cute-dermopatia-necrobiosi-infezioni.html",
@@ -5941,8 +5941,9 @@
     },
     {
       "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
       "pages": [
         "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
         "diabete-tipo-2.html"
@@ -5950,8 +5951,9 @@
     },
     {
       "url": "https://www.cdc.gov/flu/highrisk/diabetes.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cdc.gov/flu/highrisk/diabetes.html",
       "pages": [
         "diabete-guida-19-infezioni-vaccini-giorni-malattia.html",
         "diabete-guida-19-infezioni-vaccini-giorni-malattia.html"
@@ -6831,7 +6833,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=6182c089-0ab1-44c2-84ed-5dc25cbb5ca3&ssb=36827263632&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=870dc31a-dcxq-45cb-a749-ed122118ae47&ssk=botmanager_support@radware.com&ssm=72756703253668625103409308397645&ssn=93f3e57888eea351f3d4354f857b02ddf19f01824638-7c88-4ded-a4e47b&sso=c7329ad1-4b74aed87b57484a38e4460505030168a320126259c7d9f8&ssp=25457273801796943779179692792918392&ssq=15305239949337849867299493088627629006799&ssr=MjAuMy4yMzEuMTE5&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwMTgyNDYzOC03Yzg4LTRkZWQtYWFkMS00Yjc0YWVkODdiNTcxLTE3OTY5OTk0OTMyODAwLTAwNWU5NDM4MDJiMjAzNWEyODcxMCIsInV6bXgiOiI3ZmMwMDA4ZmNkOGNkNC1kZDMwLTQyMmMtODRmNi1mYjMyMGVjM2ZhNzgxLTE3OTY5OTk0OTMyODAwLTAxMTZiZWMwZDU1YmM2MWE1ZjMxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=94ec2202-8bdc-4363-bff0-517592848c6c&ssb=15900283773&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=da7b82ce-dcxq-41df-87fc-34cf6bf8d614&ssk=botmanager_support@radware.com&ssm=71698539779541800103786044789512&ssn=ffff0e11eb92a6c8186ef3cd151e28847161a798e987-07e6-4baf-b5c365&sso=68483e98-9426c2744001de40ca3fb6d049c402029f975bdd7aecc547&ssp=44603746491797065664179701705038304&ssq=81886286256353856093262563235097593495136&ssr=MjAuMTY5LjcxLjExMw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBhNzk4ZTk4Ny0wN2U2LTRiYWYtYmU5OC05NDI2YzI3NDQwMDExLTE3OTcwNjI1NjMwNzUwLTAwNTU3NmM1MjJiMDJlMjYzYzkxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGNiOGRlZDE3LTFiMWItNDgwMS1hY2U3LWIwZWVjMDcxMjQwZjEtMTc5NzA2MjU2MzA3NTAtMDExNzYwNDAxODMyYTdmZGQyNjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -7386,8 +7388,9 @@
     },
     {
       "url": "https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts",
-      "status": "errore_http",
-      "http": 404,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts",
       "pages": [
         "farine-quale-scegliere.html",
         "tangzhong-autolisi-biga-poolish.html"
@@ -7429,8 +7432,9 @@
     },
     {
       "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
       "pages": [
         "dieta-ricette-pesce.html",
         "dieta-ricette-uova-carne-bianca.html",
@@ -7808,8 +7812,9 @@
     },
     {
       "url": "https://www.gov.gr/en/services/1002241/eggraphe-se-prosopiko-iatro",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gov.gr/en/services/1002241/eggraphe-se-prosopiko-iatro",
       "pages": [
         "pensionati-estero-mete.html",
         "pensionati-estero-mete.html"
@@ -9775,9 +9780,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -12724,9 +12728,8 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
