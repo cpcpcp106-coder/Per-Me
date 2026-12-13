@@ -21,13 +21,14 @@ jobs:
       - name: Genera versione unificata
         run: |
           node _counter_backend/unify-counters.mjs "$RUNNER_TEMP/perme-storico-finale.json"
+          node _counter_backend/adapt-unified-tests.mjs
           node --check gradimento.js
           node --check app/sw.js
           node --check contatori-personali/sw.js
           node scripts/verifica-ricetta-carbo-calorie.cjs
           git diff --check
       - name: Testa somme e conservazione offline senza rete reale
-        run: node --test _counter_backend/test-unified-counters.cjs
+        run: node --test scripts/test-origini-contatori.cjs scripts/test-contatori-affidabilita.cjs
       - name: Salva sul ramo separato
         run: |
           test "$(git branch --show-current)" = "correzione/contatori-unificati-20261213"
