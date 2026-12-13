@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-12T18:00:59.950333+00:00",
+  "date_utc": "2026-12-13T07:43:32.261217+00:00",
   "scope": {
     "pages": 229,
     "unique_external_urls": 1292,
     "occurrences": 3992
   },
   "counts": {
-    "raggiungibile": 1102,
+    "raggiungibile": 1108,
+    "bloccato_o_riservato": 144,
     "non_verificato_trasporto": 39,
-    "bloccato_o_riservato": 146,
-    "errore_http": 5
+    "errore_http": 1
   },
   "results": [
     {
@@ -1521,7 +1521,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -1530,7 +1530,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "pages": [
         "pizza-napoletana-con-licoli.html",
@@ -1540,7 +1540,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "pages": [
         "pizza-napoletana-con-licoli.html"
@@ -2897,7 +2897,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1691579159:1797098405750851",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1494525828:1797147755275645",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -6335,9 +6335,10 @@
       ]
     },
     {
-      "url": "https://www.bancaditalia.it/pubblicazioni/relazione-esposti/2026/en-relazione-sugli-esposti-sul-2025.pdf",
-      "status": "errore_http",
-      "http": 404,
+      "url": "https://www.bancaditalia.it/pubblicazioni/relazione-esposti/2026/index.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/pubblicazioni/relazione-esposti/2026/index.html",
       "pages": [
         "truffe-furto-identita-conti-prestiti.html"
       ]
@@ -6925,8 +6926,9 @@
     },
     {
       "url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html"
       ]
@@ -6999,7 +7001,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=f8b43f28-f99f-4dbf-8ad9-d20f5ec32bce&ssb=98104217892&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=590a809f-ch6v-44b6-82f9-864b5f1d78a1&ssk=botmanager_support@radware.com&ssm=81246797969835449105399607523732&ssn=f8e6bd785a1ab32fa963c59254d1d4ad00d9163014c3-bb62-4f08-bd55d8&sso=5d5ffc59-f81b4e710ce1dc44c3ac5925c4df165013aeb497b4792e7a&ssp=10140509191797067169179709439265444&ssq=16330319844741917834698447686269160374546&ssr=NTIuMTYwLjEzOC43NQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAxNjMwMTRjMy1iYjYyLTRmMDgtYmM1OS1mODFiNGU3MTBjZTExLTE3OTcwOTg0NDcyOTgwLTAwNWM1MWM3MDMyNGY3NGI3ZDYxMCIsInV6bXgiOiI3ZmMwMDBkNzE4MGQ4Mi1mYjkxLTQ1OTgtYWZiNC1iMTgwNjMyZTY2MzYxLTE3OTcwOTg0NDcyOTgwLTAxMWI2MWQwNWQzZjE1ODQwM2UxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=fd5ccb2c-52c2-491a-b703-8a005496c1c3&ssb=34579213225&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=d596ae92-ch6v-4eb1-9bc1-a17b17626185&ssk=botmanager_support@radware.com&ssm=83699386201443252108986337480109&ssn=d28ea8db90052158c77b1fdf1ef0cf029b1179663c36-41fc-4fa9-a12c5c&sso=91be892a-b37437cd1ac73c73bb572d2a8b1e992940d948c968164e34&ssp=98015553401797154704179717332562510&ssq=87296604779802811315247798376384165378065&ssr=NTIuMTQ4LjE4NS4y&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMjE4ZDRkYjEtMTJiMi00ZGFjLWIxMGQtMTVjY2UwOGIwYzBmMS0xNzk3MTQ3Nzk4MzYzMC0wMTE5OTI2OTcxMjA5NDUxMDAxMTAiLCJfX3V6bWYiOiI3ZjkwMDA3OTY2M2MzNi00MWZjLTRmYTktYTkyYS1iMzc0MzdjZDFhYzcxLTE3OTcxNDc3OTgzNjMwLTAwNTJlMzI5ZDJjNTMyNGJkYWIxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -7547,7 +7549,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=4a8c1747-c0e1-4e19-bbcd-da632a5a3a55&ssb=44771286556&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=dea8b98b-dcxq-4421-82b0-a92ada3696a1&ssk=botmanager_support@radware.com&ssm=34697164374827579108002703196153&ssn=d7d4630a96679b329df2ee05d4f4b50ac350884eebb4-0717-4102-bd5837&sso=1d28f892-e0e12ceb03fa38422c3039648fc95f12793c6f54d22372cd&ssp=04424506311797013879179708969016587&ssq=84220409842838042369898428473545622936427&ssr=NTIuMTYwLjEzOC43NQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwM2ViZjNlNjktMzk2MS00ZGVhLWE4ZTUtYTQwZmJjZTlkOGFmMS0xNzk3MDk4NDI4NTIzMC0wMTFhMTMxOWEzY2FiZDhmZjVlMTAiLCJfX3V6bWYiOiI3ZjkwMDA4ODRlZWJiNC0wNzE3LTQxMDItYjg5Mi1lMGUxMmNlYjAzZmExLTE3OTcwOTg0Mjg1MjMwLTAwNWJkYzg5ZTE3OGFmZjc3ZjIxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=ef9722d5-2f0c-4f80-ab16-64f7ff456481&ssb=96995267044&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=6ad5770c-dcxq-4f1a-af5e-0e3b3fb70bfd&ssk=botmanager_support@radware.com&ssm=40991412529613782101443943579719&ssn=55b8a7760b8341ef539b5789f765441d5b59f9a4cfe0-46b6-42dd-8ec251&sso=efaaf9a9-e0ed74f3750316c64fce5667ba8b5ddb512805561f9ba5b0&ssp=05445073641797177097179717611267832&ssq=10338944778017385390847780614069799238712&ssr=NTIuMTQ4LjE4NS4y&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBmOWE0Y2ZlMC00NmI2LTQyZGQtODlhOS1lMGVkNzRmMzc1MDMxLTE3OTcxNDc3ODA2MjYwLTAwNTE1ZjU0ZTA4YWRhMTM5MzMxMCIsInV6bXgiOiI3ZmMwMDAxY2FhYjIxZi0yNDMwLTRhNGUtYTNmNy02OTVhYmU0MDdhZmMxLTE3OTcxNDc3ODA2MjYwLTAxMTMzY2Q2N2FiNDljZTk2NWQxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -10613,9 +10615,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -11392,16 +11393,18 @@
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
       "pages": [
         "farine-quale-scegliere.html"
       ]
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -13599,8 +13602,9 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
-      "status": "errore_http",
-      "http": 500,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html"
@@ -13608,16 +13612,18 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
-      "status": "errore_http",
-      "http": 500,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
     },
     {
       "url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
-      "status": "errore_http",
-      "http": 500,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html",
