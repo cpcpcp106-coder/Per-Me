@@ -1,0 +1,44 @@
+name: Per Me - Integrazione contatori D1 isolata
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '_counter_backend/prepare-cutover.mjs'
+      - '_counter_backend/transport.browser.js'
+      - '_counter_backend/cutover-browser.cjs'
+      - '.github/workflows/test-counter-cutover.yml'
+permissions:
+  contents: read
+concurrency:
+  group: perme-counter-staging-remote
+  cancel-in-progress: false
+jobs:
+  integration:
+    if: github.event.pull_request.head.ref == 'proposta/contatori-cloudflare-20261213' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Genera candidati staging e produzione senza toccare il sito
+        run: |
+          node _counter_backend/prepare-cutover.mjs /tmp/perme-staging staging
+          node _counter_backend/prepare-cutover.mjs /tmp/perme-production production
+          node --check /tmp/perme-staging/analytics.js
+          node --check /tmp/perme-staging/gradimento.js
+          node --check /tmp/perme-staging/app/sw.js
+          node --check /tmp/perme-production/analytics.js
+          node --check /tmp/perme-production/gradimento.js
+          ! grep -R -F 'perme-contatori-staging.cpcpcp106.workers.dev' /tmp/perme-production
+          git diff --exit-code
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node _counter_backend/cutover-browser.cjs /tmp/perme-staging
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: candidato-contatori-produzione-NON-PUBBLICARE
+          path: /tmp/perme-production/
+          retention-days: 30
