@@ -10,7 +10,7 @@ require('node:child_process').execFileSync(process.execPath,
   ['--test',path.join(__dirname,'test-origini-contatori.cjs')],{stdio:'inherit'});
 const analytics=fs.readFileSync(path.join(__dirname,'..','analytics.js'),'utf8');
 const site='https://cpcpcp106-coder.github.io/Per-Me/';
-const external=/^https:\/\/countapi\.mileshilliard\.com\/api\/v1\/hit\//;
+const external=/^https:\/\/perme-contatori-produzione\.cpcpcp106\.workers\.dev\/v1\/events$/;
 const results=[];
 function row(name,pass,details){results.push({name,pass,details});console.log((pass?'PASS':'FAIL')+' '+name+' '+JSON.stringify(details));}
 (async()=>{
@@ -30,13 +30,13 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
      status:200,contentType:'application/javascript',body:analytics
    }));
    await ctx.route(external,async route=>{
-    const url=route.request().url();
-    hits.push(url);
-    const key=decodeURIComponent(new URL(url).pathname.split('/').pop());
-    await route.fulfill({status:200,contentType:'application/json',
-       headers:{'Access-Control-Allow-Origin':'https://cpcpcp106-coder.github.io','Cache-Control':'no-store'},
-       body:JSON.stringify({key,value:1})});
+    const req=route.request(),headers={'Access-Control-Allow-Origin':'https://cpcpcp106-coder.github.io','Access-Control-Allow-Methods':'POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Cache-Control':'no-store'};
+    if(req.method()==='OPTIONS')return route.fulfill({status:200,headers,body:''});
+    if(req.method()!=='POST')throw Error('Metodo inatteso');
+    const event=JSON.parse(req.postData());hits.push(event);
+    await route.fulfill({status:200,contentType:'application/json',headers,body:JSON.stringify({accepted:true,id:event.id,series:'nuova-v1'})});
    });
+   await ctx.route('**/api/v1/hit/**',route=>route.abort());
    return {ctx,hits};
   }
   async function awaitHits(arr,limit){
@@ -47,14 +47,14 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
   const errors=[];
   home.on('pageerror',e=>errors.push(String(e)));
   const resp=await home.goto(site+'index.html?test-contatori-browser=1',{waitUntil:'domcontentloaded',timeout:35000});
-  await awaitHits(t.hits,2);
+  await awaitHits(t.hits,1);
   row('home_page_http',resp?.status()===200,{http:resp?.status()});
   const beaconPresent=await home.locator('script[src*="static.cloudflareinsights.com/beacon.min.js"]').count();
   row('cloudflare_beacon_present',beaconPresent===1,{beaconPresent});
-  row('first_visit_attempt_mocked',t.hits.length===2&&t.hits.some(u=>u.includes('perme-visite-dal-20261018-43bcc26da793'))&&t.hits.some(u=>u.includes('perme-origine-sconosciuta-dal-20261023')),{hits:t.hits,errors});
+  row('first_visit_attempt_mocked',t.hits.length===1&&t.hits[0].type==='visit'&&t.hits[0].source==='sconosciuta',{hits:t.hits,errors});
   await home.reload({waitUntil:'domcontentloaded'});
   await new Promise(r=>setTimeout(r,800));
-  row('no_double_count_within_30min',t.hits.length===2,{hits:t.hits.length});
+  row('no_double_count_within_30min',t.hits.length===1,{hits:t.hits.length});
   await t.ctx.close();
 
   t=await contextWithMock();
@@ -90,21 +90,18 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
     const page=await t.ctx.newPage();
     await page.goto(site+'index.html'+query,{waitUntil:'domcontentloaded',timeout:35000,...(referrer?{referer:referrer}:{})});
     const instagramChannel=source==='instagram'&&new URLSearchParams(query.slice(1)).get('utm_medium')==='channel';
-    await awaitHits(t.hits,(channel||instagramChannel)?3:2);
-    const count=t.hits.filter(u=>u.includes('perme-origine-'+source+'-dal-')).length;
-    const channelHits=t.hits.filter(u=>u.includes('perme-canale-whatsapp-dal-20261120-')).length;
-    const instagramChannelHits=t.hits.filter(u=>u.includes('perme-instagram-canale-dal-20261212-')).length;
-    row('source_'+source+(channel||instagramChannel?'_canale':''),t.hits.length===((channel||instagramChannel)?3:2)&&count===1&&channelHits===(channel?1:0)&&instagramChannelHits===(instagramChannel?1:0),{hits:t.hits});
+    await awaitHits(t.hits,1);
+    row('source_'+source+(channel||instagramChannel?'_canale':''),t.hits.length===1&&t.hits[0].type==='visit'&&t.hits[0].source===source&&t.hits[0].medium===((channel||instagramChannel)?'channel':undefined),{hits:t.hits});
     await t.ctx.close();
   }
 
   t=await contextWithMock();
   const app=await t.ctx.newPage();
   const appResp=await app.goto(site+'app/?test-contatori-browser=3',{waitUntil:'domcontentloaded',timeout:35000});
-  await awaitHits(t.hits,2);
+  await awaitHits(t.hits,1);
   await app.evaluate(()=>window.dispatchEvent(new Event('appinstalled')));
-  await awaitHits(t.hits,3);
-  const installHits=t.hits.filter(u=>u.includes('perme-installazioni-dal-20261018-43bcc26da793'));
+  await awaitHits(t.hits,2);
+  const installHits=t.hits.filter(e=>e.type==='install');
   row('app_page_http',appResp?.status()===200,{http:appResp?.status()});
   row('app_installed_event_mocked',installHits.length===1,{hits:t.hits});
   await t.ctx.close();
@@ -131,11 +128,13 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
   await cfCtx.route('**/analytics.js?*',route=>route.fulfill({
     status:200,contentType:'application/javascript',body:analytics
   }));
-  await cfCtx.route(external,route=>route.fulfill({
-    status:200,contentType:'application/json',
-    headers:{'Access-Control-Allow-Origin':'*'},
-    body:'{"value":1}'
-  }));
+  await cfCtx.route(external,route=>{
+    const req=route.request(),headers={'Access-Control-Allow-Origin':'*','Access-Control-Allow-Methods':'POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type'};
+    if(req.method()==='OPTIONS')return route.fulfill({status:200,headers,body:''});
+    const event=JSON.parse(req.postData());
+    return route.fulfill({status:200,contentType:'application/json',headers,body:JSON.stringify({accepted:true,id:event.id,series:'nuova-v1'})});
+  });
+  await cfCtx.route('**/api/v1/hit/**',route=>route.abort());
   await cfCtx.route('**/cdn-cgi/rum*',async route=>{
     if(route.request().method()==='POST') cfPosts++;
     await route.fulfill({status:200,contentType:'application/json',
@@ -257,6 +256,12 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
   const panelCtx=await browser.newContext({viewport:{width:390,height:844}});
   let offline=false,missingInstagram=false,panelHits=0;
   await panelCtx.route('**/api/v1/hit/**',route=>{panelHits++;return route.abort();});
+  await panelCtx.route(external,route=>{panelHits++;return route.abort();});
+  await panelCtx.route('https://perme-contatori-produzione.cpcpcp106.workers.dev/v1/counts?**',route=>{
+    if(offline)return route.abort();
+    const counts=Object.fromEntries(new URL(route.request().url()).searchParams.getAll('metric').map(k=>[k,101]));
+    return route.fulfill({status:200,headers:{'Access-Control-Allow-Origin':'*'},json:{series:'nuova-v1',counts}});
+  });
   await panelCtx.route('**/api/v1/get/**',route=>{
     if(offline)return route.abort();
     const key=route.request().url();
