@@ -11,7 +11,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: perme-counter-staging-remote
+  group: perme-counter-cutover-integration
   cancel-in-progress: false
 jobs:
   integration:
