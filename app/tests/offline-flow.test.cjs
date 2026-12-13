@@ -11,7 +11,7 @@ const main=fs.readFileSync(path.join(app,'main.js'),'utf8');
 const sw=fs.readFileSync(path.join(app,'sw.js'),'utf8');
 const ROOT='https://cpcpcp106-coder.github.io/Per-Me/';
 
-function makeReader(online=false,seed=null){
+function makeReader(online=false,seed=null,overrides={}){
  const store=new Map();
  if(seed)store.set('perme-app-offline-20261014',JSON.stringify(seed));
  const nodes=new Map();
@@ -20,6 +20,7 @@ function makeReader(online=false,seed=null){
    hidden:false,disabled:false,textContent:'',innerHTML:'',children:[],
    replaceChildren(){this.children=[]},
    appendChild(x){this.children.push(x)},
+   prepend(...x){this.children.unshift(...x)},
    setAttribute(name,value){this[name]=value},
    addEventListener(){},
    append(...x){this.children.push(...x)}
@@ -27,7 +28,7 @@ function makeReader(online=false,seed=null){
   return nodes.get(id);
  };
  const ctx=vm.createContext({
-  URL,location:{href:ROOT+'app/',pathname:'/Per-Me/app/',hash:''},
+  URL,AbortController,setTimeout,clearTimeout,DOMParser:class {parseFromString(){return {}}},location:{href:ROOT+'app/',pathname:'/Per-Me/app/',hash:''},
   navigator:{onLine:online},localStorage:{
    getItem:key=>store.get(key)||null,
    setItem:(key,value)=>store.set(key,value)
@@ -35,12 +36,12 @@ function makeReader(online=false,seed=null){
   document:{
    getElementById:element,
    addEventListener(){},
-   createElement:()=>({className:'',textContent:'',type:'',append(){},addEventListener(){}})
+   createElement:()=>({className:'',textContent:'',type:'',dataset:{},append(){},addEventListener(){}})
   },
-  history:{replaceState(){}},window:{scrollTo(){}},console
+  history:{replaceState(){}},window:{scrollTo(){}},console,...overrides
  });
  vm.runInContext(catalogue,ctx);
- vm.runInContext(main+'\nthis.__api={model,restore,persist,openGuide,sync,compareGuides};',ctx);
+ vm.runInContext(main+'\nthis.__api={model,restore,persist,openGuide,sync,compareGuides,downloadPage};',ctx);
  return {ctx,store,nodes,element,api:ctx.__api};
 }
 
@@ -53,6 +54,53 @@ test('Una copia precedentemente salvata si apre senza rete',()=>{
  assert.match(env.element('reader-content').innerHTML,/Testo salvato/);
  assert.equal(env.element('reader-warning').hidden,false);
  assert.match(env.element('reader-warning').textContent,/offline/i);
+});
+
+test('Un archivio parzialmente invalido non blocca le guide sane né conserva preferiti inesistenti',()=>{
+ const valid={path:'debiti-guida-04-rateizzazione.html',category:'Debiti e cartelle',title:'Rateizzazione',content:'<p>Copia valida conservata.</p>'};
+ const env=makeReader(false,{guides:[null,{},valid,{...valid,title:17},valid],favorites:[null,valid.path,valid.path,'rimossa.html'],updated:'data-corrossa'});
+ env.api.restore();
+ assert.equal(env.api.model.guides.length,1);
+ assert.equal(env.api.model.guides[0].title,'Rateizzazione');
+ assert.equal(env.api.model.favorites.length,1);
+ assert.equal(env.api.model.favorites[0],valid.path);
+ assert.equal(env.api.model.updated,null);
+ assert.doesNotThrow(()=>env.api.openGuide(valid.path,false));
+});
+
+test('Un download che non riceve risposta viene interrotto per consentire di riprovare',async()=>{
+ let signal;
+ const env=makeReader(true,null,{
+  setTimeout:(callback,delay)=>setTimeout(callback,Math.min(delay,5)),
+  fetch:async(_url,options)=>{
+   signal=options.signal;
+   return new Promise((_resolve,reject)=>signal.addEventListener('abort',()=>reject(new Error('rete senza risposta')),{once:true}));
+  }
+ });
+ await assert.rejects(env.api.downloadPage('debiti-cartelle.html'),/rete senza risposta/);
+ assert.equal(signal.aborted,true);
+});
+
+test('Il timeout interrompe anche un corpo HTML fermo dopo le intestazioni HTTP',async()=>{
+ let signal;
+ const env=makeReader(true,null,{
+  setTimeout:(callback,delay)=>setTimeout(callback,Math.min(delay,5)),
+  fetch:async(_url,options)=>{
+   signal=options.signal;
+   return {ok:true,text:()=>new Promise((_resolve,reject)=>signal.addEventListener('abort',()=>reject(new Error('corpo HTML incompleto')),{once:true}))};
+  }
+ });
+ await assert.rejects(env.api.downloadPage('debiti-cartelle.html'),/corpo HTML incompleto/);
+ assert.equal(signal.aborted,true);
+});
+
+test('Un calcolatore salvato indica come aprire i comandi completi online',()=>{
+ const calculator={path:'calcolatore-pensione-italia-estero.html',category:'Pensionati all’estero',title:'Quanto resta',content:'<p>Spiegazione del calcolo salvata.</p>',interactive:true};
+ const env=makeReader(false,{guides:[calculator],favorites:[]});
+ env.api.restore();env.api.openGuide(calculator.path,false);
+ const notice=env.element('reader-content').children[0];
+ assert.match(notice.textContent,/versione da leggere/);
+ assert.match(notice.textContent,/pagina completa online/);
 });
 
 test('L esito della sincronizzazione resta salvato dopo la riapertura',()=>{

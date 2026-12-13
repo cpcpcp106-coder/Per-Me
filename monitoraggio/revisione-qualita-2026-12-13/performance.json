@@ -1,0 +1,211 @@
+{
+  "date_utc": "2026-12-13T08:13:47.431Z",
+  "method": "Chromium locale, schermo390x844, CPU4x e rete1.6Mbps/150ms via CDP; cache vuota per pagina. Contatori/Cloudflare bloccati, foto remote ammesse. Misure di laboratorio, non Core Web Vitals degli utenti.",
+  "pages": [
+    {
+      "page": "index.html",
+      "http": 200,
+      "lcp": 1992,
+      "cls": 0,
+      "fcp": 1992,
+      "domContentLoaded": 1493.0999999996275,
+      "localResourceBytes": 0,
+      "remoteResourceCount": 0,
+      "imageErrors": [],
+      "overflow": false,
+      "videoPreloads": [
+        {
+          "preload": "none",
+          "readyState": 0
+        }
+      ],
+      "largestImages": [
+        {
+          "src": "assets/logo-per-me.png",
+          "width": 512,
+          "renderWidth": 112,
+          "loading": "auto"
+        },
+        {
+          "src": "assets/foto-1.webp",
+          "width": 1400,
+          "renderWidth": 358,
+          "loading": "auto"
+        }
+      ],
+      "networkBytes": 395925,
+      "failed": [],
+      "errors": []
+    },
+    {
+      "page": "diabete-guida-01-cause-sintomi-diagnosi.html",
+      "http": 200,
+      "lcp": 1312,
+      "cls": 0,
+      "fcp": 1312,
+      "domContentLoaded": 1213.2000000001863,
+      "localResourceBytes": 0,
+      "remoteResourceCount": 1,
+      "imageErrors": [
+        "https://images.pexels.com/photos/11391942/pexels-photo-11391942.jpeg?auto=compress&cs=tinysrgb&w=1400"
+      ],
+      "overflow": false,
+      "videoPreloads": [],
+      "largestImages": [
+        {
+          "src": "assets/logo-per-me.png",
+          "width": 512,
+          "renderWidth": 112,
+          "loading": "auto"
+        }
+      ],
+      "networkBytes": 167456,
+      "failed": [],
+      "errors": []
+    },
+    {
+      "page": "agevolazioni-guida-09-locazioni-abitative.html",
+      "http": 200,
+      "lcp": 1444,
+      "cls": 0,
+      "fcp": 1444,
+      "domContentLoaded": 1423.0999999996275,
+      "localResourceBytes": 0,
+      "remoteResourceCount": 0,
+      "imageErrors": [],
+      "overflow": false,
+      "videoPreloads": [],
+      "largestImages": [
+        {
+          "src": "assets/logo-per-me.png",
+          "width": 512,
+          "renderWidth": 112,
+          "loading": "auto"
+        },
+        {
+          "src": "assets/agevolazioni-guida-09-locazioni.webp",
+          "width": 1200,
+          "renderWidth": 318,
+          "loading": "auto"
+        }
+      ],
+      "networkBytes": 251966,
+      "failed": [],
+      "errors": []
+    },
+    {
+      "page": "occhio-alle-truffe.html",
+      "http": 200,
+      "lcp": 1512,
+      "cls": 0,
+      "fcp": 1512,
+      "domContentLoaded": 1511.9000000003725,
+      "localResourceBytes": 0,
+      "remoteResourceCount": 0,
+      "imageErrors": [],
+      "overflow": false,
+      "videoPreloads": [],
+      "largestImages": [
+        {
+          "src": "assets/logo-per-me.png",
+          "width": 512,
+          "renderWidth": 112,
+          "loading": "auto"
+        },
+        {
+          "src": "assets/digitale-sicurezza-originale.webp",
+          "width": 1536,
+          "renderWidth": 312,
+          "loading": "auto"
+        }
+      ],
+      "networkBytes": 306301,
+      "failed": [],
+      "errors": []
+    },
+    {
+      "page": "calcolatore-pensione-italia-estero.html",
+      "http": 200,
+      "lcp": 404,
+      "cls": 0,
+      "fcp": 404,
+      "domContentLoaded": 1821.5,
+      "localResourceBytes": 0,
+      "remoteResourceCount": 0,
+      "imageErrors": [],
+      "overflow": false,
+      "videoPreloads": [],
+      "largestImages": [
+        {
+          "src": "assets/logo-per-me.png",
+          "width": 512,
+          "renderWidth": 58,
+          "loading": "auto"
+        }
+      ],
+      "networkBytes": 286893,
+      "failed": [],
+      "errors": []
+    },
+    {
+      "page": "strumenti/costo-spesa-settimanale.html",
+      "http": 200,
+      "lcp": 1124,
+      "cls": 0,
+      "fcp": 1124,
+      "domContentLoaded": 1139.5,
+      "localResourceBytes": 0,
+      "remoteResourceCount": 0,
+      "imageErrors": [],
+      "overflow": false,
+      "videoPreloads": [],
+      "largestImages": [
+        {
+          "src": "../assets/logo-per-me.png",
+          "width": 512,
+          "renderWidth": 82,
+          "loading": "auto"
+        },
+        {
+          "src": "../assets/dieta-menu-spesa-originale.webp",
+          "width": 1080,
+          "renderWidth": 274,
+          "loading": "lazy"
+        }
+      ],
+      "networkBytes": 274800,
+      "failed": [],
+      "errors": []
+    },
+    {
+      "page": "agenti-ai-incarichi-risultati.html",
+      "http": 200,
+      "lcp": 1844,
+      "cls": 0.05297413666497919,
+      "fcp": 1844,
+      "domContentLoaded": 2302.5999999996275,
+      "localResourceBytes": 0,
+      "remoteResourceCount": 0,
+      "imageErrors": [],
+      "overflow": false,
+      "videoPreloads": [],
+      "largestImages": [
+        {
+          "src": "assets/logo-per-me.png",
+          "width": 512,
+          "renderWidth": 112,
+          "loading": "auto"
+        },
+        {
+          "src": "assets/agenti-ai-incarichi-illustrazione-2026-12-11.webp",
+          "width": 1536,
+          "renderWidth": 336,
+          "loading": "auto"
+        }
+      ],
+      "networkBytes": 582574,
+      "failed": [],
+      "errors": []
+    }
+  ]
+}

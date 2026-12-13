@@ -1,0 +1,123 @@
+{
+  "checked_at_utc": "2026-12-13T08:52:54+00:00",
+  "branch": "revisione/qualita-integrale-2026-12-13",
+  "published": false,
+  "initial_source_commit": "d062af3bee4a29e4460bd7829dc89a9156c0e20e",
+  "concurrent_main_records_preserved": [
+    "monitoraggio/fase-4-controllo-2026-12-13.md",
+    "monitoraggio/google-indicizzazione-evidenze-2026-12-13.json"
+  ],
+  "scope": {
+    "html": 229,
+    "public_pages": 225,
+    "offline_saved_pages": 206
+  },
+  "static_checks": {
+    "passed": 25,
+    "total": 25,
+    "local_broken": 0
+  },
+  "accessibility": {
+    "checked": 225,
+    "failed": [],
+    "axeViolations": 0,
+    "axeIncompleteByRule": {
+      "color-contrast": 213,
+      "video-caption": 1,
+      "label-content-name-mismatch": 206
+    }
+  },
+  "overflow_detection_guard": {
+    "status": "PASS",
+    "description": "DOM mobile reale: viewport 320px, contenuto fisso 900px deve fallire; contenuto adattabile deve passare.",
+    "negative": {
+      "width": 320,
+      "innerWidth": 908,
+      "scroll": 908,
+      "overflow": true
+    },
+    "positive": {
+      "width": 320,
+      "innerWidth": 320,
+      "scroll": 320,
+      "overflow": false
+    }
+  },
+  "external_links": {
+    "scope": {
+      "pages": 229,
+      "unique_external_urls": 1316,
+      "occurrences": 4030
+    },
+    "counts": {
+      "raggiungibile": 1134,
+      "errore_http": 18,
+      "bloccato_o_riservato": 156,
+      "non_verificato_trasporto": 8
+    }
+  },
+  "gsc": {
+    "report_date": "2026-12-07",
+    "indexed": 8,
+    "crawled_not_indexed": 6,
+    "sitemap_processing": "OPEN"
+  },
+  "limitations": [
+    "Revisione AI, non certificazione professionale clinica o giuridica",
+    "Nessun Samsung fisico o TalkBack reale",
+    "Google non ha confermato elaborazione sitemap o indicizzazione integrale",
+    "Accessi esterni inconcludenti distinti da pagine assenti"
+  ],
+  "reports": [
+    {
+      "title": "Accessibilità e leggibilità",
+      "file": "accessibilita.md"
+    },
+    {
+      "title": "Contenuti, immagini e percorsi",
+      "file": "editoriale.md"
+    },
+    {
+      "title": "Salute, diabete e alimentazione",
+      "file": "salute.md"
+    },
+    {
+      "title": "Prima revisione normativa",
+      "file": "norme.md"
+    },
+    {
+      "title": "Seconda lettura: lavoro e tutele",
+      "file": "lavoro-tutele-seconda.md"
+    },
+    {
+      "title": "Seconda lettura: previdenza nazionale",
+      "file": "previdenza-seconda.md"
+    },
+    {
+      "title": "Seconda lettura: debiti, fisco e acquisti",
+      "file": "debiti-fisco-seconda.md"
+    },
+    {
+      "title": "Seconda lettura: pensionati all’estero",
+      "file": "pensioni-estero-seconda.md"
+    },
+    {
+      "title": "Funzionamento, app offline e dati",
+      "file": "funzionamento.md"
+    },
+    {
+      "title": "Ricerca Google e anteprime social",
+      "file": "seo.md"
+    },
+    {
+      "title": "PDF, Word e video",
+      "file": "documenti-media.md"
+    }
+  ],
+  "pdf_coherence": {
+    "matching_html_pdf": "PASS",
+    "changed_html_is_rejected": true,
+    "existing_pdf_unchanged": true,
+    "pdf_sha256": "536315518e7956d9d101483a8159a4b44d64eaceceebd531bfab0205eb918dfa"
+  }
+}

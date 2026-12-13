@@ -4,9 +4,20 @@ const KEY='perme-app-offline-20261014';
 const {sezioni:CATEGORIES,ricette:RICETTE,percorso,carica}=window.PerMeCatalogo;
 const model={guides:[],favorites:[],updated:null,filter:'all',query:'',current:null,syncing:false,storageOk:true,lastSync:null};
 const element=id=>document.getElementById(id);
-function restore(){try{let s=JSON.parse(localStorage.getItem(KEY)||'{}');model.guides=Array.isArray(s.guides)?s.guides:[];model.favorites=Array.isArray(s.favorites)?s.favorites:[];model.updated=s.updated||null;model.lastSync=s.lastSync&&typeof s.lastSync==='object'?s.lastSync:null;}catch(e){}}
+function restore(){
+ try{
+  const s=JSON.parse(localStorage.getItem(KEY)||'{}');
+  if(!s||typeof s!=='object')return;
+  const valid=Array.isArray(s.guides)?s.guides.filter(g=>g&&typeof g.path==='string'&&/^[a-z0-9-]+\.html$/i.test(g.path)&&['category','title','content'].every(k=>typeof g[k]==='string')):[];
+  model.guides=[...new Map(valid.map(g=>[g.path,g])).values()];
+  const paths=new Set(model.guides.map(g=>g.path));
+  model.favorites=Array.isArray(s.favorites)?[...new Set(s.favorites.filter(p=>typeof p==='string'&&paths.has(p)))]:[];
+  model.updated=typeof s.updated==='string'&&Number.isFinite(new Date(s.updated).getTime())?s.updated:null;
+  model.lastSync=s.lastSync&&typeof s.lastSync==='object'&&!Array.isArray(s.lastSync)?s.lastSync:null;
+ }catch(e){}
+}
 function persist(){try{localStorage.setItem(KEY,JSON.stringify({guides:model.guides,favorites:model.favorites,updated:model.updated,lastSync:model.lastSync}));model.storageOk=true;return true}catch(e){model.storageOk=false;element('sync-status').textContent='Spazio di archiviazione insufficiente o salvataggio bloccato: le nuove guide NON sono state salvate per la consultazione offline.';return false}}
-function dateLabel(d){try{return new Date(d).toLocaleString('it-IT',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}catch(e){return 'data non disponibile'}}
+function dateLabel(d){try{const date=new Date(d);return d&&Number.isFinite(date.getTime())?date.toLocaleString('it-IT',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'data non disponibile'}catch(e){return 'data non disponibile'}}
 function compareGuides(previous,guides){
  const old=new Map(previous.map(g=>[g.path,g]));
  let added=0,modified=0,unchanged=0;
@@ -34,8 +45,12 @@ function isOnline(){return navigator.onLine}
 function statusConnection(){let offline=!isOnline();element('connection').textContent=offline?(model.guides.length?'Offline: '+model.guides.length+' pagine salvate. Verifica le scadenze quando torni online.':'Offline: nessuna guida salvata. Collegati a Internet per il primo download.'):'Online: puoi verificare gli aggiornamenti';element('refresh').disabled=offline||model.syncing}
 async function downloadPage(path){
  let url=new URL(path,ROOT);url.searchParams.set('perme_refresh',String(Date.now()));
- let response=await fetch(url,{cache:'no-store'});if(!response.ok)throw new Error('HTTP '+response.status);
- return {doc:new DOMParser().parseFromString(await response.text(),'text/html'),src:url.href};
+ const controller=new AbortController();
+ const timer=setTimeout(()=>controller.abort(),20000);
+ try{
+  const response=await fetch(url,{cache:'no-store',signal:controller.signal});if(!response.ok)throw new Error('HTTP '+response.status);
+  return {doc:new DOMParser().parseFromString(await response.text(),'text/html'),src:url.href};
+ }finally{clearTimeout(timer)}
 }
 const SAFE_TAGS=new Set('H1 H2 H3 H4 H5 H6 P UL OL LI STRONG B EM I U BR SPAN DIV SECTION ASIDE BLOCKQUOTE TABLE CAPTION THEAD TBODY TR TH TD DL DT DD CODE PRE HR A SMALL SUP SUB DETAILS SUMMARY'.split(' '));
 const SKIP_TAGS=new Set('SCRIPT STYLE NAV FOOTER HEADER IMG PICTURE SVG VIDEO AUDIO IFRAME OBJECT FORM BUTTON INPUT TEXTAREA SELECT CANVAS NOSCRIPT'.split(' '));
@@ -70,7 +85,8 @@ function extract(doc,src){
 async function fetchGuide(path,category){
  let {doc,src}=await downloadPage(path);
  let title=(doc.querySelector('main article h1,main h1')?.textContent||category).trim().replace(/\s+/g,' ');
- return {path,category:CATEGORIES.get(path)||category,title,content:extract(doc,src),summary:doc.querySelector('.lead')?.textContent?.trim()||'Guida del sito Per Me'};
+ const interactive=Boolean(doc.querySelector('main form,main audio,main video,main button:not([data-copy]):not(.prompt-copy)'));
+ return {path,category:CATEGORIES.get(path)||category,title,content:extract(doc,src),interactive,summary:doc.querySelector('.lead')?.textContent?.trim()||'Guida del sito Per Me'};
 }
 async function sync(){
  if(model.syncing)return;
@@ -188,7 +204,7 @@ function openGuide(path,scroll){
  element('reader-category').textContent=g.category+(g.stale?' · COPIA DA VERIFICARE':'');element('reader-title').textContent=g.title;const warning=element('reader-warning');warning.hidden=!(g.stale||!isOnline()||!model.storageOk);if(!warning.hidden){warning.textContent=!model.storageOk?'Attenzione: il salvataggio non è riuscito. Dopo aver chiuso l’app, le nuove guide potrebbero non essere disponibili.':g.stale?'Attenzione: copia non aggiornata. Prima di prendere decisioni consulta le fonti ufficiali.':'Stai leggendo una copia offline. Ultimo controllo: '+dateLabel(model.updated)+'. Verifica online le scadenze prima di agire.';}
  element('reader-content').innerHTML=g.content;
  // Il lettore offline conserva testi e link, non moduli, audio o script interattivi.
- if(['aiutami-ad-aiutarti.html','un-passo-alla-volta.html','vivere-soli-dopo-60-anni.html','ho-ricevuto-una-lettera.html','agenda-personale.html','per-me-da-ascoltare.html','una-domanda-una-soluzione.html'].includes(path)){
+ if(g.interactive||['aiutami-ad-aiutarti.html','un-passo-alla-volta.html','vivere-soli-dopo-60-anni.html','ho-ricevuto-una-lettera.html','agenda-personale.html','per-me-da-ascoltare.html','una-domanda-una-soluzione.html','calcolatore-pensione-italia-estero.html','risparmio-telefono-internet.html'].includes(path)){
   const notice=document.createElement('p');notice.className='smallstatus';notice.textContent='Questa è la versione da leggere. Per utilizzare i comandi e i moduli, apri la pagina completa online. ';
   const link=document.createElement('a');link.href=new URL(path,ROOT).href;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Apri lo strumento completo';link.dataset.permeOnline='true';notice.append(link);element('reader-content').prepend(notice);
  }

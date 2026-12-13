@@ -10,6 +10,8 @@
 
 * { box-sizing: border-box; }
 body { margin: 0; }
+/* Mantieni leggibili anche parole lunghe e titoli con i caratteri al 200%. */
+main { overflow-wrap: anywhere; }
 h1, h2, h3, h4 { line-height: 1.18; }
 h1 { font-size: clamp(2.1rem, 5.2vw, 3.35rem); max-width: 18ch; margin: 0 0 .35em; }
 h2 { font-size: clamp(1.4rem, 3vw, 1.85rem); margin: 0 0 .55em; }

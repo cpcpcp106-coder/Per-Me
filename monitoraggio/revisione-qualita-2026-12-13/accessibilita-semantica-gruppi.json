@@ -1,0 +1,234 @@
+{
+  "checked_at": "2026-12-13T08:37:37.301Z",
+  "pages": [
+    {
+      "page": "come-leggere-busta-paga.html",
+      "groups": [
+        {
+          "selector": ".cedolino-demo",
+          "label": "Facsimile di busta paga con cinque aree spiegate",
+          "sourceRole": "group",
+          "beforeSnapshot": "- strong: FACSIMILE DI CEDOLINO\n- text: DOCUMENTO DIDATTICO · DATI INVENTATI 1\n- strong: Intestazione\n- link \"Che cosa significa?\":\n  - /url: \"#intestazione\"\n- term: Azienda\n- definition: Impresa Esempio S.r.l.\n- term: Lavoratore\n- definition: Mario Rossi (nome di fantasia)\n- term: Periodo\n- definition: Settembre 2026\n- term: CCNL / livello\n- definition: Da leggere sul proprio cedolino\n- text: \"2\"\n- strong: Competenze\n- link \"Che cosa significa?\":\n  - /url: \"#retribuzione\"\n- term: Paga base\n- definition: € 1.600,00\n- term: Superminimo\n- definition: € 150,00\n- term: Indennità d'esempio\n- definition: € 50,00\n- term: Somma delle voci mostrate\n- definition: € 1.800,00\n- text: \"3\"\n- strong: Presenze e assenze\n- link \"Che cosa significa?\":\n  - /url: \"#ore\"\n- term: Ore teoriche del periodo\n- definition: Da verificare\n- term: Ore lavorate\n- definition: Da confrontare con le presenze\n- term: Ferie, permessi e assenze\n- definition: Voci eventuali\n- text: \"4\"\n- strong: Contributi e imposte\n- link \"Che cosa significa?\":\n  - /url: \"#trattenute\"\n- term: Trattenute previdenziali\n- definition: Importo non simulato\n- term: IRPEF, addizionali, conguagli\n- definition: Importi non simulati\n- text: \"5\"\n- strong: Netto e riepiloghi\n- link \"Che cosa significa?\":\n  - /url: \"#netto\"\n- term: Netto a pagare\n- definition: Non calcolato\n- term: TFR, ferie residue e progressivi\n- definition: Non sono il netto del mese",
+          "afterSnapshot": "- group \"Facsimile di busta paga con cinque aree spiegate\":\n  - strong: FACSIMILE DI CEDOLINO\n  - text: DOCUMENTO DIDATTICO · DATI INVENTATI 1\n  - strong: Intestazione\n  - link \"Che cosa significa?\":\n    - /url: \"#intestazione\"\n  - term: Azienda\n  - definition: Impresa Esempio S.r.l.\n  - term: Lavoratore\n  - definition: Mario Rossi (nome di fantasia)\n  - term: Periodo\n  - definition: Settembre 2026\n  - term: CCNL / livello\n  - definition: Da leggere sul proprio cedolino\n  - text: \"2\"\n  - strong: Competenze\n  - link \"Che cosa significa?\":\n    - /url: \"#retribuzione\"\n  - term: Paga base\n  - definition: € 1.600,00\n  - term: Superminimo\n  - definition: € 150,00\n  - term: Indennità d'esempio\n  - definition: € 50,00\n  - term: Somma delle voci mostrate\n  - definition: € 1.800,00\n  - text: \"3\"\n  - strong: Presenze e assenze\n  - link \"Che cosa significa?\":\n    - /url: \"#ore\"\n  - term: Ore teoriche del periodo\n  - definition: Da verificare\n  - term: Ore lavorate\n  - definition: Da confrontare con le presenze\n  - term: Ferie, permessi e assenze\n  - definition: Voci eventuali\n  - text: \"4\"\n  - strong: Contributi e imposte\n  - link \"Che cosa significa?\":\n    - /url: \"#trattenute\"\n  - term: Trattenute previdenziali\n  - definition: Importo non simulato\n  - term: IRPEF, addizionali, conguagli\n  - definition: Importi non simulati\n  - text: \"5\"\n  - strong: Netto e riepiloghi\n  - link \"Che cosa significa?\":\n    - /url: \"#netto\"\n  - term: Netto a pagare\n  - definition: Non calcolato\n  - term: TFR, ferie residue e progressivi\n  - definition: Non sono il netto del mese",
+          "nameExposed": true,
+          "childrenUnchanged": true
+        }
+      ],
+      "axe": {
+        "violations": [],
+        "incomplete": [],
+        "passes": 1
+      }
+    },
+    {
+      "page": "assegno-ordinario-invalidita-requisiti-conferma.html",
+      "groups": [
+        {
+          "selector": ".timeline-aoi",
+          "label": "Percorso di conferma dell'assegno",
+          "sourceRole": "group",
+          "beforeSnapshot": "- strong: Prima della scadenza\n- text: Nei 6 mesi precedenti puoi chiedere la conferma.\n- strong: Scadenza del triennio\n- text: Controlla la data nel provvedimento INPS.\n- strong: Dopo la scadenza\n- text: Entro 120 giorni puoi ancora chiedere la conferma, ma con decorrenza diversa.",
+          "afterSnapshot": "- group \"Percorso di conferma dell'assegno\":\n  - strong: Prima della scadenza\n  - text: Nei 6 mesi precedenti puoi chiedere la conferma.\n  - strong: Scadenza del triennio\n  - text: Controlla la data nel provvedimento INPS.\n  - strong: Dopo la scadenza\n  - text: Entro 120 giorni puoi ancora chiedere la conferma, ma con decorrenza diversa.",
+          "nameExposed": true,
+          "childrenUnchanged": true
+        }
+      ],
+      "axe": {
+        "violations": [],
+        "incomplete": [],
+        "passes": 1
+      }
+    },
+    {
+      "page": "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
+      "groups": [
+        {
+          "selector": ".figure-pairs",
+          "label": "Valori medi stimati CREA per 10 grammi di olio extravergine",
+          "sourceRole": "group",
+          "beforeSnapshot": "- strong: 90 kcal\n- text: Energia di 10 g di olio EVO (dato CREA arrotondato)\n- strong: 0 g\n- text: Carboidrati disponibili in 10 g di olio EVO",
+          "afterSnapshot": "- group \"Valori medi stimati CREA per 10 grammi di olio extravergine\":\n  - strong: 90 kcal\n  - text: Energia di 10 g di olio EVO (dato CREA arrotondato)\n  - strong: 0 g\n  - text: Carboidrati disponibili in 10 g di olio EVO",
+          "nameExposed": true,
+          "childrenUnchanged": true
+        }
+      ],
+      "axe": {
+        "violations": [],
+        "incomplete": [],
+        "passes": 1
+      }
+    },
+    {
+      "page": "ricetta-insalata-borlotti-riso-integrale-pomodori.html",
+      "groups": [
+        {
+          "selector": ".nutri",
+          "label": "Valori nutrizionali per una porzione",
+          "sourceRole": "group",
+          "beforeSnapshot": "- paragraph:\n  - strong: \"Per una porzione (metà della ricetta):\"\n- paragraph:\n  - strong: 36,1 g di carboidrati disponibili\n- paragraph:\n  - strong: 287 kcal\n- paragraph:\n  - text: Valori\n  - strong: stimati\n  - text: con dati CREA per quantità cotte e scolate; non sono misure di laboratorio sul piatto preparato.\n  - strong: \"Porzioni totali: 2.\"",
+          "afterSnapshot": "- group \"Valori nutrizionali per una porzione\":\n  - paragraph:\n    - strong: \"Per una porzione (metà della ricetta):\"\n  - paragraph:\n    - strong: 36,1 g di carboidrati disponibili\n  - paragraph:\n    - strong: 287 kcal\n  - paragraph:\n    - text: Valori\n    - strong: stimati\n    - text: con dati CREA per quantità cotte e scolate; non sono misure di laboratorio sul piatto preparato.\n    - strong: \"Porzioni totali: 2.\"",
+          "nameExposed": true,
+          "childrenUnchanged": true
+        }
+      ],
+      "axe": {
+        "violations": [],
+        "incomplete": [],
+        "passes": 1
+      }
+    },
+    {
+      "page": "diabete-guida-19-infezioni-vaccini-giorni-malattia.html",
+      "groups": [
+        {
+          "selector": ".actions19",
+          "label": "Azioni pratiche durante la malattia",
+          "sourceRole": "group",
+          "beforeSnapshot": "- heading \"Misurare\" [level=3]\n- paragraph:\n  - text: Controlla la glicemia\n  - strong: più spesso del solito\n  - text: secondo il piano concordato, anche con sensore CGM (monitoraggio continuo del glucosio con sensore). Annota temperatura, sintomi, quantità bevute e urine se utili al medico. Se i sintomi non corrispondono al sensore, usa il\n  - strong: glucometro capillare\n  - text: .\n- heading \"Bere e mangiare\" [level=3]\n- paragraph:\n  - text: Se riesci a deglutire, assumi piccoli sorsi regolari e alimenti tollerati. Se hai\n  - strong: scompenso cardiaco, restrizione dei liquidi o problemi renali\n  - text: \", segui il tuo piano:\"\n  - strong: non forzare grandi quantità d'acqua\n  - text: . Se mangi poco con insulina o sulfaniluree aumenta il rischio di ipo.\n- heading \"Farmaci e contatti\" [level=3]\n- paragraph:\n  - text: Tieni pronti numero del medico/continuità assistenziale, elenco dei farmaci, glucometro, materiale per la glicemia, eventuali chetoni e indicazioni scritte.\n  - strong: Se non riesci a trattenere liquidi, peggiori o non sai gestire i farmaci, chiedi assistenza tempestiva\n  - text: .",
+          "afterSnapshot": "- group \"Azioni pratiche durante la malattia\":\n  - heading \"Misurare\" [level=3]\n  - paragraph:\n    - text: Controlla la glicemia\n    - strong: più spesso del solito\n    - text: secondo il piano concordato, anche con sensore CGM (monitoraggio continuo del glucosio con sensore). Annota temperatura, sintomi, quantità bevute e urine se utili al medico. Se i sintomi non corrispondono al sensore, usa il\n    - strong: glucometro capillare\n    - text: .\n  - heading \"Bere e mangiare\" [level=3]\n  - paragraph:\n    - text: Se riesci a deglutire, assumi piccoli sorsi regolari e alimenti tollerati. Se hai\n    - strong: scompenso cardiaco, restrizione dei liquidi o problemi renali\n    - text: \", segui il tuo piano:\"\n    - strong: non forzare grandi quantità d'acqua\n    - text: . Se mangi poco con insulina o sulfaniluree aumenta il rischio di ipo.\n  - heading \"Farmaci e contatti\" [level=3]\n  - paragraph:\n    - text: Tieni pronti numero del medico/continuità assistenziale, elenco dei farmaci, glucometro, materiale per la glicemia, eventuali chetoni e indicazioni scritte.\n    - strong: Se non riesci a trattenere liquidi, peggiori o non sai gestire i farmaci, chiedi assistenza tempestiva\n    - text: .",
+          "nameExposed": true,
+          "childrenUnchanged": true
+        }
+      ],
+      "axe": {
+        "violations": [],
+        "incomplete": [],
+        "passes": 1
+      }
+    },
+    {
+      "page": "pasta-madre-solida-da-zero.html",
+      "groups": [
+        {
+          "selector": ".scheda-rapida",
+          "label": "Le due pesature da ricordare",
+          "sourceRole": "group",
+          "beforeSnapshot": "- strong: Tieni a mente soltanto due pesature\n- paragraph:\n  - strong: \"Per iniziare:\"\n  - text: 200 g farina + 100 g acqua =\n  - strong: 300 g di impasto\n  - text: .\n- paragraph:\n  - strong: \"Per ogni rinfresco:\"\n  - text: 100 g di pasta madre precedente + 200 g farina + 100 g acqua =\n  - strong: 400 g di pasta madre\n  - text: .\n- paragraph:\n  - text: La pasta madre solida contiene circa\n  - strong: 50 g d'acqua per 100 g di farina\n  - text: \": per questo si lavora come un panetto, non si versa come una crema.\"",
+          "afterSnapshot": "- group \"Le due pesature da ricordare\":\n  - strong: Tieni a mente soltanto due pesature\n  - paragraph:\n    - strong: \"Per iniziare:\"\n    - text: 200 g farina + 100 g acqua =\n    - strong: 300 g di impasto\n    - text: .\n  - paragraph:\n    - strong: \"Per ogni rinfresco:\"\n    - text: 100 g di pasta madre precedente + 200 g farina + 100 g acqua =\n    - strong: 400 g di pasta madre\n    - text: .\n  - paragraph:\n    - text: La pasta madre solida contiene circa\n    - strong: 50 g d'acqua per 100 g di farina\n    - text: \": per questo si lavora come un panetto, non si versa come una crema.\"",
+          "nameExposed": true,
+          "childrenUnchanged": true
+        },
+        {
+          "selector": ".calendario",
+          "label": "Calendario di preparazione della pasta madre solida",
+          "sourceRole": "group",
+          "beforeSnapshot": "- text: GIORNO 1 08:00\n- strong: Inizia la coltura\n- text: 200 g farina + 100 g acqua. Segna il livello. Riposo di 72 ore. GIORNI 2–3 08:00\n- strong: Osserva soltanto\n- text: \"Non rinfrescare. Mantieni 24–26 °C: anche poche bolle o nessun aumento sono possibili. GIORNO 4 08:00\"\n- strong: Primo rinfresco\n- text: 100 g madre + 200 g farina + 100 g acqua. GIORNI 5–9 08:00\n- strong: Una volta al giorno\n- text: Ogni mattina conserva 100 g e aggiungi 200 g farina + 100 g acqua. DAL GIORNO 10 08:00 e 20:00\n- strong: Passa a due rinfreschi se la coltura è attiva\n- text: Ogni 12 ore conserva 100 g e aggiungi 200 + 100 g. Se resta quasi ferma, controlla prima temperatura e regolarità; non raddoppiare i pasti alla cieca. FINO A MATURAZIONE Ogni giorno\n- strong: Controlla la forza\n- text: \"I tempi sono indicativi: non smettere soltanto perché è arrivato un certo giorno.\"",
+          "afterSnapshot": "- group \"Calendario di preparazione della pasta madre solida\":\n  - text: GIORNO 1 08:00\n  - strong: Inizia la coltura\n  - text: 200 g farina + 100 g acqua. Segna il livello. Riposo di 72 ore. GIORNI 2–3 08:00\n  - strong: Osserva soltanto\n  - text: \"Non rinfrescare. Mantieni 24–26 °C: anche poche bolle o nessun aumento sono possibili. GIORNO 4 08:00\"\n  - strong: Primo rinfresco\n  - text: 100 g madre + 200 g farina + 100 g acqua. GIORNI 5–9 08:00\n  - strong: Una volta al giorno\n  - text: Ogni mattina conserva 100 g e aggiungi 200 g farina + 100 g acqua. DAL GIORNO 10 08:00 e 20:00\n  - strong: Passa a due rinfreschi se la coltura è attiva\n  - text: Ogni 12 ore conserva 100 g e aggiungi 200 + 100 g. Se resta quasi ferma, controlla prima temperatura e regolarità; non raddoppiare i pasti alla cieca. FINO A MATURAZIONE Ogni giorno\n  - strong: Controlla la forza\n  - text: \"I tempi sono indicativi: non smettere soltanto perché è arrivato un certo giorno.\"",
+          "nameExposed": true,
+          "childrenUnchanged": true
+        }
+      ],
+      "axe": {
+        "violations": [],
+        "incomplete": [],
+        "passes": 1
+      }
+    },
+    {
+      "page": "licoli-da-zero.html",
+      "groups": [
+        {
+          "selector": ".scheda-rapida",
+          "label": "Le dosi del LI.CO.LI.",
+          "sourceRole": "group",
+          "beforeSnapshot": "- strong: Le dosi, senza confusione\n- paragraph:\n  - strong: \"Per iniziare:\"\n  - text: 50 g farina integrale + 50 g acqua =\n  - strong: 100 g di miscela\n  - text: .\n- paragraph:\n  - strong: \"Per ogni rinfresco:\"\n  - text: 50 g LI.CO.LI. precedente + 50 g farina tipo 0 + 50 g acqua =\n  - strong: 150 g di LI.CO.LI.\n- paragraph:\n  - text: \"La quantità d'acqua è pari alla farina, in peso: si parla di\"\n  - strong: idratazione del 100%\n  - text: . Deve assomigliare a una crema densa, non a un panetto.",
+          "afterSnapshot": "- group \"Le dosi del LI.CO.LI.\":\n  - strong: Le dosi, senza confusione\n  - paragraph:\n    - strong: \"Per iniziare:\"\n    - text: 50 g farina integrale + 50 g acqua =\n    - strong: 100 g di miscela\n    - text: .\n  - paragraph:\n    - strong: \"Per ogni rinfresco:\"\n    - text: 50 g LI.CO.LI. precedente + 50 g farina tipo 0 + 50 g acqua =\n    - strong: 150 g di LI.CO.LI.\n  - paragraph:\n    - text: \"La quantità d'acqua è pari alla farina, in peso: si parla di\"\n    - strong: idratazione del 100%\n    - text: . Deve assomigliare a una crema densa, non a un panetto.",
+          "nameExposed": true,
+          "childrenUnchanged": true
+        },
+        {
+          "selector": ".calendario",
+          "label": "Calendario di preparazione del LI.CO.LI.",
+          "sourceRole": "group",
+          "beforeSnapshot": "- text: GIORNO 1 08:00\n- strong: Avvio\n- text: 50 g farina integrale + 50 g acqua. Riposo 24 ore. GIORNO 2 08:00\n- strong: Primo rinfresco\n- text: 50 g LI.CO.LI. + 50 g farina tipo 0 + 50 g acqua. Riposo 24 ore. GIORNO 3 08:00 e 20:00\n- strong: Due rinfreschi\n- text: Alle 08:00 conserva 50 g, scarta 100 g e aggiungi 50 g farina + 50 g acqua. Ripeti alle 20:00. GIORNI 4–7 08:00 e 20:00\n- strong: Continua con la stessa dose\n- text: 50 + 50 + 50 g. Dopo ogni rinfresco segna il livello e osserva quando raddoppia. DALL'8 IN POI 08:00 e 20:00\n- strong: Prosegui se necessario\n- text: \"Non fermarti a una data fissa: devi verificare una crescita stabile.\"",
+          "afterSnapshot": "- group \"Calendario di preparazione del LI.CO.LI.\":\n  - text: GIORNO 1 08:00\n  - strong: Avvio\n  - text: 50 g farina integrale + 50 g acqua. Riposo 24 ore. GIORNO 2 08:00\n  - strong: Primo rinfresco\n  - text: 50 g LI.CO.LI. + 50 g farina tipo 0 + 50 g acqua. Riposo 24 ore. GIORNO 3 08:00 e 20:00\n  - strong: Due rinfreschi\n  - text: Alle 08:00 conserva 50 g, scarta 100 g e aggiungi 50 g farina + 50 g acqua. Ripeti alle 20:00. GIORNI 4–7 08:00 e 20:00\n  - strong: Continua con la stessa dose\n  - text: 50 + 50 + 50 g. Dopo ogni rinfresco segna il livello e osserva quando raddoppia. DALL'8 IN POI 08:00 e 20:00\n  - strong: Prosegui se necessario\n  - text: \"Non fermarti a una data fissa: devi verificare una crescita stabile.\"",
+          "nameExposed": true,
+          "childrenUnchanged": true
+        }
+      ],
+      "axe": {
+        "violations": [],
+        "incomplete": [],
+        "passes": 1
+      }
+    },
+    {
+      "page": "pane-500g-friggitrice-8-litri.html",
+      "groups": [
+        {
+          "selector": ".scheda-rapida",
+          "label": "Dosi e risultato atteso",
+          "sourceRole": "group",
+          "beforeSnapshot": "- strong: La ricetta in quattro numeri\n- paragraph:\n  - strong: 100 g\n  - text: pasta madre solida matura +\n  - strong: 300 g\n  - text: farina tipo 0 +\n  - strong: 200 g\n  - text: acqua +\n  - strong: 8 g\n  - text: sale =\n  - strong: 608 g di impasto crudo\n  - text: .\n- paragraph:\n  - text: Durante la cottura il pane perde acqua. Il risultato atteso è\n  - strong: circa 500–520 g dopo il raffreddamento\n  - text: \", non 500 g esatti: la perdita reale varia da un apparecchio all'altro.\"\n- paragraph:\n  - strong: \"Teglia:\"\n  - text: rotonda in metallo da circa\n  - strong: 17,5 cm\n  - text: \", purché adatta alla friggitrice e con spazio libero intorno per il passaggio dell'aria.\"",
+          "afterSnapshot": "- group \"Dosi e risultato atteso\":\n  - strong: La ricetta in quattro numeri\n  - paragraph:\n    - strong: 100 g\n    - text: pasta madre solida matura +\n    - strong: 300 g\n    - text: farina tipo 0 +\n    - strong: 200 g\n    - text: acqua +\n    - strong: 8 g\n    - text: sale =\n    - strong: 608 g di impasto crudo\n    - text: .\n  - paragraph:\n    - text: Durante la cottura il pane perde acqua. Il risultato atteso è\n    - strong: circa 500–520 g dopo il raffreddamento\n    - text: \", non 500 g esatti: la perdita reale varia da un apparecchio all'altro.\"\n  - paragraph:\n    - strong: \"Teglia:\"\n    - text: rotonda in metallo da circa\n    - strong: 17,5 cm\n    - text: \", purché adatta alla friggitrice e con spazio libero intorno per il passaggio dell'aria.\"",
+          "nameExposed": true,
+          "childrenUnchanged": true
+        },
+        {
+          "selector": ".calendario",
+          "label": "Calendario per pane con pasta madre solida",
+          "sourceRole": "group",
+          "beforeSnapshot": "- text: 08:00 Rinfresco\n- strong: Riattiva la madre\n- text: Usa il rapporto 100 + 200 + 100 g della prima guida; preleva i 100 g necessari quando la madre è al massimo. 12:00–12:30 Impasto\n- strong: Mescola e aggiungi il sale\n- text: 100 + 300 + 200 + 8 g. Riposo 20 minuti, poi 8–10 minuti di lavorazione. 13:00 e 13:40 Pieghe\n- strong: Due giri di pieghe\n- text: Conserva il calore e tieni coperto. 16:00 circa Forma\n- strong: Prima lievitazione completata?\n- text: Se il volume è salito del 40–60%, forma la pagnotta e trasferiscila nella teglia. 17:00–18:00 Controlla\n- strong: Ultima crescita e preriscaldamento\n- text: Cuoci soltanto quando l'impasto è pronto; 5 minuti prima preriscalda la friggitrice. 18:00–18:45 Cuoci\n- strong: 35–50 minuti orientativi\n- text: Verifica con la sonda al cuore, non solo dal colore della crosta. Dopo il forno Almeno 90 minuti\n- strong: Raffredda su griglia\n- text: \"Pesa e taglia solo dopo il raffreddamento: la mollica si stabilizza.\"",
+          "afterSnapshot": "- group \"Calendario per pane con pasta madre solida\":\n  - text: 08:00 Rinfresco\n  - strong: Riattiva la madre\n  - text: Usa il rapporto 100 + 200 + 100 g della prima guida; preleva i 100 g necessari quando la madre è al massimo. 12:00–12:30 Impasto\n  - strong: Mescola e aggiungi il sale\n  - text: 100 + 300 + 200 + 8 g. Riposo 20 minuti, poi 8–10 minuti di lavorazione. 13:00 e 13:40 Pieghe\n  - strong: Due giri di pieghe\n  - text: Conserva il calore e tieni coperto. 16:00 circa Forma\n  - strong: Prima lievitazione completata?\n  - text: Se il volume è salito del 40–60%, forma la pagnotta e trasferiscila nella teglia. 17:00–18:00 Controlla\n  - strong: Ultima crescita e preriscaldamento\n  - text: Cuoci soltanto quando l'impasto è pronto; 5 minuti prima preriscalda la friggitrice. 18:00–18:45 Cuoci\n  - strong: 35–50 minuti orientativi\n  - text: Verifica con la sonda al cuore, non solo dal colore della crosta. Dopo il forno Almeno 90 minuti\n  - strong: Raffredda su griglia\n  - text: \"Pesa e taglia solo dopo il raffreddamento: la mollica si stabilizza.\"",
+          "nameExposed": true,
+          "childrenUnchanged": true
+        }
+      ],
+      "axe": {
+        "violations": [],
+        "incomplete": [],
+        "passes": 1
+      }
+    },
+    {
+      "page": "pizza-napoletana-con-licoli.html",
+      "groups": [
+        {
+          "selector": ".scheda-rapida",
+          "label": "Ricetta base per due pizze",
+          "sourceRole": "group",
+          "beforeSnapshot": "- strong: Due pizze, ciascuna da circa 251 g di impasto crudo\n- paragraph:\n  - strong: 300 g\n  - text: farina di grano tenero tipo 00 o 0 +\n  - strong: 170 g\n  - text: acqua +\n  - strong: 25 g\n  - text: LI.CO.LI. maturo +\n  - strong: 8 g\n  - text: sale =\n  - strong: 503 g di impasto\n  - text: .\n- paragraph:\n  - text: \"Riposo e fermentazione complessivi:\"\n  - strong: circa 24 ore a 20–22 °C\n  - text: \"come programma di riferimento. La madre deve essere attiva: se non lo è, i tempi potrebbero non bastare.\"\n- paragraph:\n  - text: Il lievito madre è l'\n  - strong: 8,3%\n  - text: \"dei 300 g di farina aggiunta: sotto il limite AVPN del 10%. Considerando anche l'acqua e la farina già presenti nel LI.CO.LI., l'idratazione totale è circa\"\n  - strong: 58%\n  - text: .",
+          "afterSnapshot": "- group \"Ricetta base per due pizze\":\n  - strong: Due pizze, ciascuna da circa 251 g di impasto crudo\n  - paragraph:\n    - strong: 300 g\n    - text: farina di grano tenero tipo 00 o 0 +\n    - strong: 170 g\n    - text: acqua +\n    - strong: 25 g\n    - text: LI.CO.LI. maturo +\n    - strong: 8 g\n    - text: sale =\n    - strong: 503 g di impasto\n    - text: .\n  - paragraph:\n    - text: \"Riposo e fermentazione complessivi:\"\n    - strong: circa 24 ore a 20–22 °C\n    - text: \"come programma di riferimento. La madre deve essere attiva: se non lo è, i tempi potrebbero non bastare.\"\n  - paragraph:\n    - text: Il lievito madre è l'\n    - strong: 8,3%\n    - text: \"dei 300 g di farina aggiunta: sotto il limite AVPN del 10%. Considerando anche l'acqua e la farina già presenti nel LI.CO.LI., l'idratazione totale è circa\"\n    - strong: 58%\n    - text: .",
+          "nameExposed": true,
+          "childrenUnchanged": true
+        },
+        {
+          "selector": ".calendario",
+          "label": "Calendario pizza napoletana con LI.CO.LI.",
+          "sourceRole": "group",
+          "beforeSnapshot": "- text: GIORNO 1 10:00\n- strong: Rinfresca il LI.CO.LI.\n- text: 50 g vecchio + 50 g farina + 50 g acqua. Controlla che arrivi al massimo della crescita. GIORNO 1 18:00\n- strong: Prepara 503 g d'impasto\n- text: 170 g acqua + 8 g sale + 25 g LI.CO.LI. + 300 g farina. Impasta 10–15 minuti. GIORNO 1 18:30–20:30\n- strong: Prima fermentazione\n- text: Ciotola coperta a 20–22 °C; circa 2 ore di riposo. GIORNO 1 20:30\n- strong: Staglio in due panetti\n- text: Circa 251–252 g ciascuno. Copri e mantieni 20–22 °C. GIORNO 2 17:00\n- strong: Prepara il forno e il condimento\n- text: Preriscalda secondo la tipologia di forno; taglia e scola il fior di latte. GIORNO 2 18:00\n- strong: Stendi, condisci e cuoci\n- text: Circa 24 ore dall'impasto. Cuoci una pizza alla volta se il forno non offre spazio adeguato.",
+          "afterSnapshot": "- group \"Calendario pizza napoletana con LI.CO.LI.\":\n  - text: GIORNO 1 10:00\n  - strong: Rinfresca il LI.CO.LI.\n  - text: 50 g vecchio + 50 g farina + 50 g acqua. Controlla che arrivi al massimo della crescita. GIORNO 1 18:00\n  - strong: Prepara 503 g d'impasto\n  - text: 170 g acqua + 8 g sale + 25 g LI.CO.LI. + 300 g farina. Impasta 10–15 minuti. GIORNO 1 18:30–20:30\n  - strong: Prima fermentazione\n  - text: Ciotola coperta a 20–22 °C; circa 2 ore di riposo. GIORNO 1 20:30\n  - strong: Staglio in due panetti\n  - text: Circa 251–252 g ciascuno. Copri e mantieni 20–22 °C. GIORNO 2 17:00\n  - strong: Prepara il forno e il condimento\n  - text: Preriscalda secondo la tipologia di forno; taglia e scola il fior di latte. GIORNO 2 18:00\n  - strong: Stendi, condisci e cuoci\n  - text: Circa 24 ore dall'impasto. Cuoci una pizza alla volta se il forno non offre spazio adeguato.",
+          "nameExposed": true,
+          "childrenUnchanged": true
+        }
+      ],
+      "axe": {
+        "violations": [],
+        "incomplete": [],
+        "passes": 1
+      }
+    },
+    {
+      "page": "tangzhong-autolisi-biga-poolish.html",
+      "groups": [
+        {
+          "selector": ".scheda-rapida",
+          "label": "La differenza fondamentale",
+          "sourceRole": "group",
+          "beforeSnapshot": "- strong: Il punto da ricordare\n- paragraph:\n  - strong: \"Diretto, semidiretto e indiretto:\"\n  - text: descrivono come organizzi l’impasto e la fermentazione.\n- paragraph:\n  - strong: \"Tangzhong:\"\n  - text: trattiene acqua e prolunga la morbidezza.\n- paragraph:\n  - strong: \"Autolisi:\"\n  - text: idrata la farina e facilita la lavorazione.\n- paragraph:\n  - strong: \"Biga e poolish:\"\n  - text: fanno fermentare in anticipo una parte della ricetta, sviluppando anche aromi.",
+          "afterSnapshot": "- group \"La differenza fondamentale\":\n  - strong: Il punto da ricordare\n  - paragraph:\n    - strong: \"Diretto, semidiretto e indiretto:\"\n    - text: descrivono come organizzi l’impasto e la fermentazione.\n  - paragraph:\n    - strong: \"Tangzhong:\"\n    - text: trattiene acqua e prolunga la morbidezza.\n  - paragraph:\n    - strong: \"Autolisi:\"\n    - text: idrata la farina e facilita la lavorazione.\n  - paragraph:\n    - strong: \"Biga e poolish:\"\n    - text: fanno fermentare in anticipo una parte della ricetta, sviluppando anche aromi.",
+          "nameExposed": true,
+          "childrenUnchanged": true
+        }
+      ],
+      "axe": {
+        "violations": [],
+        "incomplete": [],
+        "passes": 1
+      }
+    }
+  ],
+  "scope": "Before roles removed only in temporary DOM; after restored. Production files retain group roles.",
+  "finished_at": "2026-12-13T08:37:41.844Z",
+  "status": "PASS"
+}

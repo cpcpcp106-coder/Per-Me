@@ -1,0 +1,87 @@
+{
+  "checked_at": "2026-12-13T08:38:41.774Z",
+  "scope": "Campione di stili calcolati, albero di accessibilità, hover/focus e scorrimento da tastiera; nessuna attivazione dei contatori",
+  "table": {
+    "role": "region",
+    "tabindex": "0",
+    "label": "Tabella dei valori glicemici, scorrevole orizzontalmente",
+    "before": {
+      "left": 0,
+      "width": 318,
+      "scrollWidth": 550
+    },
+    "accessibility": "- region \"Tabella dei valori glicemici, scorrevole orizzontalmente\":\n  - table:\n    - rowgroup:\n      - row \"Situazione Indicazione generale Come interpretarla\":\n        - columnheader \"Situazione\"\n        - columnheader \"Indicazione generale\"\n        - columnheader \"Come interpretarla\"\n    - rowgroup:\n      - row \"Soglia d'allerta per ipoglicemia Glicemia inferiore a 70 mg/dL Richiede attenzione e trattamento appropriato nel soggetto vigile e in grado di deglutire, secondo il piano ricevuto.\":\n        - rowheader \"Soglia d'allerta per ipoglicemia\"\n        - cell \"Glicemia inferiore a 70 mg/dL\":\n          - strong: Glicemia inferiore a 70 mg/dL\n        - cell \"Richiede attenzione e trattamento appropriato nel soggetto vigile e in grado di deglutire, secondo il piano ricevuto.\"\n      - 'row \"Ipoglicemia clinicamente significativa Glicemia inferiore a 54 mg/dL Situazione più seria: intervenire immediatamente e rivalutare rischio e terapia con i curanti.\"':\n        - rowheader \"Ipoglicemia clinicamente significativa\"\n        - cell \"Glicemia inferiore a 54 mg/dL\":\n          - strong: Glicemia inferiore a 54 mg/dL\n        - 'cell \"Situazione più seria: intervenire immediatamente e rivalutare rischio e terapia con i curanti.\"'\n      - row \"Ipoglicemia grave Alterazione mentale o fisica che richiede aiuto di un'altra persona Definita dalla necessità di assistenza, anche senza conoscere il numero della glicemia. Può richiedere soccorsi e glucagone.\":\n        - rowheader \"Ipoglicemia grave\"\n        - cell \"Alterazione mentale o fisica che richiede aiuto di un'altra persona\":\n          - strong: Alterazione mentale o fisica che richiede aiuto di un'altra persona\n        - cell \"Definita dalla necessità di assistenza, anche senza conoscere il numero della glicemia. Può richiedere soccorsi e glucagone.\":\n          - text: Definita dalla necessità di assistenza,\n          - strong: anche senza conoscere il numero della glicemia\n          - text: . Può richiedere soccorsi e glucagone.\n      - row \"Intervallo CGM comune in molti adulti 70–180 mg/dL È un riferimento per discutere il tempo nell'intervallo, non un obiettivo universale individuale.\":\n        - rowheader \"Intervallo CGM comune in molti adulti\"\n        - cell \"70–180 mg/dL\":\n          - strong: 70–180 mg/dL\n        - cell \"È un riferimento per discutere il tempo nell'intervallo, non un obiettivo universale individuale.\"",
+    "afterKeyboard": {
+      "left": 232,
+      "width": 318,
+      "scrollWidth": 550
+    },
+    "rightmost": {
+      "left": 232,
+      "regionRight": 354,
+      "lastColumnRight": 353.5,
+      "lastColumnText": "Richiede attenzione e trattamento appropriato nel soggetto vigile e in grado di deglutire, secondo il piano ricevuto.",
+      "documentWidth": 390,
+      "documentScroll": 390
+    }
+  },
+  "stars": {
+    "names": [
+      "- 'button \"Aggiungi un clic: 1 stella\"': ★",
+      "- 'button \"Aggiungi un clic: 2 stelle\"': ★",
+      "- 'button \"Aggiungi un clic: 3 stelle\"': ★",
+      "- 'button \"Aggiungi un clic: 4 stelle\"': ★",
+      "- 'button \"Aggiungi un clic: 5 stelle\"': ★"
+    ],
+    "normal": {
+      "color": "rgb(118, 80, 18)",
+      "background": "rgb(255, 255, 255)",
+      "outline": "rgb(118, 80, 18)",
+      "outlineWidth": "3px",
+      "fontSize": "26.35px",
+      "whiteSpace": "normal"
+    },
+    "hover": {
+      "color": "rgb(98, 64, 6)",
+      "background": "rgb(255, 240, 188)",
+      "outline": "rgb(98, 64, 6)",
+      "outlineWidth": "3px",
+      "fontSize": "26.35px",
+      "whiteSpace": "normal"
+    },
+    "focus": {
+      "color": "rgb(98, 64, 6)",
+      "background": "rgb(255, 240, 188)",
+      "outline": "rgb(39, 93, 69)",
+      "outlineWidth": "4px",
+      "fontSize": "26.35px",
+      "whiteSpace": "normal"
+    }
+  },
+  "header": "- banner:\n  - link \"Per Me\":\n    - /url: ./\n  - navigation \"Navigazione principale\":\n    - link \"Home\":\n      - /url: ./\n    - link \"Rubriche\":\n      - /url: ./#rubriche\n    - link \"Modelli e strumenti\":\n      - /url: modelli-e-strumenti.html\n    - link \"Il metodo\":\n      - /url: metodo.html\n    - link \"Il progetto\":\n      - /url: chi-siamo.html\n  - paragraph: Segui le novità di Per Me\n  - navigation \"Per Me sui social\":\n    - link \"Per Me su Facebook\":\n      - /url: https://www.facebook.com/PerMeGuide/\n      - text: Facebook\n    - link \"Per Me su Instagram\":\n      - /url: https://www.instagram.com/permeguide/\n      - text: Instagram\n    - link \"Canale WhatsApp\":\n      - /url: https://whatsapp.com/channel/0029VbDxWTg4dTnMxrqamP3J\n    - link \"Per Me su Pinterest\":\n      - /url: https://it.pinterest.com/permeguide/\n      - text: Pinterest\n    - link \"Per Me su YouTube\":\n      - /url: https://www.youtube.com/channel/UCGFgsGZim9m740jTrlQeanw\n      - text: YouTube",
+  "procedure": {
+    "pseudo": {
+      "textColor": "rgb(57, 47, 42)",
+      "background": "rgb(247, 250, 247)",
+      "pseudoColor": "rgb(255, 255, 255)",
+      "pseudoBackground": "rgb(37, 75, 56)",
+      "pseudoContent": "counter(passaggio)",
+      "font": "18.19px",
+      "height": "30px"
+    },
+    "sampleText": "Metti la ciotola sulla bilancia e premi tara per azzerarla. Versa 200 g di farina tipo 0."
+  },
+  "homeArrow": {
+    "style": {
+      "color": "rgb(255, 255, 255)",
+      "background": "rgba(0, 0, 0, 0)",
+      "outline": "rgb(255, 255, 255)",
+      "outlineWidth": "3px",
+      "fontSize": "18.53px",
+      "whiteSpace": "normal"
+    },
+    "accessibleLink": "- link \"Prova le guide\":\n  - /url: prova-lettori.html"
+  },
+  "finished_at": "2026-12-13T08:38:43.638Z",
+  "status": "PASS"
+}
