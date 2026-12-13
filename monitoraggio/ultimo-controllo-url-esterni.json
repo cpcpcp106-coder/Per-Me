@@ -1,13 +1,13 @@
 {
-  "date_utc": "2026-12-13T15:42:07.890026+00:00",
+  "date_utc": "2026-12-13T15:56:47.073639+00:00",
   "scope": {
     "pages": 229,
     "unique_external_urls": 1304,
     "occurrences": 4007
   },
   "counts": {
-    "raggiungibile": 1117,
-    "non_verificato_trasporto": 43,
+    "raggiungibile": 1110,
+    "non_verificato_trasporto": 50,
     "bloccato_o_riservato": 143,
     "errore_http": 1
   },
@@ -133,8 +133,9 @@
     },
     {
       "url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
       "pages": [
         "relazioni-cultura-tempo-libero.html"
       ]
@@ -2896,7 +2897,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S724682150:1797176464328185",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1494525828:1797177337270409",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -5145,9 +5146,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/-/aggiornamento-scheda-multifarmaco-di-monitoraggio-semplificato-intravitreali-anti-vegf_eydenzelt",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/-/aggiornamento-scheda-multifarmaco-di-monitoraggio-semplificato-intravitreali-anti-vegf_eydenzelt",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-09-retinopatia-edema-maculare-vista.html"
       ]
@@ -5162,9 +5162,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/-/metoclopramide-il-chmp-conferma-restrizioni-d-uso",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/-/metoclopramide-il-chmp-conferma-restrizioni-d-uso",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html",
         "diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html"
@@ -5172,9 +5171,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
@@ -5183,9 +5181,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/1810048/2023.10.25_NII_Creon-Creonipe_IT.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/documents/20142/1810048/2023.10.25_NII_Creon-Creonipe_IT.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html",
         "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html"
@@ -5193,9 +5190,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/2694929/Comunicato_AIFA_4-2025.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/documents/20142/2694929/Comunicato_AIFA_4-2025.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html",
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html"
@@ -5203,9 +5199,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/516919/nii_pioglitazone.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/documents/20142/516919/nii_pioglitazone.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html",
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html"
@@ -5213,9 +5208,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/en/-/chiusura-registro-di-monitoraggio-xiapex",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/en/-/chiusura-registro-di-monitoraggio-xiapex",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -5223,9 +5217,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/it/note-aifa",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/it/note-aifa",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html"
@@ -5233,9 +5226,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/moduli-segnalazione-reazioni-avverse",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/moduli-segnalazione-reazioni-avverse",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html"
@@ -5243,9 +5235,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-100",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/nota-100",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
@@ -5258,9 +5249,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-79",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/nota-79",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html",
         "diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html"
@@ -5268,9 +5258,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-98",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/nota-98",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-09-retinopatia-edema-maculare-vista.html",
         "diabete-guida-09-retinopatia-edema-maculare-vista.html"
@@ -7017,7 +7006,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=dbeebbc5-89de-4985-8989-81d1fe05ebcb&ssb=38377274734&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=b98da184-ch6v-45ca-b303-ced2b36cbf47&ssk=botmanager_support@radware.com&ssm=15250508480568209101162351830854&ssn=41a80dd93ce1c7680e943e35b9d67dbe88820b4ebc91-6a5f-42fc-b24db3&sso=6059765c-9eba4bbd5abbfef132faba6aeffc02f49c1259e1ec48a99c&ssp=67210282211797195538179711884748379&ssq=79808187651220805181076512173144331445222&ssr=MjAuMTIwLjE4My4xOTQ=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZjU3MmY4YzEtMmZjOS00ZDVhLTkzZWItYmM0MTk5YjZiMDhkMS0xNzk3MTc2NTEyNTk1MC0wMTFhMDM0NmEzYzM0OTlhMTBkMTAiLCJfX3V6bWYiOiI3ZjkwMDAwYjRlYmM5MS02YTVmLTQyZmMtYjY1Yy05ZWJhNGJiZDVhYmIxLTE3OTcxNzY1MTI1OTUwLTAwNTFkNzZhYWRmMDkyNmVlNWIxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=89dedabe-8aa9-48b7-8c09-ec569b6f47b8&ssb=51822244911&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=b833090c-ch6v-4c20-906c-8eb08c7695f3&ssk=botmanager_support@radware.com&ssm=37870132837548850103101819364729&ssn=c554859ef06d9f5a40feeacf3f9474f9c8e57f8a0e1e-c9a8-4d13-84f37a&sso=3652e2d8-d8486878226c917ff1e56672e74bc7e770d2eb319e85b380&ssp=89454279121797124992179719168210927&ssq=77127607739285036440477392639067267939467&ssr=MTcyLjEzMi40NC44NQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwODgxNGYwNTItNmVmNC00ZWIxLTllYzctYmJkOTEwOWRiM2UzMS0xNzk3MTc3MzkyNDMxMC0wMTE5YWY4YmUyZmJlNzc5ZDI1MTAiLCJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDdmOGEwZTFlLWM5YTgtNGQxMy04MmQ4LWQ4NDg2ODc4MjI2YzEtMTc5NzE3NzM5MjQzMTAtMDA1MWU2ZDZhYTUyNGViZjVkNzEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -7565,7 +7554,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=e64e8090-e581-47c9-9682-6668b2a840bf&ssb=54169226249&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=684aa1e6-dcxq-4052-80c0-39ad91d18ead&ssk=botmanager_support@radware.com&ssm=97858739639102360105224803227157&ssn=840505334097e00910bbd47dbdaf07d7357a7076ae3f-b147-4361-9816fb&sso=84ad4678-667e0c80b989afeb40992d58de13cbec2c15f3048f0ace60&ssp=62110337481797195022179714372363915&ssq=33659717649032605854976490329127146551245&ssr=MjAuMTIwLjE4My4xOTQ=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDcwNzZhZTNmLWIxNDctNDM2MS05Njc4LTY2N2UwYzgwYjk4OTEtMTc5NzE3NjQ5MDUzMTAtMDA1YTBlYjgwZjkyOGI4NmMyMjEwIiwidXpteCI6IjdmYzAwMDNlYmNhYmQ1LTM5NjItNGY5NC05MjdkLTAxYWZhZDY1YTUxMDEtMTc5NzE3NjQ5MDUzMTAtMDExMGRlNjU5ODI5OWY5MTA2ODEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=9a835ce3-ed1b-42a7-ab64-360ab74bafc1&ssb=44481291703&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=7f96fa07-dcxq-41d8-89c7-abc160ebae25&ssk=botmanager_support@radware.com&ssm=91690021686181491102377921773565&ssn=435f4dabcf6677d185056b7b1f000fc8d9f6a614bb86-ec63-4361-b3d748&sso=a84ed522-a850138742881ff0dcd8941672b0443ee7f971fb6b966f1e&ssp=18495436461797192791179710924053386&ssq=36370227737061264082977370156529695014484&ssr=MTcyLjEzMi40NC44NQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBhNjE0YmI4Ni1lYzYzLTQzNjEtYjUyMi1hODUwMTM4NzQyODgxLTE3OTcxNzczNzA5MzAwLTAwNWU4MzM4OTYwNjg5MjgxZjkxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGRjM2NiYjg2LTEzZjAtNGQ4Mi05MDdhLTg0MjNhOTQ1NzZlNjEtMTc5NzE3NzM3MDkzMDAtMDExOWJmMDM0ZDBhZmNkYzBjNDEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8562,16 +8551,18 @@
     },
     {
       "url": "https://www.gdf.gov.it/it/gdf-comunica/notizie-ed-eventi/comunicati-stampa/anno-2026/maggio/truffe-online-e-carte-di-credito-clonate",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gdf.gov.it/it/gdf-comunica/notizie-ed-eventi/comunicati-stampa/anno-2026/maggio/truffe-online-e-carte-di-credito-clonate",
       "pages": [
         "truffe-case-vacanza-inesistenti.html"
       ]
     },
     {
       "url": "https://www.gdf.gov.it/it/gdf-comunica/notizie-ed-eventi/comunicati-stampa/anno-2026/novembre/maxi-truffa-da-37-milioni-di-euro-su-investimenti-e-criptovalute",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gdf.gov.it/it/gdf-comunica/notizie-ed-eventi/comunicati-stampa/anno-2026/novembre/maxi-truffa-da-37-milioni-di-euro-su-investimenti-e-criptovalute",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -10966,8 +10957,9 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
@@ -10975,8 +10967,9 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-terapia-diabete-tipo2",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.iss.it/-/snlg-terapia-diabete-tipo2",
       "pages": [
         "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
