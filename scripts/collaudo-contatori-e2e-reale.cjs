@@ -163,6 +163,8 @@ async function visit(source,medium,detail){
    for(const [k,v] of [['nome','Ingrediente QA'],['prezzo','1'],['quantita','50'],['confezione','100']])
     await p.locator('#righe [data-key='+k+']').first().fill(v);
    await p.locator('#porzioni').fill('1');
+   await p.locator('#fonte-prezzi').fill('Dati inventati QA');
+   await p.locator('#data-prezzi').fill('2026-12-13');
    await p.locator('#f button[type=submit]').click();await waitCount('spesa-calcolo-valido');
   });
   // Cinque voti da interfaccia su una guida di collaudo virtuale; conferma in classifica.
