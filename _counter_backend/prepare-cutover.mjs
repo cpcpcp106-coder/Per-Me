@@ -66,6 +66,7 @@ for(const p of ['app/sw.js','contatori-personali/sw.js']){
  let sw=read(p);
  sw=sw.replace(/const CACHE='[^']+'/,"const CACHE='"+(p==='app/sw.js'?'perme-reader-':'perme-contatori-shell-')+version+"'");
  if(p==='app/sw.js')sw=sw.replace(/\b(analytics|gradimento)\.js\?v=[^'"]+/g,'$1.js?v='+version);
+ if(p==='app/sw.js')sw=patch(sw,"const assets=[...SHELL,MENU,...MENU_ASSETS,...GUIDE_ASSETS].map(asset=>new Request(asset,{cache:'reload'}));","const assets=[...new Set([...SHELL,MENU,...MENU_ASSETS,...GUIDE_ASSETS])].map(asset=>new Request(asset,{cache:'reload'}));");
  put(p,sw);
 }
 put('RELEASE-NOT-DEPLOYED.txt','Candidato '+mode+'. Non pubblicare prima dei controlli e dell’attivazione coordinata. Nessun dato storico incluso o sommato.\n');
