@@ -1,0 +1,65 @@
+name: Per Me - Prototipo contatori protetti
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '_counter_backend/**'
+      - '.github/workflows/test-counter-backend.yml'
+  workflow_dispatch:
+    inputs:
+      full_snapshot:
+        description: 'Esporta tutte le serie, comprese le stelle (sola lettura)'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  prototype:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test _counter_backend/worker.test.mjs _counter_backend/client.test.mjs
+      - name: Controllo compilazione Worker, senza autenticazione o deploy
+        run: |
+          cd _counter_backend
+          sed 's/SOSTITUIRE_CON_ID_STAGING/00000000-0000-4000-8000-000000000001/' wrangler.example.jsonc > wrangler.qa.jsonc
+          npx --yes wrangler@4.36.0 deploy --dry-run --config wrangler.qa.jsonc --outdir /tmp/perme-worker-build
+      - name: Prova HTTP con D1 e Worker locali
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          cd _counter_backend
+          npx --yes wrangler@4.36.0 d1 execute DB --local --file schema.sql --config wrangler.qa.jsonc --persist-to /tmp/perme-d1-local
+          npx --yes wrangler@4.36.0 dev --local --ip 127.0.0.1 --port 8789 --config wrangler.qa.jsonc --persist-to /tmp/perme-d1-local > /tmp/perme-worker-local.log 2>&1 &
+          PID=$!
+          trap 'kill "$PID" 2>/dev/null || true; cat /tmp/perme-worker-local.log' EXIT
+          node local-smoke.mjs
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Copia in sola lettura
+        env:
+          PERME_SNAPSHOT_FILE: ${{ runner.temp }}/perme-contatori-snapshot.json
+          FULL: ${{ inputs.full_snapshot }}
+        run: |
+          if [ "$FULL" = "true" ]; then
+            node _counter_backend/snapshot.mjs --all
+          else
+            node _counter_backend/snapshot.mjs
+          fi
+          sha256sum "$PERME_SNAPSHOT_FILE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: contatori-storici-snapshot
+          path: ${{ runner.temp }}/perme-contatori-snapshot.json
+          retention-days: 30
