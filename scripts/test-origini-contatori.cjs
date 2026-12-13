@@ -96,17 +96,16 @@ test('Ritorno online: una sola visita Pinterest e una sola provenienza',()=>{
  assert.equal(result.hits.length,1);assert.equal(result.hits[0].source,'pinterest');
 });
 
-test('I pannelli leggono la stessa chiave Pinterest e non incrementano i contatori',()=>{
+const baseline=JSON.parse(fs.readFileSync(path.join(__dirname,'..','_counter_backend/history/cumulative-baseline-20261213.json'),'utf8')).baseline;
+
+test('Entrambi i pannelli espongono una sola voce per metrica, senza scritture',()=>{
  for(const file of ['contatori-personali/index.html','contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html']){
   const html=fs.readFileSync(path.join(__dirname,'..',file),'utf8');
-  assert.match(html,/id="pinterest"/);
-  assert.match(html,/perme-origine-pinterest-dal-20261122-43bcc26da793/);
-  assert.match(html,/perme-instagram-profilo-dal-20261211-43bcc26da793/);
-  assert.match(html,/perme-instagram-storia-dal-20261211-43bcc26da793/);
-  assert.doesNotMatch(html,/api\/v1\/hit\//);
+  assert.deepEqual(JSON.parse(html.match(/const historyCounts=(\{[^\n]*\});/)[1]),baseline);
+  for(const id of Object.keys(baseline))assert.equal([...html.matchAll(/<output id="([^"]+)"/g)].filter(m=>m[1]===id).length,1,id);
+  assert.match(html,/\/v1\/counts/);assert.doesNotMatch(html,/\/v1\/events|api\/v1\/hit\//);
  }
 });
-
 test('Solo memoria di sessione: nuova apertura dopo 30 minuti, poi nessun doppione',()=>{
  const options={sessionOnly:true,query:'?utm_source=instagram&utm_medium=story'};
  const first=simulate({...options,last:Date.now()-31*60000});

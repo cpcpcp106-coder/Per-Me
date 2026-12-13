@@ -1,5 +1,5 @@
 /* Gradimento Per Me: solo numeri aggregati di clic, senza dati dei visitatori salvati nel sito.
- * Servizio esterno (v2): countapi.mileshilliard.com. Può ricevere dati tecnici HTTP.
+ * Contatori cumulativi: storico archiviato + Cloudflare D1. Il fornitore può ricevere dati tecnici HTTP.
  */
 (()=>{'use strict';
 const root=new URL('./',document.currentScript.src);
@@ -54,86 +54,27 @@ async function d1Counts(metrics){
   return counts;
 }
 
-const api='https://countapi.mileshilliard.com/api/v1/';
-const historical=location.pathname.endsWith('/gradimento.html')&&new URL(location.href).searchParams.get('serie')==='storico';
+const historicalVotes={"stelle:debiti-guida-09-a-chi-rivolgersi.html:5":1};
 const newCache=new Map();
 const stars=[1,2,3,4,5];
 const css=document.createElement('link');css.rel='stylesheet';css.href=new URL('gradimento.css?v=5-20261210-canale',root).href;document.head.append(css);
 const valid=p=>/^[a-z0-9-]+\.html$/.test(p)&&p!=='gradimento.html';
-const key=p=>p.replace(/\.html$/,'');
 const action=n=>'perme-stelle-'+n;
-let blockedUntil=0;
+const blockedUntil=0;
+const cumulative=(k,n)=>{const total=n+(historicalVotes[k]??0);if(!Number.isSafeInteger(total)||total<0)throw Error('Conteggio non valido');return total;};
 async function counter(actionName,p,readOnly){
- // Solo 5 contatori numerici per articolo; nessuna informazione sull'utente.
  if(!/^perme-stelle-[1-5]$/.test(actionName)||!valid(p))throw Error('Contatore non valido');
- if(Date.now()<blockedUntil)throw Error('Servizio temporaneamente limitato');
- if(!historical){
-  const n=Number(actionName.slice(-1)),metric='stelle:'+p+':'+n;
-  if(readOnly){
-   if(newCache.has(metric))return newCache.get(metric);
-   return (await d1Counts([metric]))[metric];
-  }
-  await d1Send({id:d1Id(),type:'rating',article:p,stars:n});
-  try{return (await d1Counts([metric]))[metric];}catch(_){return null;}
- }
- if(!readOnly)throw Error('La serie precedente è di sola lettura');
- const counterKey='perme-20261015-'+actionName+'-'+key(p);
- const endpoint=api+(readOnly?'get/':'hit/')+encodeURIComponent(counterKey);
- const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
- try{
-  const response=await fetch(endpoint,{
-   method:'GET',mode:'cors',credentials:'omit',cache:'no-store',
-   referrerPolicy:'no-referrer',signal:controller.signal
-  });
-  if(response.status===429){
-   const raw=response.headers.get('Retry-After');
-   const seconds=raw&&/^\d+$/.test(raw)?Number(raw)*1000:Date.parse(raw||'')-Date.now();
-   blockedUntil=Math.max(blockedUntil,Date.now()+(Number.isFinite(seconds)&&seconds>0?seconds:60000));
-   throw Error('Servizio temporaneamente limitato');
-  }
-  if(readOnly&&response.status===404){
-   const missing=await response.json();
-   if(missing?.error==='Key not found')return null;
-   throw Error('Risposta 404 inattesa');
-  }
-  if(!response.ok)throw Error('Servizio di voto HTTP '+response.status);
-  const data=await response.json(),raw=data?.value;
-  if((data?.key!==undefined&&data.key!==counterKey)||data?.error||
-     !(typeof raw==='number'||(typeof raw==='string'&&/^\d+$/.test(raw))))
-    throw Error('Risposta non valida');
-  const n=Number(raw);
-  if(!Number.isSafeInteger(n)||n<(readOnly?0:1))throw Error('Valore del contatore non valido');
-  return n;
- }finally{clearTimeout(timer)}
+ const n=Number(actionName.slice(-1)),metric='stelle:'+p+':'+n;
+ if(!readOnly)await d1Send({id:d1Id(),type:'rating',article:p,stars:n});
+ try{return cumulative(metric,(await d1Counts([metric]))[metric]);}catch(e){if(readOnly)throw e;return null;}
 }
-// Un unico avvio ogni 110 ms per pagina, anche dopo una pausa o una scheda sospesa.
-let nextRead=0;
 async function detail(p){
- if(!historical){
-  const keys=stars.map(n=>'stelle:'+p+':'+n);
-  const c=keys.map(k=>newCache.get(k));
-  if(c.some(n=>!Number.isSafeInteger(n)))return {errors:5,complete:false,known:0,missing:0,total:0,starTotal:0,mean:null};
-  const total=c.reduce((a,b)=>a+b,0),starTotal=c.reduce((a,b,i)=>a+b*(i+1),0);
-  if(!Number.isSafeInteger(total)||!Number.isSafeInteger(starTotal))return {error:true,errors:5,complete:false};
-  return {total,starTotal,missing:0,errors:0,complete:true,known:5,mean:total?starTotal/total:null};
- }
- const reads=[];
- for(const n of stars){
-  while(performance.now()<nextRead)
-   await new Promise(resolve=>setTimeout(resolve,Math.ceil(nextRead-performance.now())));
-  nextRead=performance.now()+110;
-  reads.push(counter(action(n),p,true).catch(()=>undefined));
- }
- const counts=await Promise.all(reads);
- const available=counts.filter(Number.isSafeInteger);
- const total=available.reduce((a,b)=>a+b,0);
- const starTotal=counts.reduce((a,b,i)=>a+(b??0)*(i+1),0);
- if(!Number.isSafeInteger(starTotal))return {error:true};
- const missing=counts.filter(n=>n===null).length;
- const errors=counts.length-available.length-missing;
- const complete=available.length===stars.length;
- return {total,starTotal,missing,errors,complete,known:available.length,
-  mean:complete&&total?starTotal/total:null};
+ const keys=stars.map(n=>'stelle:'+p+':'+n);
+ const c=keys.map(k=>newCache.get(k));
+ if(c.some(n=>!Number.isSafeInteger(n)))return {errors:5,complete:false,known:0,missing:0,total:0,starTotal:0,mean:null};
+ const total=c.reduce((a,b)=>a+b,0),starTotal=c.reduce((a,b,i)=>a+b*(i+1),0);
+ if(!Number.isSafeInteger(total)||!Number.isSafeInteger(starTotal))return {error:true,errors:5,complete:false};
+ return {total,starTotal,missing:0,errors:0,complete:true,known:5,mean:total?starTotal/total:null};
 }
 function mount(host,p){
  if(!host||!valid(p))return;
@@ -182,13 +123,7 @@ async function ranking(){
  }catch(_){report('Non riesco a caricare gli articoli. Controlla la connessione.');return}
  if(!rows.length){report('Nessun articolo disponibile.');return}
  const intro=document.querySelector('.ranking-intro');
- if(intro){
-  intro.textContent=historical?'Serie precedente, consultata presso il vecchio fornitore. I dati non vengono sommati alla nuova serie.':'Nuova serie Cloudflare: totale delle stelle, poi media. Gli articoli senza voti non sono in classifica.';
-  const link=document.createElement('a');
-  link.href=historical?'gradimento.html':'gradimento.html?serie=storico';
-  link.textContent=historical?'Apri la nuova classifica':'Consulta la classifica precedente';
-  link.style.display='block';link.style.minHeight='48px';intro.append(document.createElement('br'),link);
- }
+ if(intro)intro.textContent='Classifica unica dei voti documentati: comprende lo storico recuperato e i nuovi voti. Gli articoli senza voti documentati non compaiono.';
  const button=document.querySelector('[data-gradimento-avvia]');
  if(!button){report('Ricarica la pagina per usare la nuova classifica.');return}
  const completeList=document.createElement('ol'),partialList=document.createElement('ul');
@@ -227,7 +162,7 @@ async function ranking(){
   else{sorted.splice(index,0,row);list.insertBefore(li,list.children[index])}
  }
  let done=0,running=false,paused=false,failed=false;
- const progress=()=>historical?done+' di '+rows.length+' articoli verificati. Dati completi per '+sorted.length+', incompleti per '+(done-sorted.length)+'.':done+' di '+rows.length+' articoli verificati. Articoli con voti: '+sorted.length+'.';
+ const progress=()=>done+' di '+rows.length+' articoli verificati. Articoli con voti: '+sorted.length+'.';
  report(rows.length+' articoli. Puoi leggere i primi risultati mentre il controllo prosegue.');
  button.hidden=false;
  button.addEventListener('click',async()=>{
@@ -243,16 +178,16 @@ async function ranking(){
   try{
    while(done<rows.length&&!paused){
     const entry=rows[done];
-    if(!historical&&!newCache.has('stelle:'+entry.path+':1')){
+    if(!newCache.has('stelle:'+entry.path+':1')){
       const keys=rows.slice(done,done+10).flatMap(r=>stars.map(n=>'stelle:'+r.path+':'+n));
-      try{const counts=await d1Counts(keys);for(const k of keys)newCache.set(k,counts[k]);}
+      try{const counts=await d1Counts(keys);for(const k of keys)newCache.set(k,cumulative(k,counts[k]));}
       catch(_){paused=failed=true;break;}
     }
     const row={...entry,...await detail(entry.path)};
     // Una lettura fallita per l'intero articolo non deve farlo saltare.
     // Riprendendo si rilegge lo stesso articolo, senza incrementare alcun contatore.
     if(row.errors===5||!navigator.onLine||Date.now()<blockedUntil){paused=failed=true;break;}
-    if(historical||row.total>0)add(row);done++;
+    if(row.total>0)add(row);done++;
     if(done===1||done%5===0)report('Controllo in corso. '+progress());
    }
   }finally{
