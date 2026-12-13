@@ -89,6 +89,7 @@ rating=rating.slice(0,i)+" if(intro)intro.textContent='Classifica unica dei voti
 rating=rating.replace(/const progress=\(\)=>historical\?[\s\S]*?:done\+' di '\+rows.length\+' articoli verificati. Articoli con voti: '\+sorted.length\+'\.';/,"const progress=()=>done+' di '+rows.length+' articoli verificati. Articoli con voti: '+sorted.length+'.';");
 rating=rating.replace("if(!historical&&!newCache.has(","if(!newCache.has(").replace("newCache.set(k,counts[k])","newCache.set(k,cumulative(k,counts[k]))").replace("if(historical||row.total>0)","if(row.total>0)");
 assert.ok(!/\bhistorical\b/.test(rating));
+rating=rating.replace('Servizio esterno (v2): countapi.mileshilliard.com. Può ricevere dati tecnici HTTP.','Contatori cumulativi: storico archiviato + Cloudflare D1. Il fornitore può ricevere dati tecnici HTTP.');
 write('gradimento.js',rating);
 let ranking=read('gradimento.html');
 ranking=ranking.replace('Per la serie nuova, uno zero confermato indica che non risultano voti in quella categoria; un errore di lettura non equivale a zero. Nella serie precedente, un contatore assente resta non disponibile e il subtotale comprende soltanto i dati disponibili. La media si calcola solo con cinque conteggi disponibili e almeno un clic. Le due serie non sono sommate.','La classifica comprende tutti i voti documentati: quelli recuperati dallo storico e quelli del nuovo sistema. Una serie storica assente non viene inventata. La media è calcolata sui voti documentati; un errore di lettura non equivale a zero.');
