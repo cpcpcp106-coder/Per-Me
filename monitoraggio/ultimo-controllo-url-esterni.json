@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-13T07:43:32.261217+00:00",
+  "date_utc": "2026-12-13T09:22:50.398373+00:00",
   "scope": {
     "pages": 229,
-    "unique_external_urls": 1292,
-    "occurrences": 3992
+    "unique_external_urls": 1304,
+    "occurrences": 4007
   },
   "counts": {
-    "raggiungibile": 1108,
+    "raggiungibile": 1119,
     "bloccato_o_riservato": 144,
-    "non_verificato_trasporto": 39,
+    "non_verificato_trasporto": 40,
     "errore_http": 1
   },
   "results": [
@@ -1521,7 +1521,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -1530,7 +1530,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "pages": [
         "pizza-napoletana-con-licoli.html",
@@ -1540,7 +1540,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "pages": [
         "pizza-napoletana-con-licoli.html"
@@ -2897,7 +2897,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1494525828:1797147755275645",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S137658731:1797153724418038",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3581,6 +3581,15 @@
       ]
     },
     {
+      "url": "https://servizi2.inps.it/servizi/Bussola/VisualizzaDoc.aspx?sVirtualURL=%2FCircolari%2FCircolare+numero+18+del+01-02-2022.htm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://servizi2.inps.it/servizi/Bussola/VisualizzaDoc.aspx?sVirtualURL=%2FCircolari%2FCircolare+numero+18+del+01-02-2022.htm",
+      "pages": [
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
+      ]
+    },
+    {
       "url": "https://servizi2.inps.it/servizi/Bussola/VisualizzaDoc.aspx?sVirtualURL=%2FCircolari%2FCircolare+numero+253+del+9-10-1993.htm",
       "status": "raggiungibile",
       "http": 200,
@@ -3614,6 +3623,15 @@
       "final_url": "https://servizi2.inps.it/servizi/Bussola/VisualizzaDoc.aspx?sVirtualURL=%2FCircolari%2FCircolare+numero+71+del+11-04-2017.htm",
       "pages": [
         "pensione-cumulo-organizzazioni-internazionali.html"
+      ]
+    },
+    {
+      "url": "https://servizi2.inps.it/servizi/Bussola/VisualizzaDoc.aspx?sVirtualURL=%2FMessaggi%2FMessaggio+numero+1822+del+30-04-2020.htm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://servizi2.inps.it/servizi/Bussola/VisualizzaDoc.aspx?sVirtualURL=%2FMessaggi%2FMessaggio+numero+1822+del+30-04-2020.htm",
+      "pages": [
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
@@ -7001,7 +7019,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=fd5ccb2c-52c2-491a-b703-8a005496c1c3&ssb=34579213225&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=d596ae92-ch6v-4eb1-9bc1-a17b17626185&ssk=botmanager_support@radware.com&ssm=83699386201443252108986337480109&ssn=d28ea8db90052158c77b1fdf1ef0cf029b1179663c36-41fc-4fa9-a12c5c&sso=91be892a-b37437cd1ac73c73bb572d2a8b1e992940d948c968164e34&ssp=98015553401797154704179717332562510&ssq=87296604779802811315247798376384165378065&ssr=NTIuMTQ4LjE4NS4y&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMjE4ZDRkYjEtMTJiMi00ZGFjLWIxMGQtMTVjY2UwOGIwYzBmMS0xNzk3MTQ3Nzk4MzYzMC0wMTE5OTI2OTcxMjA5NDUxMDAxMTAiLCJfX3V6bWYiOiI3ZjkwMDA3OTY2M2MzNi00MWZjLTRmYTktYTkyYS1iMzc0MzdjZDFhYzcxLTE3OTcxNDc3OTgzNjMwLTAwNTJlMzI5ZDJjNTMyNGJkYWIxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=2557d52e-22ff-4813-a533-61f50d338de0&ssb=59661214696&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=6a57468b-ch6v-427d-90de-449eb263a63e&ssk=botmanager_support@radware.com&ssm=19672386395101806107132847631635&ssn=da01fbfe9278be968e4561520347a6d2c0339c2fdf34-8400-4090-99abf8&sso=26040796-e30dbe2368cbbc2eac20928a2797b39a19d50a39636926ab&ssp=52531214321797122868179718234526715&ssq=94571195375856360297253758365934128953051&ssr=MTI4Ljg1LjE5OC4xNTE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMGIxNzZmNTYtMzQ3Yi00OTliLTlkNGEtNTM2ODk5ZWIyMzRkMS0xNzk3MTUzNzU4MDgwMC0wMTE0MWE2NWFiNjE1NmJmYTFiMTAiLCJfX3V6bWYiOiI3ZjkwMDA5YzJmZGYzNC04NDAwLTQwOTAtOTc5Ni1lMzBkYmUyMzY4Y2IxLTE3OTcxNTM3NTgwODAwLTAwNTJiZmU1ZTRiODdlOTZlYjMxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -7549,7 +7567,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=ef9722d5-2f0c-4f80-ab16-64f7ff456481&ssb=96995267044&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=6ad5770c-dcxq-4f1a-af5e-0e3b3fb70bfd&ssk=botmanager_support@radware.com&ssm=40991412529613782101443943579719&ssn=55b8a7760b8341ef539b5789f765441d5b59f9a4cfe0-46b6-42dd-8ec251&sso=efaaf9a9-e0ed74f3750316c64fce5667ba8b5ddb512805561f9ba5b0&ssp=05445073641797177097179717611267832&ssq=10338944778017385390847780614069799238712&ssr=NTIuMTQ4LjE4NS4y&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBmOWE0Y2ZlMC00NmI2LTQyZGQtODlhOS1lMGVkNzRmMzc1MDMxLTE3OTcxNDc3ODA2MjYwLTAwNTE1ZjU0ZTA4YWRhMTM5MzMxMCIsInV6bXgiOiI3ZmMwMDAxY2FhYjIxZi0yNDMwLTRhNGUtYTNmNy02OTVhYmU0MDdhZmMxLTE3OTcxNDc3ODA2MjYwLTAxMTMzY2Q2N2FiNDljZTk2NWQxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=03acda9a-78b6-4d6c-9dd5-8cb5d7798729&ssb=34723273013&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=a4be81fc-dcxq-4edc-ab53-99c5566d9c62&ssk=botmanager_support@radware.com&ssm=78796316115099035107790865161818&ssn=158b69d8d4a4d2bd6f12d58cdfad726719edce74ee51-ee94-4065-b016da&sso=06f0482f-f54421f72eb2abdbc51aa305c85535e1d7f998bdb171450d&ssp=29766907581797109055179718678971325&ssq=68975845374389062725653743994373290370296&ssr=MTI4Ljg1LjE5OC4xNTE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjZTc0ZWU1MS1lZTk0LTQwNjUtYjgyZi1mNTQ0MjFmNzJlYjIxLTE3OTcxNTM3NDM3NTIwLTAwNTg2NTYwOWU0ZWIxNzkwMTkxMCIsInV6bXgiOiI3ZmMwMDAwMmE5ZjZjNy1iZWNkLTRiNTgtOTdiYy04MzJlYTI0MTk1YmUxLTE3OTcxNTM3NDM3NTIwLTAxMWI4ZTQ1YzhjMDcyODc5NTcxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8772,6 +8790,33 @@
       ]
     },
     {
+      "url": "https://www.inail.it/portale/assicurazione/it/Soggetti_tutelati/Lavoratore-Dipendente-Industria-Artigianato-Terziario-Altre-Attivita/infortunio-sul-lavoro/riconoscimento-dell-infortunio-lavoratore-dipendente.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inail.it/portale/assicurazione/it/Soggetti_tutelati/Lavoratore-Dipendente-Industria-Artigianato-Terziario-Altre-Attivita/infortunio-sul-lavoro/riconoscimento-dell-infortunio-lavoratore-dipendente.html",
+      "pages": [
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
+      ]
+    },
+    {
+      "url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/assicurazione/moduli-prestazioni/denuncia-infortunio.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/assicurazione/moduli-prestazioni/denuncia-infortunio.html",
+      "pages": [
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
+      ]
+    },
+    {
+      "url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/prevenzione/comunicazione-di-infortunio.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/prevenzione/comunicazione-di-infortunio.html",
+      "pages": [
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
+      ]
+    },
+    {
       "url": "https://www.indicepa.gov.it/ipa-portale/consultazione/indirizzo-sede/ricerca-ente",
       "status": "raggiungibile",
       "http": 200,
@@ -8906,7 +8951,6 @@
       "pages": [
         "controllare-cedolino-cassa-integrazione-solidarieta.html",
         "controllare-cedolino-cassa-integrazione-solidarieta.html",
-        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html",
         "lavoro-guida-11-naspi-domanda-scadenze.html"
       ]
     },
@@ -9018,6 +9062,15 @@
       "final_url": "https://www.inps.it/content/dam/inps-site/pdf/inpscomunica/2025-3-6_Guida_interattiva_in_6_passi_per_Pensionati_titolari_di_pensioni_di_importo_basso.pdf",
       "pages": [
         "cedolino-pensione-obism-arretrati-verificare-importi.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/content/inps-site/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.55775.estratto-conto-certificativo-ecocert-ed-ecomar-.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/inps-site/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.55775.estratto-conto-certificativo-ecocert-ed-ecomar-.html",
+      "pages": [
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
@@ -9314,6 +9367,7 @@
       "http": 200,
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50593.naspi-indennit-mensile-di-disoccupazione.html",
       "pages": [
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html",
         "lavoro-guida-10-fine-rapporto-documenti-tutele.html",
         "lavoro-guida-11-naspi-domanda-scadenze.html"
       ]
@@ -9594,7 +9648,8 @@
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.consultazione-estratto-conto-contributivo-previdenziale-50119.consultazione-estratto-conto-contributivo-previdenziale.html",
       "pages": [
         "contributi-inps-estratto-conto-pensione-vicina.html",
-        "contributi-inps-estratto-conto-pensione-vicina.html"
+        "contributi-inps-estratto-conto-pensione-vicina.html",
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
@@ -9772,7 +9827,8 @@
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.richiedere-la-rettifica-del-proprio-estratto-conto-contributivo-segnalazione-contributiva--50582.richiedere-la-rettifica-del-proprio-estratto-conto-contributivo-segnalazione-contributiva-.html",
       "pages": [
         "contributi-inps-estratto-conto-pensione-vicina.html",
-        "contributi-inps-estratto-conto-pensione-vicina.html"
+        "contributi-inps-estratto-conto-pensione-vicina.html",
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
@@ -10060,6 +10116,7 @@
       "http": 200,
       "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.06.naspi-nuovo-requisito-contributivo.html",
       "pages": [
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html",
         "lavoro-guida-11-naspi-domanda-scadenze.html"
       ]
     },
@@ -10100,6 +10157,15 @@
         "diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html",
         "diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html",
         "dieta-mediterranea-scientifica.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.01.integrazione-salariale-assegni-disoccupazione-e-fondi-importi-2026.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.01.integrazione-salariale-assegni-disoccupazione-e-fondi-importi-2026.html",
+      "pages": [
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
@@ -10884,6 +10950,24 @@
       ]
     },
     {
+      "url": "https://www.ispettorato.gov.it/servizi-e-modulistica/modalita-di-contestazione-del-licenziamento/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ispettorato.gov.it/servizi-e-modulistica/modalita-di-contestazione-del-licenziamento/",
+      "pages": [
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
+      ]
+    },
+    {
+      "url": "https://www.ispettorato.gov.it/servizi-e-modulistica/per-i-lavoratori/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ispettorato.gov.it/servizi-e-modulistica/per-i-lavoratori/",
+      "pages": [
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
+      ]
+    },
+    {
       "url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
       "status": "non_verificato_trasporto",
       "error": "Remote end closed connection without response",
@@ -11573,9 +11657,8 @@
     },
     {
       "url": "https://www.nhs.uk/conditions/necrotising-fasciitis/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.nhs.uk/conditions/necrotising-fasciitis/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-18-cute-dermopatia-necrobiosi-infezioni.html",
         "diabete-guida-18-cute-dermopatia-necrobiosi-infezioni.html"
@@ -11912,6 +11995,15 @@
       ]
     },
     {
+      "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=28&atto.codiceRedazionale=008G0104&atto.dataPubblicazioneGazzetta=2008-04-30",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=28&atto.codiceRedazionale=008G0104&atto.dataPubblicazioneGazzetta=2008-04-30",
+      "pages": [
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
+      ]
+    },
+    {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=3&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=15G00095&atto.dataPubblicazioneGazzetta=2015-06-24",
       "status": "raggiungibile",
       "http": 200,
@@ -11940,12 +12032,30 @@
       ]
     },
     {
+      "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=003G0240&atto.dataPubblicazioneGazzetta=2003-08-13",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=003G0240&atto.dataPubblicazioneGazzetta=2003-08-13",
+      "pages": [
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
+      ]
+    },
+    {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=003G0303&atto.dataPubblicazioneGazzetta=2003-10-02",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=003G0303&atto.dataPubblicazioneGazzetta=2003-10-02",
       "pages": [
         "inps-prestazione-sospesa-respinta-cosa-fare.html"
+      ]
+    },
+    {
+      "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=008G0104&atto.dataPubblicazioneGazzetta=2008-04-30",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=008G0104&atto.dataPubblicazioneGazzetta=2008-04-30",
+      "pages": [
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
@@ -11957,6 +12067,15 @@
         "aoi-invalidita-civile-differenze.html",
         "assegno-ordinario-invalidita-requisiti-conferma.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html"
+      ]
+    },
+    {
+      "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=15G00160&atto.dataPubblicazioneGazzetta=2015-09-23",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=15G00160&atto.dataPubblicazioneGazzetta=2015-09-23",
+      "pages": [
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
@@ -12163,15 +12282,6 @@
       "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206!vig=",
       "pages": [
         "viaggi-costo-soggiorno-breve.html"
-      ]
-    },
-    {
-      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-09-14;148",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-09-14;148",
-      "pages": [
-        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
