@@ -1,4 +1,4 @@
-const CACHE='perme-contatori-shell-v9-20261212';
+const CACHE='perme-contatori-shell-d1-20261213-v1';
 const PAGE=new URL('./index.html',self.location.href).href;
 const ROOT=new URL('./',self.location.href).href;
 const ASSETS=['./manifest.webmanifest','../app/icon-192.png','../app/icon-512.png','../app/icon-maskable-512.png'].map(path=>new URL(path,self.location.href).href);

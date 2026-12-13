@@ -120,6 +120,107 @@
   <p class="note"><strong>Nuovo periodo di rilevazione:</strong> i conteggi precedenti al cambio di servizio non sono inclusi e non sono ancora recuperabili. Leggere questa pagina non aumenta i valori. I dati sono consultabili presso il fornitore esterno, che può ricevere dati tecnici della connessione.</p>
   <p><a href="metodo.html#privacy">Statistiche e privacy</a></p>
 
+
+<section id="d1-section" aria-labelledby="d1-title" style="border:2px solid #234534;padding:16px;margin:20px 0;border-radius:12px;background:white;color:#173027">
+<h2 id="d1-title">Nuova serie Cloudflare</h2>
+<p>Conteggi della nuova serie, separati da quelli del precedente fornitore. Non sommare le due serie: vecchie copie del sito possono ancora inviare dati al sistema precedente.</p>
+<p id="d1-status" role="status" aria-live="polite">Caricamento…</p>
+<dl id="d1-values" style="font-size:1.15rem;line-height:1.6"></dl>
+<button type="button" id="d1-refresh" style="min-height:56px">Aggiorna nuova serie</button>
+</section>
+<h2 id="old-series-label">Serie precedente — storico</h2>
+<script>
+(()=>{
+'use strict';
+// Inserito dal generatore nei client; endpoint fissato a compilazione.
+const D1_URL = 'https://perme-contatori-produzione.cpcpcp106.workers.dev';
+let d1BlockedUntil = 0;
+function d1Id(){
+  if(!globalThis.crypto?.randomUUID)throw Error('Generatore eventi non disponibile');
+  return Date.now()+':'+crypto.randomUUID();
+}
+async function d1Fetch(path,options){
+  if(Date.now()<d1BlockedUntil)throw Error('Servizio temporaneamente limitato');
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),8000);
+  try{
+    const res=await fetch(D1_URL+path,{...options,signal:controller.signal,credentials:'omit',
+      cache:'no-store',referrerPolicy:'no-referrer',mode:'cors'});
+    if(res.status===429){
+      const seconds=Number(res.headers.get('Retry-After'));
+      d1BlockedUntil=Date.now()+((Number.isFinite(seconds)&&seconds>0)?seconds*1000:60000);
+    }
+    return res;
+  }finally{clearTimeout(timer);}
+}
+async function d1Send(event){
+  const payload=JSON.stringify(event);
+  for(let i=0;i<2;i++){
+    let res;
+    try{
+      res=await d1Fetch('/v1/events',{method:'POST',headers:{'Content-Type':'application/json'},body:payload,keepalive:true});
+    }catch(error){if(i===0&&Date.now()>=d1BlockedUntil)continue;throw error;}
+    if(res.status===503&&i===0)continue;
+    if(!res.ok)throw Error('HTTP '+res.status);
+    const data=await res.json();
+    if(data?.accepted!==true||data.id!==event.id||data.series!=='nuova-v1')throw Error('Ricevuta inattesa');
+    return data;
+  }
+  throw Error('Registrazione non confermata');
+}
+async function d1Counts(metrics){
+  if(!Array.isArray(metrics)||metrics.length>50||new Set(metrics).size!==metrics.length)throw Error('Metriche non valide');
+  const query=metrics.map(k=>'metric='+encodeURIComponent(k)).join('&');
+  const res=await d1Fetch('/v1/counts'+(query?'?'+query:''),{method:'GET'});
+  if(!res.ok)throw Error('HTTP '+res.status);
+  const data=await res.json(),counts=data?.counts;
+  if(data?.series!=='nuova-v1'||!counts||typeof counts!=='object'||Array.isArray(counts)||
+     Object.keys(counts).length!==metrics.length||
+     metrics.some(k=>!Object.hasOwn(counts,k)||!Number.isSafeInteger(counts[k])||counts[k]<0))
+    throw Error('Risposta contatori non valida');
+  return counts;
+}
+
+const metrics=["visite","installazioni","primi-avvii","facebook","instagram","instagram-profilo","instagram-storia","instagram-canale","pinterest","whatsapp","whatsapp-canale","google","altri","sconosciuta","instagram-spesa","instagram-risparmio","instagram-agenti-ai","instagram-agenda","instagram-lettere","instagram-menu","instagram-offline","instagram-aiutami","spesa-calcolo-valido","spesa-calcolo-esempio"];
+
+const first=document.getElementById('visite');
+const parent=first?.closest('section')||first?.parentElement;
+if(parent){
+ const container=parent.parentElement;
+ for(const id of ['d1-section','old-series-label']){
+  const node=document.getElementById(id);
+  if(node&&container)container.insertBefore(node,parent);
+ }
+}
+const list=document.getElementById('d1-values'),status=document.getElementById('d1-status'),button=document.getElementById('d1-refresh');
+const outputs=new Map();
+for(const k of metrics){
+ const old=document.getElementById(k),label=document.createElement('dt'),value=document.createElement('dd');
+ label.textContent=old?.previousElementSibling?.textContent||k;
+ value.textContent='N/D';value.style.cssText='margin:0 0 10px;font-weight:800;font-size:1.35em';
+ value.dataset.metric=k;list.append(label,value);outputs.set(k,value);
+}
+const storageKey='perme-d1-last-confirmed-v1';
+function show(data){for(const k of metrics)outputs.get(k).textContent=data[k].toLocaleString('it-IT');}
+function valid(data){return data&&metrics.every(k=>Object.hasOwn(data,k)&&Number.isSafeInteger(data[k])&&data[k]>=0);}
+let cached;
+try{cached=JSON.parse(localStorage.getItem(storageKey)||'null');if(!valid(cached?.data)||!Number.isFinite(Date.parse(cached.at)))cached=null;}catch(_){}
+if(cached){show(cached.data);status.textContent='Ultima lettura confermata: '+new Date(cached.at).toLocaleString('it-IT');}
+let working=false;
+async function refresh(){
+ if(working)return;working=true;button.disabled=true;
+ try{
+  if(navigator.onLine===false)throw Error('Offline');
+  const data=await d1Counts(metrics),at=new Date().toISOString();
+  show(data);cached={data,at};
+  try{localStorage.setItem(storageKey,JSON.stringify(cached));}catch(_){}
+  status.textContent='Dati aggiornati: '+new Date(at).toLocaleString('it-IT');
+ }catch(_){
+  status.textContent=cached?'Aggiornamento non riuscito. Ultima lettura confermata: '+new Date(cached.at).toLocaleString('it-IT'):'Dati non disponibili. Riprova quando sei online.';
+ }finally{working=false;button.disabled=false;}
+}
+button.addEventListener('click',refresh);window.addEventListener('online',refresh);refresh();
+})();
+</script>
 <script>
 (() => {
   'use strict';

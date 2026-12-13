@@ -1,0 +1,6334 @@
+{
+  "format": 1,
+  "source": "countapi.mileshilliard.com",
+  "startedAt": "2026-12-13T14:38:59.050Z",
+  "finishedAt": "2026-12-13T14:51:20.343Z",
+  "expected": 1054,
+  "sha256Originale": "70a343a5f3584e7d74be4072f8cedc7d06149d0e783538d44c951cd0bed1cc09",
+  "rows": [
+    {
+      "metric": "visite",
+      "status": "letto",
+      "value": 1022,
+      "at": "2026-12-13T14:38:59.301Z"
+    },
+    {
+      "metric": "installazioni",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:00.048Z"
+    },
+    {
+      "metric": "primi-avvii",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:00.781Z"
+    },
+    {
+      "metric": "facebook",
+      "status": "letto",
+      "value": 470,
+      "at": "2026-12-13T14:39:01.576Z"
+    },
+    {
+      "metric": "instagram",
+      "status": "letto",
+      "value": 11,
+      "at": "2026-12-13T14:39:02.302Z"
+    },
+    {
+      "metric": "instagram-profilo",
+      "status": "letto",
+      "value": 5,
+      "at": "2026-12-13T14:39:03.049Z"
+    },
+    {
+      "metric": "instagram-storia",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:03.777Z"
+    },
+    {
+      "metric": "instagram-canale",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:04.525Z"
+    },
+    {
+      "metric": "pinterest",
+      "status": "letto",
+      "value": 1,
+      "at": "2026-12-13T14:39:05.257Z"
+    },
+    {
+      "metric": "whatsapp",
+      "status": "letto",
+      "value": 12,
+      "at": "2026-12-13T14:39:05.987Z"
+    },
+    {
+      "metric": "whatsapp-canale",
+      "status": "letto",
+      "value": 8,
+      "at": "2026-12-13T14:39:06.810Z"
+    },
+    {
+      "metric": "google",
+      "status": "letto",
+      "value": 2,
+      "at": "2026-12-13T14:39:07.611Z"
+    },
+    {
+      "metric": "altri",
+      "status": "letto",
+      "value": 19,
+      "at": "2026-12-13T14:39:08.507Z"
+    },
+    {
+      "metric": "sconosciuta",
+      "status": "letto",
+      "value": 447,
+      "at": "2026-12-13T14:39:09.418Z"
+    },
+    {
+      "metric": "instagram-spesa",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:10.308Z"
+    },
+    {
+      "metric": "instagram-risparmio",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:11.117Z"
+    },
+    {
+      "metric": "instagram-agenti-ai",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:11.904Z"
+    },
+    {
+      "metric": "instagram-agenda",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:12.706Z"
+    },
+    {
+      "metric": "instagram-lettere",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:13.622Z"
+    },
+    {
+      "metric": "instagram-menu",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:14.409Z"
+    },
+    {
+      "metric": "instagram-offline",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:15.057Z"
+    },
+    {
+      "metric": "instagram-aiutami",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:15.779Z"
+    },
+    {
+      "metric": "spesa-calcolo-valido",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:16.523Z"
+    },
+    {
+      "metric": "spesa-calcolo-esempio",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:17.247Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-diritti.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:17.915Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-diritti.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:18.627Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-diritti.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:19.335Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-diritti.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:20.074Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-diritti.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:20.832Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-01-isee-corrente.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:21.562Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-01-isee-corrente.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:22.296Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-01-isee-corrente.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:23.060Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-01-isee-corrente.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:23.776Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-01-isee-corrente.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:24.508Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-02-bonus-sociali.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:25.238Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-02-bonus-sociali.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:25.961Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-02-bonus-sociali.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:26.672Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-02-bonus-sociali.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:27.413Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-02-bonus-sociali.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:28.153Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-03-trasporti-fvg.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:28.866Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-03-trasporti-fvg.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:29.589Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-03-trasporti-fvg.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:30.246Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-03-trasporti-fvg.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:30.993Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-03-trasporti-fvg.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:31.715Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-03-trasporti-italia.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:32.378Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-03-trasporti-italia.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:33.082Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-03-trasporti-italia.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:33.812Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-03-trasporti-italia.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:34.552Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-03-trasporti-italia.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:35.205Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-04-esenzioni-ticket-fvg.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:35.908Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-04-esenzioni-ticket-fvg.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:36.555Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-04-esenzioni-ticket-fvg.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:37.284Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-04-esenzioni-ticket-fvg.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:38.004Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-04-esenzioni-ticket-fvg.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:38.726Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-04-esenzioni-ticket-italia.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:39.381Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-04-esenzioni-ticket-italia.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:40.101Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-04-esenzioni-ticket-italia.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:40.744Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-04-esenzioni-ticket-italia.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:41.397Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-04-esenzioni-ticket-italia.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:42.049Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-05-comune-servizi-sociali-italia.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:42.701Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-05-comune-servizi-sociali-italia.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:43.414Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-05-comune-servizi-sociali-italia.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:44.152Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-05-comune-servizi-sociali-italia.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:44.875Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-05-comune-servizi-sociali-italia.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:45.605Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:46.339Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:46.991Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:47.721Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:48.446Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:49.161Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-07-patrocinio-spese-stato.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:49.873Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-07-patrocinio-spese-stato.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:50.530Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-07-patrocinio-spese-stato.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:51.203Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-07-patrocinio-spese-stato.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:51.856Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-07-patrocinio-spese-stato.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:52.573Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-08-assegno-unico-aiuti-famiglie-2026.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:53.226Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-08-assegno-unico-aiuti-famiglie-2026.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:53.960Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-08-assegno-unico-aiuti-famiglie-2026.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:54.674Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-08-assegno-unico-aiuti-famiglie-2026.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:55.401Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-08-assegno-unico-aiuti-famiglie-2026.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:56.047Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-09-locazioni-abitative.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:56.775Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-09-locazioni-abitative.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:57.493Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-09-locazioni-abitative.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:58.236Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-09-locazioni-abitative.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:58.890Z"
+    },
+    {
+      "metric": "stelle:agevolazioni-guida-09-locazioni-abitative.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:39:59.611Z"
+    },
+    {
+      "metric": "stelle:aoi-invalidita-civile-differenze.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:00.338Z"
+    },
+    {
+      "metric": "stelle:aoi-invalidita-civile-differenze.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:01.046Z"
+    },
+    {
+      "metric": "stelle:aoi-invalidita-civile-differenze.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:01.771Z"
+    },
+    {
+      "metric": "stelle:aoi-invalidita-civile-differenze.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:02.426Z"
+    },
+    {
+      "metric": "stelle:aoi-invalidita-civile-differenze.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:03.158Z"
+    },
+    {
+      "metric": "stelle:assegno-ordinario-invalidita-requisiti-conferma.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:03.878Z"
+    },
+    {
+      "metric": "stelle:assegno-ordinario-invalidita-requisiti-conferma.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:04.594Z"
+    },
+    {
+      "metric": "stelle:assegno-ordinario-invalidita-requisiti-conferma.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:05.245Z"
+    },
+    {
+      "metric": "stelle:assegno-ordinario-invalidita-requisiti-conferma.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:05.952Z"
+    },
+    {
+      "metric": "stelle:assegno-ordinario-invalidita-requisiti-conferma.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:06.613Z"
+    },
+    {
+      "metric": "stelle:ccnl-inquadramento-livello-superminimo.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:07.325Z"
+    },
+    {
+      "metric": "stelle:ccnl-inquadramento-livello-superminimo.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:07.972Z"
+    },
+    {
+      "metric": "stelle:ccnl-inquadramento-livello-superminimo.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:08.707Z"
+    },
+    {
+      "metric": "stelle:ccnl-inquadramento-livello-superminimo.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:09.354Z"
+    },
+    {
+      "metric": "stelle:ccnl-inquadramento-livello-superminimo.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:10.002Z"
+    },
+    {
+      "metric": "stelle:cedolino-pensione-obism-arretrati-verificare-importi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:10.648Z"
+    },
+    {
+      "metric": "stelle:cedolino-pensione-obism-arretrati-verificare-importi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:11.297Z"
+    },
+    {
+      "metric": "stelle:cedolino-pensione-obism-arretrati-verificare-importi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:11.946Z"
+    },
+    {
+      "metric": "stelle:cedolino-pensione-obism-arretrati-verificare-importi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:12.591Z"
+    },
+    {
+      "metric": "stelle:cedolino-pensione-obism-arretrati-verificare-importi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:13.241Z"
+    },
+    {
+      "metric": "stelle:come-leggere-busta-paga.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:13.892Z"
+    },
+    {
+      "metric": "stelle:come-leggere-busta-paga.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:14.543Z"
+    },
+    {
+      "metric": "stelle:come-leggere-busta-paga.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:15.205Z"
+    },
+    {
+      "metric": "stelle:come-leggere-busta-paga.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:15.908Z"
+    },
+    {
+      "metric": "stelle:come-leggere-busta-paga.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:16.606Z"
+    },
+    {
+      "metric": "stelle:contributi-inps-estratto-conto-pensione-vicina.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:17.304Z"
+    },
+    {
+      "metric": "stelle:contributi-inps-estratto-conto-pensione-vicina.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:18.013Z"
+    },
+    {
+      "metric": "stelle:contributi-inps-estratto-conto-pensione-vicina.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:18.704Z"
+    },
+    {
+      "metric": "stelle:contributi-inps-estratto-conto-pensione-vicina.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:19.510Z"
+    },
+    {
+      "metric": "stelle:contributi-inps-estratto-conto-pensione-vicina.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:20.205Z"
+    },
+    {
+      "metric": "stelle:controllare-cedolino-cassa-integrazione-solidarieta.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:20.902Z"
+    },
+    {
+      "metric": "stelle:controllare-cedolino-cassa-integrazione-solidarieta.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:21.602Z"
+    },
+    {
+      "metric": "stelle:controllare-cedolino-cassa-integrazione-solidarieta.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:22.510Z"
+    },
+    {
+      "metric": "stelle:controllare-cedolino-cassa-integrazione-solidarieta.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:23.159Z"
+    },
+    {
+      "metric": "stelle:controllare-cedolino-cassa-integrazione-solidarieta.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:23.870Z"
+    },
+    {
+      "metric": "stelle:dal-lordo-al-netto.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:24.587Z"
+    },
+    {
+      "metric": "stelle:dal-lordo-al-netto.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:25.237Z"
+    },
+    {
+      "metric": "stelle:dal-lordo-al-netto.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:25.956Z"
+    },
+    {
+      "metric": "stelle:dal-lordo-al-netto.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:26.604Z"
+    },
+    {
+      "metric": "stelle:dal-lordo-al-netto.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:27.250Z"
+    },
+    {
+      "metric": "stelle:debiti-cartelle.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:27.895Z"
+    },
+    {
+      "metric": "stelle:debiti-cartelle.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:28.634Z"
+    },
+    {
+      "metric": "stelle:debiti-cartelle.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:29.341Z"
+    },
+    {
+      "metric": "stelle:debiti-cartelle.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:30.048Z"
+    },
+    {
+      "metric": "stelle:debiti-cartelle.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:30.700Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-01-leggere-cartella.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:31.359Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-01-leggere-cartella.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:32.078Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-01-leggere-cartella.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:32.788Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-01-leggere-cartella.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:33.442Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-01-leggere-cartella.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:34.088Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-02-controllare-debiti.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:34.737Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-02-controllare-debiti.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:35.453Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-02-controllare-debiti.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:36.101Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-02-controllare-debiti.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:36.824Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-02-controllare-debiti.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:37.564Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-03-cartella-errata.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:38.308Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-03-cartella-errata.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:38.962Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-03-cartella-errata.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:39.613Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-03-cartella-errata.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:40.266Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-03-cartella-errata.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:40.920Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-04-rateizzazione.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:41.639Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-04-rateizzazione.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:42.373Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-04-rateizzazione.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:43.089Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-04-rateizzazione.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:43.812Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-04-rateizzazione.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:44.458Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-05-rottamazione.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:45.103Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-05-rottamazione.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:45.860Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-05-rottamazione.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:46.515Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-05-rottamazione.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:47.167Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-05-rottamazione.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:47.908Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-06-fermo-pignoramento.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:48.623Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-06-fermo-pignoramento.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:49.359Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-06-fermo-pignoramento.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:50.082Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-06-fermo-pignoramento.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:50.730Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-06-fermo-pignoramento.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:51.391Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-07-banche-bollette.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:52.093Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-07-banche-bollette.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:52.742Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-07-banche-bollette.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:53.395Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-07-banche-bollette.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:54.101Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-07-banche-bollette.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:54.820Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-08-sovraindebitamento.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:55.548Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-08-sovraindebitamento.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:56.289Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-08-sovraindebitamento.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:56.941Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-08-sovraindebitamento.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:57.674Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-08-sovraindebitamento.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:58.325Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-09-a-chi-rivolgersi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:59.045Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-09-a-chi-rivolgersi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:40:59.753Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-09-a-chi-rivolgersi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:00.481Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-09-a-chi-rivolgersi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:01.206Z"
+    },
+    {
+      "metric": "stelle:debiti-guida-09-a-chi-rivolgersi.html:5",
+      "status": "letto",
+      "value": 1,
+      "at": "2026-12-13T14:41:01.866Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-01-cause-sintomi-diagnosi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:02.511Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-01-cause-sintomi-diagnosi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:03.253Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-01-cause-sintomi-diagnosi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:03.903Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-01-cause-sintomi-diagnosi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:04.613Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-01-cause-sintomi-diagnosi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:05.269Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:05.924Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:06.653Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:07.376Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:08.119Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:08.851Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-03-farmaci-insulina-sicurezza.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:09.566Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-03-farmaci-insulina-sicurezza.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:10.220Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-03-farmaci-insulina-sicurezza.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:10.870Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-03-farmaci-insulina-sicurezza.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:11.587Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-03-farmaci-insulina-sicurezza.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:12.316Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-04-alimentazione-terapia-carboidrati.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:13.028Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-04-alimentazione-terapia-carboidrati.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:13.754Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-04-alimentazione-terapia-carboidrati.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:14.478Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-04-alimentazione-terapia-carboidrati.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:15.200Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-04-alimentazione-terapia-carboidrati.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:15.850Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-05-coronarie-rischio-prevenzione.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:16.563Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-05-coronarie-rischio-prevenzione.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:17.211Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-05-coronarie-rischio-prevenzione.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:17.860Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-05-coronarie-rischio-prevenzione.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:18.511Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-05-coronarie-rischio-prevenzione.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:19.158Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-06-scompenso-miocardio-aritmie.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:19.808Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-06-scompenso-miocardio-aritmie.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:20.531Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-06-scompenso-miocardio-aritmie.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:21.188Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-06-scompenso-miocardio-aritmie.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:21.886Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-06-scompenso-miocardio-aritmie.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:22.540Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-07-ictus-tia-prevenzione.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:23.205Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-07-ictus-tia-prevenzione.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:24.109Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-07-ictus-tia-prevenzione.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:25.011Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-07-ictus-tia-prevenzione.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:25.905Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-07-ictus-tia-prevenzione.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:26.605Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-08-arteriopatia-periferica-gambe.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:27.302Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-08-arteriopatia-periferica-gambe.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:28.006Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-08-arteriopatia-periferica-gambe.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:28.706Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-08-arteriopatia-periferica-gambe.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:29.407Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-08-arteriopatia-periferica-gambe.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:30.104Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-09-retinopatia-edema-maculare-vista.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:30.837Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-09-retinopatia-edema-maculare-vista.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:31.569Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-09-retinopatia-edema-maculare-vista.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:32.222Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-09-retinopatia-edema-maculare-vista.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:32.868Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-09-retinopatia-edema-maculare-vista.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:33.573Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-10-cataratta-glaucoma-occhio-secco.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:34.299Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-10-cataratta-glaucoma-occhio-secco.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:34.944Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-10-cataratta-glaucoma-occhio-secco.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:35.647Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-10-cataratta-glaucoma-occhio-secco.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:36.374Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-10-cataratta-glaucoma-occhio-secco.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:37.103Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-11-reni-albuminuria-funzione-renale.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:37.750Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-11-reni-albuminuria-funzione-renale.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:38.403Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-11-reni-albuminuria-funzione-renale.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:39.055Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-11-reni-albuminuria-funzione-renale.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:39.708Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-11-reni-albuminuria-funzione-renale.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:40.421Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-12-neuropatie-periferiche-piede-sensibilita.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:41.069Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-12-neuropatie-periferiche-piede-sensibilita.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:41.719Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-12-neuropatie-periferiche-piede-sensibilita.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:42.366Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-12-neuropatie-periferiche-piede-sensibilita.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:43.088Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-12-neuropatie-periferiche-piede-sensibilita.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:43.810Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-13-neuropatia-autonomica-cardiovascolare.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:44.534Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-13-neuropatia-autonomica-cardiovascolare.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:45.186Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-13-neuropatia-autonomica-cardiovascolare.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:45.912Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-13-neuropatia-autonomica-cardiovascolare.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:46.597Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-13-neuropatia-autonomica-cardiovascolare.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:47.318Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:48.042Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:48.702Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:49.350Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:50.069Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:50.803Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-15-vescica-incontinenza-sessualita.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:51.457Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-15-vescica-incontinenza-sessualita.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:52.178Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-15-vescica-incontinenza-sessualita.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:52.886Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-15-vescica-incontinenza-sessualita.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:53.541Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-15-vescica-incontinenza-sessualita.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:54.195Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-16-piede-diabetico-ulcere-infezioni-charcot.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:54.904Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-16-piede-diabetico-ulcere-infezioni-charcot.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:55.626Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-16-piede-diabetico-ulcere-infezioni-charcot.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:56.331Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-16-piede-diabetico-ulcere-infezioni-charcot.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:56.984Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-16-piede-diabetico-ulcere-infezioni-charcot.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:57.708Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-17-bocca-denti-gengive-parodontite.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:58.360Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-17-bocca-denti-gengive-parodontite.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:59.009Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-17-bocca-denti-gengive-parodontite.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:41:59.731Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-17-bocca-denti-gengive-parodontite.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:00.381Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-17-bocca-denti-gengive-parodontite.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:01.103Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-18-cute-dermopatia-necrobiosi-infezioni.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:01.757Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-18-cute-dermopatia-necrobiosi-infezioni.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:02.477Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-18-cute-dermopatia-necrobiosi-infezioni.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:03.128Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-18-cute-dermopatia-necrobiosi-infezioni.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:03.863Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-18-cute-dermopatia-necrobiosi-infezioni.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:04.514Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-19-infezioni-vaccini-giorni-malattia.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:05.219Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-19-infezioni-vaccini-giorni-malattia.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:05.872Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-19-infezioni-vaccini-giorni-malattia.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:06.523Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-19-infezioni-vaccini-giorni-malattia.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:07.263Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-19-infezioni-vaccini-giorni-malattia.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:07.912Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:08.622Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:09.362Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:10.013Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:10.748Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:11.403Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:12.145Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:12.797Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:13.526Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:14.179Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:14.829Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:15.478Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:16.133Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:16.790Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:17.525Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:18.174Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:18.827Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:19.480Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:20.212Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:20.867Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:21.515Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:22.163Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:22.814Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:23.527Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:24.183Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:24.889Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-25-salute-mentale-depressione-distress-demenza.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:25.542Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-25-salute-mentale-depressione-distress-demenza.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:26.200Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-25-salute-mentale-depressione-distress-demenza.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:26.853Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-25-salute-mentale-depressione-distress-demenza.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:27.576Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-25-salute-mentale-depressione-distress-demenza.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:28.234Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-26-tumori-rischio-screening-prevenzione.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:28.939Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-26-tumori-rischio-screening-prevenzione.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:29.587Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-26-tumori-rischio-screening-prevenzione.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:30.238Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-26-tumori-rischio-screening-prevenzione.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:30.890Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-26-tumori-rischio-screening-prevenzione.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:31.807Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:32.607Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:33.403Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:34.112Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:34.819Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:35.505Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:36.306Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:37.006Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:37.907Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:38.615Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:39.324Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-29-gravidanza-fertilita-ormoni.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:39.978Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-29-gravidanza-fertilita-ormoni.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:40.705Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-29-gravidanza-fertilita-ormoni.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:41.360Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-29-gravidanza-fertilita-ormoni.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:42.089Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-29-gravidanza-fertilita-ormoni.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:42.798Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:43.531Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:44.260Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:44.907Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:45.632Z"
+    },
+    {
+      "metric": "stelle:diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:46.344Z"
+    },
+    {
+      "metric": "stelle:diabete-tipo-2.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:47.068Z"
+    },
+    {
+      "metric": "stelle:diabete-tipo-2.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:47.793Z"
+    },
+    {
+      "metric": "stelle:diabete-tipo-2.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:48.446Z"
+    },
+    {
+      "metric": "stelle:diabete-tipo-2.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:49.094Z"
+    },
+    {
+      "metric": "stelle:diabete-tipo-2.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:49.748Z"
+    },
+    {
+      "metric": "stelle:dieta-mediterranea-ricette.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:50.397Z"
+    },
+    {
+      "metric": "stelle:dieta-mediterranea-ricette.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:51.048Z"
+    },
+    {
+      "metric": "stelle:dieta-mediterranea-ricette.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:51.701Z"
+    },
+    {
+      "metric": "stelle:dieta-mediterranea-ricette.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:52.353Z"
+    },
+    {
+      "metric": "stelle:dieta-mediterranea-ricette.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:52.998Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-minestre-legumi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:53.714Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-minestre-legumi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:54.371Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-minestre-legumi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:55.093Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-minestre-legumi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:55.831Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-minestre-legumi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:56.484Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-piatti-legumi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:57.198Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-piatti-legumi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:57.859Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-piatti-legumi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:58.576Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-piatti-legumi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:42:59.318Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-piatti-legumi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:00.045Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-pesce.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:00.702Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-pesce.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:01.450Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-pesce.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:02.101Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-pesce.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:02.749Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-pesce.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:03.405Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-uova-carne-bianca.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:04.119Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-uova-carne-bianca.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:04.772Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-uova-carne-bianca.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:05.499Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-uova-carne-bianca.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:06.153Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-uova-carne-bianca.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:06.805Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-ricotta.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:07.454Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-ricotta.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:08.106Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-ricotta.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:08.827Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-ricotta.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:09.475Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-ricotta.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:10.181Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-colazioni.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:10.890Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-colazioni.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:11.548Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-colazioni.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:12.279Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-colazioni.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:13.022Z"
+    },
+    {
+      "metric": "stelle:dieta-ricette-colazioni.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:13.673Z"
+    },
+    {
+      "metric": "stelle:dieta-mediterranea-scientifica.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:14.381Z"
+    },
+    {
+      "metric": "stelle:dieta-mediterranea-scientifica.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:15.099Z"
+    },
+    {
+      "metric": "stelle:dieta-mediterranea-scientifica.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:15.750Z"
+    },
+    {
+      "metric": "stelle:dieta-mediterranea-scientifica.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:16.483Z"
+    },
+    {
+      "metric": "stelle:dieta-mediterranea-scientifica.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:17.204Z"
+    },
+    {
+      "metric": "stelle:ricetta-pasta-integrale-ceci-cavolfiore.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:17.854Z"
+    },
+    {
+      "metric": "stelle:ricetta-pasta-integrale-ceci-cavolfiore.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:18.582Z"
+    },
+    {
+      "metric": "stelle:ricetta-pasta-integrale-ceci-cavolfiore.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:19.243Z"
+    },
+    {
+      "metric": "stelle:ricetta-pasta-integrale-ceci-cavolfiore.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:19.896Z"
+    },
+    {
+      "metric": "stelle:ricetta-pasta-integrale-ceci-cavolfiore.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:20.548Z"
+    },
+    {
+      "metric": "stelle:ricetta-riso-integrale-pollo-radicchio-noci.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:21.272Z"
+    },
+    {
+      "metric": "stelle:ricetta-riso-integrale-pollo-radicchio-noci.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:21.921Z"
+    },
+    {
+      "metric": "stelle:ricetta-riso-integrale-pollo-radicchio-noci.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:22.652Z"
+    },
+    {
+      "metric": "stelle:ricetta-riso-integrale-pollo-radicchio-noci.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:23.380Z"
+    },
+    {
+      "metric": "stelle:ricetta-riso-integrale-pollo-radicchio-noci.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:24.130Z"
+    },
+    {
+      "metric": "stelle:ricetta-merluzzo-patate-finocchio-limone.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:24.842Z"
+    },
+    {
+      "metric": "stelle:ricetta-merluzzo-patate-finocchio-limone.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:25.488Z"
+    },
+    {
+      "metric": "stelle:ricetta-merluzzo-patate-finocchio-limone.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:26.139Z"
+    },
+    {
+      "metric": "stelle:ricetta-merluzzo-patate-finocchio-limone.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:26.793Z"
+    },
+    {
+      "metric": "stelle:ricetta-merluzzo-patate-finocchio-limone.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:27.449Z"
+    },
+    {
+      "metric": "stelle:ricetta-zuppa-orzo-lenticchie-porro-carota.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:28.100Z"
+    },
+    {
+      "metric": "stelle:ricetta-zuppa-orzo-lenticchie-porro-carota.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:28.749Z"
+    },
+    {
+      "metric": "stelle:ricetta-zuppa-orzo-lenticchie-porro-carota.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:29.398Z"
+    },
+    {
+      "metric": "stelle:ricetta-zuppa-orzo-lenticchie-porro-carota.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:30.118Z"
+    },
+    {
+      "metric": "stelle:ricetta-zuppa-orzo-lenticchie-porro-carota.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:30.768Z"
+    },
+    {
+      "metric": "stelle:ricetta-frittata-zucca-spinaci-pane-integrale.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:31.478Z"
+    },
+    {
+      "metric": "stelle:ricetta-frittata-zucca-spinaci-pane-integrale.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:32.134Z"
+    },
+    {
+      "metric": "stelle:ricetta-frittata-zucca-spinaci-pane-integrale.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:32.782Z"
+    },
+    {
+      "metric": "stelle:ricetta-frittata-zucca-spinaci-pane-integrale.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:33.435Z"
+    },
+    {
+      "metric": "stelle:ricetta-frittata-zucca-spinaci-pane-integrale.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:34.085Z"
+    },
+    {
+      "metric": "stelle:inps-prestazione-sospesa-respinta-cosa-fare.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:34.735Z"
+    },
+    {
+      "metric": "stelle:inps-prestazione-sospesa-respinta-cosa-fare.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:35.471Z"
+    },
+    {
+      "metric": "stelle:inps-prestazione-sospesa-respinta-cosa-fare.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:36.193Z"
+    },
+    {
+      "metric": "stelle:inps-prestazione-sospesa-respinta-cosa-fare.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:36.913Z"
+    },
+    {
+      "metric": "stelle:inps-prestazione-sospesa-respinta-cosa-fare.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:37.563Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-07-cigo-cigs-fis-solidarieta.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:38.291Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-07-cigo-cigs-fis-solidarieta.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:38.940Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-07-cigo-cigs-fis-solidarieta.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:39.812Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-07-cigo-cigs-fis-solidarieta.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:40.520Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-07-cigo-cigs-fis-solidarieta.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:41.315Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-08-pagamento-cassa-integrazione-inps-ritardi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:42.006Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-08-pagamento-cassa-integrazione-inps-ritardi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:42.806Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-08-pagamento-cassa-integrazione-inps-ritardi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:43.507Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-08-pagamento-cassa-integrazione-inps-ritardi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:44.212Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-08-pagamento-cassa-integrazione-inps-ritardi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:44.907Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-09-ferie-tredicesima-tfr-cassa-integrazione.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:45.636Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-09-ferie-tredicesima-tfr-cassa-integrazione.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:46.408Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-09-ferie-tredicesima-tfr-cassa-integrazione.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:47.148Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-09-ferie-tredicesima-tfr-cassa-integrazione.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:47.852Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-09-ferie-tredicesima-tfr-cassa-integrazione.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:48.505Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-10-fine-rapporto-documenti-tutele.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:49.235Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-10-fine-rapporto-documenti-tutele.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:49.886Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-10-fine-rapporto-documenti-tutele.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:50.593Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-10-fine-rapporto-documenti-tutele.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:51.320Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-10-fine-rapporto-documenti-tutele.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:51.977Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-11-naspi-domanda-scadenze.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:52.691Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-11-naspi-domanda-scadenze.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:53.409Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-11-naspi-domanda-scadenze.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:54.125Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-11-naspi-domanda-scadenze.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:54.778Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-11-naspi-domanda-scadenze.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:55.511Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-12-tfr-pagamento-fondo-garanzia.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:56.159Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-12-tfr-pagamento-fondo-garanzia.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:56.818Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-12-tfr-pagamento-fondo-garanzia.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:57.478Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-12-tfr-pagamento-fondo-garanzia.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:58.125Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-12-tfr-pagamento-fondo-garanzia.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:43:58.845Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-13-cercare-lavoro-dopo-50-anni.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:00.007Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-13-cercare-lavoro-dopo-50-anni.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:00.718Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-13-cercare-lavoro-dopo-50-anni.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:01.458Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-13-cercare-lavoro-dopo-50-anni.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:02.110Z"
+    },
+    {
+      "metric": "stelle:lavoro-guida-13-cercare-lavoro-dopo-50-anni.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:02.765Z"
+    },
+    {
+      "metric": "stelle:ore-ferie-permessi-malattia-straordinari.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:03.816Z"
+    },
+    {
+      "metric": "stelle:ore-ferie-permessi-malattia-straordinari.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:04.930Z"
+    },
+    {
+      "metric": "stelle:ore-ferie-permessi-malattia-straordinari.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:05.583Z"
+    },
+    {
+      "metric": "stelle:ore-ferie-permessi-malattia-straordinari.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:06.312Z"
+    },
+    {
+      "metric": "stelle:ore-ferie-permessi-malattia-straordinari.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:07.045Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero-budget.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:07.782Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero-budget.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:08.495Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero-budget.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:09.196Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero-budget.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:09.921Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero-budget.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:10.654Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero-mete.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:11.385Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero-mete.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:12.107Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero-mete.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:12.824Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero-mete.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:13.472Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero-mete.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:14.194Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero-trasferimento.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:14.837Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero-trasferimento.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:15.564Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero-trasferimento.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:16.292Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero-trasferimento.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:16.945Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero-trasferimento.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:17.660Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:18.311Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:19.033Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:19.681Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:20.412Z"
+    },
+    {
+      "metric": "stelle:pensionati-estero.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:21.145Z"
+    },
+    {
+      "metric": "stelle:pensione-invalidita.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:21.801Z"
+    },
+    {
+      "metric": "stelle:pensione-invalidita.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:22.500Z"
+    },
+    {
+      "metric": "stelle:pensione-invalidita.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:23.227Z"
+    },
+    {
+      "metric": "stelle:pensione-invalidita.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:23.950Z"
+    },
+    {
+      "metric": "stelle:pensione-invalidita.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:24.600Z"
+    },
+    {
+      "metric": "stelle:redditi-red-comunicazioni-obbligatorie-inps.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:25.324Z"
+    },
+    {
+      "metric": "stelle:redditi-red-comunicazioni-obbligatorie-inps.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:26.061Z"
+    },
+    {
+      "metric": "stelle:redditi-red-comunicazioni-obbligatorie-inps.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:26.765Z"
+    },
+    {
+      "metric": "stelle:redditi-red-comunicazioni-obbligatorie-inps.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:27.421Z"
+    },
+    {
+      "metric": "stelle:redditi-red-comunicazioni-obbligatorie-inps.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:28.079Z"
+    },
+    {
+      "metric": "stelle:riesame-ricorso-inps-termini.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:28.732Z"
+    },
+    {
+      "metric": "stelle:riesame-ricorso-inps-termini.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:29.471Z"
+    },
+    {
+      "metric": "stelle:riesame-ricorso-inps-termini.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:30.199Z"
+    },
+    {
+      "metric": "stelle:riesame-ricorso-inps-termini.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:30.928Z"
+    },
+    {
+      "metric": "stelle:riesame-ricorso-inps-termini.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:31.636Z"
+    },
+    {
+      "metric": "stelle:salute-autonomia.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:32.350Z"
+    },
+    {
+      "metric": "stelle:salute-autonomia.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:33.072Z"
+    },
+    {
+      "metric": "stelle:salute-autonomia.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:33.720Z"
+    },
+    {
+      "metric": "stelle:salute-autonomia.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:34.434Z"
+    },
+    {
+      "metric": "stelle:salute-autonomia.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:35.088Z"
+    },
+    {
+      "metric": "stelle:salute-guida-01-preparare-visita.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:35.801Z"
+    },
+    {
+      "metric": "stelle:salute-guida-01-preparare-visita.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:36.523Z"
+    },
+    {
+      "metric": "stelle:salute-guida-01-preparare-visita.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:37.238Z"
+    },
+    {
+      "metric": "stelle:salute-guida-01-preparare-visita.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:37.891Z"
+    },
+    {
+      "metric": "stelle:salute-guida-01-preparare-visita.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:38.594Z"
+    },
+    {
+      "metric": "stelle:salute-guida-02-cardiopatia-ischemica-infarto-stent-bypass.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:39.321Z"
+    },
+    {
+      "metric": "stelle:salute-guida-02-cardiopatia-ischemica-infarto-stent-bypass.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:40.055Z"
+    },
+    {
+      "metric": "stelle:salute-guida-02-cardiopatia-ischemica-infarto-stent-bypass.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:40.790Z"
+    },
+    {
+      "metric": "stelle:salute-guida-02-cardiopatia-ischemica-infarto-stent-bypass.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:41.507Z"
+    },
+    {
+      "metric": "stelle:salute-guida-02-cardiopatia-ischemica-infarto-stent-bypass.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:42.161Z"
+    },
+    {
+      "metric": "stelle:salute-guida-03-dopo-infarto-stent-bypass-riabilitazione.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:42.901Z"
+    },
+    {
+      "metric": "stelle:salute-guida-03-dopo-infarto-stent-bypass-riabilitazione.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:43.626Z"
+    },
+    {
+      "metric": "stelle:salute-guida-03-dopo-infarto-stent-bypass-riabilitazione.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:44.343Z"
+    },
+    {
+      "metric": "stelle:salute-guida-03-dopo-infarto-stent-bypass-riabilitazione.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:45.060Z"
+    },
+    {
+      "metric": "stelle:salute-guida-03-dopo-infarto-stent-bypass-riabilitazione.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:45.775Z"
+    },
+    {
+      "metric": "stelle:salute-guida-04-esami-cardiologici-ecg-eco-holter.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:46.516Z"
+    },
+    {
+      "metric": "stelle:salute-guida-04-esami-cardiologici-ecg-eco-holter.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:47.422Z"
+    },
+    {
+      "metric": "stelle:salute-guida-04-esami-cardiologici-ecg-eco-holter.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:48.216Z"
+    },
+    {
+      "metric": "stelle:salute-guida-04-esami-cardiologici-ecg-eco-holter.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:49.110Z"
+    },
+    {
+      "metric": "stelle:salute-guida-04-esami-cardiologici-ecg-eco-holter.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:50.019Z"
+    },
+    {
+      "metric": "stelle:salute-guida-06-dimissione-ospedale-ritorno-casa.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:50.823Z"
+    },
+    {
+      "metric": "stelle:salute-guida-06-dimissione-ospedale-ritorno-casa.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:51.638Z"
+    },
+    {
+      "metric": "stelle:salute-guida-06-dimissione-ospedale-ritorno-casa.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:52.323Z"
+    },
+    {
+      "metric": "stelle:salute-guida-06-dimissione-ospedale-ritorno-casa.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:53.104Z"
+    },
+    {
+      "metric": "stelle:salute-guida-06-dimissione-ospedale-ritorno-casa.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:54.005Z"
+    },
+    {
+      "metric": "stelle:salute-guida-07-cup-prenotazioni-liste-attesa.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:54.906Z"
+    },
+    {
+      "metric": "stelle:salute-guida-07-cup-prenotazioni-liste-attesa.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:55.704Z"
+    },
+    {
+      "metric": "stelle:salute-guida-07-cup-prenotazioni-liste-attesa.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:56.354Z"
+    },
+    {
+      "metric": "stelle:salute-guida-07-cup-prenotazioni-liste-attesa.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:57.010Z"
+    },
+    {
+      "metric": "stelle:salute-guida-07-cup-prenotazioni-liste-attesa.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:57.724Z"
+    },
+    {
+      "metric": "stelle:salute-guida-08-patente-malattie-croniche-certificati.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:58.377Z"
+    },
+    {
+      "metric": "stelle:salute-guida-08-patente-malattie-croniche-certificati.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:59.106Z"
+    },
+    {
+      "metric": "stelle:salute-guida-08-patente-malattie-croniche-certificati.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:44:59.829Z"
+    },
+    {
+      "metric": "stelle:salute-guida-08-patente-malattie-croniche-certificati.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:00.482Z"
+    },
+    {
+      "metric": "stelle:salute-guida-08-patente-malattie-croniche-certificati.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:01.191Z"
+    },
+    {
+      "metric": "stelle:soldi-lavoro.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:01.907Z"
+    },
+    {
+      "metric": "stelle:soldi-lavoro.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:02.557Z"
+    },
+    {
+      "metric": "stelle:soldi-lavoro.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:03.225Z"
+    },
+    {
+      "metric": "stelle:soldi-lavoro.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:03.946Z"
+    },
+    {
+      "metric": "stelle:soldi-lavoro.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:04.671Z"
+    },
+    {
+      "metric": "stelle:stipendio-diminuito-cosa-controllare.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:05.403Z"
+    },
+    {
+      "metric": "stelle:stipendio-diminuito-cosa-controllare.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:06.134Z"
+    },
+    {
+      "metric": "stelle:stipendio-diminuito-cosa-controllare.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:06.858Z"
+    },
+    {
+      "metric": "stelle:stipendio-diminuito-cosa-controllare.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:07.585Z"
+    },
+    {
+      "metric": "stelle:stipendio-diminuito-cosa-controllare.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:08.239Z"
+    },
+    {
+      "metric": "stelle:tutor-ai.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:09.013Z"
+    },
+    {
+      "metric": "stelle:tutor-ai.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:09.663Z"
+    },
+    {
+      "metric": "stelle:tutor-ai.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:10.311Z"
+    },
+    {
+      "metric": "stelle:tutor-ai.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:11.041Z"
+    },
+    {
+      "metric": "stelle:tutor-ai.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:11.766Z"
+    },
+    {
+      "metric": "stelle:verbale-invalidita-civile-legge-104-come-leggerlo.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:12.419Z"
+    },
+    {
+      "metric": "stelle:verbale-invalidita-civile-legge-104-come-leggerlo.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:13.159Z"
+    },
+    {
+      "metric": "stelle:verbale-invalidita-civile-legge-104-come-leggerlo.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:13.863Z"
+    },
+    {
+      "metric": "stelle:verbale-invalidita-civile-legge-104-come-leggerlo.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:14.586Z"
+    },
+    {
+      "metric": "stelle:verbale-invalidita-civile-legge-104-come-leggerlo.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:15.324Z"
+    },
+    {
+      "metric": "stelle:lievito-madre.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:16.047Z"
+    },
+    {
+      "metric": "stelle:lievito-madre.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:16.698Z"
+    },
+    {
+      "metric": "stelle:lievito-madre.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:17.348Z"
+    },
+    {
+      "metric": "stelle:lievito-madre.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:17.999Z"
+    },
+    {
+      "metric": "stelle:lievito-madre.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:18.707Z"
+    },
+    {
+      "metric": "stelle:pasta-madre-solida-da-zero.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:19.373Z"
+    },
+    {
+      "metric": "stelle:pasta-madre-solida-da-zero.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:20.028Z"
+    },
+    {
+      "metric": "stelle:pasta-madre-solida-da-zero.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:20.684Z"
+    },
+    {
+      "metric": "stelle:pasta-madre-solida-da-zero.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:21.406Z"
+    },
+    {
+      "metric": "stelle:pasta-madre-solida-da-zero.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:22.125Z"
+    },
+    {
+      "metric": "stelle:licoli-da-zero.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:22.857Z"
+    },
+    {
+      "metric": "stelle:licoli-da-zero.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:23.577Z"
+    },
+    {
+      "metric": "stelle:licoli-da-zero.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:24.228Z"
+    },
+    {
+      "metric": "stelle:licoli-da-zero.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:24.929Z"
+    },
+    {
+      "metric": "stelle:licoli-da-zero.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:25.622Z"
+    },
+    {
+      "metric": "stelle:tangzhong-autolisi-biga-poolish.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:26.273Z"
+    },
+    {
+      "metric": "stelle:tangzhong-autolisi-biga-poolish.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:26.997Z"
+    },
+    {
+      "metric": "stelle:tangzhong-autolisi-biga-poolish.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:27.708Z"
+    },
+    {
+      "metric": "stelle:tangzhong-autolisi-biga-poolish.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:28.364Z"
+    },
+    {
+      "metric": "stelle:tangzhong-autolisi-biga-poolish.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:29.020Z"
+    },
+    {
+      "metric": "stelle:inps-mobile-5-novita.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:29.737Z"
+    },
+    {
+      "metric": "stelle:inps-mobile-5-novita.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:30.502Z"
+    },
+    {
+      "metric": "stelle:inps-mobile-5-novita.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:31.153Z"
+    },
+    {
+      "metric": "stelle:inps-mobile-5-novita.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:31.862Z"
+    },
+    {
+      "metric": "stelle:inps-mobile-5-novita.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:32.582Z"
+    },
+    {
+      "metric": "stelle:inps-malattia-pagamento-diretto-sr212.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:33.301Z"
+    },
+    {
+      "metric": "stelle:inps-malattia-pagamento-diretto-sr212.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:34.017Z"
+    },
+    {
+      "metric": "stelle:inps-malattia-pagamento-diretto-sr212.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:34.734Z"
+    },
+    {
+      "metric": "stelle:inps-malattia-pagamento-diretto-sr212.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:35.390Z"
+    },
+    {
+      "metric": "stelle:inps-malattia-pagamento-diretto-sr212.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:36.050Z"
+    },
+    {
+      "metric": "stelle:farine-quale-scegliere.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:36.763Z"
+    },
+    {
+      "metric": "stelle:farine-quale-scegliere.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:37.487Z"
+    },
+    {
+      "metric": "stelle:farine-quale-scegliere.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:38.209Z"
+    },
+    {
+      "metric": "stelle:farine-quale-scegliere.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:38.930Z"
+    },
+    {
+      "metric": "stelle:farine-quale-scegliere.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:39.638Z"
+    },
+    {
+      "metric": "stelle:menu-mediterraneo-30-novembre-6-dicembre-2026.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:40.350Z"
+    },
+    {
+      "metric": "stelle:menu-mediterraneo-30-novembre-6-dicembre-2026.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:41.000Z"
+    },
+    {
+      "metric": "stelle:menu-mediterraneo-30-novembre-6-dicembre-2026.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:41.652Z"
+    },
+    {
+      "metric": "stelle:menu-mediterraneo-30-novembre-6-dicembre-2026.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:42.378Z"
+    },
+    {
+      "metric": "stelle:menu-mediterraneo-30-novembre-6-dicembre-2026.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:43.030Z"
+    },
+    {
+      "metric": "stelle:caregiver-familiari-anziani-disabilita-legge-104.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:43.735Z"
+    },
+    {
+      "metric": "stelle:caregiver-familiari-anziani-disabilita-legge-104.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:44.387Z"
+    },
+    {
+      "metric": "stelle:caregiver-familiari-anziani-disabilita-legge-104.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:45.040Z"
+    },
+    {
+      "metric": "stelle:caregiver-familiari-anziani-disabilita-legge-104.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:45.691Z"
+    },
+    {
+      "metric": "stelle:caregiver-familiari-anziani-disabilita-legge-104.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:46.338Z"
+    },
+    {
+      "metric": "stelle:caregiver-familiari-fvg-contributi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:47.059Z"
+    },
+    {
+      "metric": "stelle:caregiver-familiari-fvg-contributi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:47.714Z"
+    },
+    {
+      "metric": "stelle:caregiver-familiari-fvg-contributi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:48.368Z"
+    },
+    {
+      "metric": "stelle:caregiver-familiari-fvg-contributi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:49.070Z"
+    },
+    {
+      "metric": "stelle:caregiver-familiari-fvg-contributi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:49.723Z"
+    },
+    {
+      "metric": "stelle:bonus-mamme-2026-domanda-requisiti.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:50.375Z"
+    },
+    {
+      "metric": "stelle:bonus-mamme-2026-domanda-requisiti.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:51.094Z"
+    },
+    {
+      "metric": "stelle:bonus-mamme-2026-domanda-requisiti.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:51.742Z"
+    },
+    {
+      "metric": "stelle:bonus-mamme-2026-domanda-requisiti.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:52.397Z"
+    },
+    {
+      "metric": "stelle:bonus-mamme-2026-domanda-requisiti.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:53.043Z"
+    },
+    {
+      "metric": "stelle:digitale-quotidiano.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:53.693Z"
+    },
+    {
+      "metric": "stelle:digitale-quotidiano.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:54.425Z"
+    },
+    {
+      "metric": "stelle:digitale-quotidiano.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:55.155Z"
+    },
+    {
+      "metric": "stelle:digitale-quotidiano.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:55.804Z"
+    },
+    {
+      "metric": "stelle:digitale-quotidiano.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:56.704Z"
+    },
+    {
+      "metric": "stelle:digitale-telefono-leggibile.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:57.722Z"
+    },
+    {
+      "metric": "stelle:digitale-telefono-leggibile.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:58.517Z"
+    },
+    {
+      "metric": "stelle:digitale-telefono-leggibile.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:45:59.212Z"
+    },
+    {
+      "metric": "stelle:digitale-telefono-leggibile.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:00.116Z"
+    },
+    {
+      "metric": "stelle:digitale-telefono-leggibile.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:01.010Z"
+    },
+    {
+      "metric": "stelle:digitale-spid-cie-accesso-recupero.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:01.807Z"
+    },
+    {
+      "metric": "stelle:digitale-spid-cie-accesso-recupero.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:02.601Z"
+    },
+    {
+      "metric": "stelle:digitale-spid-cie-accesso-recupero.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:03.522Z"
+    },
+    {
+      "metric": "stelle:digitale-spid-cie-accesso-recupero.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:04.220Z"
+    },
+    {
+      "metric": "stelle:digitale-spid-cie-accesso-recupero.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:05.127Z"
+    },
+    {
+      "metric": "stelle:pensione-cumulo-organizzazioni-internazionali.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:06.009Z"
+    },
+    {
+      "metric": "stelle:pensione-cumulo-organizzazioni-internazionali.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:06.822Z"
+    },
+    {
+      "metric": "stelle:pensione-cumulo-organizzazioni-internazionali.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:07.515Z"
+    },
+    {
+      "metric": "stelle:pensione-cumulo-organizzazioni-internazionali.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:08.203Z"
+    },
+    {
+      "metric": "stelle:pensione-cumulo-organizzazioni-internazionali.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:08.856Z"
+    },
+    {
+      "metric": "stelle:acquisti-contratti.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:09.510Z"
+    },
+    {
+      "metric": "stelle:acquisti-contratti.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:10.352Z"
+    },
+    {
+      "metric": "stelle:acquisti-contratti.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:11.110Z"
+    },
+    {
+      "metric": "stelle:acquisti-contratti.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:11.764Z"
+    },
+    {
+      "metric": "stelle:acquisti-contratti.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:12.422Z"
+    },
+    {
+      "metric": "stelle:acquisti-recesso-resi-rimborsi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:13.077Z"
+    },
+    {
+      "metric": "stelle:acquisti-recesso-resi-rimborsi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:13.728Z"
+    },
+    {
+      "metric": "stelle:acquisti-recesso-resi-rimborsi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:14.472Z"
+    },
+    {
+      "metric": "stelle:acquisti-recesso-resi-rimborsi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:15.124Z"
+    },
+    {
+      "metric": "stelle:acquisti-recesso-resi-rimborsi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:15.775Z"
+    },
+    {
+      "metric": "stelle:acquisti-garanzia-prodotto-difettoso.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:16.431Z"
+    },
+    {
+      "metric": "stelle:acquisti-garanzia-prodotto-difettoso.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:17.085Z"
+    },
+    {
+      "metric": "stelle:acquisti-garanzia-prodotto-difettoso.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:17.802Z"
+    },
+    {
+      "metric": "stelle:acquisti-garanzia-prodotto-difettoso.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:18.528Z"
+    },
+    {
+      "metric": "stelle:acquisti-garanzia-prodotto-difettoso.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:19.331Z"
+    },
+    {
+      "metric": "stelle:contributi-colf-badanti-pagamenti-2026.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:20.044Z"
+    },
+    {
+      "metric": "stelle:contributi-colf-badanti-pagamenti-2026.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:20.787Z"
+    },
+    {
+      "metric": "stelle:contributi-colf-badanti-pagamenti-2026.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:21.601Z"
+    },
+    {
+      "metric": "stelle:contributi-colf-badanti-pagamenti-2026.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:22.348Z"
+    },
+    {
+      "metric": "stelle:contributi-colf-badanti-pagamenti-2026.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:23.056Z"
+    },
+    {
+      "metric": "stelle:inps-contatti-telefono-richieste-appuntamenti.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:23.820Z"
+    },
+    {
+      "metric": "stelle:inps-contatti-telefono-richieste-appuntamenti.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:24.541Z"
+    },
+    {
+      "metric": "stelle:inps-contatti-telefono-richieste-appuntamenti.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:25.251Z"
+    },
+    {
+      "metric": "stelle:inps-contatti-telefono-richieste-appuntamenti.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:26.010Z"
+    },
+    {
+      "metric": "stelle:inps-contatti-telefono-richieste-appuntamenti.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:26.728Z"
+    },
+    {
+      "metric": "stelle:gestione-separata-rimborso-contributi-massimale.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:27.450Z"
+    },
+    {
+      "metric": "stelle:gestione-separata-rimborso-contributi-massimale.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:28.168Z"
+    },
+    {
+      "metric": "stelle:gestione-separata-rimborso-contributi-massimale.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:28.892Z"
+    },
+    {
+      "metric": "stelle:gestione-separata-rimborso-contributi-massimale.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:29.544Z"
+    },
+    {
+      "metric": "stelle:gestione-separata-rimborso-contributi-massimale.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:30.274Z"
+    },
+    {
+      "metric": "stelle:fisco-semplice.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:30.994Z"
+    },
+    {
+      "metric": "stelle:fisco-semplice.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:31.650Z"
+    },
+    {
+      "metric": "stelle:fisco-semplice.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:32.401Z"
+    },
+    {
+      "metric": "stelle:fisco-semplice.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:33.130Z"
+    },
+    {
+      "metric": "stelle:fisco-semplice.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:33.780Z"
+    },
+    {
+      "metric": "stelle:fisco-730-precompilato-controlli.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:34.496Z"
+    },
+    {
+      "metric": "stelle:fisco-730-precompilato-controlli.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:35.146Z"
+    },
+    {
+      "metric": "stelle:fisco-730-precompilato-controlli.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:35.869Z"
+    },
+    {
+      "metric": "stelle:fisco-730-precompilato-controlli.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:36.587Z"
+    },
+    {
+      "metric": "stelle:fisco-730-precompilato-controlli.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:37.244Z"
+    },
+    {
+      "metric": "stelle:fisco-f24-verifica-pagamento.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:37.989Z"
+    },
+    {
+      "metric": "stelle:fisco-f24-verifica-pagamento.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:38.708Z"
+    },
+    {
+      "metric": "stelle:fisco-f24-verifica-pagamento.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:39.357Z"
+    },
+    {
+      "metric": "stelle:fisco-f24-verifica-pagamento.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:40.079Z"
+    },
+    {
+      "metric": "stelle:fisco-f24-verifica-pagamento.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:40.811Z"
+    },
+    {
+      "metric": "stelle:digitale-io-pagopa-avvisi-ricevute.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:41.512Z"
+    },
+    {
+      "metric": "stelle:digitale-io-pagopa-avvisi-ricevute.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:42.160Z"
+    },
+    {
+      "metric": "stelle:digitale-io-pagopa-avvisi-ricevute.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:42.881Z"
+    },
+    {
+      "metric": "stelle:digitale-io-pagopa-avvisi-ricevute.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:43.623Z"
+    },
+    {
+      "metric": "stelle:digitale-io-pagopa-avvisi-ricevute.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:44.342Z"
+    },
+    {
+      "metric": "stelle:digitale-documenti-telefono-pdf-allegati.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:44.991Z"
+    },
+    {
+      "metric": "stelle:digitale-documenti-telefono-pdf-allegati.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:45.723Z"
+    },
+    {
+      "metric": "stelle:digitale-documenti-telefono-pdf-allegati.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:46.370Z"
+    },
+    {
+      "metric": "stelle:digitale-documenti-telefono-pdf-allegati.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:47.102Z"
+    },
+    {
+      "metric": "stelle:digitale-documenti-telefono-pdf-allegati.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:47.805Z"
+    },
+    {
+      "metric": "stelle:digitale-sicurezza-messaggi-accessi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:48.458Z"
+    },
+    {
+      "metric": "stelle:digitale-sicurezza-messaggi-accessi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:49.109Z"
+    },
+    {
+      "metric": "stelle:digitale-sicurezza-messaggi-accessi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:49.760Z"
+    },
+    {
+      "metric": "stelle:digitale-sicurezza-messaggi-accessi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:50.411Z"
+    },
+    {
+      "metric": "stelle:digitale-sicurezza-messaggi-accessi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:51.117Z"
+    },
+    {
+      "metric": "stelle:casa-autonomia-quotidiana.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:51.846Z"
+    },
+    {
+      "metric": "stelle:casa-autonomia-quotidiana.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:52.568Z"
+    },
+    {
+      "metric": "stelle:casa-autonomia-quotidiana.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:53.282Z"
+    },
+    {
+      "metric": "stelle:casa-autonomia-quotidiana.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:53.993Z"
+    },
+    {
+      "metric": "stelle:casa-autonomia-quotidiana.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:54.644Z"
+    },
+    {
+      "metric": "stelle:casa-luce-contrasti.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:55.380Z"
+    },
+    {
+      "metric": "stelle:casa-luce-contrasti.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:56.095Z"
+    },
+    {
+      "metric": "stelle:casa-luce-contrasti.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:56.811Z"
+    },
+    {
+      "metric": "stelle:casa-luce-contrasti.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:57.520Z"
+    },
+    {
+      "metric": "stelle:casa-luce-contrasti.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:58.174Z"
+    },
+    {
+      "metric": "stelle:casa-perdita-acqua-rubinetti.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:58.829Z"
+    },
+    {
+      "metric": "stelle:casa-perdita-acqua-rubinetti.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:46:59.556Z"
+    },
+    {
+      "metric": "stelle:casa-perdita-acqua-rubinetti.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:00.204Z"
+    },
+    {
+      "metric": "stelle:casa-perdita-acqua-rubinetti.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:00.852Z"
+    },
+    {
+      "metric": "stelle:casa-perdita-acqua-rubinetti.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:01.577Z"
+    },
+    {
+      "metric": "stelle:relazioni-cultura-tempo-libero.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:02.285Z"
+    },
+    {
+      "metric": "stelle:relazioni-cultura-tempo-libero.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:03.000Z"
+    },
+    {
+      "metric": "stelle:relazioni-cultura-tempo-libero.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:03.651Z"
+    },
+    {
+      "metric": "stelle:relazioni-cultura-tempo-libero.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:04.298Z"
+    },
+    {
+      "metric": "stelle:relazioni-cultura-tempo-libero.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:05.014Z"
+    },
+    {
+      "metric": "stelle:cultura-biblioteca-prestito-gruppi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:05.667Z"
+    },
+    {
+      "metric": "stelle:cultura-biblioteca-prestito-gruppi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:06.322Z"
+    },
+    {
+      "metric": "stelle:cultura-biblioteca-prestito-gruppi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:07.056Z"
+    },
+    {
+      "metric": "stelle:cultura-biblioteca-prestito-gruppi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:07.782Z"
+    },
+    {
+      "metric": "stelle:cultura-biblioteca-prestito-gruppi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:08.434Z"
+    },
+    {
+      "metric": "stelle:cultura-museo-gratis-accessibilita.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:09.126Z"
+    },
+    {
+      "metric": "stelle:cultura-museo-gratis-accessibilita.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:10.010Z"
+    },
+    {
+      "metric": "stelle:cultura-museo-gratis-accessibilita.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:10.715Z"
+    },
+    {
+      "metric": "stelle:cultura-museo-gratis-accessibilita.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:11.505Z"
+    },
+    {
+      "metric": "stelle:cultura-museo-gratis-accessibilita.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:12.311Z"
+    },
+    {
+      "metric": "stelle:viaggi-piccole-partenze.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:13.008Z"
+    },
+    {
+      "metric": "stelle:viaggi-piccole-partenze.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:13.856Z"
+    },
+    {
+      "metric": "stelle:viaggi-piccole-partenze.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:14.504Z"
+    },
+    {
+      "metric": "stelle:viaggi-piccole-partenze.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:15.310Z"
+    },
+    {
+      "metric": "stelle:viaggi-piccole-partenze.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:16.041Z"
+    },
+    {
+      "metric": "stelle:viaggi-costo-soggiorno-breve.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:16.814Z"
+    },
+    {
+      "metric": "stelle:viaggi-costo-soggiorno-breve.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:17.465Z"
+    },
+    {
+      "metric": "stelle:viaggi-costo-soggiorno-breve.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:18.189Z"
+    },
+    {
+      "metric": "stelle:viaggi-costo-soggiorno-breve.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:18.918Z"
+    },
+    {
+      "metric": "stelle:viaggi-costo-soggiorno-breve.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:19.646Z"
+    },
+    {
+      "metric": "stelle:viaggi-treno-coincidenze-assistenza.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:20.356Z"
+    },
+    {
+      "metric": "stelle:viaggi-treno-coincidenze-assistenza.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:21.065Z"
+    },
+    {
+      "metric": "stelle:viaggi-treno-coincidenze-assistenza.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:21.782Z"
+    },
+    {
+      "metric": "stelle:viaggi-treno-coincidenze-assistenza.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:22.521Z"
+    },
+    {
+      "metric": "stelle:viaggi-treno-coincidenze-assistenza.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:23.235Z"
+    },
+    {
+      "metric": "stelle:menu-mediterraneo-14-20-dicembre-2026.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:23.950Z"
+    },
+    {
+      "metric": "stelle:menu-mediterraneo-14-20-dicembre-2026.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:24.670Z"
+    },
+    {
+      "metric": "stelle:menu-mediterraneo-14-20-dicembre-2026.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:25.409Z"
+    },
+    {
+      "metric": "stelle:menu-mediterraneo-14-20-dicembre-2026.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:26.113Z"
+    },
+    {
+      "metric": "stelle:menu-mediterraneo-14-20-dicembre-2026.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:26.866Z"
+    },
+    {
+      "metric": "stelle:spendere-meno-vivere-meglio.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:27.575Z"
+    },
+    {
+      "metric": "stelle:spendere-meno-vivere-meglio.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:28.280Z"
+    },
+    {
+      "metric": "stelle:spendere-meno-vivere-meglio.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:28.992Z"
+    },
+    {
+      "metric": "stelle:spendere-meno-vivere-meglio.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:29.718Z"
+    },
+    {
+      "metric": "stelle:spendere-meno-vivere-meglio.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:30.443Z"
+    },
+    {
+      "metric": "stelle:risparmio-telefono-internet.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:31.166Z"
+    },
+    {
+      "metric": "stelle:risparmio-telefono-internet.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:31.875Z"
+    },
+    {
+      "metric": "stelle:risparmio-telefono-internet.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:32.617Z"
+    },
+    {
+      "metric": "stelle:risparmio-telefono-internet.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:33.326Z"
+    },
+    {
+      "metric": "stelle:risparmio-telefono-internet.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:34.056Z"
+    },
+    {
+      "metric": "stelle:risparmio-spesa-una-due-persone.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:34.706Z"
+    },
+    {
+      "metric": "stelle:risparmio-spesa-una-due-persone.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:35.435Z"
+    },
+    {
+      "metric": "stelle:risparmio-spesa-una-due-persone.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:36.085Z"
+    },
+    {
+      "metric": "stelle:risparmio-spesa-una-due-persone.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:36.746Z"
+    },
+    {
+      "metric": "stelle:risparmio-spesa-una-due-persone.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:37.397Z"
+    },
+    {
+      "metric": "stelle:risparmio-bollette.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:38.043Z"
+    },
+    {
+      "metric": "stelle:risparmio-bollette.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:38.695Z"
+    },
+    {
+      "metric": "stelle:risparmio-bollette.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:39.436Z"
+    },
+    {
+      "metric": "stelle:risparmio-bollette.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:40.093Z"
+    },
+    {
+      "metric": "stelle:risparmio-bollette.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:40.803Z"
+    },
+    {
+      "metric": "stelle:agenti-ai-incarichi-risultati.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:41.459Z"
+    },
+    {
+      "metric": "stelle:agenti-ai-incarichi-risultati.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:42.111Z"
+    },
+    {
+      "metric": "stelle:agenti-ai-incarichi-risultati.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:42.836Z"
+    },
+    {
+      "metric": "stelle:agenti-ai-incarichi-risultati.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:43.578Z"
+    },
+    {
+      "metric": "stelle:agenti-ai-incarichi-risultati.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:44.235Z"
+    },
+    {
+      "metric": "stelle:agenda-personale.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:44.956Z"
+    },
+    {
+      "metric": "stelle:agenda-personale.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:45.602Z"
+    },
+    {
+      "metric": "stelle:agenda-personale.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:46.252Z"
+    },
+    {
+      "metric": "stelle:agenda-personale.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:46.987Z"
+    },
+    {
+      "metric": "stelle:agenda-personale.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:47.710Z"
+    },
+    {
+      "metric": "stelle:aiutami-ad-aiutarti.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:48.364Z"
+    },
+    {
+      "metric": "stelle:aiutami-ad-aiutarti.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:49.014Z"
+    },
+    {
+      "metric": "stelle:aiutami-ad-aiutarti.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:49.671Z"
+    },
+    {
+      "metric": "stelle:aiutami-ad-aiutarti.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:50.320Z"
+    },
+    {
+      "metric": "stelle:aiutami-ad-aiutarti.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:50.973Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-01-modello-mediterraneo-diabete-evidenze.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:51.625Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-01-modello-mediterraneo-diabete-evidenze.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:52.281Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-01-modello-mediterraneo-diabete-evidenze.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:52.933Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-01-modello-mediterraneo-diabete-evidenze.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:53.583Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-01-modello-mediterraneo-diabete-evidenze.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:54.301Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-02-prevenzione-cardiovascolare-studi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:55.043Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-02-prevenzione-cardiovascolare-studi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:55.770Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-02-prevenzione-cardiovascolare-studi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:56.433Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-02-prevenzione-cardiovascolare-studi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:57.153Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-02-prevenzione-cardiovascolare-studi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:57.801Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-03-carboidrati-fibre-indice-carico-glicemico.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:58.507Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-03-carboidrati-fibre-indice-carico-glicemico.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:59.238Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-03-carboidrati-fibre-indice-carico-glicemico.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:47:59.890Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-03-carboidrati-fibre-indice-carico-glicemico.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:00.629Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-03-carboidrati-fibre-indice-carico-glicemico.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:01.285Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-04-porzioni-pesi-crudo-cotto-tabelle-crea.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:02.003Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-04-porzioni-pesi-crudo-cotto-tabelle-crea.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:02.733Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-04-porzioni-pesi-crudo-cotto-tabelle-crea.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:03.380Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-04-porzioni-pesi-crudo-cotto-tabelle-crea.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:04.058Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-04-porzioni-pesi-crudo-cotto-tabelle-crea.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:04.710Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:05.361Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:06.014Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:06.736Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:07.385Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:08.098Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-06-diabete-cuore-piano-alimentare-sicuro.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:08.755Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-06-diabete-cuore-piano-alimentare-sicuro.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:09.420Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-06-diabete-cuore-piano-alimentare-sicuro.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:10.069Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-06-diabete-cuore-piano-alimentare-sicuro.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:10.722Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-06-diabete-cuore-piano-alimentare-sicuro.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:11.444Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-07-etichette-sale-zuccheri-allergeni.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:12.164Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-07-etichette-sale-zuccheri-allergeni.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:12.872Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-07-etichette-sale-zuccheri-allergeni.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:13.597Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-07-etichette-sale-zuccheri-allergeni.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:14.251Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-07-etichette-sale-zuccheri-allergeni.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:14.990Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-08-ricette-mediterranee-economiche-valori.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:15.732Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-08-ricette-mediterranee-economiche-valori.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:16.382Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-08-ricette-mediterranee-economiche-valori.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:17.042Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-08-ricette-mediterranee-economiche-valori.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:17.701Z"
+    },
+    {
+      "metric": "stelle:dieta-guida-08-ricette-mediterranee-economiche-valori.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:18.405Z"
+    },
+    {
+      "metric": "stelle:ho-ricevuto-una-lettera.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:19.107Z"
+    },
+    {
+      "metric": "stelle:ho-ricevuto-una-lettera.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:19.910Z"
+    },
+    {
+      "metric": "stelle:ho-ricevuto-una-lettera.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:20.607Z"
+    },
+    {
+      "metric": "stelle:ho-ricevuto-una-lettera.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:21.301Z"
+    },
+    {
+      "metric": "stelle:ho-ricevuto-una-lettera.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:22.106Z"
+    },
+    {
+      "metric": "stelle:inps-send-indebiti-notifiche-2027.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:22.803Z"
+    },
+    {
+      "metric": "stelle:inps-send-indebiti-notifiche-2027.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:23.509Z"
+    },
+    {
+      "metric": "stelle:inps-send-indebiti-notifiche-2027.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:24.305Z"
+    },
+    {
+      "metric": "stelle:inps-send-indebiti-notifiche-2027.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:24.997Z"
+    },
+    {
+      "metric": "stelle:inps-send-indebiti-notifiche-2027.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:25.648Z"
+    },
+    {
+      "metric": "stelle:italia-turchia-previdenza-distacco-contributi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:26.297Z"
+    },
+    {
+      "metric": "stelle:italia-turchia-previdenza-distacco-contributi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:26.950Z"
+    },
+    {
+      "metric": "stelle:italia-turchia-previdenza-distacco-contributi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:27.605Z"
+    },
+    {
+      "metric": "stelle:italia-turchia-previdenza-distacco-contributi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:28.256Z"
+    },
+    {
+      "metric": "stelle:italia-turchia-previdenza-distacco-contributi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:28.909Z"
+    },
+    {
+      "metric": "stelle:libretto-famiglia-aiuti-occasionali.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:29.560Z"
+    },
+    {
+      "metric": "stelle:libretto-famiglia-aiuti-occasionali.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:30.277Z"
+    },
+    {
+      "metric": "stelle:libretto-famiglia-aiuti-occasionali.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:30.927Z"
+    },
+    {
+      "metric": "stelle:libretto-famiglia-aiuti-occasionali.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:31.579Z"
+    },
+    {
+      "metric": "stelle:libretto-famiglia-aiuti-occasionali.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:32.319Z"
+    },
+    {
+      "metric": "stelle:menu-lista-spesa-calcolatore-stampa.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:32.972Z"
+    },
+    {
+      "metric": "stelle:menu-lista-spesa-calcolatore-stampa.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:33.686Z"
+    },
+    {
+      "metric": "stelle:menu-lista-spesa-calcolatore-stampa.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:34.332Z"
+    },
+    {
+      "metric": "stelle:menu-lista-spesa-calcolatore-stampa.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:35.074Z"
+    },
+    {
+      "metric": "stelle:menu-lista-spesa-calcolatore-stampa.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:35.808Z"
+    },
+    {
+      "metric": "stelle:menu-mediterraneo-7-13-dicembre-2026.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:36.538Z"
+    },
+    {
+      "metric": "stelle:menu-mediterraneo-7-13-dicembre-2026.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:37.188Z"
+    },
+    {
+      "metric": "stelle:menu-mediterraneo-7-13-dicembre-2026.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:37.841Z"
+    },
+    {
+      "metric": "stelle:menu-mediterraneo-7-13-dicembre-2026.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:38.550Z"
+    },
+    {
+      "metric": "stelle:menu-mediterraneo-7-13-dicembre-2026.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:39.206Z"
+    },
+    {
+      "metric": "stelle:pane-500g-friggitrice-8-litri.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:39.858Z"
+    },
+    {
+      "metric": "stelle:pane-500g-friggitrice-8-litri.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:40.518Z"
+    },
+    {
+      "metric": "stelle:pane-500g-friggitrice-8-litri.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:41.168Z"
+    },
+    {
+      "metric": "stelle:pane-500g-friggitrice-8-litri.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:41.821Z"
+    },
+    {
+      "metric": "stelle:pane-500g-friggitrice-8-litri.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:42.471Z"
+    },
+    {
+      "metric": "stelle:per-me-app-installare-salvare-guide.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:43.130Z"
+    },
+    {
+      "metric": "stelle:per-me-app-installare-salvare-guide.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:43.833Z"
+    },
+    {
+      "metric": "stelle:per-me-app-installare-salvare-guide.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:44.492Z"
+    },
+    {
+      "metric": "stelle:per-me-app-installare-salvare-guide.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:45.148Z"
+    },
+    {
+      "metric": "stelle:per-me-app-installare-salvare-guide.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:45.850Z"
+    },
+    {
+      "metric": "stelle:per-me-da-ascoltare.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:46.570Z"
+    },
+    {
+      "metric": "stelle:per-me-da-ascoltare.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:47.292Z"
+    },
+    {
+      "metric": "stelle:per-me-da-ascoltare.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:47.940Z"
+    },
+    {
+      "metric": "stelle:per-me-da-ascoltare.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:48.647Z"
+    },
+    {
+      "metric": "stelle:per-me-da-ascoltare.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:49.300Z"
+    },
+    {
+      "metric": "stelle:per-me-guide-offline-cerca-preferiti.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:49.954Z"
+    },
+    {
+      "metric": "stelle:per-me-guide-offline-cerca-preferiti.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:50.614Z"
+    },
+    {
+      "metric": "stelle:per-me-guide-offline-cerca-preferiti.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:51.352Z"
+    },
+    {
+      "metric": "stelle:per-me-guide-offline-cerca-preferiti.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:52.068Z"
+    },
+    {
+      "metric": "stelle:per-me-guide-offline-cerca-preferiti.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:52.814Z"
+    },
+    {
+      "metric": "stelle:pizza-napoletana-con-licoli.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:53.465Z"
+    },
+    {
+      "metric": "stelle:pizza-napoletana-con-licoli.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:54.190Z"
+    },
+    {
+      "metric": "stelle:pizza-napoletana-con-licoli.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:54.843Z"
+    },
+    {
+      "metric": "stelle:pizza-napoletana-con-licoli.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:55.565Z"
+    },
+    {
+      "metric": "stelle:pizza-napoletana-con-licoli.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:56.282Z"
+    },
+    {
+      "metric": "stelle:ricetta-insalata-borlotti-riso-integrale-pomodori.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:56.932Z"
+    },
+    {
+      "metric": "stelle:ricetta-insalata-borlotti-riso-integrale-pomodori.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:57.592Z"
+    },
+    {
+      "metric": "stelle:ricetta-insalata-borlotti-riso-integrale-pomodori.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:58.244Z"
+    },
+    {
+      "metric": "stelle:ricetta-insalata-borlotti-riso-integrale-pomodori.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:58.974Z"
+    },
+    {
+      "metric": "stelle:ricetta-insalata-borlotti-riso-integrale-pomodori.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:48:59.694Z"
+    },
+    {
+      "metric": "stelle:ricetta-zuppa-lenticchie-patate-carote.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:00.412Z"
+    },
+    {
+      "metric": "stelle:ricetta-zuppa-lenticchie-patate-carote.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:01.063Z"
+    },
+    {
+      "metric": "stelle:ricetta-zuppa-lenticchie-patate-carote.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:01.715Z"
+    },
+    {
+      "metric": "stelle:ricetta-zuppa-lenticchie-patate-carote.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:02.363Z"
+    },
+    {
+      "metric": "stelle:ricetta-zuppa-lenticchie-patate-carote.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:03.090Z"
+    },
+    {
+      "metric": "stelle:salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:03.806Z"
+    },
+    {
+      "metric": "stelle:salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:04.526Z"
+    },
+    {
+      "metric": "stelle:salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:05.252Z"
+    },
+    {
+      "metric": "stelle:salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:05.904Z"
+    },
+    {
+      "metric": "stelle:salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:06.620Z"
+    },
+    {
+      "metric": "stelle:spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:07.273Z"
+    },
+    {
+      "metric": "stelle:spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:07.989Z"
+    },
+    {
+      "metric": "stelle:spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:08.643Z"
+    },
+    {
+      "metric": "stelle:spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:09.366Z"
+    },
+    {
+      "metric": "stelle:spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:10.028Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-android-primi-passi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:10.680Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-android-primi-passi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:11.327Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-android-primi-passi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:12.036Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-android-primi-passi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:12.689Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-android-primi-passi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:13.336Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-conversazione-correzioni.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:13.988Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-conversazione-correzioni.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:14.837Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-conversazione-correzioni.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:15.489Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-conversazione-correzioni.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:16.146Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-conversazione-correzioni.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:16.860Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-privacy-truffe.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:17.603Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-privacy-truffe.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:18.265Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-privacy-truffe.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:18.916Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-privacy-truffe.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:19.632Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-privacy-truffe.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:20.352Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-quando-chiedere-aiuto.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:21.077Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-quando-chiedere-aiuto.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:21.729Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-quando-chiedere-aiuto.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:22.381Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-quando-chiedere-aiuto.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:23.090Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-quando-chiedere-aiuto.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:23.738Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-riassumere-confrontare.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:24.476Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-riassumere-confrontare.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:25.127Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-riassumere-confrontare.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:25.843Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-riassumere-confrontare.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:26.603Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-riassumere-confrontare.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:27.303Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-verifica-fonti-date.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:28.000Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-verifica-fonti-date.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:28.710Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-verifica-fonti-date.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:29.507Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-verifica-fonti-date.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:30.201Z"
+    },
+    {
+      "metric": "stelle:tutor-ai-verifica-fonti-date.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:30.906Z"
+    },
+    {
+      "metric": "stelle:tutorial-smartphone.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:31.711Z"
+    },
+    {
+      "metric": "stelle:tutorial-smartphone.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:32.402Z"
+    },
+    {
+      "metric": "stelle:tutorial-smartphone.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:33.121Z"
+    },
+    {
+      "metric": "stelle:tutorial-smartphone.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:33.835Z"
+    },
+    {
+      "metric": "stelle:tutorial-smartphone.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:34.552Z"
+    },
+    {
+      "metric": "stelle:un-passo-alla-volta.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:35.271Z"
+    },
+    {
+      "metric": "stelle:un-passo-alla-volta.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:35.992Z"
+    },
+    {
+      "metric": "stelle:un-passo-alla-volta.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:36.645Z"
+    },
+    {
+      "metric": "stelle:un-passo-alla-volta.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:37.368Z"
+    },
+    {
+      "metric": "stelle:un-passo-alla-volta.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:38.091Z"
+    },
+    {
+      "metric": "stelle:una-domanda-una-soluzione.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:38.739Z"
+    },
+    {
+      "metric": "stelle:una-domanda-una-soluzione.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:39.479Z"
+    },
+    {
+      "metric": "stelle:una-domanda-una-soluzione.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:40.206Z"
+    },
+    {
+      "metric": "stelle:una-domanda-una-soluzione.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:40.857Z"
+    },
+    {
+      "metric": "stelle:una-domanda-una-soluzione.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:41.569Z"
+    },
+    {
+      "metric": "stelle:vivere-soli-dopo-60-anni.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:42.230Z"
+    },
+    {
+      "metric": "stelle:vivere-soli-dopo-60-anni.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:42.944Z"
+    },
+    {
+      "metric": "stelle:vivere-soli-dopo-60-anni.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:43.651Z"
+    },
+    {
+      "metric": "stelle:vivere-soli-dopo-60-anni.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:44.369Z"
+    },
+    {
+      "metric": "stelle:vivere-soli-dopo-60-anni.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:45.100Z"
+    },
+    {
+      "metric": "stelle:truffe-finto-carabiniere-incidente.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:45.754Z"
+    },
+    {
+      "metric": "stelle:truffe-finto-carabiniere-incidente.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:46.488Z"
+    },
+    {
+      "metric": "stelle:truffe-finto-carabiniere-incidente.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:47.141Z"
+    },
+    {
+      "metric": "stelle:truffe-finto-carabiniere-incidente.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:47.802Z"
+    },
+    {
+      "metric": "stelle:truffe-finto-carabiniere-incidente.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:48.459Z"
+    },
+    {
+      "metric": "stelle:truffe-finta-perizia-gioielli.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:49.166Z"
+    },
+    {
+      "metric": "stelle:truffe-finta-perizia-gioielli.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:49.883Z"
+    },
+    {
+      "metric": "stelle:truffe-finta-perizia-gioielli.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:50.534Z"
+    },
+    {
+      "metric": "stelle:truffe-finta-perizia-gioielli.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:51.184Z"
+    },
+    {
+      "metric": "stelle:truffe-finta-perizia-gioielli.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:51.912Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-tecnico-casa.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:52.564Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-tecnico-casa.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:53.217Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-tecnico-casa.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:53.869Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-tecnico-casa.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:54.575Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-tecnico-casa.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:55.233Z"
+    },
+    {
+      "metric": "stelle:truffe-specchietto-falso-incidente.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:55.967Z"
+    },
+    {
+      "metric": "stelle:truffe-specchietto-falso-incidente.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:56.694Z"
+    },
+    {
+      "metric": "stelle:truffe-specchietto-falso-incidente.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:57.346Z"
+    },
+    {
+      "metric": "stelle:truffe-specchietto-falso-incidente.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:58.071Z"
+    },
+    {
+      "metric": "stelle:truffe-specchietto-falso-incidente.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:58.811Z"
+    },
+    {
+      "metric": "stelle:truffe-falsa-beneficenza.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:49:59.463Z"
+    },
+    {
+      "metric": "stelle:truffe-falsa-beneficenza.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:00.116Z"
+    },
+    {
+      "metric": "stelle:truffe-falsa-beneficenza.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:00.766Z"
+    },
+    {
+      "metric": "stelle:truffe-falsa-beneficenza.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:01.483Z"
+    },
+    {
+      "metric": "stelle:truffe-falsa-beneficenza.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:02.135Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-operatore-banca-conto-sicuro.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:02.787Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-operatore-banca-conto-sicuro.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:03.514Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-operatore-banca-conto-sicuro.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:04.229Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-operatore-banca-conto-sicuro.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:04.885Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-operatore-banca-conto-sicuro.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:05.614Z"
+    },
+    {
+      "metric": "stelle:truffe-iban-contraffatto.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:06.262Z"
+    },
+    {
+      "metric": "stelle:truffe-iban-contraffatto.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:06.983Z"
+    },
+    {
+      "metric": "stelle:truffe-iban-contraffatto.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:07.813Z"
+    },
+    {
+      "metric": "stelle:truffe-iban-contraffatto.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:08.467Z"
+    },
+    {
+      "metric": "stelle:truffe-iban-contraffatto.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:09.127Z"
+    },
+    {
+      "metric": "stelle:truffe-prestiti-inesistenti.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:09.872Z"
+    },
+    {
+      "metric": "stelle:truffe-prestiti-inesistenti.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:10.586Z"
+    },
+    {
+      "metric": "stelle:truffe-prestiti-inesistenti.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:11.236Z"
+    },
+    {
+      "metric": "stelle:truffe-prestiti-inesistenti.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:11.888Z"
+    },
+    {
+      "metric": "stelle:truffe-prestiti-inesistenti.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:12.538Z"
+    },
+    {
+      "metric": "stelle:truffe-furto-identita-conti-prestiti.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:13.258Z"
+    },
+    {
+      "metric": "stelle:truffe-furto-identita-conti-prestiti.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:13.906Z"
+    },
+    {
+      "metric": "stelle:truffe-furto-identita-conti-prestiti.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:14.649Z"
+    },
+    {
+      "metric": "stelle:truffe-furto-identita-conti-prestiti.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:15.363Z"
+    },
+    {
+      "metric": "stelle:truffe-furto-identita-conti-prestiti.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:16.083Z"
+    },
+    {
+      "metric": "stelle:truffe-falsi-investimenti.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:16.792Z"
+    },
+    {
+      "metric": "stelle:truffe-falsi-investimenti.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:17.504Z"
+    },
+    {
+      "metric": "stelle:truffe-falsi-investimenti.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:18.156Z"
+    },
+    {
+      "metric": "stelle:truffe-falsi-investimenti.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:18.807Z"
+    },
+    {
+      "metric": "stelle:truffe-falsi-investimenti.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:19.515Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-recupero-fondi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:20.168Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-recupero-fondi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:20.891Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-recupero-fondi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:21.544Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-recupero-fondi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:22.193Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-recupero-fondi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:22.926Z"
+    },
+    {
+      "metric": "stelle:truffe-sentimentali-ricatti.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:23.576Z"
+    },
+    {
+      "metric": "stelle:truffe-sentimentali-ricatti.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:24.301Z"
+    },
+    {
+      "metric": "stelle:truffe-sentimentali-ricatti.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:25.010Z"
+    },
+    {
+      "metric": "stelle:truffe-sentimentali-ricatti.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:25.748Z"
+    },
+    {
+      "metric": "stelle:truffe-sentimentali-ricatti.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:26.410Z"
+    },
+    {
+      "metric": "stelle:truffe-falsi-rimborsi-inps-tari.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:27.134Z"
+    },
+    {
+      "metric": "stelle:truffe-falsi-rimborsi-inps-tari.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:27.850Z"
+    },
+    {
+      "metric": "stelle:truffe-falsi-rimborsi-inps-tari.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:28.579Z"
+    },
+    {
+      "metric": "stelle:truffe-falsi-rimborsi-inps-tari.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:29.228Z"
+    },
+    {
+      "metric": "stelle:truffe-falsi-rimborsi-inps-tari.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:29.879Z"
+    },
+    {
+      "metric": "stelle:truffe-inps-documenti-prestazione.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:30.604Z"
+    },
+    {
+      "metric": "stelle:truffe-inps-documenti-prestazione.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:31.323Z"
+    },
+    {
+      "metric": "stelle:truffe-inps-documenti-prestazione.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:32.055Z"
+    },
+    {
+      "metric": "stelle:truffe-inps-documenti-prestazione.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:32.715Z"
+    },
+    {
+      "metric": "stelle:truffe-inps-documenti-prestazione.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:33.377Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-canone-spid.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:34.095Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-canone-spid.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:34.920Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-canone-spid.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:35.809Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-canone-spid.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:36.502Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-canone-spid.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:37.209Z"
+    },
+    {
+      "metric": "stelle:truffe-false-multe-pedaggi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:37.907Z"
+    },
+    {
+      "metric": "stelle:truffe-false-multe-pedaggi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:38.608Z"
+    },
+    {
+      "metric": "stelle:truffe-false-multe-pedaggi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:39.432Z"
+    },
+    {
+      "metric": "stelle:truffe-false-multe-pedaggi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:40.104Z"
+    },
+    {
+      "metric": "stelle:truffe-false-multe-pedaggi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:40.902Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-pacco-consegna.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:41.715Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-pacco-consegna.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:42.524Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-pacco-consegna.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:43.260Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-pacco-consegna.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:43.931Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-pacco-consegna.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:44.663Z"
+    },
+    {
+      "metric": "stelle:truffe-voto-whatsapp-furto-account.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:45.416Z"
+    },
+    {
+      "metric": "stelle:truffe-voto-whatsapp-furto-account.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:46.082Z"
+    },
+    {
+      "metric": "stelle:truffe-voto-whatsapp-furto-account.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:46.731Z"
+    },
+    {
+      "metric": "stelle:truffe-voto-whatsapp-furto-account.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:47.454Z"
+    },
+    {
+      "metric": "stelle:truffe-voto-whatsapp-furto-account.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:48.177Z"
+    },
+    {
+      "metric": "stelle:truffe-whatsapp-prestito-urgente.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:48.822Z"
+    },
+    {
+      "metric": "stelle:truffe-whatsapp-prestito-urgente.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:49.542Z"
+    },
+    {
+      "metric": "stelle:truffe-whatsapp-prestito-urgente.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:50.294Z"
+    },
+    {
+      "metric": "stelle:truffe-whatsapp-prestito-urgente.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:51.052Z"
+    },
+    {
+      "metric": "stelle:truffe-whatsapp-prestito-urgente.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:51.700Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-aggiornamento-io.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:52.418Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-aggiornamento-io.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:53.129Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-aggiornamento-io.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:53.797Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-aggiornamento-io.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:54.444Z"
+    },
+    {
+      "metric": "stelle:truffe-falso-aggiornamento-io.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:55.174Z"
+    },
+    {
+      "metric": "stelle:truffe-acquisti-social-merce-mai-arrivata.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:55.825Z"
+    },
+    {
+      "metric": "stelle:truffe-acquisti-social-merce-mai-arrivata.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:56.578Z"
+    },
+    {
+      "metric": "stelle:truffe-acquisti-social-merce-mai-arrivata.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:57.299Z"
+    },
+    {
+      "metric": "stelle:truffe-acquisti-social-merce-mai-arrivata.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:58.042Z"
+    },
+    {
+      "metric": "stelle:truffe-acquisti-social-merce-mai-arrivata.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:58.689Z"
+    },
+    {
+      "metric": "stelle:truffe-bancomat-falso-acquirente.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:50:59.410Z"
+    },
+    {
+      "metric": "stelle:truffe-bancomat-falso-acquirente.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:00.128Z"
+    },
+    {
+      "metric": "stelle:truffe-bancomat-falso-acquirente.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:00.889Z"
+    },
+    {
+      "metric": "stelle:truffe-bancomat-falso-acquirente.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:01.618Z"
+    },
+    {
+      "metric": "stelle:truffe-bancomat-falso-acquirente.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:02.336Z"
+    },
+    {
+      "metric": "stelle:truffe-marketplace-falso-pagamento-sicuro.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:03.077Z"
+    },
+    {
+      "metric": "stelle:truffe-marketplace-falso-pagamento-sicuro.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:03.739Z"
+    },
+    {
+      "metric": "stelle:truffe-marketplace-falso-pagamento-sicuro.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:04.389Z"
+    },
+    {
+      "metric": "stelle:truffe-marketplace-falso-pagamento-sicuro.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:05.042Z"
+    },
+    {
+      "metric": "stelle:truffe-marketplace-falso-pagamento-sicuro.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:05.700Z"
+    },
+    {
+      "metric": "stelle:truffe-case-vacanza-inesistenti.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:06.429Z"
+    },
+    {
+      "metric": "stelle:truffe-case-vacanza-inesistenti.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:07.133Z"
+    },
+    {
+      "metric": "stelle:truffe-case-vacanza-inesistenti.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:07.854Z"
+    },
+    {
+      "metric": "stelle:truffe-case-vacanza-inesistenti.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:08.497Z"
+    },
+    {
+      "metric": "stelle:truffe-case-vacanza-inesistenti.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:09.233Z"
+    },
+    {
+      "metric": "stelle:truffe-polizze-contraffatte.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:09.949Z"
+    },
+    {
+      "metric": "stelle:truffe-polizze-contraffatte.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:10.600Z"
+    },
+    {
+      "metric": "stelle:truffe-polizze-contraffatte.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:11.333Z"
+    },
+    {
+      "metric": "stelle:truffe-polizze-contraffatte.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:12.054Z"
+    },
+    {
+      "metric": "stelle:truffe-polizze-contraffatte.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:12.778Z"
+    },
+    {
+      "metric": "stelle:truffe-lavoro-online-anticipi.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:13.490Z"
+    },
+    {
+      "metric": "stelle:truffe-lavoro-online-anticipi.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:14.225Z"
+    },
+    {
+      "metric": "stelle:truffe-lavoro-online-anticipi.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:14.881Z"
+    },
+    {
+      "metric": "stelle:truffe-lavoro-online-anticipi.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:15.596Z"
+    },
+    {
+      "metric": "stelle:truffe-lavoro-online-anticipi.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:16.255Z"
+    },
+    {
+      "metric": "stelle:occhio-alle-truffe.html:1",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:16.901Z"
+    },
+    {
+      "metric": "stelle:occhio-alle-truffe.html:2",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:17.633Z"
+    },
+    {
+      "metric": "stelle:occhio-alle-truffe.html:3",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:18.363Z"
+    },
+    {
+      "metric": "stelle:occhio-alle-truffe.html:4",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:19.095Z"
+    },
+    {
+      "metric": "stelle:occhio-alle-truffe.html:5",
+      "status": "assente",
+      "value": null,
+      "at": "2026-12-13T14:51:19.741Z"
+    }
+  ]
+}
