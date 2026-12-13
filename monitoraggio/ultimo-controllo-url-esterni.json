@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-13T09:22:50.398373+00:00",
+  "date_utc": "2026-12-13T12:03:25.886974+00:00",
   "scope": {
     "pages": 229,
     "unique_external_urls": 1304,
     "occurrences": 4007
   },
   "counts": {
-    "raggiungibile": 1119,
-    "bloccato_o_riservato": 144,
+    "raggiungibile": 1116,
+    "bloccato_o_riservato": 145,
     "non_verificato_trasporto": 40,
-    "errore_http": 1
+    "errore_http": 3
   },
   "results": [
     {
@@ -1475,7 +1475,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
@@ -1484,7 +1484,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1493,7 +1493,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
@@ -1503,7 +1503,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "pages": [
         "dieta-mediterranea-scientifica.html"
@@ -1512,7 +1512,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1521,7 +1521,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -1530,7 +1530,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "pages": [
         "pizza-napoletana-con-licoli.html",
@@ -1540,7 +1540,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "pages": [
         "pizza-napoletana-con-licoli.html"
@@ -2897,7 +2897,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S137658731:1797153724418038",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1494525828:1797163351231576",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3989,18 +3989,16 @@
     },
     {
       "url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "dal-lordo-al-netto.html"
       ]
     },
     {
       "url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -6733,7 +6731,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -7019,7 +7017,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=2557d52e-22ff-4813-a533-61f50d338de0&ssb=59661214696&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=6a57468b-ch6v-427d-90de-449eb263a63e&ssk=botmanager_support@radware.com&ssm=19672386395101806107132847631635&ssn=da01fbfe9278be968e4561520347a6d2c0339c2fdf34-8400-4090-99abf8&sso=26040796-e30dbe2368cbbc2eac20928a2797b39a19d50a39636926ab&ssp=52531214321797122868179718234526715&ssq=94571195375856360297253758365934128953051&ssr=MTI4Ljg1LjE5OC4xNTE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMGIxNzZmNTYtMzQ3Yi00OTliLTlkNGEtNTM2ODk5ZWIyMzRkMS0xNzk3MTUzNzU4MDgwMC0wMTE0MWE2NWFiNjE1NmJmYTFiMTAiLCJfX3V6bWYiOiI3ZjkwMDA5YzJmZGYzNC04NDAwLTQwOTAtOTc5Ni1lMzBkYmUyMzY4Y2IxLTE3OTcxNTM3NTgwODAwLTAwNTJiZmU1ZTRiODdlOTZlYjMxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=bf350c54-d5e9-48bd-9bb6-e55cf370994d&ssb=06416201656&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=0ebf7770-ch6v-476c-8a76-90b73c1687a6&ssk=botmanager_support@radware.com&ssm=70126703870253749105857310248073&ssn=4b9f081bb30a76312cb558452c51f54635905f79737b-6f8e-434b-90827b&sso=9ce45fe9-c3b46130b35308b90906ca29b8ec166ccbfcd499595401b5&ssp=53445527721797188234179710383222555&ssq=71131016339321991868963393609402393828868&ssr=My40Mi4xNTcuMTIx&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwODY0OTVjZWEtMWIxOC00MTZlLWFkMWQtOTdjNjZmMTM4YWMxMS0xNzk3MTYzMzkzNDcxMC0wMTE5OGNiNmI4ODcwOGYzNDJkMTAiLCJfX3V6bWYiOiI3ZjkwMDA1Zjc5NzM3Yi02ZjhlLTQzNGItOWZlOS1jM2I0NjEzMGIzNTMxLTE3OTcxNjMzOTM0NzEwLTAwNTNjYzhmNDNjMzI2OWY3ZTMxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -7567,7 +7565,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=03acda9a-78b6-4d6c-9dd5-8cb5d7798729&ssb=34723273013&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=a4be81fc-dcxq-4edc-ab53-99c5566d9c62&ssk=botmanager_support@radware.com&ssm=78796316115099035107790865161818&ssn=158b69d8d4a4d2bd6f12d58cdfad726719edce74ee51-ee94-4065-b016da&sso=06f0482f-f54421f72eb2abdbc51aa305c85535e1d7f998bdb171450d&ssp=29766907581797109055179718678971325&ssq=68975845374389062725653743994373290370296&ssr=MTI4Ljg1LjE5OC4xNTE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjZTc0ZWU1MS1lZTk0LTQwNjUtYjgyZi1mNTQ0MjFmNzJlYjIxLTE3OTcxNTM3NDM3NTIwLTAwNTg2NTYwOWU0ZWIxNzkwMTkxMCIsInV6bXgiOiI3ZmMwMDAwMmE5ZjZjNy1iZWNkLTRiNTgtOTdiYy04MzJlYTI0MTk1YmUxLTE3OTcxNTM3NDM3NTIwLTAxMWI4ZTQ1YzhjMDcyODc5NTcxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=14319716-d7f3-464d-aed2-f1178b9b55c4&ssb=03370257202&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=f61537d6-dcxq-42cb-a477-efafb7216614&ssk=botmanager_support@radware.com&ssm=99466903587857447108871431177526&ssn=d7b976771490c97d52316a9de6897f41e0933607f7e7-90a8-4057-a7db2d&sso=c0322efb-89a654e2035c2b08818dfaa6e8c8d9370a1c24fabb14bb4b&ssp=31818732771797150090179715898593582&ssq=73843516337685383655663376667980047870672&ssr=My40Mi4xNTcuMTIx&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNzY0MjFjOWUtZWQwMS00MmFmLWE2ZWItYjNkMTQ2NzU3Yjg3MS0xNzk3MTYzMzc2MTQxMC0wMTFjNzc0NDJjYTc3Nzc2ODJjMTAiLCJfX3V6bWYiOiI3ZjkwMDAzNjA3ZjdlNy05MGE4LTQwNTctYWVmYi04OWE2NTRlMjAzNWMxLTE3OTcxNjMzNzYxNDEwLTAwNTczOTYwODI2ZmQ0NDU4Y2IxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8782,9 +8780,8 @@
     },
     {
       "url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -11657,8 +11654,9 @@
     },
     {
       "url": "https://www.nhs.uk/conditions/necrotising-fasciitis/",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.nhs.uk/conditions/necrotising-fasciitis/",
       "pages": [
         "diabete-guida-18-cute-dermopatia-necrobiosi-infezioni.html",
         "diabete-guida-18-cute-dermopatia-necrobiosi-infezioni.html"
@@ -13811,9 +13809,8 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "tutor-ai.html"
       ]
