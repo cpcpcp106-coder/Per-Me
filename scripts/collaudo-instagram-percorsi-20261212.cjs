@@ -16,6 +16,8 @@ const ORIGIN = 'https://cpcpcp106-coder.github.io';
 const BASE = ORIGIN + '/Per-Me/';
 const COUNTER_HOST = 'countapi.mileshilliard.com';
 const D1_HOST='perme-contatori-produzione.cpcpcp106.workers.dev';
+const baseline=JSON.parse(fs.readFileSync(path.join(__dirname,'..','_counter_backend/history/cumulative-baseline-20261213.json'),'utf8')).baseline;
+
 const VISITS = 'perme-visite-dal-20261018-43bcc26da793';
 const INSTAGRAM = 'perme-origine-instagram-dal-20261120-43bcc26da793';
 const DETAILS = {
@@ -104,7 +106,8 @@ async function virtualContext(options = {}) {
       const headers={'Access-Control-Allow-Origin':ORIGIN,'Access-Control-Allow-Methods':'GET, POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Cache-Control':'no-store'};
       if(request.method()==='OPTIONS')return route.fulfill({status:200,headers,body:''});
       if(url.pathname==='/v1/counts'&&request.method()==='GET'){
-        const counts=Object.fromEntries(url.searchParams.getAll('metric').map(k=>[k,0]));
+        if(t.failReads)return route.fulfill({status:503,headers,json:{error:'QA'}});
+        const counts=Object.fromEntries((url.searchParams.getAll('metric').length?url.searchParams.getAll('metric'):Object.keys(baseline)).map(k=>[k,t.values.get('d1:'+k)??0]));
         network.mockReads++;
         return route.fulfill({status:200,headers,json:{series:'nuova-v1',counts}});
       }
@@ -500,20 +503,25 @@ async function offlineApp() {
         await pause(100); assert.equal(actionCount(t), 0);
       });
     });
-    for (const file of ['contatori-personali/', 'contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html']) {
-      await check(file + ' nuovi conteggi mancanti = N/D; zero reale distinto; pannello mai incrementa', () => withContext({ width: 320 }, async t => {
-        const ids = ['instagram-canale', ...EVENTS];
-        const keys = [DETAILS.channel, ...Object.values(ACTIONS)];
-        for (const key of keys) t.missing.add(key);
-        const page = await t.ctx.newPage(); await page.goto(BASE + file, { waitUntil: 'load' });
-        await page.waitForFunction(() => !document.getElementById('refresh').disabled);
-        for (const id of ids) { assert.equal(await page.locator('#' + id).count(), 1, id); assert.match(await page.locator('#' + id).innerText(), /^N\/D/, id); }
+
+    for(const file of ['contatori-personali/','contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html']){
+      await check(file+' totale unico, crescita, errore e accessibilità',()=>withContext({width:320},async t=>{
+        const page=await t.ctx.newPage();await page.goto(BASE+file,{waitUntil:'load'});
+        await page.waitForFunction(()=>document.getElementById('status').textContent.includes('Aggiornato il'));
+        for(const id of Object.keys(baseline)){
+          assert.equal(await page.locator('#'+id).count(),1,id);
+          assert.equal(await page.locator('#'+id).innerText(),(baseline[id]??0).toLocaleString('it-IT'),id);
+        }
         await doubleText(page);
-        assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'pannello 320px/200% fuori schermo');
-        t.missing.clear(); for (const key of keys) t.values.set(key, 0);
-        await page.locator('#refresh').click(); await page.waitForFunction(() => !document.getElementById('refresh').disabled);
-        for (const id of ids) assert.equal((await page.locator('#' + id).innerText()).trim(), '0', id);
-        assert.equal(t.hits.length, 0);
+        assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'pannello 320px/200% fuori schermo');
+        for(const id of Object.keys(baseline))t.values.set('d1:'+id,3);
+        await page.locator('#refresh').click();
+        await page.waitForFunction(()=>!document.getElementById('refresh').disabled);
+        for(const id of Object.keys(baseline))assert.equal(await page.locator('#'+id).innerText(),((baseline[id]??0)+3).toLocaleString('it-IT'),id);
+        t.failReads=true;await page.locator('#refresh').click();
+        await page.waitForFunction(()=>document.getElementById('status').textContent.includes('Impossibile aggiornare'));
+        assert.equal(await page.locator('#visite').innerText(),(baseline.visite+3).toLocaleString('it-IT'));
+        assert.equal(t.hits.length,0);
       }));
     }
     await check('regressione offline con service worker reale e analytics corrente in cache', offlineApp);

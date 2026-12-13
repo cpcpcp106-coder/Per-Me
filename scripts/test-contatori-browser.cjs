@@ -11,6 +11,7 @@ require('node:child_process').execFileSync(process.execPath,
 const analytics=fs.readFileSync(path.join(__dirname,'..','analytics.js'),'utf8');
 const site='https://cpcpcp106-coder.github.io/Per-Me/';
 const external=/^https:\/\/perme-contatori-produzione\.cpcpcp106\.workers\.dev\/v1\/events$/;
+const baseline=JSON.parse(fs.readFileSync(path.join(__dirname,'..','_counter_backend/history/cumulative-baseline-20261213.json'),'utf8')).baseline;
 const results=[];
 function row(name,pass,details){results.push({name,pass,details});console.log((pass?'PASS':'FAIL')+' '+name+' '+JSON.stringify(details));}
 (async()=>{
@@ -257,9 +258,10 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
   let offline=false,missingInstagram=false,panelHits=0;
   await panelCtx.route('**/api/v1/hit/**',route=>{panelHits++;return route.abort();});
   await panelCtx.route(external,route=>{panelHits++;return route.abort();});
-  await panelCtx.route('https://perme-contatori-produzione.cpcpcp106.workers.dev/v1/counts?**',route=>{
+  await panelCtx.route('https://perme-contatori-produzione.cpcpcp106.workers.dev/v1/counts**',route=>{
     if(offline)return route.abort();
-    const counts=Object.fromEntries(new URL(route.request().url()).searchParams.getAll('metric').map(k=>[k,101]));
+    if(missingInstagram)return route.fulfill({status:503,headers:{'Access-Control-Allow-Origin':'*'},json:{error:'QA'}});
+    const counts=Object.fromEntries(Object.keys(baseline).map(k=>[k,101]));
     return route.fulfill({status:200,headers:{'Access-Control-Allow-Origin':'*'},json:{series:'nuova-v1',counts}});
   });
   await panelCtx.route('**/api/v1/get/**',route=>{
@@ -347,58 +349,41 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
       calculatorUrl.searchParams.get('utm_source')==='instagram'&&calculatorUrl.searchParams.get('utm_medium')==='profile'&&
       await entry.locator('script[src*="analytics.js"]').count()===1,{});
     await entry.close();
+
     const panel=await panelCtx.newPage();
+    const expected=id=>((baseline[id]??0)+101).toLocaleString('it-IT');
+    async function checkTotals(){
+      for(const id of Object.keys(baseline))if(await panel.locator('#'+id).innerText()!==expected(id))return false;
+      return true;
+    }
     await panel.goto(base+'contatori-personali/',{waitUntil:'networkidle'});
-    await panel.waitForFunction(()=>!document.getElementById('refresh').disabled);
-    row('social_panel_values',await panel.locator('#instagram').innerText()==='13'&&
-      await panel.locator('#instagram-profilo').innerText()==='4'&&
-      await panel.locator('#instagram-storia').innerText()==='2'&&
-      await panel.locator('#pinterest').innerText()==='17'&&
-      await panel.locator('#whatsapp').innerText()==='21'&&
-      await panel.locator('#whatsapp-canale').innerText()==='8',{});
+    await panel.waitForFunction(()=>document.getElementById('status').textContent.includes('Aggiornato il'));
+    row('social_panel_cumulative',await checkTotals(),{});
     for(const width of [320,390,768]){
       await panel.setViewportSize({width,height:844});
-      row('social_panel_width_'+width,await panel.evaluate(()=>
-        document.documentElement.scrollWidth<=innerWidth),{width});
+      row('social_panel_width_'+width,await panel.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),{width});
     }
     missingInstagram=true;
     await panel.locator('#refresh').click();
-    await panel.waitForFunction(()=>!document.getElementById('refresh').disabled);
-    row('new_counter_404_is_unavailable',await panel.locator('#instagram').innerText()==='—'&&
-      await panel.locator('#instagram-profilo').innerText()==='N/D'&&
-      await panel.locator('#instagram-storia').innerText()==='N/D'&&
-      await panel.locator('#pinterest').innerText()==='—',{});
+    await panel.waitForFunction(()=>document.getElementById('status').textContent.includes('Impossibile aggiornare'));
+    row('error_preserves_cumulative',await checkTotals(),{});
     missingInstagram=false;
     await panel.locator('#refresh').click();
-    await panel.waitForFunction(()=>!document.getElementById('refresh').disabled);
+    await panel.waitForFunction(()=>document.getElementById('status').textContent.includes('Aggiornato il'));
     await panel.evaluate(()=>navigator.serviceWorker.ready);
     await panel.reload({waitUntil:'networkidle'});
-    await panel.waitForFunction(()=>!document.getElementById('refresh').disabled);
-    const controller=await panel.evaluate(()=>Boolean(navigator.serviceWorker.controller));
-    row('counter_service_worker_ready',controller,{});
+    row('counter_service_worker_ready',await panel.evaluate(()=>Boolean(navigator.serviceWorker.controller)),{});
     offline=true;await panelCtx.setOffline(true);
     await panel.reload({waitUntil:'domcontentloaded'});
-    await panel.waitForFunction(()=>document.getElementById('status').textContent.includes('Impossibile aggiornare'));
-    row('counter_offline_shell_and_saved_values',await panel.locator('#instagram').innerText()==='13'&&
-      await panel.locator('#instagram-profilo').innerText()==='4'&&
-      await panel.locator('#instagram-storia').innerText()==='2'&&
-      await panel.locator('#pinterest').innerText()==='17'&&
-      await panel.locator('#whatsapp-canale').innerText()==='8',{});
+    await panel.waitForFunction(()=>/Senza connessione|Impossibile aggiornare/.test(document.getElementById('status').textContent));
+    row('counter_offline_shell_and_saved_values',await checkTotals(),{});
     await panelCtx.setOffline(false);offline=false;
-    await panel.goto(base+'contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html',{
-      waitUntil:'networkidle'});
-    await panel.waitForFunction(()=>!document.getElementById('refresh').disabled);
-    row('legacy_panel_social_values',await panel.locator('#instagram').innerText()==='13'&&
-      await panel.locator('#instagram-profilo').innerText()==='4'&&
-      await panel.locator('#instagram-storia').innerText()==='2'&&
-      await panel.locator('#pinterest').innerText()==='17'&&
-      await panel.locator('#whatsapp-canale').innerText()==='8',{});
-    missingInstagram=true;
-    await panel.locator('#refresh').click();
-    await panel.waitForFunction(()=>!document.getElementById('refresh').disabled);
-    row('legacy_panel_instagram_details_404',
-      (await panel.locator('#instagram-profilo').innerText()).startsWith('N/D')&&
-      (await panel.locator('#instagram-storia').innerText()).startsWith('N/D'),{});
+    await panel.goto(base+'contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html',{waitUntil:'networkidle'});
+    await panel.waitForFunction(()=>document.getElementById('status').textContent.includes('Aggiornato il'));
+    row('legacy_panel_same_cumulative',await checkTotals(),{});
+    missingInstagram=true;await panel.locator('#refresh').click();
+    await panel.waitForFunction(()=>document.getElementById('status').textContent.includes('Impossibile aggiornare'));
+    row('legacy_panel_error_preserves_total',await checkTotals(),{});
     row('panels_never_increment',panelHits===0,{panelHits});
   }finally{
     await panelCtx.close();await new Promise(resolve=>server.close(resolve));

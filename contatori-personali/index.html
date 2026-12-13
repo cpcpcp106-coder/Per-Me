@@ -53,7 +53,7 @@ main,.stats,.metric,.origins,.origin-row output{min-width:0;overflow-wrap:anywhe
 <main>
 <div class="brand"><img src="../app/icon-192.png" alt="">Per Me</div>
 <h1>I miei contatori</h1>
-<p class="subtitle">Dati tecnici dal 18 ottobre 2026. Le aperture non dimostrano quante persone esterne abbiano visitato Per Me.</p>
+<p class="subtitle">Conteggi cumulativi dal 18 ottobre 2026. Le aperture non dimostrano quante persone esterne abbiano visitato Per Me.</p>
 <p id="status" role="status" aria-live="polite" aria-atomic="true">Caricamento in corso…</p>
 <section class="stats" aria-label="Valori dei contatori">
  <div class="metric"><h2 id="label-visite">Aperture registrate (non lettori verificati)</h2><output id="visite" aria-live="off" aria-labelledby="label-visite" aria-describedby="state-visite">—</output><small class="freshness" id="state-visite"></small></div>
@@ -104,301 +104,93 @@ main,.stats,.metric,.origins,.origin-row output{min-width:0;overflow-wrap:anywhe
  <p><strong>Provenienze indicative:</strong> Facebook, Instagram, Pinterest, WhatsApp e Google vengono riconosciuti dal sito di partenza o dai parametri del collegamento. Se un'app o un browser non comunica la provenienza e il link non è contrassegnato, l'apertura finisce nella voce «Diretto o origine sconosciuta». «Google» non indica necessariamente un clic da ricerca organica.</p>
  <p><strong>Dettagli Instagram:</strong> profilo e Storie dall’attivazione dell’11 dicembre 2026; canale dalla pubblicazione della correzione del 12 dicembre 2026. Sono già compresi nel totale Instagram e non vanno sommati. Riconoscono i link contrassegnati per quei percorsi, anche se inoltrati, senza ricostruire gli accessi precedenti. N/D significa dato non disponibile, non zero.</p>
  <p><strong>Nuove azioni, separate dalle visite:</strong> per ciascun tipo si tenta al massimo una registrazione ogni 30 minuti nello stesso archivio del browser. Se l’archivio locale è bloccato si usa la sessione della sola scheda; se entrambi non sono scrivibili, l’azione non viene inviata. Cancellare gli archivi può consentire nuovi conteggi. Sono esclusi curatore, offline e app autonoma.</p>
- <p><strong>Tentativi e conferme:</strong> un problema di rete o una risposta persa può impedire di sapere se il servizio ha registrato l’azione. Gli invii non vengono ripetuti automaticamente. I valori mostrati sono quelli restituiti dal fornitore; N/D e gli errori non equivalgono a zero.</p>
+ <p><strong>Tentativi e conferme:</strong> un problema di rete o una risposta persa può impedire di sapere se il servizio ha registrato l’azione. Un ritentativo automatico riutilizza lo stesso identificativo per evitare duplicati. I valori mostrati sono la somma dei conteggi storici disponibili e dei nuovi eventi; N/D e gli errori non equivalgono a zero.</p>
  <p><strong>Pinterest dal 22 novembre 2026:</strong> conta le aperture riconosciute dei link alle guide, anche se inoltrati altrove. Non misura le visualizzazioni o i salvataggi dei post su Pinterest e non recupera le aperture precedenti, già classificate in altre voci.</p>
  <p><strong>WhatsApp, totale</strong> comprende chat, condivisioni, Stato e canale quando riconoscibili. Il dettaglio «Di cui dai link del canale» è già compreso nel totale WhatsApp: non va sommato di nuovo. Riconosce i link preparati per il canale, anche quando vengono inoltrati altrove.</p>
- <p>I nuovi conteggi non ricostruiscono gli accessi passati e non misurano follower, iscritti o visualizzazioni dei post. Totale, provenienza e dettagli dei link richiedono registrazioni separate: i numeri possono differire se una richiesta fallisce.</p>
+ <p>I nuovi conteggi non ricostruiscono gli accessi passati e non misurano follower, iscritti o visualizzazioni dei post. I nuovi eventi registrano insieme apertura, provenienza e dettaglio. Le differenze storiche restano possibili.</p>
  <p>Per vedere gli aggiornamenti serve Internet. Se la connessione manca, ogni dato salvato sul dispositivo è indicato come precedente. N/D significa che il dato non è disponibile.</p>
- <p><strong>Nuova serie dal 18 ottobre 2026:</strong> i contatori del precedente fornitore sono attualmente irraggiungibili e non vengono sommati o stimati. Il servizio alternativo è quello utilizzato anche per le stelle; come ogni servizio web esterno può trattare dati tecnici di rete.</p>
+ <p>I conteggi mostrati comprendono lo storico recuperato e gli eventi del nuovo sistema. Per le voci senza storico disponibile sono mostrati gli eventi registrati nel nuovo sistema.</p>
  <p>Questa pagina non compare nella navigazione pubblica di Per Me. I conteggi restano però tecnicamente accessibili tramite il servizio esterno senza password.</p>
 </div>
 <p><a href="../monitoraggio/riscontri.html" style="display:block;min-height:54px;padding:14px;font-weight:750">Leggi i problemi segnalati nelle guide (richiede Internet)</a></p>
 <p><a href="../metodo.html#privacy" style="display:block;min-height:54px;padding:14px;font-weight:750">Statistiche e privacy</a></p></main>
 
-<section id="d1-section" aria-labelledby="d1-title" style="border:2px solid #234534;padding:16px;margin:20px 0;border-radius:12px;background:white;color:#173027">
-<h2 id="d1-title">Nuova serie Cloudflare</h2>
-<p>Conteggi della nuova serie, separati da quelli del precedente fornitore. Non sommare le due serie: vecchie copie del sito possono ancora inviare dati al sistema precedente.</p>
-<p id="d1-status" role="status" aria-live="polite">Caricamento…</p>
-<dl id="d1-values" style="font-size:1.15rem;line-height:1.6"></dl>
-<button type="button" id="d1-refresh" style="min-height:56px">Aggiorna nuova serie</button>
-</section>
-<h2 id="old-series-label">Serie precedente — storico</h2>
 <script>
+(()=>{const historyCounts={"visite":1023,"installazioni":null,"primi-avvii":null,"facebook":471,"instagram":11,"instagram-profilo":5,"instagram-storia":null,"instagram-canale":null,"pinterest":1,"whatsapp":12,"whatsapp-canale":8,"google":2,"altri":19,"sconosciuta":447,"instagram-spesa":null,"instagram-risparmio":null,"instagram-agenti-ai":null,"instagram-agenda":null,"instagram-lettere":null,"instagram-menu":null,"instagram-offline":null,"instagram-aiutami":null,"spesa-calcolo-valido":null,"spesa-calcolo-esempio":null};
+
 (()=>{
 'use strict';
-// Inserito dal generatore nei client; endpoint fissato a compilazione.
-const D1_URL = 'https://perme-contatori-produzione.cpcpcp106.workers.dev';
-let d1BlockedUntil = 0;
-function d1Id(){
-  if(!globalThis.crypto?.randomUUID)throw Error('Generatore eventi non disponibile');
-  return Date.now()+':'+crypto.randomUUID();
-}
-async function d1Fetch(path,options){
-  if(Date.now()<d1BlockedUntil)throw Error('Servizio temporaneamente limitato');
-  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),8000);
-  try{
-    const res=await fetch(D1_URL+path,{...options,signal:controller.signal,credentials:'omit',
-      cache:'no-store',referrerPolicy:'no-referrer',mode:'cors'});
-    if(res.status===429){
-      const seconds=Number(res.headers.get('Retry-After'));
-      d1BlockedUntil=Date.now()+((Number.isFinite(seconds)&&seconds>0)?seconds*1000:60000);
-    }
-    return res;
-  }finally{clearTimeout(timer);}
-}
-async function d1Send(event){
-  const payload=JSON.stringify(event);
-  for(let i=0;i<2;i++){
-    let res;
-    try{
-      res=await d1Fetch('/v1/events',{method:'POST',headers:{'Content-Type':'application/json'},body:payload,keepalive:true});
-    }catch(error){if(i===0&&Date.now()>=d1BlockedUntil)continue;throw error;}
-    if(res.status===503&&i===0)continue;
-    if(!res.ok)throw Error('HTTP '+res.status);
-    const data=await res.json();
-    if(data?.accepted!==true||data.id!==event.id||data.series!=='nuova-v1')throw Error('Ricevuta inattesa');
-    return data;
-  }
-  throw Error('Registrazione non confermata');
-}
-async function d1Counts(metrics){
-  if(!Array.isArray(metrics)||metrics.length>50||new Set(metrics).size!==metrics.length)throw Error('Metriche non valide');
-  const query=metrics.map(k=>'metric='+encodeURIComponent(k)).join('&');
-  const res=await d1Fetch('/v1/counts'+(query?'?'+query:''),{method:'GET'});
-  if(!res.ok)throw Error('HTTP '+res.status);
-  const data=await res.json(),counts=data?.counts;
-  if(data?.series!=='nuova-v1'||!counts||typeof counts!=='object'||Array.isArray(counts)||
-     Object.keys(counts).length!==metrics.length||
-     metrics.some(k=>!Object.hasOwn(counts,k)||!Number.isSafeInteger(counts[k])||counts[k]<0))
-    throw Error('Risposta contatori non valida');
-  return counts;
-}
-
-const metrics=["visite","installazioni","primi-avvii","facebook","instagram","instagram-profilo","instagram-storia","instagram-canale","pinterest","whatsapp","whatsapp-canale","google","altri","sconosciuta","instagram-spesa","instagram-risparmio","instagram-agenti-ai","instagram-agenda","instagram-lettere","instagram-menu","instagram-offline","instagram-aiutami","spesa-calcolo-valido","spesa-calcolo-esempio"];
-
-const first=document.getElementById('visite');
-const parent=first?.closest('section')||first?.parentElement;
-if(parent){
- const container=parent.parentElement;
- for(const id of ['d1-section','old-series-label']){
-  const node=document.getElementById(id);
-  if(node&&container)container.insertBefore(node,parent);
+const base='https://perme-contatori-produzione.cpcpcp106.workers.dev';
+const $=id=>document.getElementById(id);
+const ids=Object.keys(historyCounts);
+const storageKey='perme-contatori-unificati-v1';
+const button=$('refresh'),status=$('status');
+const valid=n=>Number.isSafeInteger(n)&&n>=0;
+let saved=null,busy=false,blockedUntil=0;
+function dateText(at){return new Date(at).toLocaleString('it-IT');}
+function render(data,at){
+ for(const id of ids){
+  const previous=historyCounts[id],current=data?.[id];
+  const known=valid(previous),fresh=valid(current);
+  const sum=(known?previous:0)+(fresh?current:0);
+  const el=$(id),note=$('state-'+id);
+  if(!el)continue;
+  el.textContent=(known||fresh)&&valid(sum)?sum.toLocaleString('it-IT'):'N/D';
+  if(note)note.textContent=!fresh?(known?'Storico confermato; aggiornamento in attesa.':'Dato non disponibile.') : !known?'Storico non disponibile; conteggio dal nuovo sistema.':'';
  }
 }
-const list=document.getElementById('d1-values'),status=document.getElementById('d1-status'),button=document.getElementById('d1-refresh');
-const outputs=new Map();
-for(const k of metrics){
- const old=document.getElementById(k),label=document.createElement('dt'),value=document.createElement('dd');
- label.textContent=old?.previousElementSibling?.textContent||k;
- value.textContent='N/D';value.style.cssText='margin:0 0 10px;font-weight:800;font-size:1.35em';
- value.dataset.metric=k;list.append(label,value);outputs.set(k,value);
-}
-const storageKey='perme-d1-last-confirmed-v1';
-function show(data){for(const k of metrics)outputs.get(k).textContent=data[k].toLocaleString('it-IT');}
-function valid(data){return data&&metrics.every(k=>Object.hasOwn(data,k)&&Number.isSafeInteger(data[k])&&data[k]>=0);}
-let cached;
-try{cached=JSON.parse(localStorage.getItem(storageKey)||'null');if(!valid(cached?.data)||!Number.isFinite(Date.parse(cached.at)))cached=null;}catch(_){}
-if(cached){show(cached.data);status.textContent='Ultima lettura confermata: '+new Date(cached.at).toLocaleString('it-IT');}
-let working=false;
+function good(data){return data&&typeof data==='object'&&Object.keys(data).length===ids.length&&ids.every(id=>Object.hasOwn(data,id)&&valid(data[id])&&valid(data[id]+(historyCounts[id]??0)));}
+try{
+ const cache=JSON.parse(localStorage.getItem(storageKey)||'null');
+ if(good(cache?.data)&&Number.isFinite(Date.parse(cache.at)))saved=cache;
+}catch(_){}
+render(saved?.data,saved?.at);
+status.textContent=saved?'Ultimo aggiornamento: '+dateText(saved.at):'Storico recuperato. Lettura dei nuovi eventi in corso…';
 async function refresh(){
- if(working)return;working=true;button.disabled=true;
+ if(busy)return;
+ if(navigator.onLine===false){
+  status.textContent=saved?'Senza connessione. Ultimo aggiornamento: '+dateText(saved.at):'Senza connessione. Mostro solo lo storico disponibile.';
+  return;
+ }
+ if(Date.now()<blockedUntil){status.textContent='Aggiornamento temporaneamente limitato. '+(saved?'Ultimo aggiornamento: '+dateText(saved.at):'Mostro lo storico disponibile.');return;}
+ busy=true;button.disabled=true;
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),10000);
  try{
-  if(navigator.onLine===false)throw Error('Offline');
-  const data=await d1Counts(metrics),at=new Date().toISOString();
-  show(data);cached={data,at};
-  try{localStorage.setItem(storageKey,JSON.stringify(cached));}catch(_){}
-  status.textContent='Dati aggiornati: '+new Date(at).toLocaleString('it-IT');
+  const response=await fetch(base+'/v1/counts',{method:'GET',mode:'cors',credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',signal:controller.signal});
+  if(response.status===429){const raw=response.headers.get('Retry-After');const ms=raw&&/^\d+$/.test(raw)?Number(raw)*1000:Date.parse(raw||'')-Date.now();blockedUntil=Date.now()+(Number.isFinite(ms)&&ms>0?ms:60000);}
+  if(!response.ok)throw Error('HTTP '+response.status);
+  const json=await response.json();if(json.series!=='nuova-v1'||!good(json.counts))throw Error('Risposta inattesa');
+  if(saved&&ids.some(id=>json.counts[id]<saved.data[id]))throw Error('Conteggio diminuito: verifica necessaria');
+  saved={data:json.counts,at:new Date().toISOString()};
+  render(saved.data,saved.at);
+  try{localStorage.setItem(storageKey,JSON.stringify(saved));}catch(_){}
+  status.textContent='Aggiornato il '+dateText(saved.at)+'.';
  }catch(_){
-  status.textContent=cached?'Aggiornamento non riuscito. Ultima lettura confermata: '+new Date(cached.at).toLocaleString('it-IT'):'Dati non disponibili. Riprova quando sei online.';
- }finally{working=false;button.disabled=false;}
+  render(saved?.data,saved?.at);
+  status.textContent=saved?'Impossibile aggiornare. Ultimo aggiornamento: '+dateText(saved.at):'Impossibile aggiornare. Mostro solo lo storico disponibile.';
+ }finally{clearTimeout(timer);button.disabled=false;busy=false;}
 }
-button.addEventListener('click',refresh);window.addEventListener('online',refresh);refresh();
-})();
-</script>
-<script>
-(() => {
- 'use strict';
- const $=id=>document.getElementById(id);
- const ROOT='https://countapi.mileshilliard.com/api/v1/get/';
- const items=[
-  ['visita','perme-visite-dal-20261018-43bcc26da793','visite'],
-  ['installazione','perme-installazioni-dal-20261018-43bcc26da793','installazioni'],
-  ['primo-avvio','perme-primi-avvii-autonomi-v1','primi-avvii'],
-  ['origine-facebook','perme-origine-facebook-dal-20261023-43bcc26da793','facebook'],
-  ['origine-instagram','perme-origine-instagram-dal-20261120-43bcc26da793','instagram'],
-  ['instagram-profilo','perme-instagram-profilo-dal-20261211-43bcc26da793','instagram-profilo'],
-  ['instagram-storia','perme-instagram-storia-dal-20261211-43bcc26da793','instagram-storia'],
-  ['instagram-canale','perme-instagram-canale-dal-20261212-43bcc26da793','instagram-canale'],
-  ['origine-pinterest','perme-origine-pinterest-dal-20261122-43bcc26da793','pinterest'],
-  ['origine-whatsapp','perme-origine-whatsapp-dal-20261115-43bcc26da793','whatsapp'],
-  ['canale-whatsapp','perme-canale-whatsapp-dal-20261120-43bcc26da793','whatsapp-canale'],
-  ['origine-google','perme-origine-google-dal-20261023-43bcc26da793','google'],
-  ['origine-altri','perme-origine-altri-dal-20261023-43bcc26da793','altri'],
-  ['origine-sconosciuta','perme-origine-sconosciuta-dal-20261023-43bcc26da793','sconosciuta'],
-  ['instagram-spesa','perme-azione-instagram-spesa-dal-20261212-43bcc26da793','instagram-spesa'],
-  ['instagram-risparmio','perme-azione-instagram-risparmio-dal-20261212-43bcc26da793','instagram-risparmio'],
-  ['instagram-agenti-ai','perme-azione-instagram-agenti-ai-dal-20261212-43bcc26da793','instagram-agenti-ai'],
-  ['instagram-agenda','perme-azione-instagram-agenda-dal-20261212-43bcc26da793','instagram-agenda'],
-  ['instagram-lettere','perme-azione-instagram-lettere-dal-20261212-43bcc26da793','instagram-lettere'],
-  ['instagram-menu','perme-azione-instagram-menu-dal-20261212-43bcc26da793','instagram-menu'],
-  ['instagram-offline','perme-azione-instagram-offline-dal-20261212-43bcc26da793','instagram-offline'],
-  ['instagram-aiutami','perme-azione-instagram-aiutami-dal-20261212-43bcc26da793','instagram-aiutami'],
-  ['spesa-calcolo-valido','perme-azione-spesa-calcolo-valido-dal-20261212-43bcc26da793','spesa-calcolo-valido'],
-  ['spesa-calcolo-esempio','perme-azione-spesa-calcolo-esempio-dal-20261212-43bcc26da793','spesa-calcolo-esempio']
- ];
- const opt=new URL(location.href);
- if(opt.searchParams.get('perme_escludimi')==='1'){
-  try{localStorage.setItem('per-me-non-contare-questo-browser','1');}catch(_){}
-  try{document.cookie='perme_no_count=1; Max-Age=31536000; Path=/Per-Me/; SameSite=Lax; Secure';}catch(_){}
-  opt.searchParams.delete('perme_escludimi');
-  try{history.replaceState(history.state,'',opt.pathname+opt.search+opt.hash);}catch(_){}
- }
- const storedKey='perme-contatori-salvati-v5-install-metrics';
- const oldKey='perme-contatori-salvati-v4-origini-20261023';
- const labels={
-   'visite':'aperture registrate',
-   'installazioni':'installazioni',
-   'primi-avvii':'primi avvii',
-   'facebook':'Facebook',
-   'instagram':'Instagram, totale',
-   'instagram-storia':'link delle Storie Instagram',
-   'instagram-profilo':'link del profilo Instagram',
-   'instagram-canale':'link del canale Instagram',
-   'pinterest':'Pinterest',
-   'whatsapp':'WhatsApp, totale',
-   'whatsapp-canale':'link del canale WhatsApp',
-   'google':'Google',
-   'altri':'altri siti e collegamenti',
-   'sconosciuta':'origine diretta o sconosciuta',
-   'instagram-spesa':'scelta «Calcola la tua spesa»',
-   'instagram-risparmio':'scelta «Spendere meno, vivere meglio»',
-   'instagram-agenti-ai':'scelta «Usa gli agenti AI»',
-   'instagram-agenda':'scelta «Agenda personale»',
-   'instagram-lettere':'scelta «Ho ricevuto una lettera»',
-   'instagram-menu':'scelta «Menù mediterraneo»',
-   'instagram-offline':'scelta «Guide senza Internet»',
-   'instagram-aiutami':'scelta «Aiutami ad aiutarti»',
-   'spesa-calcolo-valido':'calcoli validi con dati inseriti',
-   'spesa-calcolo-esempio':'prove con i dati dimostrativi'
-  };
- const saved={times:{}};
- const dateText=at=>new Date(at).toLocaleString('it-IT');
- function display(id,reason='',missing=false){
-  const available=Number.isSafeInteger(saved[id]);
-  const text=available?saved[id].toLocaleString('it-IT'):'';
-  $(id).textContent=available&&!missing?text:(id.startsWith('instagram-')||id.startsWith('spesa-calcolo-')?'N/D':'—');
-  const date=saved.times[id];
-  const old=available?'Ultimo dato'+(missing?' '+text:'')+(date?' del '+dateText(date):' salvato')+'. ':'';
-  $('state-'+id).textContent=reason?old+reason:'';
- }
- try{
-  const current=localStorage.getItem(storedKey);
-  const last=JSON.parse(current||localStorage.getItem(oldKey)||'null');
-  if(last){
-   for(const [,,id] of items){
-    if(!Number.isSafeInteger(last[id])||last[id]<0||(!current&&last[id]===0))continue;
-    saved[id]=last[id];
-    const at=last.times?last.times[id]:last.at;
-    if(typeof at==='string'&&Number.isFinite(Date.parse(at)))saved.times[id]=at;
-    display(id,'Verifica in corso.');
-   }
-  }
- }catch(_){}
- let working=false,nextRead=0,blockedUntil=0;
- const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
- async function read(key){
-  if(Date.now()<blockedUntil)throw Error('rate-limit');
-  if(navigator.onLine===false)throw Error('offline');
-  const endpoint=ROOT+encodeURIComponent(key)+'?refresh='+Date.now()+'-'+Math.random().toString(36).slice(2);
-  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),14000);
-  try{
-   const resp=await fetch(endpoint,{method:'GET',mode:'cors',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:controller.signal});
-   if(resp.status===429){
-    const raw=resp.headers.get('Retry-After');
-    const seconds=raw&&/^\d+$/.test(raw)?Number(raw)*1000:Date.parse(raw||'')-Date.now();
-    blockedUntil=Math.max(blockedUntil,Date.now()+(Number.isFinite(seconds)&&seconds>0?seconds:60000));
-    throw Error('rate-limit');
-   }
-   if(!resp.ok&&resp.status!==404)throw Error('HTTP '+resp.status);
-   const data=await resp.json().catch(()=>null);
-   if(resp.status===404){
-    if(data&&typeof data==='object'&&(!('key' in data)||data.key===key)&&typeof data.error==='string'&&/^key not found[.]?$/i.test(data.error.trim()))return null;
-    return 'unknown404';
-   }
-   if(!data||typeof data!=='object'||Array.isArray(data)||('key' in data&&data.key!==key))throw Error('Risposta inattesa');
-   const raw=data.value;
-   if(data.error||(typeof raw!=='number'&&!(typeof raw==='string'&&/^\d+$/.test(raw))))throw Error('Conteggio non valido');
-   const n=Number(raw);
-   if(!Number.isSafeInteger(n)||n<0)throw Error('Conteggio non valido');
-   return n;
-  }finally{clearTimeout(timer);}
- }
- async function refresh(){
-  if(working)return;
-  working=true;
-  $('refresh').disabled=true;
-  $('status').textContent='Aggiornamento dei contatori in corso…';
-  try{
-   const results=[];
-   for(let i=0;i<items.length;i+=3){
-    const delay=nextRead-Date.now();
-    if(delay>0&&Date.now()>=blockedUntil&&navigator.onLine!==false)await pause(delay);
-    const group=await Promise.allSettled(items.slice(i,i+3).map(async ([,key,id])=>{
-    try{
-     const n=await read(key);
-     if(n===null){display(id,'Contatore assente (404).',true);return 'missing';}
-     if(n==='unknown404'){display(id,'Risposta HTTP 404 non riconosciuta.');return 'unknown404';}
-     saved[id]=n;
-     saved.times[id]=new Date().toISOString();
-     display(id);
-     return 'ok';
-    }catch(error){
-     display(id,navigator.onLine===false?'Senza connessione.':error.message==='rate-limit'?'Servizio temporaneamente limitato (HTTP 429).':'Lettura non riuscita.');
-     throw error;
-    }
-    }));
-    results.push(...group);
-    nextRead=Date.now()+1100;
-   }
-   const names=predicate=>items.filter((_,i)=>predicate(results[i])).map(([, ,id])=>labels[id]).join(', ');
-   const missing=results.filter(r=>r.value==='missing').length;
-   const errors=names(r=>r.status==='rejected'||r.value==='unknown404');
-   const count=results.filter(r=>r.value==='ok').length;
-   const at=new Date().toISOString();
-   let note=count?'Aggiornati '+count+' contatori su '+items.length+' il '+dateText(at)+'.':'Impossibile aggiornare i contatori.';
-   if(missing){
-    note+=' '+missing+(missing===1?' contatore assente':' contatori assenti')+' (HTTP 404).';
-    if(missing<=3)note+=' Voci interessate — '+names(r=>r.value==='missing')+'.';
-    note+=' Può accadere prima della prima registrazione.';
-   }
-   if(errors)note+=navigator.onLine===false?' Connessione assente.':' Impossibile aggiornare '+errors+'.';
-   if(Date.now()<blockedUntil)note+=' Il servizio limita le richieste. Riprovare dopo le '+new Date(blockedUntil).toLocaleTimeString('it-IT')+'.';
-   if(missing||errors)note+=' N/D e il trattino indicano dati mancanti, non zero.';
-   if(count){
-    try{localStorage.setItem(storedKey,JSON.stringify({...saved,at}));}
-    catch(_){note+=' Impossibile salvare i nuovi dati per la lettura senza Internet.';}
-   }
-   $('status').textContent=note;
-  }finally{working=false;$('refresh').disabled=false;}
- }
- $('refresh').addEventListener('click',refresh);
- document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
- window.addEventListener('online',refresh);
+const opt=new URL(location.href);
+if(opt.searchParams.get('perme_escludimi')==='1'){
+ try{localStorage.setItem('per-me-non-contare-questo-browser','1');}catch(_){}
+ try{document.cookie='perme_no_count=1; Max-Age=31536000; Path=/Per-Me/; SameSite=Lax; Secure';}catch(_){}
+ opt.searchParams.delete('perme_escludimi');try{history.replaceState(history.state,'',opt.pathname+opt.search+opt.hash);}catch(_){}
+}
+button.addEventListener('click',refresh);
+window.addEventListener('online',refresh);
+window.addEventListener('offline',()=>{if(!busy)refresh();});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
+setInterval(()=>{if(!document.hidden)refresh();},60000);
+if($('install')){
  let installPrompt=null;
- window.addEventListener('beforeinstallprompt',event=>{
-  event.preventDefault();installPrompt=event;$('install').hidden=false;
- });
- $('install').addEventListener('click',async()=>{
-  if(!installPrompt)return;
-  const prompt=installPrompt;installPrompt=null;
-  try{await prompt.prompt();await prompt.userChoice;}catch(_){}
-  $('install').hidden=true;
- });
+ window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event;$('install').hidden=false;});
+ $('install').addEventListener('click',async()=>{if(!installPrompt)return;const prompt=installPrompt;installPrompt=null;try{await prompt.prompt();await prompt.userChoice;}catch(_){}$('install').hidden=true;});
  window.addEventListener('appinstalled',()=>{$('install').hidden=true;});
- if('serviceWorker' in navigator){
-  navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(()=>{});
- }
- refresh();
+ if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(()=>{});
+}
+refresh();
+})();
+
 })();
 </script>
 </body>
