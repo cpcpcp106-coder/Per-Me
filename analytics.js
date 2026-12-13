@@ -12,7 +12,54 @@
   // Evita doppie inizializzazioni (anche beacon e listener) se lo script viene incluso due volte.
   if (window.PerMeAnalytics) return;
 
-  const COUNTER_BASE = 'https://countapi.mileshilliard.com/api/v1/hit/';
+// Inserito dal generatore nei client; endpoint fissato a compilazione.
+const D1_URL = 'https://perme-contatori-produzione.cpcpcp106.workers.dev';
+let d1BlockedUntil = 0;
+function d1Id(){
+  if(!globalThis.crypto?.randomUUID)throw Error('Generatore eventi non disponibile');
+  return Date.now()+':'+crypto.randomUUID();
+}
+async function d1Fetch(path,options){
+  if(Date.now()<d1BlockedUntil)throw Error('Servizio temporaneamente limitato');
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),8000);
+  try{
+    const res=await fetch(D1_URL+path,{...options,signal:controller.signal,credentials:'omit',
+      cache:'no-store',referrerPolicy:'no-referrer',mode:'cors'});
+    if(res.status===429){
+      const seconds=Number(res.headers.get('Retry-After'));
+      d1BlockedUntil=Date.now()+((Number.isFinite(seconds)&&seconds>0)?seconds*1000:60000);
+    }
+    return res;
+  }finally{clearTimeout(timer);}
+}
+async function d1Send(event){
+  const payload=JSON.stringify(event);
+  for(let i=0;i<2;i++){
+    let res;
+    try{
+      res=await d1Fetch('/v1/events',{method:'POST',headers:{'Content-Type':'application/json'},body:payload,keepalive:true});
+    }catch(error){if(i===0&&Date.now()>=d1BlockedUntil)continue;throw error;}
+    if(res.status===503&&i===0)continue;
+    if(!res.ok)throw Error('HTTP '+res.status);
+    const data=await res.json();
+    if(data?.accepted!==true||data.id!==event.id||data.series!=='nuova-v1')throw Error('Ricevuta inattesa');
+    return data;
+  }
+  throw Error('Registrazione non confermata');
+}
+async function d1Counts(metrics){
+  if(!Array.isArray(metrics)||metrics.length>50||new Set(metrics).size!==metrics.length)throw Error('Metriche non valide');
+  const query=metrics.map(k=>'metric='+encodeURIComponent(k)).join('&');
+  const res=await d1Fetch('/v1/counts'+(query?'?'+query:''),{method:'GET'});
+  if(!res.ok)throw Error('HTTP '+res.status);
+  const data=await res.json(),counts=data?.counts;
+  if(data?.series!=='nuova-v1'||!counts||typeof counts!=='object'||Array.isArray(counts)||
+     Object.keys(counts).length!==metrics.length||
+     metrics.some(k=>!Object.hasOwn(counts,k)||!Number.isSafeInteger(counts[k])||counts[k]<0))
+    throw Error('Risposta contatori non valida');
+  return counts;
+}
+
   const VISITS_KEY = 'perme-visite-dal-20261018-43bcc26da793';
   const INSTALLS_KEY = 'perme-installazioni-dal-20261018-43bcc26da793';
   // Solo conteggi aggregati. Nessun indirizzo del visitatore o URL di provenienza viene trasmesso.
@@ -142,27 +189,13 @@
   // La richiesta HTTP può esporre al fornitore dati tecnici di rete.
   function track(action, key) {
     if (!navigator.onLine) return false;
-    const endpoint = COUNTER_BASE + encodeURIComponent(key) +
-      '?_=' + encodeURIComponent(Date.now().toString() + '-' + Math.random().toString(36).slice(2));
-    try { fetch(endpoint, {
-      method: 'GET', mode: 'cors', credentials: 'omit', cache: 'no-store',
-      referrerPolicy: 'no-referrer', keepalive: true
-    }).then(response => {
-      if (!response.ok) throw Error('Contatore HTTP ' + response.status);
-      return response.json();
-    }).then(data => {
-      const raw = data?.value;
-      if (data?.error || (data?.key !== undefined && data.key !== key) ||
-          !(typeof raw === 'number' || (typeof raw === 'string' && /^\d+$/.test(raw))) ||
-          !Number.isSafeInteger(Number(raw)) || Number(raw) < 1)
-        throw Error('Risposta contatore non valida');
-    }).catch(() => {
-      // Non riprovare automaticamente: una risposta persa potrebbe aver già incrementato.
-    }); } catch (_) {
-      // Un errore sincrono non deve interrompere il resto dell'app.
-      return false;
-    }
-    return true; // Tentativo di registrazione, non un evento confermato.
+    let payload;
+    if(action==='installazione')payload={type:'install'};
+    else if(action==='primo-avvio-autonomo')payload={type:'first-launch'};
+    else if(action.startsWith('azione-')&&Object.hasOwn(INTERACTION_KEYS,action.slice(7)))
+      payload={type:'interaction',action:action.slice(7)};
+    else return false;
+    try{d1Send({...payload,id:d1Id()}).catch(()=>{});return true;}catch(_){return false;}
   }
 
   function claimInteraction(action, now) {
@@ -254,24 +287,14 @@
         if (!reserveVisit(sessionStorage, now)) return;
       } catch (_) { return; /* Senza archivio non si può evitare il doppio conteggio. */ }
     }
-    attemptedThisPage = track('visita', VISITS_KEY);
-    if (attemptedThisPage) {
-      const source = sourceForVisit();
-      track('origine-' + source, SOURCE_KEYS[source]);
-      // Sottoinsieme di WhatsApp, non un'ulteriore visita o provenienza.
-      // Il tag indica il link preparato per il canale, anche se poi viene inoltrato.
-      const medium = (new URL(location.href).searchParams.get('utm_medium') || '')
-        .trim().toLowerCase();
-      if (source === 'whatsapp' && medium === 'channel')
-        track('canale-whatsapp', WHATSAPP_CHANNEL_KEY);
-      // Stessa visita: totale Instagram e dettaglio non vanno sommati.
-      if (source === 'instagram' && medium === 'profile')
-        track('instagram-profilo', INSTAGRAM_PROFILE_KEY);
-      if (source === 'instagram' && medium === 'story')
-        track('instagram-storia', INSTAGRAM_STORY_KEY);
-      if (source === 'instagram' && medium === 'channel')
-        track('instagram-canale', INSTAGRAM_CHANNEL_KEY);
-    }
+    const source=sourceForVisit();
+    const medium=(new URL(location.href).searchParams.get('utm_medium')||'').trim().toLowerCase();
+    const event={type:'visit',source};
+    if((source==='whatsapp'&&medium==='channel')||(source==='instagram'&&['profile','story','channel'].includes(medium)))event.medium=medium;
+    try{
+      event.id=d1Id();attemptedThisPage=true;
+      d1Send(event).catch(()=>{});
+    }catch(_){}
   }
 
   visit();

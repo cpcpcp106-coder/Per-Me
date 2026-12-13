@@ -15,6 +15,7 @@ const ROOT = path.resolve(__dirname, '..');
 const ORIGIN = 'https://cpcpcp106-coder.github.io';
 const BASE = ORIGIN + '/Per-Me/';
 const COUNTER_HOST = 'countapi.mileshilliard.com';
+const D1_HOST='perme-contatori-produzione.cpcpcp106.workers.dev';
 const VISITS = 'perme-visite-dal-20261018-43bcc26da793';
 const INSTAGRAM = 'perme-origine-instagram-dal-20261120-43bcc26da793';
 const DETAILS = {
@@ -99,6 +100,33 @@ async function virtualContext(options = {}) {
   }, !!options.blockAllStorage);
   await ctx.route('**/*', async route => {
     const request = route.request(), url = new URL(request.url());
+    if(url.hostname===D1_HOST){
+      const headers={'Access-Control-Allow-Origin':ORIGIN,'Access-Control-Allow-Methods':'GET, POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Cache-Control':'no-store'};
+      if(request.method()==='OPTIONS')return route.fulfill({status:200,headers,body:''});
+      if(url.pathname==='/v1/counts'&&request.method()==='GET'){
+        const counts=Object.fromEntries(url.searchParams.getAll('metric').map(k=>[k,0]));
+        network.mockReads++;
+        return route.fulfill({status:200,headers,json:{series:'nuova-v1',counts}});
+      }
+      assert.equal(url.pathname,'/v1/events');assert.equal(request.method(),'POST');
+      const event=JSON.parse(request.postData());
+      const validId=/^\d{13}:[0-9a-f-]{36}$/.test(event.id);
+      assert.ok(validId,'Identificativo evento');
+      let keys=[];
+      if(event.type==='visit'){
+        keys=[VISITS,event.source==='instagram'?INSTAGRAM:'logical-source-'+event.source];
+        if(event.source==='instagram'&&Object.hasOwn(DETAILS,event.medium))keys.push(DETAILS[event.medium]);
+      }else if(event.type==='interaction'&&Object.hasOwn(ACTIONS,event.action))keys=[ACTIONS[event.action]];
+      else throw Error('Evento inatteso: '+JSON.stringify(event));
+      // Le voci di hits sono incrementi logici di una singola richiesta atomica.
+      // Il test del trasporto e delle ricevute è separato.
+      for(const key of keys){
+        t.hits.push({key,url:request.url(),method:request.method(),postData:request.postData(),headers:request.headers()});
+        t.values.set(key,(t.values.get(key)||0)+1);
+      }
+      network.mockHits++;
+      return route.fulfill({status:200,headers,json:{accepted:true,id:event.id,series:'nuova-v1'}});
+    }
     const counter = url.hostname === COUNTER_HOST &&
       /^\/api\/v1\/(hit|get)\/[^/]+$/.test(url.pathname);
     if (counter) {
@@ -195,12 +223,16 @@ async function noOverflow(page, selector) {
   return { width: geometry.viewport, controls: geometry.boxes.length };
 }
 function safeHit(record) {
-  assert.equal(record.method, 'GET'); assert.equal(record.postData, null);
-  assert.equal(record.headers.referer, undefined); assert.equal(record.headers.cookie, undefined);
-  const url = new URL(record.url);
-  assert.deepEqual([...url.searchParams.keys()], ['_']);
-  assert.match(url.searchParams.get('_'), /^\d+-[a-z0-9]+$/);
-  assert.ok(!/ALFA-97621|BETA-84267|cliente-privato|incoming_private/i.test(record.url));
+  assert.equal(record.method,'POST');
+  assert.equal(record.headers.referer,undefined);assert.equal(record.headers.cookie,undefined);
+  const url=new URL(record.url);assert.equal(url.hostname,D1_HOST);assert.equal(url.pathname,'/v1/events');
+  assert.equal(url.search,'');
+  const event=JSON.parse(record.postData);
+  assert.match(event.id,/^\d{13}:[0-9a-f-]{36}$/);
+  if(event.type==='visit')assert.ok(Object.keys(event).every(k=>['id','type','source','medium'].includes(k)));
+  else if(event.type==='interaction')assert.deepEqual(Object.keys(event).sort(),['action','id','type']);
+  else throw Error('Tipo inatteso');
+  assert.ok(!/ALFA-97621|BETA-84267|cliente-privato|incoming_private/i.test(record.postData));
 }
 
 async function offlineApp() {
@@ -210,16 +242,18 @@ async function offlineApp() {
     const url = new URL(request.url, origin || 'http://127.0.0.1');
     const end = (status, data, type) => { response.writeHead(status,
       { 'Content-Type': type || 'text/plain', 'Cache-Control': 'no-store' }); response.end(data); };
-    if (url.pathname.startsWith('/__qa/hit/')) {
-      hits.push(decodeURIComponent(url.pathname.split('/').pop()));
-      return end(200, '{"value":1}', 'application/json');
+    if(url.pathname==='/__qa/v1/events'&&request.method==='POST'){
+      let body='';request.on('data',chunk=>{body+=chunk;});request.on('end',()=>{
+        const event=JSON.parse(body);hits.push(event);
+        end(200,JSON.stringify({accepted:true,id:event.id,series:'nuova-v1'}),'application/json');
+      });return;
     }
     const file = localFile(url.pathname);
     if (!file || !fs.existsSync(file) || !fs.statSync(file).isFile()) return end(404, '');
     let data = fs.readFileSync(file);
     if (file === path.join(ROOT, 'analytics.js')) data = data.toString()
       .replace("location.hostname !== 'cpcpcp106-coder.github.io'", "location.hostname !== '127.0.0.1'")
-      .replaceAll('https://' + COUNTER_HOST + '/api/v1/hit/', origin + '/__qa/hit/');
+      .replaceAll('https://' + D1_HOST, origin + '/__qa');
     return end(200, data, MIME[path.extname(file)] || 'application/octet-stream');
   });
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));

@@ -1,0 +1,70 @@
+name: Per Me - Prepara rilascio D1 verificabile
+on:
+  push:
+    branches: ['rilascio/contatori-d1-20261213']
+    paths: ['.github/workflows/prepare-d1-release-once.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Recupera il prototipo collaudato dal commit esatto
+        run: |
+          git fetch origin a7ad7ebe00fe98bdb4ec42534d355cef28edcb97
+          git checkout FETCH_HEAD -- _counter_backend
+      - uses: actions/download-artifact@v4
+        with:
+          name: contatori-storici-integrale
+          run-id: 49122707628
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/storico
+      - name: Verifica e conserva una copia duratura, distinta dai dati nuovi
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import path from 'node:path';
+          import assert from 'node:assert/strict';
+          import {createHash} from 'node:crypto';
+          const dir=path.join(process.env.RUNNER_TEMP,'storico');
+          const file=path.join(dir,'perme-contatori-storico-integrale.json');
+          const raw=fs.readFileSync(file);
+          const digest=createHash('sha256').update(raw).digest('hex');
+          const recorded=fs.readFileSync(file+'.sha256','utf8').trim().split(/\s+/)[0];
+          assert.equal(digest,recorded);
+          const data=JSON.parse(raw);
+          assert.equal(data.expected,1054);assert.equal(data.rows.length,1054);assert.equal(data.complete,true);
+          assert.equal(data.rows.filter(r=>r.status==='letto').length,11);
+          assert.equal(data.rows.filter(r=>r.status==='assente').length,1043);
+          assert.ok(data.rows.every(r=>r.status==='letto'||r.status==='assente'));
+          const archive={format:1,source:data.source,startedAt:data.startedAt,finishedAt:data.finishedAt,expected:data.expected,sha256Originale:digest,rows:data.rows.map(({metric,status,value,at})=>({metric,status,value,at}))};
+          fs.mkdirSync('_counter_backend/history',{recursive:true});
+          fs.writeFileSync('_counter_backend/history/snapshot-20261213.json',JSON.stringify(archive,null,2)+'\n');
+          console.log('PASS archivio integro, 1054 serie; 11 valori, 1043 assenze esplicite; copia duratura nel ramo.');
+          JS
+      - name: Genera file effettivi della futura versione
+        run: |
+          node _counter_backend/prepare-cutover.mjs "$RUNNER_TEMP/perme-release" production
+          rm "$RUNNER_TEMP/perme-release/RELEASE-NOT-DEPLOYED.txt"
+          cp -a "$RUNNER_TEMP/perme-release/." .
+          node --check analytics.js
+          node --check gradimento.js
+          node --check app/sw.js
+          git diff --check
+          git status --short
+      - name: Salva i file soltanto sul ramo di rilascio
+        run: |
+          test "$(git branch --show-current)" = "rilascio/contatori-d1-20261213"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --all
+          git commit -m "Prepara versione D1 e archivio storico verificato, NON attivare"
+          git push origin HEAD:rilascio/contatori-d1-20261213
