@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-13T12:03:25.886974+00:00",
+  "date_utc": "2026-12-13T13:24:04.739945+00:00",
   "scope": {
     "pages": 229,
     "unique_external_urls": 1304,
     "occurrences": 4007
   },
   "counts": {
-    "raggiungibile": 1116,
-    "bloccato_o_riservato": 145,
-    "non_verificato_trasporto": 40,
-    "errore_http": 3
+    "raggiungibile": 1115,
+    "non_verificato_trasporto": 45,
+    "bloccato_o_riservato": 143,
+    "errore_http": 1
   },
   "results": [
     {
@@ -588,9 +588,8 @@
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/domenicalmuseo",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -1521,7 +1520,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -1530,7 +1529,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "pages": [
         "pizza-napoletana-con-licoli.html",
@@ -1540,7 +1539,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "pages": [
         "pizza-napoletana-con-licoli.html"
@@ -2897,7 +2896,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1494525828:1797163351231576",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1494525828:1797168187218860",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3989,16 +3988,18 @@
     },
     {
       "url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
       "pages": [
         "dal-lordo-al-netto.html"
       ]
     },
     {
       "url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -5172,9 +5173,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
@@ -5193,9 +5193,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/2694929/Comunicato_AIFA_4-2025.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/documents/20142/2694929/Comunicato_AIFA_4-2025.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html",
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html"
@@ -5203,9 +5202,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/516919/nii_pioglitazone.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/documents/20142/516919/nii_pioglitazone.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html",
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html"
@@ -5233,9 +5231,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/moduli-segnalazione-reazioni-avverse",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/moduli-segnalazione-reazioni-avverse",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html"
@@ -5258,9 +5255,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-79",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/nota-79",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html",
         "diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html"
@@ -6731,7 +6727,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -7017,7 +7013,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=bf350c54-d5e9-48bd-9bb6-e55cf370994d&ssb=06416201656&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=0ebf7770-ch6v-476c-8a76-90b73c1687a6&ssk=botmanager_support@radware.com&ssm=70126703870253749105857310248073&ssn=4b9f081bb30a76312cb558452c51f54635905f79737b-6f8e-434b-90827b&sso=9ce45fe9-c3b46130b35308b90906ca29b8ec166ccbfcd499595401b5&ssp=53445527721797188234179710383222555&ssq=71131016339321991868963393609402393828868&ssr=My40Mi4xNTcuMTIx&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwODY0OTVjZWEtMWIxOC00MTZlLWFkMWQtOTdjNjZmMTM4YWMxMS0xNzk3MTYzMzkzNDcxMC0wMTE5OGNiNmI4ODcwOGYzNDJkMTAiLCJfX3V6bWYiOiI3ZjkwMDA1Zjc5NzM3Yi02ZjhlLTQzNGItOWZlOS1jM2I0NjEzMGIzNTMxLTE3OTcxNjMzOTM0NzEwLTAwNTNjYzhmNDNjMzI2OWY3ZTMxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=ab92945f-1edf-433e-b04f-4391175ffd61&ssb=36568254060&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=10382001-ch6v-4cd6-8543-edf9272db276&ssk=botmanager_support@radware.com&ssm=26829530377901907103492137106636&ssn=28f56335ca1a303e9b22ed955547e9cda9ca0c72974c-7074-45a3-b49408&sso=10377823-81ea5214aeae19c4b784eb6bc9ad9d7bec93332955ef4da0&ssp=12945902191797117516179719862247110&ssq=09403506823040074287068230132779701886977&ssr=MjAuMTY4LjExMS43MA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDBjNzI5NzRjLTcwNzQtNDVhMy1iODIzLTgxZWE1MjE0YWVhZTEtMTc5NzE2ODIzMDYwMDAtMDA1NWRjOGRjYTI3ODc1NjFiMzEwIiwidXpteCI6IjdmYzAwMDc2MTJhMDg5LTdjOTQtNDQ3OS1hZDZlLTY0YWU1ZDI0YmE1YjEtMTc5NzE2ODIzMDYwMDAtMDExYTBlZDhlZjMyN2QxZmI0ODEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -7565,7 +7561,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=14319716-d7f3-464d-aed2-f1178b9b55c4&ssb=03370257202&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=f61537d6-dcxq-42cb-a477-efafb7216614&ssk=botmanager_support@radware.com&ssm=99466903587857447108871431177526&ssn=d7b976771490c97d52316a9de6897f41e0933607f7e7-90a8-4057-a7db2d&sso=c0322efb-89a654e2035c2b08818dfaa6e8c8d9370a1c24fabb14bb4b&ssp=31818732771797150090179715898593582&ssq=73843516337685383655663376667980047870672&ssr=My40Mi4xNTcuMTIx&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNzY0MjFjOWUtZWQwMS00MmFmLWE2ZWItYjNkMTQ2NzU3Yjg3MS0xNzk3MTYzMzc2MTQxMC0wMTFjNzc0NDJjYTc3Nzc2ODJjMTAiLCJfX3V6bWYiOiI3ZjkwMDAzNjA3ZjdlNy05MGE4LTQwNTctYWVmYi04OWE2NTRlMjAzNWMxLTE3OTcxNjMzNzYxNDEwLTAwNTczOTYwODI2ZmQ0NDU4Y2IxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=7e5c38ff-1cd7-474f-adc7-d093ceae6395&ssb=36971210757&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=86ae8611-dcxq-444f-800f-d3badb7206ef&ssk=botmanager_support@radware.com&ssm=40172616474652946104986532842650&ssn=61429d5dfcba042e771eaf47c657c29aa735477d28b8-d437-48c4-9795c4&sso=c9bffe21-106dc6aefa13988688919e834bf87677cdd6c0fafb060964&ssp=53189713521797118602179719716223845&ssq=82417456821346171530168213232724090986942&ssr=MjAuMTY4LjExMS43MA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA0NzdkMjhiOC1kNDM3LTQ4YzQtOWUyMS0xMDZkYzZhZWZhMTMxLTE3OTcxNjgyMTMzNTcwLTAwNWJmMjNjZWRmMGYyMGQxNzkxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGNkMDczNzhlLWI0YzgtNDg2YS04NmIxLWI2YjIwN2E1YTBjZDEtMTc5NzE2ODIxMzM1NzAtMDExOTgzZDVjNGU3NDUyZmFmMzEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8780,8 +8776,9 @@
     },
     {
       "url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -10678,8 +10675,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -13809,8 +13807,9 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
       "pages": [
         "tutor-ai.html"
       ]
