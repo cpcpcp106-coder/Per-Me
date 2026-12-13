@@ -8,23 +8,24 @@ const vm=require('node:vm');
 const source=fs.readFileSync(path.join(__dirname,'..','analytics.js'),'utf8');
 const root='https://cpcpcp106-coder.github.io/Per-Me/';
 
-function simulate({query='',referrer='',owner=false,cookie='',online=true,standalone=false,last=0,origin=root,storage=null,sessionOnly=false,locks,app=false}={}){
+function simulate({query='',referrer='',owner=false,cookie='',online=true,standalone=false,last=0,origin=root,storage=null,sessionOnly=false,locks,app=false,storageDisabled=false,silentStorage=false,fetchThrows=false}={}){
  const events={},hits=[],appended=[],store=storage||new Map();
  if(owner)store.set('per-me-non-contare-questo-browser','1');
  if(last)store.set('per-me-ultima-visita-30min-v1',String(last));
  const location=new URL(origin+query);
  const navigator={onLine:online,locks};
+ const storeApi={getItem:k=>store.get(k)||null,setItem:(k,v)=>{if(!silentStorage)store.set(k,v)}};
  const env={URL,Date,Math,location,navigator,console,
-  localStorage:sessionOnly?undefined:{getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v)},
-  sessionStorage:{getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v)},
+  localStorage:sessionOnly||storageDisabled?undefined:storeApi,
+  sessionStorage:storageDisabled?undefined:storeApi,
   history:{state:null,replaceState(){}},
   document:{referrer,cookie,head:{appendChild:x=>appended.push(x)},
    createElement:()=>({style:{},setAttribute(){}}),querySelector:()=>app?{href:root+"app/manifest.webmanifest"}:{prepend(){}}},
   window:{matchMedia:()=>({matches:standalone}),addEventListener:(name,fn)=>{events[name]=fn;}},
-  fetch:url=>{hits.push(url);return Promise.resolve({ok:true,json:()=>Promise.resolve({value:1})});}
+  fetch:url=>{if(fetchThrows)throw Error('fetch non disponibile');hits.push(url);return Promise.resolve({ok:true,json:()=>Promise.resolve({value:1})});}
  };
  vm.runInNewContext(source,env);
- return {hits,events,navigator,appended,store};
+ return {hits,events,navigator,appended,store,env};
 }
 
 for(const [name,options,expected] of [
@@ -149,4 +150,22 @@ for(const [name,request] of [
  assert.equal(page.hits.length,3);
  assert.equal(standalone.hits.length,1);
  assert.match(standalone.hits[0],/perme-primi-avvii-autonomi/);
+});
+
+
+test('Orologio riportato indietro: nessun secondo conteggio',()=>{
+ const result=simulate({last:Date.now()+3600000});
+ assert.equal(result.hits.length,0);
+});
+test('Storage totalmente bloccato o silenziosamente non scrivibile: nessuna visita non deduplicabile',()=>{
+ for(const options of [{storageDisabled:true},{silentStorage:true}])assert.equal(simulate(options).hits.length,0);
+});
+test('Doppia inclusione dello script: un solo beacon e due sole richieste',()=>{
+ const result=simulate();vm.runInNewContext(source,result.env);
+ assert.equal(result.appended.length,1);assert.equal(result.hits.length,2);
+});
+test('Eccezione sincrona di fetch: lo script resta operativo senza reinvio',()=>{
+ const result=simulate({fetchThrows:true});assert.equal(result.hits.length,0);
+ assert.equal(typeof result.env.window.PerMeAnalytics.trackInteraction,'function');
+ result.events.online();assert.equal(result.hits.length,0);
 });
