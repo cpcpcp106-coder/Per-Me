@@ -6,6 +6,7 @@ on:
       - '_counter_backend/prepare-cutover.mjs'
       - '_counter_backend/transport.browser.js'
       - '_counter_backend/cutover-browser.cjs'
+      - '_counter_backend/cutover-offline.cjs'
       - '.github/workflows/test-counter-cutover.yml'
 permissions:
   contents: read
@@ -36,6 +37,7 @@ jobs:
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - run: node _counter_backend/cutover-browser.cjs /tmp/perme-staging
+      - run: node _counter_backend/cutover-offline.cjs /tmp/perme-staging
       - uses: actions/upload-artifact@v4
         if: success()
         with:
