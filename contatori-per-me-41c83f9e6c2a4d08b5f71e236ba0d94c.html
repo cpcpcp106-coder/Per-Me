@@ -152,12 +152,28 @@
   ];
   const button=document.getElementById('refresh');
   const status=document.getElementById('status');
-  let loading=false, nextRead=0;
+  let loading=false, nextRead=0, blockedUntil=0;
+  const storedKey='perme-contatori-legacy-v1';
+  const saved={};
+  try {
+    const old=JSON.parse(localStorage.getItem(storedKey)||'{}');
+    for(const [id] of fields){
+      const entry=old?.[id];
+      if(Number.isSafeInteger(entry?.value)&&entry.value>=0&&Number.isFinite(Date.parse(entry.at)))saved[id]=entry;
+    }
+  }catch(_){}
+  function staleText(id){
+    const entry=saved[id];
+    return entry?'Ultimo dato: '+entry.value.toLocaleString('it-IT')+' del '+new Date(entry.at).toLocaleString('it-IT')+'. ':'';
+  }
   for(const [id] of fields){
     const output=document.getElementById(id);
     output.setAttribute('aria-label',output.previousElementSibling.textContent);
+    if(saved[id])output.textContent=staleText(id)+'Verifica in corso.';
   }
   async function read(key){
+    if(Date.now()<blockedUntil)throw Error('rate-limit');
+    if(navigator.onLine===false)throw Error('offline');
     const controller=new AbortController();
     const timer=setTimeout(()=>controller.abort(),12000);
     try {
@@ -165,8 +181,15 @@
         method:'GET',mode:'cors',credentials:'omit',cache:'no-store',
         referrerPolicy:'no-referrer',signal:controller.signal
       });
+      if(response.status===429){
+        const raw=response.headers.get('Retry-After');
+        const seconds=raw&&/^\d+$/.test(raw)?Number(raw)*1000:Date.parse(raw||'')-Date.now();
+        blockedUntil=Math.max(blockedUntil,Date.now()+(Number.isFinite(seconds)&&seconds>0?seconds:60000));
+        throw Error('rate-limit');
+      }
       if(response.status===404){
-        if((await response.json()).error==='Key not found')return null;
+        const data=await response.json();
+        if(data&&typeof data.error==='string'&&(!('key' in data)||data.key===key)&&/^key not found[.]?$/i.test(data.error.trim()))return null;
         throw Error('HTTP 404');
       }
       if(!response.ok)throw Error('HTTP '+response.status);
@@ -183,20 +206,22 @@
     if(loading)return;
     loading=true;button.disabled=true;
     status.textContent='Lettura dei conteggi in corso…';
+    try {
     const outcomes=[];
-    for(let i=0;i<fields.length;i+=7){
+    for(let i=0;i<fields.length;i+=3){
       const delay=nextRead-Date.now();
-      if(delay>0)await new Promise(resolve=>setTimeout(resolve,delay));
-      outcomes.push(...await Promise.allSettled(fields.slice(i,i+7).map(async ([id,key])=>{
+      if(delay>0&&Date.now()>=blockedUntil&&navigator.onLine!==false)await new Promise(resolve=>setTimeout(resolve,delay));
+      outcomes.push(...await Promise.allSettled(fields.slice(i,i+3).map(async ([id,key])=>{
       const node=document.getElementById(id);
       try{
         const value=await read(key);
         node.classList.toggle('failed',value===null);
-        node.textContent=value===null?'N/D — dato non disponibile (HTTP 404).':value.toLocaleString('it-IT');
+        if(value!==null)saved[id]={value,at:new Date().toISOString()};
+        node.textContent=value===null?'N/D — contatore assente (HTTP 404). '+staleText(id):value.toLocaleString('it-IT');
         return value===null?'missing':'ok';
       }catch(error){
         node.classList.add('failed');
-        node.textContent='N/D — lettura non riuscita. Riprova tra poco.';
+        node.textContent=(staleText(id)||'N/D — ')+(error.message==='rate-limit'?'Servizio temporaneamente limitato (HTTP 429).':navigator.onLine===false?'Senza connessione.':'Lettura non riuscita.');
         throw error;
       }
       })));
@@ -206,7 +231,9 @@
     const missing=outcomes.filter(x=>x.status==='fulfilled'&&x.value==='missing').length;
     status.textContent=failures||missing?'Contatori non disponibili: '+failures+' errori, '+missing+' non trovati. Un contatore può mancare prima del primo evento. N/D non equivale a zero.':
       'Dati aggiornati alle '+new Date().toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'})+'.';
-    loading=false;button.disabled=false;
+    if(Date.now()<blockedUntil)status.textContent+=' Riprovare dopo le '+new Date(blockedUntil).toLocaleTimeString('it-IT')+'.';
+    try{localStorage.setItem(storedKey,JSON.stringify(saved));}catch(_){}
+    }finally{loading=false;button.disabled=false;}
   }
   button.addEventListener('click',refresh);
   refresh();

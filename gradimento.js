@@ -12,9 +12,11 @@ const css=document.createElement('link');css.rel='stylesheet';css.href=new URL('
 const valid=p=>/^[a-z0-9-]+\.html$/.test(p)&&p!=='gradimento.html';
 const key=p=>p.replace(/\.html$/,'');
 const action=n=>'perme-stelle-'+n;
+let blockedUntil=0;
 async function counter(actionName,p,readOnly){
  // Solo 5 contatori numerici per articolo; nessuna informazione sull'utente.
  if(!/^perme-stelle-[1-5]$/.test(actionName)||!valid(p))throw Error('Contatore non valido');
+ if(Date.now()<blockedUntil)throw Error('Servizio temporaneamente limitato');
  const counterKey='perme-20261015-'+actionName+'-'+key(p);
  const endpoint=api+(readOnly?'get/':'hit/')+encodeURIComponent(counterKey);
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
@@ -23,6 +25,12 @@ async function counter(actionName,p,readOnly){
    method:'GET',mode:'cors',credentials:'omit',cache:'no-store',
    referrerPolicy:'no-referrer',signal:controller.signal
   });
+  if(response.status===429){
+   const raw=response.headers.get('Retry-After');
+   const seconds=raw&&/^\d+$/.test(raw)?Number(raw)*1000:Date.parse(raw||'')-Date.now();
+   blockedUntil=Math.max(blockedUntil,Date.now()+(Number.isFinite(seconds)&&seconds>0?seconds:60000));
+   throw Error('Servizio temporaneamente limitato');
+  }
   if(readOnly&&response.status===404){
    const missing=await response.json();
    if(missing?.error==='Key not found')return null;
@@ -161,15 +169,17 @@ async function ranking(){
    while(done<rows.length&&!paused){
     const entry=rows[done];
     const row={...entry,...await detail(entry.path)};
+    // Una lettura fallita per l'intero articolo non deve farlo saltare.
+    // Riprendendo si rilegge lo stesso articolo, senza incrementare alcun contatore.
+    if(row.errors===5||!navigator.onLine||Date.now()<blockedUntil){paused=failed=true;break;}
     add(row);done++;
     if(done===1||done%5===0)report('Controllo in corso. '+progress());
-    if(row.errors===5||!navigator.onLine)paused=failed=true;
    }
   }finally{
    running=false;button.disabled=false;
    const finished=done===rows.length;
    button.textContent=finished?'Aggiorna la classifica':'Riprendi il controllo';
-   report((finished?'Controllo terminato. ':failed?'Letture fallite. Controllo sospeso. ':'In pausa. ')+progress());
+   report((finished?'Controllo terminato. ':failed?'Letture fallite. Controllo sospeso. ':'In pausa. ')+progress()+(Date.now()<blockedUntil?' Il servizio limita le richieste: riprova dopo le '+new Date(blockedUntil).toLocaleTimeString('it-IT')+'.':''));
 
   }
  });

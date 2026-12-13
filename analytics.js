@@ -9,6 +9,8 @@
   const ROOT = '/Per-Me/';
   if (location.hostname !== 'cpcpcp106-coder.github.io' ||
       !location.pathname.startsWith(ROOT)) return;
+  // Evita doppie inizializzazioni (anche beacon e listener) se lo script viene incluso due volte.
+  if (window.PerMeAnalytics) return;
 
   const COUNTER_BASE = 'https://countapi.mileshilliard.com/api/v1/hit/';
   const VISITS_KEY = 'perme-visite-dal-20261018-43bcc26da793';
@@ -142,15 +144,24 @@
     if (!navigator.onLine) return false;
     const endpoint = COUNTER_BASE + encodeURIComponent(key) +
       '?_=' + encodeURIComponent(Date.now().toString() + '-' + Math.random().toString(36).slice(2));
-    fetch(endpoint, {
+    try { fetch(endpoint, {
       method: 'GET', mode: 'cors', credentials: 'omit', cache: 'no-store',
       referrerPolicy: 'no-referrer', keepalive: true
     }).then(response => {
       if (!response.ok) throw Error('Contatore HTTP ' + response.status);
       return response.json();
+    }).then(data => {
+      const raw = data?.value;
+      if (data?.error || (data?.key !== undefined && data.key !== key) ||
+          !(typeof raw === 'number' || (typeof raw === 'string' && /^\d+$/.test(raw))) ||
+          !Number.isSafeInteger(Number(raw)) || Number(raw) < 1)
+        throw Error('Risposta contatore non valida');
     }).catch(() => {
       // Non riprovare automaticamente: una risposta persa potrebbe aver già incrementato.
-    });
+    }); } catch (_) {
+      // Un errore sincrono non deve interrompere il resto dell'app.
+      return false;
+    }
     return true; // Tentativo di registrazione, non un evento confermato.
   }
 
@@ -220,9 +231,11 @@
   }
 
   function reserveVisit(storage, now) {
-    const last = Number(storage.getItem(VISIT_TIME_KEY)) || 0;
-    if (now - last < VISIT_INTERVAL_MS && now >= last) return false;
+    const raw = storage.getItem(VISIT_TIME_KEY);
+    const last = raw === null ? NaN : Number(raw);
+    if (Number.isFinite(last) && now - last < VISIT_INTERVAL_MS) return false;
     storage.setItem(VISIT_TIME_KEY, String(now));
+    if (storage.getItem(VISIT_TIME_KEY) !== String(now)) throw Error('Archivio non disponibile');
     return true;
   }
 
@@ -239,7 +252,7 @@
     } catch (_) {
       try {
         if (!reserveVisit(sessionStorage, now)) return;
-      } catch (_) { /* Senza archivio si protegge la sola pagina corrente. */ }
+      } catch (_) { return; /* Senza archivio non si può evitare il doppio conteggio. */ }
     }
     attemptedThisPage = track('visita', VISITS_KEY);
     if (attemptedThisPage) {
