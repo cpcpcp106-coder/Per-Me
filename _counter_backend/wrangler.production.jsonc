@@ -1,11 +1,11 @@
 {
   // Database D1 di produzione distinto da staging.
-  // Scritture bloccate fino all'attivazione controllata.
+  // Scritture abilitate dopo autorizzazione del 13 dicembre 2026.
   "name": "perme-contatori-produzione",
   "main": "worker.production.mjs",
   "compatibility_date": "2026-12-13",
   "workers_dev": true,
-  "vars": {"PERME_WRITES_ENABLED": "false"},
+  "vars": {"PERME_WRITES_ENABLED": "true"},
   "d1_databases": [
     {"binding": "DB", "database_name": "perme-contatori-produzione", "database_id": "4ee48f84-ce70-4901-9863-6ec2411c3858"}
   ],
