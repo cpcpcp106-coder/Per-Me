@@ -1,16 +1,33 @@
 name: Per Me - Controllo carboidrati e calorie ricette
 on:
   workflow_dispatch:
-  push:
+  pull_request:
     branches: [main]
     paths:
       - 'dieta-*.html'
       - 'ricetta-*.html'
+      - 'menu-mediterraneo-*.html'
+      - 'download/Per-Me-Menu-14-20-dicembre-2026.pdf'
       - 'index.html'
       - 'sitemap.xml'
       - 'assets/dieta-mediterranea-guida02-originale.webp'
       - 'scripts/verifica-ricetta-carbo-calorie.cjs'
       - 'scripts/genera-ricette-mediterranee.cjs'
+      - 'scripts/genera-pdf-menu.py'
+      - '.github/workflows/verifica-ricette-nutrienti.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'dieta-*.html'
+      - 'ricetta-*.html'
+      - 'menu-mediterraneo-*.html'
+      - 'download/Per-Me-Menu-14-20-dicembre-2026.pdf'
+      - 'index.html'
+      - 'sitemap.xml'
+      - 'assets/dieta-mediterranea-guida02-originale.webp'
+      - 'scripts/verifica-ricetta-carbo-calorie.cjs'
+      - 'scripts/genera-ricette-mediterranee.cjs'
+      - 'scripts/genera-pdf-menu.py'
       - '.github/workflows/verifica-ricette-nutrienti.yml'
 permissions:
   contents: read
@@ -25,3 +42,10 @@ jobs:
           node-version: '22'
       - name: Verifica quantità, nutrienti per porzione e fonte CREA
         run: node scripts/verifica-ricetta-carbo-calorie.cjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepara la verifica del PDF senza rigenerarlo
+        run: python -m pip install 'lxml==6.1.1' 'reportlab==4.4.9' 'Pillow==13.0.0' 'PyMuPDF==1.26.6'
+      - name: Impedisci che il PDF del menù perda le correzioni dell’HTML
+        run: python scripts/genera-pdf-menu.py --check

@@ -1,0 +1,114 @@
+{
+  "checked_on": "2026-12-13",
+  "scope": "Five pages; text, links and static arithmetic only. No UI, JavaScript or offline run.",
+  "files": [
+    {
+      "file": "pensionati-estero.html",
+      "changed_by_this_agent": false,
+      "preserved": {
+        "head": true,
+        "scripts": true,
+        "images": true,
+        "footer": true
+      },
+      "image_count": 2,
+      "facebook_page_link": true
+    },
+    {
+      "file": "pensionati-estero-mete.html",
+      "changed_by_this_agent": true,
+      "preserved": {
+        "head": true,
+        "scripts": true,
+        "images": true,
+        "footer": true
+      },
+      "image_count": 2,
+      "facebook_page_link": true
+    },
+    {
+      "file": "pensionati-estero-budget.html",
+      "changed_by_this_agent": true,
+      "preserved": {
+        "head": true,
+        "scripts": true,
+        "images": true,
+        "footer": true
+      },
+      "image_count": 2,
+      "facebook_page_link": true
+    },
+    {
+      "file": "pensionati-estero-trasferimento.html",
+      "changed_by_this_agent": true,
+      "preserved": {
+        "head": true,
+        "scripts": true,
+        "images": true,
+        "footer": true
+      },
+      "image_count": 2,
+      "facebook_page_link": true
+    },
+    {
+      "file": "calcolatore-pensione-italia-estero.html",
+      "changed_by_this_agent": false,
+      "preserved": {
+        "head": true,
+        "scripts": true,
+        "images": true,
+        "footer": true
+      },
+      "image_count": 2,
+      "facebook_page_link": true
+    }
+  ],
+  "local_links_checked": 252,
+  "errors": [],
+  "calculations": {
+    "Bari": {
+      "ordinary_cost": 15300,
+      "first_cost": 15300,
+      "first_margin": 2900,
+      "later_margin": 2900
+    },
+    "Plovdiv": {
+      "ordinary_cost": 12960,
+      "first_cost": 14360,
+      "first_margin": 3840,
+      "later_margin": 5240
+    },
+    "Brasov": {
+      "ordinary_cost": 14040,
+      "first_cost": 15440,
+      "first_margin": 2760,
+      "later_margin": 4160
+    },
+    "additional": {
+      "parity_plovdiv_first": 17260,
+      "parity_plovdiv_later": 15860,
+      "parity_brasov_first": 18340,
+      "parity_brasov_later": 16940,
+      "higher_rent_first": 2880,
+      "higher_rent_later": 4280,
+      "initial_cash_plovdiv": 2130,
+      "stress_later": 3040,
+      "stress_first": 1640,
+      "lower_income_later": 4040,
+      "lower_income_first": 2640,
+      "combined_stress_first": 440,
+      "exchange_monthly": 666.67,
+      "exchange_year_increase": 800.0,
+      "loss_full_social_allowance_2026": 7101.12,
+      "food_BG_unrounded": 264.2787996127783,
+      "food_RO_unrounded": 229.13843175217812
+    }
+  },
+  "final_sha256": {
+    "pensionati-estero.html": "56a8d5596e2c7d753c09b0fd9e806cce9d171296bb67a9d4a90fa3d3c4f414b2",
+    "pensionati-estero-mete.html": "5f29fa5ef2ec83882aa1d54e4bd046461126860197fa014ab2fdbf99862b7ec8",
+    "pensionati-estero-budget.html": "189ecec207edfacd65da0e1d0f903e750524064730c7a06cefc72b3fbbc6ca45",
+    "pensionati-estero-trasferimento.html": "2ea9e953aefc31aba88904ecfab951c53c66e621da8d04012fa96ea1e74fd50e",
+    "calcolatore-pensione-italia-estero.html": "1a68333bb77b8c0d0034cae311c570a905c9acc6756471646567b7cf3a929d98"
+  }
+}

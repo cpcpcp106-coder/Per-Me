@@ -510,9 +510,9 @@ header[data-shared="per-me"] a.perme-social-link:focus-visible{outline:3px solid
 }
 
 /* Responsabilità editoriale leggibile, senza attributi che imitino certificazioni professionali. */
-.article > .editorial-info{margin:12px 0 22px;padding:12px 16px;border-left:4px solid #315d49;background:#edf3ee;border-radius:0 8px 8px 0;color:#173027;line-height:1.55;font-size:clamp(.96rem,2.7vw,1.03rem)}
+.article > .editorial-info{margin:12px 0 22px;padding:12px 16px;border-left:4px solid #315d49;background:#edf3ee;border-radius:0 8px 8px 0;color:#173027;line-height:1.55;font-size:max(18px,1rem)}
 .article > .editorial-info p{margin:.15em 0 .45em}
-.article > .editorial-info .editorial-info-note{margin:0;font-size:.95em}
+.article > .editorial-info .editorial-info-note{margin:0;font-size:max(18px,1em)}
 .article > .editorial-info a{color:#154733;text-decoration:underline;text-underline-offset:2px;font-weight:650}
 .article > .editorial-info a:focus-visible{outline:3px solid #a3683a;outline-offset:3px}
 @media(max-width:600px){.article > .editorial-info{padding:12px 13px;margin:13px 0 19px}}
@@ -647,4 +647,72 @@ header[data-shared="per-me"] a.perme-social-link:focus-visible{outline:3px solid
   .segui-links{flex-direction:column}
   .segui-links a{width:100%}
   .hero-copy h1{font-size:clamp(2rem,7vw,3.3rem)}
+}
+
+/* Copia e condivisione: caratteri ereditati e area di tocco da 56 px.
+   Anche senza JavaScript l'indirizzo rimane selezionabile nel campo. */
+#condividi-questa-guida {
+  margin-block: 1rem;
+  padding: .5rem .75rem;
+  border: 1px solid #8ba998;
+  border-radius: 9px;
+  background: #f0f6f1;
+  overflow-wrap: anywhere;
+}
+#condividi-questa-guida > summary {
+  min-height: 56px;
+  padding-block: .6rem;
+  font-size: max(18px,1.08rem);
+  font-weight: 750;
+  line-height: 1.5;
+  cursor: pointer;
+}
+#condividi-questa-guida input {
+  min-height: 56px;
+  max-width: 100%;
+  padding: .6rem .7rem;
+  border: 2px solid #466b5b;
+  border-radius: 8px;
+  background: #fff;
+  color: #23382f;
+  font: inherit;
+  font-size: max(18px,1rem);
+}
+#condividi-questa-guida button,
+.pagina-interna .article button.button {
+  min-height: 56px;
+  max-width: 100%;
+  padding: .7rem 1rem;
+  border: 2px solid #234438;
+  border-radius: 9px;
+  background: #234438;
+  color: #fff;
+  font: inherit;
+  font-size: max(18px,1.08rem);
+  font-weight: 750;
+  line-height: 1.45;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+#condividi-questa-guida button:hover,
+.pagina-interna .article button.button:hover { background: #17352a; }
+#condividi-questa-guida :is(summary,input,button):focus-visible,
+.pagina-interna .article button.button:focus-visible {
+  outline: 3px solid #966314;
+  outline-offset: 3px;
+}
+@media(max-width:650px){
+  #condividi-questa-guida button,
+  .pagina-interna .article button.button { width: 100%; }
+  .pagina-interna .article > .eyebrow:first-child { font-size: max(18px,1rem); }
+}
+
+/* Testo ingrandito: le parole lunghe vanno a capo; riquadri e gruppi di
+   campi si adattano alla colonna senza nascondere o ridurre il contenuto. */
+main { overflow-wrap: anywhere; }
+main fieldset { min-inline-size: 0; }
+main legend { max-inline-size: 100%; }
+.pagina-interna.rubrica-debiti .article :is(.guide02-amounts,.g03-terms,.g03-methods) > div {
+  min-width: 0;
 }

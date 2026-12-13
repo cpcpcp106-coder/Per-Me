@@ -51,7 +51,10 @@ for(const file of all){
 assert.equal(new Set(heroes).size,9,'Le 9 guide devono avere file fotografici distinti');
 const guide04=fs.readFileSync(path.join(root,filenames[3]),'utf8');
 assert.match(guide04,/otto rate, anche non consecutive/i);
-assert.match(guide04,/Non si applica qui la regola speciale/i);
+// AdeR, sezione Decadenza: l'ultima rata insoluta può far decadere anche
+// prima della soglia ordinaria. Non imporre più il precedente testo errato.
+assert.match(guide04,/ultima del piano[\s\S]*anche con meno di otto rate insolute/i);
+assert.doesNotMatch(guide04,/Non si applica qui la regola speciale/i);
 assert.match(guide04,/36 rate mensili per importi fino a 500\.000 euro/i);
 const guide05=fs.readFileSync(path.join(root,filenames[4]),'utf8');
 assert.match(guide05,/16 ottobre al 15 dicembre 2026/i);

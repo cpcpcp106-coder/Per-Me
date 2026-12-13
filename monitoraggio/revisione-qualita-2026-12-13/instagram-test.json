@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-13T08:07:02.565Z",
+  "checkout": "/workspace/scratch/0eeb4e471b45/Per-Me",
+  "checks": [
+    {
+      "name": "otto scelte reali, nove accessi e medium ammessi senza propagare input arbitrari",
+      "pass": true,
+      "details": {
+        "media": 5,
+        "destinations": 9
+      }
+    },
+    {
+      "name": "scelte mobili e testo realmente raddoppiato 320",
+      "pass": true,
+      "details": {
+        "width": 320,
+        "controls": 8
+      }
+    },
+    {
+      "name": "scelte mobili e testo realmente raddoppiato 390",
+      "pass": true,
+      "details": {
+        "width": 390,
+        "controls": 8
+      }
+    },
+    {
+      "name": "tastiera: focus visibile e apertura reale dello strumento",
+      "pass": true
+    },
+    {
+      "name": "tutte le otto scelte si aprono e non duplicano la visita",
+      "pass": true,
+      "details": {
+        "choices": 8,
+        "visits": 1,
+        "actions": 8
+      }
+    },
+    {
+      "name": "profilo, Storie e canale sono sottoinsiemi della stessa provenienza",
+      "pass": true
+    },
+    {
+      "name": "deduplica per azione e browser, indipendente dalla visita, con scadenza a trenta minuti",
+      "pass": true
+    },
+    {
+      "name": "whitelist chiusa: token sconosciuti, proprietà prototype e payload non vengono inviati",
+      "pass": true
+    },
+    {
+      "name": "le scelte sintetiche nel DOM non diventano interazioni utente",
+      "pass": true
+    },
+    {
+      "name": "demo inventata: 0,50 euro e 1,00 euro, dati reali intatti e focus sul risultato",
+      "pass": true
+    },
+    {
+      "name": "submit vuoti, quantità zero, prezzo negativo e persone non valide non diventano calcoli validi",
+      "pass": true
+    },
+    {
+      "name": "eventi sintetici non registrano demo o calcoli utente",
+      "pass": true
+    },
+    {
+      "name": "calcolatore mobile e testo raddoppiato 320",
+      "pass": true
+    },
+    {
+      "name": "calcolatore mobile e testo raddoppiato 390",
+      "pass": true
+    },
+    {
+      "name": "proprietario escluso: cookie",
+      "pass": true
+    },
+    {
+      "name": "proprietario escluso: local",
+      "pass": true
+    },
+    {
+      "name": "proprietario escluso: query",
+      "pass": true
+    },
+    {
+      "name": "offline: demo e calcolo funzionano senza azioni accodate o inviate",
+      "pass": true
+    },
+    {
+      "name": "standalone: nessuna visita o interazione browser",
+      "pass": true
+    },
+    {
+      "name": "fallback sessione deduplica; senza archivi non invia azioni",
+      "pass": true
+    },
+    {
+      "name": "contatori-personali/ nuovi conteggi mancanti = N/D; zero reale distinto; pannello mai incrementa",
+      "pass": true
+    },
+    {
+      "name": "contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html nuovi conteggi mancanti = N/D; zero reale distinto; pannello mai incrementa",
+      "pass": true
+    },
+    {
+      "name": "regressione offline con service worker reale e analytics corrente in cache",
+      "pass": true,
+      "details": {
+        "analyticsCached": 1,
+        "offlineHits": 0
+      }
+    },
+    {
+      "name": "isolamento: fornitore simulato e destinazione esterna non ammessa bloccata",
+      "pass": true,
+      "details": {
+        "mockHits": 94,
+        "mockReads": 96,
+        "blockedExternal": 46
+      }
+    }
+  ],
+  "network": {
+    "mockHits": 94,
+    "mockReads": 96,
+    "blockedExternal": 46
+  },
+  "productionCountersContacted": false,
+  "pass": true
+}

@@ -1,0 +1,447 @@
+{
+  "checked_at_utc": "2026-12-13T08:19:01.083Z",
+  "original_audit": {
+    "file": "monitoraggio/ultimo-controllo-url-esterni.json",
+    "date_utc": "2026-12-13T08:16:06.260840+00:00",
+    "scope": 1292,
+    "counts": {
+      "raggiungibile": 1113,
+      "errore_http": 17,
+      "bloccato_o_riservato": 154,
+      "non_verificato_trasporto": 8
+    },
+    "unchanged": true
+  },
+  "method": "Riesame separato dei 15 URL con HTTP 503 e degli 8 URL con errore di trasporto: un tentativo di apertura nel lettore web per ciascuno, poi lettura dei passaggi pertinenti per le fonti accessibili. Nessuna sostituzione automatica, nessun aggiramento di protezioni, nessun nuovo invio sitemap.",
+  "counts": {
+    "selected": 23,
+    "content_read": 8,
+    "inconclusive": 15,
+    "urls_replaced": 0,
+    "new_404_confirmed": 0
+  },
+  "limitations": [
+    "Il lettore non restituisce un nuovo stato HTTP. Una lettura tramite indice o cache non smentisce il timeout/503 dell'audit iniziale.",
+    "Internal Error del lettore non prova 404, rimozione definitiva o blocco del sito per tutti i lettori.",
+    "I 154 URL bloccati/riservati non sono stati ritentati.",
+    "I due 404 della Polizia sono verificati da un altro agente e non appartengono a questo riesame.",
+    "Nessun dato di indicizzazione Google viene inferito dall'esito delle fonti esterne."
+  ],
+  "results": [
+    {
+      "url": "https://def.finanze.it/DocTribFrontend/executePrintArticolo.do?articolo=Articolo+283&codiceOrdinamento=0000000000002830000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BAD235697-1BA5-40CD-A0A5-05B8CDFE95B0%7D",
+      "status": "errore_http",
+      "http": 503,
+      "pages": [
+        "debiti-guida-08-sovraindebitamento.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn166192724view0",
+        "status": "non_verificabile_lettore",
+        "http": null,
+        "crawl_metadata": null,
+        "evidence": "Il lettore non rende accessibile l'URL della banca dati normativa. Nessuna nuova risposta HTTP ricavabile.",
+        "action": "mantieni_link_esito_inconclusivo"
+      }
+    },
+    {
+      "url": "https://def.finanze.it/DocTribFrontend/getArticoloDetailFromResultList.do?FROM_SEARCH=true&codiceOrdinamento=0000000000005450000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BEA060E5A-203F-4E5E-A6FC-46C2B02F9B3F%7D&idAttoNormativo=%7B57BBB567-1573-4FC0-BD87-BE4D68CB1B5F%7D&numeroArticolo=Articolo+545",
+      "status": "errore_http",
+      "http": 503,
+      "pages": [
+        "debiti-guida-06-fermo-pignoramento.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn166192724view1",
+        "status": "non_verificabile_lettore",
+        "http": null,
+        "crawl_metadata": null,
+        "evidence": "Il lettore non rende accessibile l'URL della banca dati normativa. Nessuna nuova risposta HTTP ricavabile.",
+        "action": "mantieni_link_esito_inconclusivo"
+      }
+    },
+    {
+      "url": "https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&codiceOrdinamento=0000000000000010000000000000000000000000000007620000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7B2A89E911-9717-4DF1-9152-8F67AC56C37F%7D",
+      "status": "errore_http",
+      "http": 503,
+      "pages": [
+        "fisco-semplice.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn166192724view2",
+        "status": "non_verificabile_lettore",
+        "http": null,
+        "crawl_metadata": null,
+        "evidence": "Il lettore non rende accessibile l'URL della banca dati normativa. Nessuna nuova risposta HTTP ricavabile.",
+        "action": "mantieni_link_esito_inconclusivo"
+      }
+    },
+    {
+      "url": "https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&codiceOrdinamento=0000000000000670000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BAD235697-1BA5-40CD-A0A5-05B8CDFE95B0%7D",
+      "status": "errore_http",
+      "http": 503,
+      "pages": [
+        "debiti-guida-08-sovraindebitamento.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn166192724view3",
+        "status": "non_verificabile_lettore",
+        "http": null,
+        "crawl_metadata": null,
+        "evidence": "Il lettore non rende accessibile l'URL della banca dati normativa. Nessuna nuova risposta HTTP ricavabile.",
+        "action": "mantieni_link_esito_inconclusivo"
+      }
+    },
+    {
+      "url": "https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&codiceOrdinamento=0000000000000690000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BAD235697-1BA5-40CD-A0A5-05B8CDFE95B0%7D",
+      "status": "errore_http",
+      "http": 503,
+      "pages": [
+        "debiti-guida-08-sovraindebitamento.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn166192724view4",
+        "status": "non_verificabile_lettore",
+        "http": null,
+        "crawl_metadata": null,
+        "evidence": "Il lettore non rende accessibile l'URL della banca dati normativa. Nessuna nuova risposta HTTP ricavabile.",
+        "action": "mantieni_link_esito_inconclusivo"
+      }
+    },
+    {
+      "url": "https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&codiceOrdinamento=0000000000000740000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BAD235697-1BA5-40CD-A0A5-05B8CDFE95B0%7D",
+      "status": "errore_http",
+      "http": 503,
+      "pages": [
+        "debiti-guida-08-sovraindebitamento.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn166192724view5",
+        "status": "non_verificabile_lettore",
+        "http": null,
+        "crawl_metadata": null,
+        "evidence": "Il lettore non rende accessibile l'URL della banca dati normativa. Nessuna nuova risposta HTTP ricavabile.",
+        "action": "mantieni_link_esito_inconclusivo"
+      }
+    },
+    {
+      "url": "https://def.giustiziatributaria.gov.it/DocTribFrontend/executePrintArticolo.do?articolo=Articolo+617&codiceOrdinamento=0000000000006170000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7B57BBB567-1573-4FC0-BD87-BE4D68CB1B5F%7D",
+      "status": "errore_http",
+      "http": 503,
+      "pages": [
+        "debiti-guida-06-fermo-pignoramento.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn166192724view6",
+        "status": "non_verificabile_lettore",
+        "http": null,
+        "crawl_metadata": null,
+        "evidence": "Il lettore non rende accessibile l'URL della banca dati normativa. Nessuna nuova risposta HTTP ricavabile.",
+        "action": "mantieni_link_esito_inconclusivo"
+      }
+    },
+    {
+      "url": "https://def.giustiziatributaria.gov.it/DocTribFrontend/getArticoloDetailFromResultList.do?codiceOrdinamento=0000000000000549999900002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7BE352EC5F-9B93-4D9B-9B29-A203419F29F5%7D&idAttoNormativo=%7B6EBD3529-A5B5-4438-82C1-3BC33F360844%7D",
+      "status": "errore_http",
+      "http": 503,
+      "pages": [
+        "acquisti-recesso-resi-rimborsi.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn166192724view7",
+        "status": "non_verificabile_lettore",
+        "http": null,
+        "crawl_metadata": null,
+        "evidence": "Il lettore non rende accessibile l'URL della banca dati normativa. Nessuna nuova risposta HTTP ricavabile.",
+        "action": "mantieni_link_esito_inconclusivo"
+      }
+    },
+    {
+      "url": "https://def.giustiziatributaria.gov.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&articolo=Articolo+545&codiceOrdinamento=0000000000005450000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7B57BBB567-1573-4FC0-BD87-BE4D68CB1B5F%7D",
+      "status": "errore_http",
+      "http": 503,
+      "pages": [
+        "debiti-guida-06-fermo-pignoramento.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn166192724view8",
+        "status": "non_verificabile_lettore",
+        "http": null,
+        "crawl_metadata": null,
+        "evidence": "Il lettore non rende accessibile l'URL della banca dati normativa. Nessuna nuova risposta HTTP ricavabile.",
+        "action": "mantieni_link_esito_inconclusivo"
+      }
+    },
+    {
+      "url": "https://def.giustiziatributaria.gov.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&articolo=Articolo+546&codiceOrdinamento=0000000000005460000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7B57BBB567-1573-4FC0-BD87-BE4D68CB1B5F%7D",
+      "status": "errore_http",
+      "http": 503,
+      "pages": [
+        "debiti-guida-06-fermo-pignoramento.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn166192724view9",
+        "status": "non_verificabile_lettore",
+        "http": null,
+        "crawl_metadata": null,
+        "evidence": "Il lettore non rende accessibile l'URL della banca dati normativa. Nessuna nuova risposta HTTP ricavabile.",
+        "action": "mantieni_link_esito_inconclusivo"
+      }
+    },
+    {
+      "url": "https://def.giustiziatributaria.gov.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&articolo=Articolo+76&codiceOrdinamento=0000000000000760000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7B79FB509F-FF10-413B-9949-D26DACEF6AAE%7D",
+      "status": "errore_http",
+      "http": 503,
+      "pages": [
+        "agevolazioni-guida-07-patrocinio-spese-stato.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn166192724view10",
+        "status": "non_verificabile_lettore",
+        "http": null,
+        "crawl_metadata": null,
+        "evidence": "Il lettore non rende accessibile l'URL della banca dati normativa. Nessuna nuova risposta HTTP ricavabile.",
+        "action": "mantieni_link_esito_inconclusivo"
+      }
+    },
+    {
+      "url": "https://www.agcom.it/agcom-per-te/i-miei-diritti/contenzioso-tra-utenti-e-operatori",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
+      "pages": [
+        "debiti-guida-07-banche-bollette.html",
+        "debiti-guida-09-a-chi-rivolgersi.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn106369396view0",
+        "status": "contenuto_letto",
+        "http": null,
+        "crawl_metadata": "today",
+        "evidence": "Competenze AGCOM e accesso alla conciliazione ConciliaWeb nelle controversie fra utenti e operatori.",
+        "action": "mantieni_link_pertinente"
+      }
+    },
+    {
+      "url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
+      "pages": [
+        "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn106369396view1",
+        "status": "contenuto_letto",
+        "http": null,
+        "crawl_metadata": "today",
+        "evidence": "Istruzioni AIFA per segnalare sospette reazioni avverse; pertinente alla guida sulla sicurezza dei farmaci.",
+        "action": "mantieni_link_pertinente"
+      }
+    },
+    {
+      "url": "https://www.aifa.gov.it/documents/20142/1810048/2023.10.25_NII_Creon-Creonipe_IT.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
+      "pages": [
+        "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn106369396view2",
+        "status": "contenuto_letto",
+        "http": null,
+        "crawl_metadata": "4 days ago",
+        "evidence": "Nota AIFA del 25 ottobre 2023: pancrelipasi Creon/Creonipe, presentazioni e dosaggi. Non certifica la situazione attuale delle carenze.",
+        "action": "mantieni_link_pertinente"
+      }
+    },
+    {
+      "url": "https://www.aifa.gov.it/documents/20142/2694929/Comunicato_AIFA_4-2025.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
+      "pages": [
+        "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn106369396view3",
+        "status": "contenuto_letto",
+        "http": null,
+        "crawl_metadata": "last week",
+        "evidence": "Comunicato AIFA del 29 gennaio 2025: riammissione alla rimborsabilità del glucagone nasale Baqsimi; pertinente al riferimento nella guida sulle urgenze.",
+        "action": "mantieni_link_pertinente"
+      }
+    },
+    {
+      "url": "https://www.aifa.gov.it/documents/20142/516919/nii_pioglitazone.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
+      "pages": [
+        "diabete-guida-26-tumori-rischio-screening-prevenzione.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn106369396view4",
+        "status": "contenuto_letto",
+        "http": null,
+        "crawl_metadata": "3 months ago",
+        "evidence": "Comunicazione AIFA sul pioglitazone e sul rischio di carcinoma della vescica; coerente con il richiamo di sicurezza della guida.",
+        "action": "mantieni_link_pertinente"
+      }
+    },
+    {
+      "url": "https://www.aifa.gov.it/en/-/chiusura-registro-di-monitoraggio-xiapex",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
+      "pages": [
+        "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn106369396view5",
+        "status": "contenuto_letto",
+        "http": null,
+        "crawl_metadata": "last month",
+        "evidence": "Notizia AIFA del 2020 sulla chiusura del registro Xiapex dopo cessata commercializzazione; pertinente al richiamo nella guida Dupuytren.",
+        "action": "mantieni_link_pertinente"
+      }
+    },
+    {
+      "url": "https://www.aifa.gov.it/moduli-segnalazione-reazioni-avverse",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
+      "pages": [
+        "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn106369396view6",
+        "status": "contenuto_letto",
+        "http": null,
+        "crawl_metadata": "today",
+        "evidence": "Pagina AIFA con schede e istruzioni per la segnalazione da parte di cittadini e operatori.",
+        "action": "mantieni_link_pertinente"
+      }
+    },
+    {
+      "url": "https://www.aifa.gov.it/nota-79",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
+      "pages": [
+        "diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn106369396view7",
+        "status": "non_verificabile_lettore",
+        "http": null,
+        "crawl_metadata": null,
+        "evidence": "Il lettore non rende accessibile l'URL. Causa e durata del problema non accertate.",
+        "action": "mantieni_link_esito_inconclusivo"
+      }
+    },
+    {
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
+      "status": "errore_http",
+      "http": 503,
+      "pages": [
+        "pensionati-estero-mete.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn381372733view0",
+        "status": "non_verificabile_lettore",
+        "http": null,
+        "crawl_metadata": null,
+        "evidence": "Il lettore non rende accessibile l'URL. Causa e durata del problema non accertate.",
+        "action": "mantieni_link_esito_inconclusivo"
+      }
+    },
+    {
+      "url": "https://www.issalute.it/index.php/la-salute-dalla-a-alla-z-menu/a/assistenza-a-familiari-con-disabilita-caregiver-familiari",
+      "status": "errore_http",
+      "http": 503,
+      "pages": [
+        "caregiver-familiari-anziani-disabilita-legge-104.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn381372733view1",
+        "status": "non_verificabile_lettore",
+        "http": null,
+        "crawl_metadata": null,
+        "evidence": "Il lettore non rende accessibile l'URL. Causa e durata del problema non accertate.",
+        "action": "mantieni_link_esito_inconclusivo"
+      }
+    },
+    {
+      "url": "https://www.issalute.it/index.php/la-salute-dalla-a-alla-z-menu/d/diabete-di-tipo-2?width=wide",
+      "status": "errore_http",
+      "http": 503,
+      "pages": [
+        "diabete-guida-01-cause-sintomi-diagnosi.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn381372733view2",
+        "status": "non_verificabile_lettore",
+        "http": null,
+        "crawl_metadata": null,
+        "evidence": "Il lettore non rende accessibile l'URL. Causa e durata del problema non accertate.",
+        "action": "mantieni_link_esito_inconclusivo"
+      }
+    },
+    {
+      "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
+      "status": "errore_http",
+      "http": 503,
+      "pages": [
+        "tutor-ai.html"
+      ],
+      "review": {
+        "method": "lettore web; può restituire contenuti indicizzati o in cache",
+        "url_open_attempts": 1,
+        "reference": "turn381372733view3",
+        "status": "contenuto_letto",
+        "http": null,
+        "crawl_metadata": "today",
+        "evidence": "Quadro UNESCO delle competenze AI per studenti; coerente con il riferimento alle competenze AI. Non è una validazione del percorso per adulti di Per Me.",
+        "action": "mantieni_link_pertinente"
+      }
+    }
+  ]
+}

@@ -2,9 +2,11 @@
 """Audit statico riproducibile di Per Me. Non certifica fonti, browser, PWA Android o WCAG."""
 from __future__ import annotations
 import datetime as dt
+import argparse
 import json
 import posixpath
 import re
+import subprocess
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
@@ -21,8 +23,10 @@ class Page(HTMLParser):
         self.ids=set(); self.refs=[]; self.images=[]; self.headings=[]; self.title=[]
         self._title=False;self.description=False;self.noindex=False;self.canonical=False
         self.skip=False;self.external_buttons=0
+        self.figures_open=0;self.figure_closing_without_open=0
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
+        if tag=="figure":self.figures_open+=1
         if a.get("id"):self.ids.add(a["id"])
         if tag in ("a","img","link","script"):
             key="href" if tag in ("a","link") else "src"
@@ -37,6 +41,9 @@ class Page(HTMLParser):
         if tag=="link" and a.get("rel","").lower()=="canonical":self.canonical=True
     def handle_endtag(self,tag):
         if tag=="title":self._title=False
+        if tag=="figure":
+            if self.figures_open:self.figures_open-=1
+            else:self.figure_closing_without_open+=1
     def handle_data(self,data):
         if self._title:self.title.append(data)
 
@@ -59,7 +66,21 @@ def resolve(source,ref):
     if path.startswith("../"):return path,u.fragment,"outside_root"
     return path,unquote(u.fragment),"local"
 
-def main():
+def source_state():
+    """Distingue la revisione Git dalla copia locale effettivamente controllata."""
+    def git(*args):
+        try:
+            return subprocess.check_output(
+                ["git", "-C", str(ROOT), *args], text=True,
+                stderr=subprocess.DEVNULL, timeout=5).strip()
+        except (OSError, subprocess.SubprocessError):
+            return None
+    commit = git("rev-parse", "HEAD")
+    dirty = git("status", "--porcelain", "--untracked-files=normal")
+    return {"commit": commit, "branch": git("branch", "--show-current"),
+            "working_tree_modified": dirty != "" if dirty is not None else None}
+
+def main(output=None):
     now=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     pages=sorted(path for path in ROOT.rglob("*.html")
                  if not any(part.startswith(".") or part in {"node_modules", "_site"}
@@ -69,7 +90,7 @@ def main():
         p=Page();p.feed(path.read_text(encoding="utf-8"));parsers[path.relative_to(ROOT).as_posix()]=p
     ricette={r["id"] for r in json.loads((ROOT/"dati"/"ricette-mediterranee.json").read_text(encoding="utf-8"))["ricette"]}
     missing=[]; anchors=[]; ext=[]; local=[]; actions=0
-    inventory=[]
+    inventory=[];invalid_controls=[];figure_issues=[]
     for name,p in parsers.items():
         per_missing=[];per_local=0;per_ext=0
         for tag,ref in p.refs:
@@ -90,6 +111,13 @@ def main():
             ):
                 anchors.append({"page":name,"ref":ref,"target":target,"anchor":fragment})
         text=(ROOT/name).read_text(encoding="utf-8")
+        for offset,char in enumerate(text):
+            if ord(char)<32 and char not in "\t\n\r\f":
+                invalid_controls.append({"page":name,"codepoint":f"U+{ord(char):04X}",
+                                         "line":text.count("\n",0,offset)+1})
+        if p.figures_open or p.figure_closing_without_open:
+            figure_issues.append({"page":name,"unclosed":p.figures_open,
+                                  "closing_without_open":p.figure_closing_without_open})
         numeric=len(re.findall(r"\b\d{1,3}(?:[.,]\d+)?\s*(?:€|euro|giorni|mesi|anni|rate|%)\b|\barticolo\s+\d+|\blegge\s+n?\.?\s*\d+",text,re.I))
         inventory.append({"file":name,"title":"".join(p.title).strip(),"h1":p.headings.count("h1"),
             "images":len(p.images),"images_without_alt":sum(not x["has_alt"] for x in p.images),
@@ -119,7 +147,16 @@ def main():
         if p.endswith("/"):p+="index.html"
         sitemap_paths.add(p)
     indexable=set(n for n,p in parsers.items() if not p.noindex and n!="googled120465f7b693b08.html")
-    report={"date_utc":now,"method":"HTMLParser su sorgente main + risoluzione locale; verifica solamente statica",
+    failures={"broken_files":len(missing),"broken_anchors":len(anchors),
+              "sitemap_missing":len(indexable-sitemap_paths),
+              "sitemap_excess":len(sitemap_paths-indexable),
+              "manifest_icons_missing":sum(not x["present"] for x in icon_checks),
+              "sw_shell_missing":len(shell_missing),
+              "invalid_html_controls":len(invalid_controls),"figure_structure":len(figure_issues)}
+    report={"date_utc":now,"method":"HTMLParser sulla copia di lavoro indicata in source + risoluzione locale; verifica solamente statica",
+        "source":source_state(),"status":"FAIL" if any(failures.values()) else "PASS",
+        "errors":{name:count for name,count in failures.items() if count},
+        "html_structure":{"invalid_controls":invalid_controls,"figure_issues":figure_issues},
         "scope":{"html_total":len(pages),"editorial_pages":len(indexable),
                  "technical_pages":len(pages)-len(indexable),
                  "guide_pages":sum(x.startswith(("debiti-guida-","agevolazioni-guida-")) or x.startswith(("aoi-","assegno-ordinario","cedolino-pensione","contributi-inps-","inps-prestazione","redditi-red-","riesame-ricorso","verbale-invalidita","come-leggere-busta","dal-lordo","ccnl-","controllare-cedolino","ore-ferie","stipendio-diminuito")) for x in parsers)},
@@ -141,13 +178,14 @@ def main():
                   "Menzioni numeriche/normative non equivalgono a proposizioni atomiche verificate",
                   "Nessun test Android installazione, offline o cache effettivo"]
     }
-    OUT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    destination=Path(output) if output is not None else OUT
+    destination.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print("PER ME AUDIT STATICO",json.dumps({
         "html":len(pages),"local":len(local),"external":len(ext),
-        "broken_files":len(missing),"broken_anchors":len(anchors),
-        "sitemap_missing":len(indexable-sitemap_paths),
-        "sitemap_excess":len(sitemap_paths-indexable),
-        "manifest_icons_missing":sum(not x["present"] for x in icon_checks),
-        "sw_shell_missing":len(shell_missing)},ensure_ascii=False))
-    print("REPORT",OUT.relative_to(ROOT))
-if __name__=="__main__":main()
+        **failures},ensure_ascii=False))
+    print("REPORT",destination)
+    return 1 if any(failures.values()) else 0
+if __name__=="__main__":
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output",type=Path,help="Destinazione alternativa del rapporto JSON")
+    raise SystemExit(main(parser.parse_args().output))

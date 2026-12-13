@@ -1,11 +1,26 @@
 name: Per Me - Audit statico integrale
 on:
   workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - 'app/**'
+      - 'assets/**'
+      - '*.css'
+      - '*.js'
+      - 'gradimento-articoli.json'
+      - 'sitemap.xml'
+      - 'scripts/controlla-facebook-guide.cjs'
+      - 'scripts/verifica-cloudflare.cjs'
+      - 'monitoraggio/audit_statico.py'
+      - 'monitoraggio/test_audit_statico.py'
+      - '.github/workflows/audit-statico.yml'
   push:
     branches:
       - main
     paths:
-      - "*.html"
+      - "**/*.html"
       - "app/**"
       - "assets/**"
       - "style.css"
@@ -16,18 +31,21 @@ on:
       - "scripts/controlla-facebook-guide.cjs"
       - "sitemap.xml"
       - "monitoraggio/audit_statico.py"
+      - "monitoraggio/test_audit_statico.py"
       - "monitoraggio/pubblica_report.sh"
       - ".github/workflows/audit-statico.yml"
 permissions:
-  contents: write
+  contents: read
 concurrency:
-  group: per-me-evidenze-main
-  cancel-in-progress: false
+  group: per-me-statico-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   audit:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' || github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 8
+    outputs:
+      report_artifact_id: ${{ steps.report.outputs.artifact-id }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -47,7 +65,32 @@ jobs:
           node --check scripts/verifica-cloudflare.cjs
           node scripts/verifica-cloudflare.cjs
       - name: Inventario, collegamenti, PWA e sitemap
-        run: python monitoraggio/audit_statico.py
-      - name: Salva lo storico statico senza sovrascrivere gli audit editoriali
+        run: python monitoraggio/audit_statico.py --output "$RUNNER_TEMP/ultimo-audit-statico.json"
+      - name: Prova che collegamenti e risorse mancanti facciano fallire l'audit
+        run: python -m unittest discover -s monitoraggio -p 'test_audit_statico.py'
+      - name: Conserva il rapporto anche quando l'audit fallisce
+        id: report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-statico-${{ github.run_id }}
+          path: ${{ runner.temp }}/ultimo-audit-statico.json
+          if-no-files-found: warn
+  archivio:
+    if: always() && github.ref == 'refs/heads/main' && needs.audit.outputs.report_artifact_id != ''
+    needs: audit
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: per-me-evidenze-main
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: audit-statico-${{ github.run_id }}
+          path: monitoraggio
+      - name: Salva il rapporto con la revisione effettivamente controllata
         run: |
           bash monitoraggio/pubblica_report.sh "Per Me: snapshot automatico dell'audit statico" monitoraggio/ultimo-audit-statico.json
