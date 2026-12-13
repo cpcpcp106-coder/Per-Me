@@ -1,0 +1,40 @@
+name: Per Me - Affidabilita contatori
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - analytics.js
+      - gradimento.js
+      - contatori-personali/**
+      - contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html
+      - scripts/test-contatori-affidabilita.cjs
+      - scripts/test-origini-contatori.cjs
+      - scripts/verifica-contatori-live.cjs
+      - .github/workflows/test-affidabilita-contatori.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regressioni:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check analytics.js && node --check gradimento.js
+      - run: node --test scripts/test-origini-contatori.cjs scripts/test-contatori-affidabilita.cjs
+  api-reale:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    concurrency:
+      group: perme-contatori-collaudo-api
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Leggi i dati reali senza modificarli e prova una chiave isolata
+        run: node scripts/verifica-contatori-live.cjs
