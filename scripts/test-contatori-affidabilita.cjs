@@ -40,7 +40,9 @@ function createPanel(file){
     status===429?{error:'limit'}:status===404?{error:mode==='missing'?'Key not found':'Other problem'}:{key,value:n%2?'37':37}};
   }
  };
- vm.runInNewContext(html.slice(html.indexOf('<script>')+8,html.indexOf('</script>',html.indexOf('<script>'))),env);
+ const scripts=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+ const legacy=scripts.find(x=>x[1].includes('https://countapi.mileshilliard.com/api/v1/get/'));
+ assert.ok(legacy,'Script storico presente');vm.runInNewContext(legacy[1],env);
  async function settle(){
   for(let i=0;i<1000&&button('refresh').disabled;i++)await new Promise(resolve=>setImmediate(resolve));
   assert.equal(button('refresh').disabled,false,'Pannello non sbloccato');
