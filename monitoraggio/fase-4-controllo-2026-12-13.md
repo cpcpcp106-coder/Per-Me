@@ -90,3 +90,22 @@ Due ulteriori agenti hanno verificato soltanto i punti rimasti aperti. Il connet
 La documentazione Google distingue Google-InspectionTool da Googlebot: il test live positivo prova il recupero nello strumento, non osserva la richiesta automatica del sistema Sitemap. Nelle evidenze UI va inoltre distinta la data sotto Inviato da quella sotto Ultima lettura; tabella e dettaglio non consentono di ricostruire con certezza un tentativo HTTP automatico del 13 dicembre. Non è accertato un errore selettivo del server o una causa interna Google. Fonte: https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers#google-inspectiontool .
 
 Il compositore della Community Search Central è stato raggiunto con accesso autenticato funzionante in questa sessione, diversamente dal limite di accesso del precedente incarico. Domanda concreta compilata, categoria Search Console, schermata finale Conferma e pubblica raggiunta. Titolo: «Sitemap: test live 200, ma Impossibile recuperare da settimane». Il testo presenta URL, prove tecniche e limiti del test, chiedendo quale controllo distingua recupero automatico ed elaborazione. Nessuna pubblicazione effettuata. È stata richiesta l'autorizzazione esplicita per la pubblicazione pubblica associata al profilo Google e per le email di risposta. Non duplicare la domanda mentre la decisione è in attesa. Il problema e la Fase 4 restano aperti.
+
+
+## Pubblicazione autorizzata ma rifiutata dalla Community — 13 dicembre, 10:03 Europe/Rome
+
+Ricevuto consenso esplicito di Enrico («Sutorizzo») per pubblicare la domanda tecnica nella Community Google Search Central con il profilo Google e le notifiche delle risposte. Accesso autenticato confermato; compositore già compilato ripreso alla schermata finale. Il clic Pubblica ha restituito: **«Impossibile pubblicare il post perché i relativi contenuti violano le norme della community»**. Il browser è rimasto nel compositore; nessun URL di discussione o ricevuta di pubblicazione.
+
+Lette le norme ufficiali https://support.google.com/communities/answer/7425194?hl=it : richiedono testi chiari, concisi e pertinenti ed escludono URL ripetitivi o eccessivi. Non è stato accertato quale regola abbia causato il rifiuto. Eseguita una sola revisione sostanziale per concisione, con un solo collegamento diagnostico e senza il link al repository; testo controllato anche da un agente distinto. Titolo rivisto: **Search Console: sitemap non recuperata, test URL riuscito**.
+
+Testo della versione rivista, conservato per eventuale revisione consentita:
+
+Nella proprietà URL-prefix del mio sito il rapporto Sitemap mostra da oltre due settimane tipo Sconosciuto, Impossibile recuperare e 0 pagine rilevate.
+
+Indirizzo: https://cpcpcp106-coder.github.io/Per-Me/sitemap.xml
+
+Il 13 dicembre il test URL pubblicato di Search Console restituisce HTTP 200, application/xml, recupero positivo e XML atteso. Il file contiene 225 URL HTTPS unici; Azioni manuali e Sicurezza non segnalano problemi.
+
+So che il test manuale non prova il recupero automatico e che alcune pagine del sito sono già indicizzate. Quale dato o controllo permette di distinguere un mancato recupero automatico da un problema di elaborazione, quando il rapporto non indica un errore specifico?
+
+Anche il singolo tentativo con questa versione è stato rifiutato con il medesimo messaggio. Controllo finale nel compositore: errore ancora presente e nessuna navigazione a un post. **Stato effettivo: non pubblicato, invio rifiutato dalla piattaforma**. Non confondere con una domanda pubblicata o in moderazione; non esiste un permalink verificato. Nessun ulteriore tentativo, cambio account, mascheramento di URL o aggiramento effettuato. Non è dimostrato un blocco anti-bot e non è stata svolta alcuna soluzione manuale di CAPTCHA. Nessuna nuova richiesta di indicizzazione o reinvio sitemap. Consenso già ricevuto: non chiederlo di nuovo per la medesima azione. Causa dell'errore sitemap ancora aperta; non dichiarare una risposta o un'escalation Google avvenuta.
