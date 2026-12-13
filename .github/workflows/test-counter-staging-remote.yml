@@ -1,0 +1,23 @@
+name: Per Me - Collaudo Cloudflare staging remoto
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '_counter_backend/remote-smoke.mjs'
+      - '.github/workflows/test-counter-staging-remote.yml'
+permissions:
+  contents: read
+concurrency:
+  group: perme-counter-staging-remote
+  cancel-in-progress: false
+jobs:
+  remote:
+    if: github.event.pull_request.head.ref == 'proposta/contatori-cloudflare-20261213' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node _counter_backend/remote-smoke.mjs
