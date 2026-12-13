@@ -1,0 +1,73 @@
+# Per Me — indicizzazione Google, 13 dicembre 2026
+
+Priorità assoluta confermata da Enrico. Lavoro coordinato con quattro agenti distinti: audit tecnico, ricostruzione dei registri, diagnosi sitemap e confronto editoriale delle esclusioni. Verifica del sito sul commit `d062af3bee4a29e4460bd7829dc89a9156c0e20e`. Nessuna causa algoritmica accertata; indicizzazione ancora aperta.
+
+## Nuova lettura ufficiale di Search Console
+
+Accesso diretto autenticato riuscito il 13 dicembre. Il servizio separato GSC Wizard richiede un abbonamento: non acquistato e non necessario per questa lettura.
+
+Il [rapporto Pagine](https://search.google.com/search-console/index?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2FPer-Me%2F) è aggiornato al **7 dicembre 2026**: **8 indicizzate, 6 scansionate ma attualmente non indicizzate**. La precedente prova del 7 dicembre, riferita ai dati del 4 dicembre, riportava 6 indicizzate. Incremento calcolato: 2 URL. Non è attribuita una causalità certa alle richieste del 7 dicembre.
+
+| URL indicizzato, relativo alla proprietà | Ultima scansione nel rapporto |
+|---|---|
+| aiutami-ad-aiutarti.html | 7 dicembre |
+| un-passo-alla-volta.html | 7 dicembre |
+| da-dove-cominciare.html | 27 novembre |
+| / | 26 novembre |
+| pensione-invalidita.html | 23 novembre |
+| salute-autonomia.html | 20 novembre |
+| app/ | 15 ottobre |
+| tutor-ai.html | 15 ottobre |
+
+La ricerca Google `site:cpcpcp106-coder.github.io/Per-Me/`, osservata direttamente oggi, mostra questi otto risultati. È un riscontro di visibilità, non un metodo per certificare il conteggio completo dell'indice. Nessun aggiornamento delle metriche impressioni, clic o visite eseguito in questo incarico.
+
+## Sei esclusioni ispezionate singolarmente
+
+Tutte mostrano recupero positivo, scansione e indicizzazione consentite, canonical dichiarato corrispondente all'URL e canonical selezionato da Google «URL controllato». Non emerge un conflitto canonical o un blocco robots. Le ore riportate da Google non vengono convertite: il fuso dell'interfaccia non è stato verificato.
+
+| Pagina | Ultima scansione mostrata | Ispezione corrente |
+|---|---|---|
+| [Locazioni](https://cpcpcp106-coder.github.io/Per-Me/agevolazioni-guida-09-locazioni-abitative.html) | 7 dicembre, 09:54:24 | [Dettagli Google](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2FPer-Me%2F&id=gh1IbK9BbNrDSZvu-mMf8w) |
+| [Caregiver](https://cpcpcp106-coder.github.io/Per-Me/caregiver-familiari-anziani-disabilita-legge-104.html) | 26 novembre, 11:48:15 | [Dettagli Google](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2FPer-Me%2F&id=xITYK0f_TGezFoYUlv6erQ) |
+| [INPS Mobile](https://cpcpcp106-coder.github.io/Per-Me/inps-mobile-5-novita.html) | 20 novembre, 11:17:54 | [Dettagli Google](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2FPer-Me%2F&id=HJlWvHvo8x1VMNNT87Fwqw) |
+| [Debiti e cartelle](https://cpcpcp106-coder.github.io/Per-Me/debiti-cartelle.html) | 15 ottobre, 13:57:45 | [Dettagli Google](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2FPer-Me%2F&id=7oAz72slTytSEtVpzWwPYA) |
+| [Soldi e lavoro](https://cpcpcp106-coder.github.io/Per-Me/soldi-lavoro.html) | 15 ottobre, 13:57:45 | [Dettagli Google](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2FPer-Me%2F&id=-OURKB7muAh1t6OlzikwbA) |
+| [Agevolazioni e diritti](https://cpcpcp106-coder.github.io/Per-Me/agevolazioni-diritti.html) | 15 ottobre, 13:49:45 | [Dettagli Google](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2FPer-Me%2F&id=S1_KuObpFY9nFTj4Dwuvog) |
+
+Locazioni, INPS Mobile e Debiti riportano «Errore temporaneo di elaborazione» nel campo sitemap. Le altre tre riportano nessuna sitemap di referral rilevata. Il campo pagina di referral non riporta origini: ciò non dimostra l'assenza dei collegamenti interni, verificati separatamente.
+
+## Sitemap: discrepanza confermata
+
+Il [rapporto Sitemap](https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2FPer-Me%2F) mostra `sitemap.xml` inviata e letta il 13 dicembre, tipo sconosciuto, «Impossibile recuperare», zero pagine. Il dettaglio riporta «Impossibile leggere la Sitemap». La data di invio era già presente alla prima osservazione: non è un invio effettuato da questo incarico.
+
+Il [nuovo test Google in tempo reale](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2FPer-Me%2F&id=WwIdcyXcRLWep5eutXq6Cg&alt_id=XSF8SpHakM9tfTc6CZ0ptg), concluso oggi alle 08:17:11 secondo l'interfaccia, mostra URL disponibile, scansione consentita, recupero positivo, **HTTP 200 e application/xml**. Il pannello Sorgente contiene l'XML atteso. Il recupero nello strumento di ispezione non prova l'elaborazione nel sistema Sitemap. Non è stata richiesta l'indicizzazione del file XML.
+
+Le vecchie varianti `sitemap.xml?verifica=20261123` e `sitemap.txt` restano nello storico del 23 novembre. Nessuna sitemap reinviata, rimossa, rinominata o aggiunta oggi da questo incarico.
+
+## Altri controlli Google
+
+- [Azioni manuali](https://search.google.com/search-console/manual-actions?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2FPer-Me%2F): nessun problema rilevato.
+- [Problemi di sicurezza](https://search.google.com/search-console/security-issues?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2FPer-Me%2F): nessun problema rilevato.
+- [Statistiche di scansione e robots](https://search.google.com/search-console/settings?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2FPer-Me%2F): rapporto non disponibile nella proprietà di sottocartella; Google lo riserva alle proprietà di livello principale. Nessuna nuova proprietà o autorizzazione creata.
+- Il [modulo specifico per bug di indicizzazione](https://support.google.com/webmasters/contact/indexing_issue_form) è accessibile. È stato indicato correttamente che il sito appare nella ricerca `site:`; il modulo risponde che il sito risulta indicizzato e rimanda alla guida generale. Nessun invio, nessuna ricevuta, nessun numero pratica. La bozza non è stata presentata come segnalazione inviata.
+- Già documentato un feedback sullo stesso problema sitemap il 23 novembre: ricevuta «Grazie per il feedback», senza numero pratica. Non duplicato oggi.
+
+## Azione concreta completata
+
+Le tre rubriche ancora ferme alla scansione di ottobre sono state aggiornate sostanzialmente nel frattempo. Dopo controllo dei registri e verifica di accessibilità, inviata **una sola richiesta di indicizzazione per ciascuna**: `debiti-cartelle.html`, `agevolazioni-diritti.html`, `soldi-lavoro.html`. Tutte e tre hanno mostrato la ricevuta **«Indicizzazione richiesta»**, con aggiunta alla coda prioritaria. Debiti e Agevolazioni hanno anche superato il test live separato; Soldi e lavoro ha superato la verifica incorporata nella richiesta. Nessuna interazione manuale con CAPTCHA eseguita.
+
+Queste ricevute confermano richieste accettate, non pagine già indicizzate. Non sono state ripetute le tre richieste del 7 dicembre per Locazioni, Aiutami e Un passo alla volta; nessuna convalida globale avviata senza una correzione accertata.
+
+## Audit tecnico ed editoriale coordinato
+
+Audit live terminato il 13 dicembre alle **09:18:48 Europe/Rome**: **232 URL su 232 rispondono HTTP 200**, nessun redirect inatteso o X-Robots-Tag bloccante, HTML online identici al sorgente. **225 pagine editoriali, 225 URL sitemap unici**, tutte raggiungibili dalla homepage entro due passaggi. Canonical e direttive coerenti. La sitemap pubblica è identica al sorgente: 30.439 byte, SHA-256 `8402b33d93fe708319bf412c1d9e25800179320411681f3430f0f3367b06557f`, stesso esito con tre User-Agent. La simulazione di Googlebot non è una prova del crawler reale. Dati riproducibili nel [riepilogo tecnico](google-indicizzazione-evidenze-2026-12-13.json).
+
+`https://cpcpcp106-coder.github.io/robots.txt` restituisce 404: secondo la specifica Google non impone restrizioni. Non è una causa accertata. XML valido e già aggiornato, nessun difetto di propagazione. La sitemap TXT contiene tre ripetizioni, senza evidenza che spieghino il problema della sitemap XML.
+
+Il confronto editoriale non rileva quasi duplicati fra le sei escluse. Le guide hanno percorsi pratici, esempi, fonti e limiti. Le differenze di byline si trovano anche nelle rubriche già indicizzate e non spiegano la separazione. Un testo alternativo social incoerente in Debiti resta un dettaglio di anteprima, non un rimedio all'indicizzazione. Nessuna riscrittura indiscriminata, nuovo contenuto o modifica tecnica generica effettuata per questo controllo.
+
+## Prossimo riscontro e limiti
+
+Il problema non è dichiarato risolto. Al prossimo controllo già programmato confrontare le date di scansione delle tre rubriche e il loro stato individuale; verificare se la sitemap viene elaborata. Conservare come riferimento 8 indicizzate nei dati del 7 dicembre. Non reiterare le tre nuove richieste o i reinvii della sitemap in assenza di una ragione nuova. L'assenza di un errore tecnico rilevato non dimostra una causa algoritmica specifica o una penalizzazione per uso di AI.
+
+Fonti primarie consultate: [rapporto Sitemap e debug del recupero](https://support.google.com/webmasters/answer/7451001?hl=it), [rapporto Pagine e stato scansionata non indicizzata](https://support.google.com/webmasters/answer/7440203?hl=en), [specifica robots.txt](https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec), [supporto Search Central](https://developers.google.com/search/help). Nessuna garanzia di indicizzazione integrale o di tempi dipendenti da Google. Nessuna operazione richiesta a Enrico sul telefono.
