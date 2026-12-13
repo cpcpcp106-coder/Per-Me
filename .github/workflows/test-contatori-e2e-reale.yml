@@ -1,0 +1,35 @@
+name: Per Me - Collaudo contatori end-to-end reale
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - scripts/collaudo-contatori-e2e-reale.cjs
+      - scripts/verifica-contatori-pubblicati.cjs
+      - .github/workflows/test-contatori-e2e-reale.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: perme-contatori-e2e-reale
+  cancel-in-progress: false
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/collaudo-contatori-e2e-reale.cjs
+  pubblicazione:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/verifica-contatori-pubblicati.cjs
