@@ -49,7 +49,11 @@ for(const p of ['contatori-personali/index.html','contatori-per-me-41c83f9e6c2a4
 }
 let metodo=read('metodo.html');
 metodo=patch(metodo,'Il contatore esterno <code>countapi.mileshilliard.com</code> registra conteggi di aperture, installazioni, provenienze per categoria e voti a stelle.','Il servizio dei contatori Per Me, ospitato su Cloudflare Workers e D1 con database in giurisdizione UE, registra conteggi di aperture, installazioni, provenienze per categoria e voti a stelle. La serie precedente resta consultabile presso <code>countapi.mileshilliard.com</code>, separata dalla nuova. Per evitare duplicati il nuovo servizio conserva una ricevuta con identificativo casuale del singolo evento, categoria e orario per almeno 72 ore; non è un identificativo persistente del lettore. Cloudflare può usare temporaneamente l’indirizzo IP per limitare richieste eccessive.');
+metodo=patch(metodo,'Sono inviati soltanto nomi di categoria prestabiliti: queste nuove azioni non trasmettono testo libero, alimenti, quantità, prezzi o risultati del modulo.','Sono inviati un identificativo temporaneo del singolo evento e categorie prestabilite; per il gradimento, anche il codice della guida e il numero di stelle. Le azioni del calcolatore non trasmettono testo libero, alimenti, quantità, prezzi o risultati del modulo.');
 put('metodo.html',metodo);
+let rankingPage=read('gradimento.html');
+rankingPage=patch(rankingPage,'Se manca un contatore, il subtotale comprende soltanto i dati disponibili. Un contatore assente non equivale a zero. La media si calcola solo con cinque conteggi disponibili e almeno un clic.','Per la serie nuova, uno zero confermato indica che non risultano voti in quella categoria; un errore di lettura non equivale a zero. Nella serie precedente, un contatore assente resta non disponibile e il subtotale comprende soltanto i dati disponibili. La media si calcola solo con cinque conteggi disponibili e almeno un clic. Le due serie non sono sommate.');
+put('gradimento.html',rankingPage);
 const version='d1-20261213-v1';
 function walk(dir){for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
  if(entry.name.startsWith('.')||entry.name.startsWith('_')||['node_modules','monitoraggio','scripts'].includes(entry.name))continue;
