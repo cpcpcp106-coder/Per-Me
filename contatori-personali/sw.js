@@ -1,7 +1,7 @@
-const CACHE='perme-contatori-shell-v10-20261213-unificati';
+const CACHE='perme-contatori-shell-v11-20261214-attivita';
 const PAGE=new URL('./index.html',self.location.href).href;
 const ROOT=new URL('./',self.location.href).href;
-const ASSETS=['./manifest.webmanifest','../app/icon-192.png','../app/icon-512.png','../app/icon-maskable-512.png'].map(path=>new URL(path,self.location.href).href);
+const ASSETS=['./attivita.js','./manifest.webmanifest','../app/icon-192.png','../app/icon-512.png','../app/icon-maskable-512.png'].map(path=>new URL(path,self.location.href).href);
 self.addEventListener('install',e=>{
  e.waitUntil(caches.open(CACHE).then(async cache=>{
   await cache.add(new Request(PAGE,{cache:'reload'}));

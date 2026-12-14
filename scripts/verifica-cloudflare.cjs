@@ -6,8 +6,8 @@ const root = path.resolve(__dirname, '..');
 const analytics = fs.readFileSync(path.join(root, 'analytics.js'), 'utf8');
 const errors = [];
 if (!analytics.includes('static.cloudflareinsights.com/beacon.min.js') ||
-    !analytics.includes("if (isOwner) return;") ||
-    analytics.indexOf("if (isOwner) return;") > analytics.indexOf('document.head.appendChild(beacon)')) {
+    !analytics.includes("if (excluded()) return;") ||
+    analytics.indexOf("if (excluded()) return;") > analytics.indexOf('document.head.appendChild(beacon)')) {
   errors.push('Script Cloudflare mancante o caricamento precedente alla esclusione del proprietario');
 }
 const skip = new Set(['contatori-per-me-41c83f9e6c2a4d08b5f71e236ba0d94c.html']);

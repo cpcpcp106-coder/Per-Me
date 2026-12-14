@@ -27,14 +27,33 @@
     button:focus-visible,a:focus-visible{outline:3px solid #9b5429;outline-offset:3px}
     #status{font-size:20px;min-height:34px}
     @media(max-width:420px){body{padding:16px}section{padding:16px}}
-  </style>
+
+#active-section{background:#fff;border:3px solid #254236;border-radius:16px;padding:20px;margin:24px 0;font-size:20px;line-height:1.55}
+#active-total{display:block;color:#254236;font-size:clamp(3rem,16vw,5rem);font-weight:850;line-height:1.2;overflow-wrap:anywhere}
+#active-section h2{font-size:clamp(24px,6vw,32px);line-height:1.3}
+#active-section summary{min-height:56px;padding:14px 0;font-weight:750;cursor:pointer}
+.active-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid #cbbdab;padding:12px 0}
+.active-row span{flex:1 1 11rem}.active-row output{font-size:28px;font-weight:800;max-width:100%;overflow-wrap:anywhere}
+#owner-status{border-left:4px solid #254236;padding-left:12px}
+</style>
+<script defer src="contatori-personali/attivita.js"></script>
 </head>
 <body>
   <h1>Per Me — Conteggi</h1><p id="status" role="status" aria-live="polite">Verifica del servizio in corso…</p>
   <p>Conteggi degli eventi dal 18 ottobre 2026. Le provenienze si contano dal 23 ottobre. I totali possono differire per i limiti delle rilevazioni storiche. Per aggiornare serve Internet.</p>
 
+<section id="active-section" aria-labelledby="active-title">
+<h2 id="active-title">Visite con attività rilevata</h2>
+<output id="active-total" aria-live="off" aria-labelledby="active-title" aria-describedby="active-rule">N/D</output>
+<p id="active-status" role="status" aria-live="polite">Lettura della nuova misurazione in corso…</p>
+<p id="active-rule">Nuova serie dal 14 dicembre 2026: almeno 10 secondi di pagina visibile online e un gesto, come un tocco, la tastiera o lo scorrimento. Una registrazione al massimo ogni 30 minuti nello stesso archivio del browser.</p>
+<p>È un segnale di utilizzo: non certifica persone uniche o letture complete. Esclude il curatore in questo browser e le automazioni riconoscibili; non ricostruisce le attività passate.</p>
+<details><summary>Da dove arrivano queste visite</summary><div class="active-row"><span id="active-label-facebook">Facebook</span><output id="active-facebook" aria-live="off" aria-labelledby="active-label-facebook">N/D</output></div><div class="active-row"><span id="active-label-instagram">Instagram</span><output id="active-instagram" aria-live="off" aria-labelledby="active-label-instagram">N/D</output></div><div class="active-row"><span id="active-label-pinterest">Pinterest</span><output id="active-pinterest" aria-live="off" aria-labelledby="active-label-pinterest">N/D</output></div><div class="active-row"><span id="active-label-whatsapp">WhatsApp</span><output id="active-whatsapp" aria-live="off" aria-labelledby="active-label-whatsapp">N/D</output></div><div class="active-row"><span id="active-label-google">Google (provenienza indicativa)</span><output id="active-google" aria-live="off" aria-labelledby="active-label-google">N/D</output></div><div class="active-row"><span id="active-label-altri">Altri siti e collegamenti</span><output id="active-altri" aria-live="off" aria-labelledby="active-label-altri">N/D</output></div><div class="active-row"><span id="active-label-sconosciuta">Diretto o origine sconosciuta</span><output id="active-sconosciuta" aria-live="off" aria-labelledby="active-label-sconosciuta">N/D</output></div></details>
+<p id="owner-status" role="status"></p>
+</section>
+<h2>Aperture complessive e altri eventi</h2>
   <section>
-    <h2>Aperture registrate</h2>
+    <h2>Aperture complessive (storico incluso)</h2>
     <output id="visite" class="count-value" aria-live="off">Caricamento…</output><small id="state-visite" style="display:block;font-size:1rem;line-height:1.45"></small>
     <p class="note">Al massimo una registrazione tentata ogni 30 minuti per archivio del browser. Sono esclusi il browser del curatore, le aperture offline e l’uso come app autonoma. Non sono persone uniche.</p>
   </section>
@@ -50,7 +69,7 @@
   </section>
 
   <section id="provenienze">
-    <h2>Da dove arrivano le visite</h2>
+    <h2>Provenienza delle aperture complessive</h2>
     <p>Instagram e dettaglio dei link del canale WhatsApp dal 20 novembre; Pinterest dal 22 novembre 2026.</p>
     <h3>Facebook</h3>
     <output id="facebook" class="count-value" aria-live="off">Caricamento…</output><small id="state-facebook" style="display:block;font-size:1rem;line-height:1.45"></small>
@@ -143,6 +162,7 @@ function render(data,at){
   if(!el)continue;
   el.textContent=(known||fresh)&&valid(sum)?sum.toLocaleString('it-IT'):'N/D';
   if(note)note.textContent=!fresh?(known?'Storico confermato; aggiornamento in attesa.':'Dato non disponibile.') : !known?'Storico non disponibile; conteggio dal nuovo sistema.':'';
+  if(note&&id==='visite')note.textContent='Storico archiviato: '+previous.toLocaleString('it-IT')+'; eventi successivi: '+(fresh?current.toLocaleString('it-IT'):'non disponibili')+'. Non sono lettori verificati.';
  }
 }
 function good(data){return data&&typeof data==='object'&&Object.keys(data).length===ids.length&&ids.every(id=>Object.hasOwn(data,id)&&valid(data[id])&&valid(data[id]+(historyCounts[id]??0)));}
