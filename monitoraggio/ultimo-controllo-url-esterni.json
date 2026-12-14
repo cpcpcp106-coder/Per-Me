@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-14T07:57:34.285723+00:00",
+  "date_utc": "2026-12-14T19:09:35.996870+00:00",
   "scope": {
     "pages": 230,
     "unique_external_urls": 1304,
-    "occurrences": 4035
+    "occurrences": 4041
   },
   "counts": {
-    "raggiungibile": 1110,
-    "non_verificato_trasporto": 51,
-    "bloccato_o_riservato": 142,
-    "errore_http": 1
+    "raggiungibile": 1115,
+    "bloccato_o_riservato": 141,
+    "non_verificato_trasporto": 46,
+    "errore_http": 2
   },
   "results": [
     {
@@ -88,8 +88,9 @@
     },
     {
       "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -133,9 +134,8 @@
     },
     {
       "url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "relazioni-cultura-tempo-libero.html"
       ]
@@ -579,18 +579,16 @@
     },
     {
       "url": "https://cultura.gov.it/comunicato/26541",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/comunicato/26541",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/domenicalmuseo",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -2670,6 +2668,7 @@
         "lievito-madre.html",
         "menu-lista-spesa-calcolatore-stampa.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "metodo.html",
@@ -2878,9 +2877,8 @@
     },
     {
       "url": "https://musei.cultura.gov.it/progetti/piano-strategico-per-leliminazione-delle-barriere-architettoniche",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://musei.cultura.gov.it/progetti/piano-strategico-per-leliminazione-delle-barriere-architettoniche",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
@@ -2898,7 +2896,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S755138242:1797234989279505",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1309652969:1797275319377951",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -4257,6 +4255,7 @@
         "lievito-madre.html",
         "menu-lista-spesa-calcolatore-stampa.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "metodo.html",
@@ -5147,24 +5146,27 @@
     },
     {
       "url": "https://www.aifa.gov.it/-/aggiornamento-scheda-multifarmaco-di-monitoraggio-semplificato-intravitreali-anti-vegf_eydenzelt",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/-/aggiornamento-scheda-multifarmaco-di-monitoraggio-semplificato-intravitreali-anti-vegf_eydenzelt",
       "pages": [
         "diabete-guida-09-retinopatia-edema-maculare-vista.html"
       ]
     },
     {
       "url": "https://www.aifa.gov.it/-/diabete-mellito-2-nuove-posologie-semaglutide",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/-/diabete-mellito-2-nuove-posologie-semaglutide",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html"
       ]
     },
     {
       "url": "https://www.aifa.gov.it/-/metoclopramide-il-chmp-conferma-restrizioni-d-uso",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/-/metoclopramide-il-chmp-conferma-restrizioni-d-uso",
       "pages": [
         "diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html",
         "diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html"
@@ -5172,8 +5174,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
       "pages": [
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
@@ -5182,8 +5185,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/1810048/2023.10.25_NII_Creon-Creonipe_IT.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/documents/20142/1810048/2023.10.25_NII_Creon-Creonipe_IT.pdf",
       "pages": [
         "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html",
         "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html"
@@ -5191,8 +5195,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/2694929/Comunicato_AIFA_4-2025.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/documents/20142/2694929/Comunicato_AIFA_4-2025.pdf",
       "pages": [
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html",
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html"
@@ -5200,8 +5205,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/516919/nii_pioglitazone.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/documents/20142/516919/nii_pioglitazone.pdf",
       "pages": [
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html",
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html"
@@ -5209,8 +5215,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/en/-/chiusura-registro-di-monitoraggio-xiapex",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/en/-/chiusura-registro-di-monitoraggio-xiapex",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -5218,8 +5225,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/it/note-aifa",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/it/note-aifa",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html"
@@ -5227,8 +5235,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/moduli-segnalazione-reazioni-avverse",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/moduli-segnalazione-reazioni-avverse",
       "pages": [
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html"
@@ -5236,8 +5245,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-100",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/nota-100",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
@@ -5250,8 +5260,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-79",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/nota-79",
       "pages": [
         "diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html",
         "diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html"
@@ -5259,8 +5270,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-98",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/nota-98",
       "pages": [
         "diabete-guida-09-retinopatia-edema-maculare-vista.html",
         "diabete-guida-09-retinopatia-edema-maculare-vista.html"
@@ -6748,7 +6760,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -7034,7 +7046,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=8f08f1e4-99bd-44b9-8710-a01e86618712&ssb=30013253653&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=fe4fbe2a-ch6v-4484-8c96-4d951cae7c7f&ssk=botmanager_support@radware.com&ssm=73962033559308330105288145223784&ssn=5106d644f4bc0952bddcc85ae4977efac94cbc153bdf-dc13-49a4-909921&sso=dce3cf11-35551a80aa31555cf9e7347f9b5a0451283c1cb1286dea1c&ssp=46442251721797278711179729142529660&ssq=86432363503889675047335038890091352971479&ssr=MTMuNzEuMjI4Ljg4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBiYzE1M2JkZi1kYzEzLTQ5YTQtOWYxMS0zNTU1MWE4MGFhMzExLTE3OTcyMzUwMzg5ODIwLTAwNTc2MjA3YWRhZDRkZjlhNWIxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMGY2OGM1ZTc4LTYxN2ItNDYwZi05ZmFlLWQ0M2MyNjRlNjk2ZDEtMTc5NzIzNTAzODk4MjAtMDEyOGYzMzVjMjhhNzE3MzY4MzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=18b0cad0-3a49-41d0-b5fe-faf32648cbd1&ssb=05231226272&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=14646547-ch6v-44e8-953e-a125de23a856&ssk=botmanager_support@radware.com&ssm=34720782868288539107229631038761&ssn=604e9550cf455aadd63832ac8a160173b1bbe99bd30b-2761-4edc-884c3e&sso=4c07b8f9-d2c50b5244a188525df5abddb0940c9616df18e33fd9c4e3&ssp=87779037431797268394179724468810099&ssq=39194457536340245123475363211130507123138&ssr=My40Mi4xNTcuMTA4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBlOTliZDMwYi0yNzYxLTRlZGMtODhmOS1kMmM1MGI1MjQ0YTExLTE3OTcyNzUzNjM3MDQwLTAwNTgzY2M1YWRiOTVmNTQ0MDAxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMDY4NDVkMTE5LTlhM2QtNGE0Zi1iY2QzLTNmM2M1OWYyMDQyNTEtMTc5NzI3NTM2MzcwNDAtMDEyMDE0OTRmN2UwNDk3MzkzMjEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -7583,7 +7595,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=82654875-3f3a-4c35-a180-e934711be505&ssb=69586248569&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=5fb7040e-dcxq-4fb9-ba63-82c0186fe608&ssk=botmanager_support@radware.com&ssm=50232368362105389105698110054152&ssn=a622db239086933b351184db56c90f8d2e50bba77d7e-9fe6-419a-869b05&sso=145965fe-a7f2a6872f8afe4c7e5330e92537eb1de5894f94fbbe6d02&ssp=88621400921797204441179725638234656&ssq=12446203501882408300435018922915189770326&ssr=MTMuNzEuMjI4Ljg4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMGM3NTRlODctM2RiZS00MmExLWFkMGEtMWIwNDYwOTc2OGU1MS0xNzk3MjM1MDE4NDM5MC0wMTIyN2I1NmU1MjkxYjg3NWZlMTAiLCJfX3V6bWYiOiI3ZjkwMDBiYmE3N2Q3ZS05ZmU2LTQxOWEtODVmZS1hN2YyYTY4NzJmOGExLTE3OTcyMzUwMTg0MzkwLTAwNTZhNjg3ZWU5MDNjNjY1ZjcxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=1f0dcc3f-1237-47b3-be7a-0317a4b8a91d&ssb=59244278714&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=d791b079-dcxq-40dd-878f-f0a7bae2c3c4&ssk=botmanager_support@radware.com&ssm=06929401598928660103108853371182&ssn=fafa9c11b8c03845f756a9398c18a9634c29a7c9c9e3-fdbf-4de6-95b4c2&sso=c248e616-e29494ffe3d2ae42213e0809677442c3d5a61b1393711f70&ssp=58307127641797270632179729138709260&ssq=53994647534569490002575345561820957541847&ssr=My40Mi4xNTcuMTA4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBhN2M5YzllMy1mZGJmLTRkZTYtOTYxNi1lMjk0OTRmZmUzZDIxLTE3OTcyNzUzNDU4NDAwLTAwNTAyNTg0NzdjZGUxNjg5ZWQxMCIsInV6bXgiOiI3ZmMwMDBiMmQ2MGMxNC05NDM1LTQ5ZjMtOTRkMC03ZmVhYzgwZWVjNTMxLTE3OTcyNzUzNDU4NDAwLTAxMmE3NjhiODgzMTE4MjZkZTYxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -7602,7 +7614,7 @@
       "url": "https://www.facebook.com/PerMeGuide",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/PerMeGuide",
+      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide",
       "pages": [
         "dieta-guida-01-modello-mediterraneo-diabete-evidenze.html",
         "dieta-guida-02-prevenzione-cardiovascolare-studi.html",
@@ -7628,7 +7640,7 @@
       "url": "https://www.facebook.com/PerMeGuide/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/PerMeGuide/",
+      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide%2F",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-contratti.html",
@@ -7944,6 +7956,8 @@
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -8743,9 +8757,8 @@
     },
     {
       "url": "https://www.iccu.sbn.it/it/ILL-SBN/informativa-utenti/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.iccu.sbn.it/it/ILL-SBN/informativa-utenti/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "cultura-biblioteca-prestito-gruppi.html"
       ]
@@ -8798,9 +8811,8 @@
     },
     {
       "url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -10697,9 +10709,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -10830,6 +10841,7 @@
         "lievito-madre.html",
         "menu-lista-spesa-calcolatore-stampa.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "metodo.html",
@@ -11521,9 +11533,8 @@
     },
     {
       "url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -12458,8 +12469,9 @@
     },
     {
       "url": "https://www.parlamento.it/parlam/leggi/00328l.htm",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.parlamento.it/parlam/leggi/00328l.htm",
       "pages": [
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html",
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html"
@@ -12467,16 +12479,18 @@
     },
     {
       "url": "https://www.parlamento.it/parlam/leggi/98431l.htm",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.parlamento.it/parlam/leggi/98431l.htm",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
       ]
     },
     {
       "url": "https://www.parlamento.it/parlam/leggi/deleghe/03066dl.htm",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.parlamento.it/parlam/leggi/deleghe/03066dl.htm",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -12940,9 +12954,8 @@
     },
     {
       "url": "https://www.pra.gov.ph/srrvisa/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.pra.gov.ph/srrvisa/",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -13014,9 +13027,8 @@
     },
     {
       "url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "agevolazioni-guida-04-esenzioni-ticket-italia.html"
       ]
@@ -13811,9 +13823,8 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
@@ -13830,9 +13841,8 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "tutor-ai.html"
       ]
@@ -14148,6 +14158,7 @@
         "lievito-madre.html",
         "menu-lista-spesa-calcolatore-stampa.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "metodo.html",
