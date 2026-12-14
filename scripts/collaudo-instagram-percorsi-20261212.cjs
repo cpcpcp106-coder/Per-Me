@@ -305,7 +305,7 @@ async function offlineApp() {
     args: ['--no-sandbox', '--disable-background-networking',
       '--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1, EXCLUDE localhost'] });
   try {
-    await check('otto scelte reali, nove accessi e medium ammessi senza propagare input arbitrari', async () => {
+    await check('otto azioni, undici accessi e medium ammessi senza propagare input arbitrari', async () => {
       for (const medium of ['profile', 'story', 'channel', ' CHANNEL ', 'nonammesso']) {
         await withContext({}, async t => {
           const page = await entry(t, encodeURIComponent(medium),
@@ -313,7 +313,7 @@ async function offlineApp() {
           const links = await page.locator('a[data-instagram-guide]').evaluateAll(nodes => nodes.map(a => ({
             event: a.dataset.permeEvent || null, guide: a.dataset.instagramGuide, href: a.href
           })));
-          assert.equal(links.length, 9);
+          assert.equal(links.length, 11);
           assert.deepEqual(links.filter(a => a.event).map(a => a.event).sort(), Object.keys(DESTINATIONS).sort());
           const expectedMedium = ['profile', 'story', 'channel'].includes(medium.trim().toLowerCase())
             ? medium.trim().toLowerCase() : 'profile';
@@ -329,16 +329,16 @@ async function offlineApp() {
           assert.equal(actionCount(t), 0, 'un caricamento non è una scelta');
         });
       }
-      return { media: 5, destinations: 9 };
+      return { media: 5, destinations: 11 };
     });
     for (const width of [320, 390]) await check('scelte mobili e testo realmente raddoppiato ' + width, () =>
       withContext({ width }, async t => {
         const page = await entry(t);
-        await noOverflow(page, 'a[data-perme-event]');
+        await noOverflow(page, 'a[data-instagram-guide]');
         const fontBefore = await page.locator('[data-perme-event] strong').first().evaluate(el => parseFloat(getComputedStyle(el).fontSize));
         await doubleText(page);
         assert.ok(await page.locator('[data-perme-event] strong').first().evaluate(el => parseFloat(getComputedStyle(el).fontSize)) >= fontBefore * 1.99);
-        return noOverflow(page, 'a[data-perme-event]');
+        return noOverflow(page, 'a[data-instagram-guide]');
       }));
     await check('tastiera: focus visibile e apertura reale dello strumento', () => withContext({}, async t => {
       const page = await entry(t, 'channel');
