@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-13T15:56:47.073639+00:00",
+  "date_utc": "2026-12-14T07:25:16.591191+00:00",
   "scope": {
-    "pages": 229,
+    "pages": 230,
     "unique_external_urls": 1304,
-    "occurrences": 4007
+    "occurrences": 4035
   },
   "counts": {
-    "raggiungibile": 1110,
-    "non_verificato_trasporto": 50,
-    "bloccato_o_riservato": 143,
-    "errore_http": 1
+    "raggiungibile": 1098,
+    "non_verificato_trasporto": 54,
+    "bloccato_o_riservato": 149,
+    "errore_http": 3
   },
   "results": [
     {
@@ -2897,7 +2897,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1494525828:1797177337270409",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S369734085:1797233064923750",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3036,9 +3036,8 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/trigger-finger/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.orthoinfo.org/bodypart/hand-wrist/trigger-finger/",
+      "status": "errore_http",
+      "http": 520,
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -4428,9 +4427,8 @@
     },
     {
       "url": "https://www.acf.consob.it/-/attenzione-a-false-telefonate-e-e-mail-a-nome-acf-",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.acf.consob.it/-/attenzione-a-false-telefonate-e-e-mail-a-nome-acf-",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -5171,8 +5169,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
       "pages": [
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
@@ -5292,6 +5291,7 @@
         "dieta-guida-04-porzioni-pesi-crudo-cotto-tabelle-crea.html",
         "dieta-guida-04-porzioni-pesi-crudo-cotto-tabelle-crea.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
@@ -5346,6 +5346,7 @@
         "dieta-ricette-piatti-legumi.html",
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html"
@@ -5374,6 +5375,7 @@
         "dieta-ricette-ricotta.html",
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html"
@@ -5413,6 +5415,7 @@
         "dieta-ricette-piatti-legumi.html",
         "dieta-ricette-ricotta.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-pasta-integrale-ceci-cavolfiore.html"
@@ -5428,6 +5431,7 @@
         "dieta-ricette-colazioni.html",
         "dieta-ricette-colazioni.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
@@ -5451,6 +5455,7 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004010",
       "pages": [
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
@@ -5473,6 +5478,7 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004130",
       "pages": [
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "ricetta-insalata-borlotti-riso-integrale-pomodori.html"
       ]
     },
@@ -5507,6 +5513,7 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004510",
       "pages": [
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
@@ -5544,6 +5551,7 @@
         "dieta-ricette-ricotta.html",
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-zuppa-orzo-lenticchie-porro-carota.html"
@@ -5565,6 +5573,7 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005160",
       "pages": [
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-pasta-integrale-ceci-cavolfiore.html"
@@ -5596,6 +5605,7 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005300",
       "pages": [
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
@@ -5643,6 +5653,7 @@
         "dieta-ricette-piatti-legumi.html",
         "dieta-ricette-ricotta.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html"
@@ -5657,6 +5668,7 @@
         "dieta-ricette-minestre-legumi.html",
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html"
@@ -5681,6 +5693,7 @@
         "dieta-ricette-pesce.html",
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-merluzzo-patate-finocchio-limone.html"
@@ -5722,6 +5735,7 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/006680",
       "pages": [
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
@@ -5743,6 +5757,7 @@
       "pages": [
         "dieta-ricette-colazioni.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
@@ -5773,6 +5788,7 @@
       "pages": [
         "dieta-ricette-colazioni.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
@@ -5786,6 +5802,7 @@
         "dieta-ricette-pesce.html",
         "dieta-ricette-pesce.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-merluzzo-patate-finocchio-limone.html"
@@ -5809,6 +5826,7 @@
       "pages": [
         "dieta-ricette-colazioni.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html"
@@ -5841,6 +5859,7 @@
         "dieta-ricette-uova-carne-bianca.html",
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html",
@@ -5860,6 +5879,7 @@
       "pages": [
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html"
@@ -5891,6 +5911,7 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/121430",
       "pages": [
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
@@ -5912,6 +5933,7 @@
       "pages": [
         "dieta-ricette-pesce.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
@@ -5941,6 +5963,7 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/135820",
       "pages": [
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
@@ -5962,6 +5985,7 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/151000",
       "pages": [
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
@@ -5976,6 +6000,7 @@
         "dieta-ricette-ricotta.html",
         "dieta-ricette-ricotta.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
@@ -5989,6 +6014,7 @@
         "dieta-ricette-uova-carne-bianca.html",
         "dieta-ricette-uova-carne-bianca.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html"
@@ -6720,7 +6746,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -6995,18 +7021,16 @@
     },
     {
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
     },
     {
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=89dedabe-8aa9-48b7-8c09-ec569b6f47b8&ssb=51822244911&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=b833090c-ch6v-4c20-906c-8eb08c7695f3&ssk=botmanager_support@radware.com&ssm=37870132837548850103101819364729&ssn=c554859ef06d9f5a40feeacf3f9474f9c8e57f8a0e1e-c9a8-4d13-84f37a&sso=3652e2d8-d8486878226c917ff1e56672e74bc7e770d2eb319e85b380&ssp=89454279121797124992179719168210927&ssq=77127607739285036440477392639067267939467&ssr=MTcyLjEzMi40NC44NQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwODgxNGYwNTItNmVmNC00ZWIxLTllYzctYmJkOTEwOWRiM2UzMS0xNzk3MTc3MzkyNDMxMC0wMTE5YWY4YmUyZmJlNzc5ZDI1MTAiLCJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDdmOGEwZTFlLWM5YTgtNGQxMy04MmQ4LWQ4NDg2ODc4MjI2YzEtMTc5NzE3NzM5MjQzMTAtMDA1MWU2ZDZhYTUyNGViZjVkNzEwIn0=",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -7152,10 +7176,10 @@
     },
     {
       "url": "https://www.efsa.europa.eu/it/safe2eat/proper-food-handling",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.efsa.europa.eu/it/safe2eat/proper-food-handling",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
+        "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html"
       ]
@@ -7543,18 +7567,16 @@
     },
     {
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
     },
     {
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=9a835ce3-ed1b-42a7-ab64-360ab74bafc1&ssb=44481291703&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=7f96fa07-dcxq-41d8-89c7-abc160ebae25&ssk=botmanager_support@radware.com&ssm=91690021686181491102377921773565&ssn=435f4dabcf6677d185056b7b1f000fc8d9f6a614bb86-ec63-4361-b3d748&sso=a84ed522-a850138742881ff0dcd8941672b0443ee7f971fb6b966f1e&ssp=18495436461797192791179710924053386&ssq=36370227737061264082977370156529695014484&ssr=MTcyLjEzMi40NC44NQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBhNjE0YmI4Ni1lYzYzLTQzNjEtYjUyMi1hODUwMTM4NzQyODgxLTE3OTcxNzczNzA5MzAwLTAwNWU4MzM4OTYwNjg5MjgxZjkxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGRjM2NiYjg2LTEzZjAtNGQ4Mi05MDdhLTg0MjNhOTQ1NzZlNjEtMTc5NzE3NzM3MDkzMDAtMDExOWJmMDM0ZDBhZmNkYzBjNDEwIn0=",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8778,27 +8800,24 @@
     },
     {
       "url": "https://www.inail.it/portale/assicurazione/it/Soggetti_tutelati/Lavoratore-Dipendente-Industria-Artigianato-Terziario-Altre-Attivita/infortunio-sul-lavoro/riconoscimento-dell-infortunio-lavoratore-dipendente.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.inail.it/portale/assicurazione/it/Soggetti_tutelati/Lavoratore-Dipendente-Industria-Artigianato-Terziario-Altre-Attivita/infortunio-sul-lavoro/riconoscimento-dell-infortunio-lavoratore-dipendente.html",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
       "url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/assicurazione/moduli-prestazioni/denuncia-infortunio.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/assicurazione/moduli-prestazioni/denuncia-infortunio.html",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
       "url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/prevenzione/comunicazione-di-infortunio.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/prevenzione/comunicazione-di-infortunio.html",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
@@ -10957,9 +10976,8 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.iss.it/-/snlg-diagnosi-e-trattamento-delle-demenze",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
@@ -10967,9 +10985,8 @@
     },
     {
       "url": "https://www.iss.it/-/snlg-terapia-diabete-tipo2",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.iss.it/-/snlg-terapia-diabete-tipo2",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
@@ -12913,9 +12930,8 @@
     },
     {
       "url": "https://www.pra.gov.ph/srrvisa/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.pra.gov.ph/srrvisa/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "pensionati-estero-mete.html"
       ]
