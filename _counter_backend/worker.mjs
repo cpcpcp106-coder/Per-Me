@@ -1,12 +1,14 @@
-// Prototipo: non è collegato a Per Me e non scrive sulle serie storiche.
+// Cloudflare D1 di Per Me: serie cumulative e attività restano distinte.
 import catalog from '../gradimento-articoli.json' with {type:'json'};
 const origin='https://cpcpcp106-coder.github.io';
 const sources=new Set(['facebook','instagram','pinterest','whatsapp','google','altri','sconosciuta']);
 const actions=new Set(['instagram-spesa','instagram-risparmio','instagram-agenti-ai','instagram-agenda','instagram-lettere','instagram-menu','instagram-offline','instagram-aiutami','spesa-calcolo-valido','spesa-calcolo-esempio']);
 const articles=new Set(catalog.map(x=>x.path).filter(x=>/^[a-z0-9-]+\.html$/.test(x)&&x!=='gradimento.html'));
 const metrics=new Set(['visite','installazioni','primi-avvii',...sources,'whatsapp-canale','instagram-profilo','instagram-storia','instagram-canale',...actions]);
+const activeMetrics=new Set(['visite-attive-v1',...[...sources].map(source=>'attive-'+source+'-v1')]);
+const automation=/HeadlessChrome|PhantomJS|Googlebot|Google-InspectionTool|bingbot|Baiduspider|YandexBot|DuckDuckBot|facebookexternalhit|Facebot|Twitterbot|Pinterestbot|GPTBot|OAI-SearchBot|ChatGPT-User|ClaudeBot|Bytespider|PetalBot|Lighthouse|PageSpeed|Pingdom|UptimeRobot/i;
 const rating=(article,stars)=>'stelle:'+article+':'+stars;
-const allMetrics=[...metrics,...[...articles].flatMap(a=>[1,2,3,4,5].map(n=>rating(a,n)))];
+const allMetrics=[...metrics,...activeMetrics,...[...articles].flatMap(a=>[1,2,3,4,5].map(n=>rating(a,n)))];
 const allowed=new Set(allMetrics);
 const day=86400000;
 function response(body,status=200,extra={}){
@@ -22,6 +24,8 @@ function validate(x,now){
  if(!x||typeof x!=='object'||Array.isArray(x)||typeof x.id!=='string')return null;
  const match=/^(\d{13}):[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.exec(x.id);
  if(!match||+match[1]<now-day||+match[1]>now+300000)return null;
+ if(x.type==='active-visit'&&ownKeys(x,['id','type','source'])&&sources.has(x.source))
+  return ['visite-attive-v1','attive-'+x.source+'-v1'];
  if(x.type==='visit'&&ownKeys(x,['id','type','source','medium'])&&sources.has(x.source)){
   const result=['visite',x.source];
   if(x.medium!==undefined){
@@ -77,12 +81,15 @@ async function fetchHandler(request,env){
    const rows=await env.DB.prepare('SELECT metric,value FROM counters WHERE metric IN ('+selected.map(()=>'?').join(',')+')').bind(...selected).all();
    const data=Object.fromEntries(selected.map(k=>[k,0]));
    for(const row of rows.results)data[row.metric]=row.value;
-   return response({series:'nuova-v1',counts:data});
+   return response({series:'nuova-v1',counts:data,...(selected.some(k=>activeMetrics.has(k))?{activityVersion:'attivita-v1'}:{})});
   }
   const now=Date.now();
   let payload;try{payload=await boundedJSON(request);}catch(_){return bad();}
   const event=validate(payload,now);
   if(!event)return bad();
+  // Solo filtro delle automazioni dichiarate: non autentica persone.
+  if(automation.test(request.headers.get('User-Agent')||''))
+   return response({accepted:false,reason:'automazione-riconosciuta'});
   if(!(await env.WRITE_LIMIT.limit({key:ip})).success||!(await env.GLOBAL_LIMIT.limit({key:'all'})).success)return rate();
   const encoded=JSON.stringify(event);
   // INSERT con trigger atomico: tutti gli incrementi o nessuno.

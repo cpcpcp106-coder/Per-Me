@@ -1,0 +1,53 @@
+name: Per Me - Contatori server e verifica rilascio
+on:
+  pull_request:
+    branches: [main]
+    paths: ['_counter_backend/worker.mjs', '_counter_backend/worker.test.mjs', '.github/workflows/test-contatori-server.yml']
+  push:
+    branches: [main]
+    paths: ['_counter_backend/worker.mjs', '_counter_backend/worker.test.mjs', '.github/workflows/test-contatori-server.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sqlite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test _counter_backend/worker.test.mjs
+  verifica-pubblica:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verifica nuova API in sola lettura, senza incrementare
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          const metrics=['visite-attive-v1',...['facebook','instagram','pinterest','whatsapp','google','altri','sconosciuta'].map(key=>'attive-'+key+'-v1')];
+          const url='https://perme-contatori-produzione.cpcpcp106.workers.dev/v1/counts?'+metrics.map(key=>'metric='+key).join('&');
+          let ready=false;
+          for(let attempt=1;attempt<=12;attempt++){
+            try{
+              const response=await fetch(url,{headers:{Origin:'https://cpcpcp106-coder.github.io'},signal:AbortSignal.timeout(10000),redirect:'error'});
+              if(response.ok){
+                const data=await response.json();
+                assert.equal(data.series,'nuova-v1');assert.equal(data.activityVersion,'attivita-v1');
+                assert.deepEqual(Object.keys(data.counts).sort(),[...metrics].sort());
+                for(const key of metrics)assert.ok(Number.isSafeInteger(data.counts[key])&&data.counts[key]>=0);
+                assert.equal(metrics.slice(1).reduce((sum,key)=>sum+data.counts[key],0),data.counts[metrics[0]]);
+                console.log('PASS nuova API attiva; otto conteggi coerenti; nessuna scrittura di prova.');ready=true;break;
+              }
+              console.log('Tentativo '+attempt+': nuova API non ancora disponibile (HTTP '+response.status+').');
+            }catch(error){console.log('Tentativo '+attempt+': '+error.message);}
+            if(attempt<12)await new Promise(resolve=>setTimeout(resolve,10000));
+          }
+          assert.ok(ready,'Worker pubblico non aggiornato: distribuire la versione verificata prima dei nuovi client.');
+          JS

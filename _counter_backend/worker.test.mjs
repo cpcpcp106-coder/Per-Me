@@ -120,3 +120,26 @@ test('Eliminazione delle ricevute scadute senza azzerare le serie',async()=>{
  assert.equal(t.sqlite.prepare('SELECT COUNT(*) AS n FROM receipts').get().n,0);
  assert.equal((await t.counts()).installazioni,1);
 });
+test('Attività separata: nessun incremento dei vecchi contatori, API precedente compatibile',async()=>{
+ const t=setup(),event={id:id(),type:'active-visit',source:'facebook'};
+ const replies=await Promise.all(Array.from({length:10},()=>t.send(event)));
+ assert.ok(replies.every(response=>response.status===200));
+ const legacy=await t.counts();assert.equal(Object.keys(legacy).length,24);assert.equal(legacy.visite,0);assert.equal(legacy.facebook,0);
+ const response=await t.call('/v1/counts?metric=visite-attive-v1&metric=attive-facebook-v1');
+ const data=await response.json();assert.equal(data.activityVersion,'attivita-v1');
+ assert.equal(data.counts['visite-attive-v1'],1);assert.equal(data.counts['attive-facebook-v1'],1);
+ assert.equal((await t.send({...event,id:id(),medium:'profile'})).status,400);
+ assert.equal((await t.send({...event,id:id(),source:'arbitraria'})).status,400);
+});
+test('Automazioni riconoscibili rifiutate anche sul server senza creare ricevute',async()=>{
+ const t=setup();
+ for(const agent of ['HeadlessChrome/131','Googlebot/2.1','facebookexternalhit/1.1','Google-InspectionTool/1.0'])
+  for(const type of ['visit','active-visit']){
+   const response=await t.call('/v1/events',{id:id(),type,source:'facebook'},{headers:{'User-Agent':agent}});
+   assert.equal(response.status,200);assert.equal((await response.json()).accepted,false);
+  }
+ assert.equal(t.sqlite.prepare('SELECT COUNT(*) AS n FROM receipts').get().n,0);
+ assert.equal((await t.counts()).visite,0);
+ const human=await t.call('/v1/events',{id:id(),type:'active-visit',source:'facebook'},{headers:{'User-Agent':'Mozilla/5.0 Chrome/131'}});
+ assert.equal((await human.json()).accepted,true);
+});
