@@ -65,21 +65,24 @@ jobs:
           done
           # Verifica che il nuovo codice di conteggio sia stato distribuito.
           asset_status=$(curl -L -sS --max-time 25 -o /tmp/per-me-analytics.js -w '%{http_code}' "${base}analytics.js?verifica=${GITHUB_RUN_ID}" || true)
-          if [[ "$asset_status" != "200" ]] || ! grep -q 'countapi.mileshilliard.com/api/v1/hit/' /tmp/per-me-analytics.js; then
+          if [[ "$asset_status" != "200" ]] || ! grep -Fq 'https://perme-contatori-produzione.cpcpcp106.workers.dev' /tmp/per-me-analytics.js || ! grep -Fq '/v1/events' /tmp/per-me-analytics.js; then
             echo "::error::Lo script del nuovo contatore non risulta pubblicato correttamente"
             failed=1
           fi
-          # Diagnostica non bloccante: sola lettura delle nuove chiavi,
-          # HTTP 404 valido se non è stato ancora registrato alcun evento.
-          for item in "visita:perme-visite-dal-20261018-43bcc26da793" "installazione:perme-installazioni-dal-20261018-43bcc26da793"; do
-            action="${item%%:*}"
-            key="${item#*:}"
-            http=$(curl -sSL --max-time 12 -H 'Origin: https://cpcpcp106-coder.github.io' \
-              -D "/tmp/per-me-${action}.headers" -o "/tmp/per-me-${action}.json" -w '%{http_code}' \
-              "https://countapi.mileshilliard.com/api/v1/get/${key}?test=${GITHUB_RUN_ID}" || true)
-            echo "Contatore ${action}: HTTP ${http} (200=valore, 404=nuova chiave vuota)"
-            head -c 200 "/tmp/per-me-${action}.json" 2>/dev/null || true
-            echo
-            grep -i '^access-control-allow-origin:' "/tmp/per-me-${action}.headers" || true
-          done
+          # Contatori effettivamente in uso: sola lettura, nessun evento inviato.
+          if ! node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          const response=await fetch('https://perme-contatori-produzione.cpcpcp106.workers.dev/v1/counts',{
+            headers:{Origin:'https://cpcpcp106-coder.github.io'},signal:AbortSignal.timeout(15000),redirect:'error'
+          });
+          assert.equal(response.status,200);
+          const data=await response.json();assert.equal(data.series,'nuova-v1');
+          assert.equal(Object.keys(data.counts).length,24);
+          assert.ok(Object.values(data.counts).every(value=>Number.isSafeInteger(value)&&value>=0));
+          console.log('PASS API corrente: 24 valori leggibili, nessuna scrittura.');
+          JS
+          then
+            echo "::error::Il servizio corrente dei contatori non risponde correttamente"
+            failed=1
+          fi
           exit "$failed"
