@@ -63,23 +63,22 @@ jobs:
               failed=1
             fi
           done
-          # Verifica che il nuovo codice di conteggio sia stato distribuito.
+          # Verifica lo script realmente in produzione dopo la migrazione D1.
           asset_status=$(curl -L -sS --max-time 25 -o /tmp/per-me-analytics.js -w '%{http_code}' "${base}analytics.js?verifica=${GITHUB_RUN_ID}" || true)
-          if [[ "$asset_status" != "200" ]] || ! grep -q 'countapi.mileshilliard.com/api/v1/hit/' /tmp/per-me-analytics.js; then
-            echo "::error::Lo script del nuovo contatore non risulta pubblicato correttamente"
+          if [[ "$asset_status" != "200" ]] || ! grep -Fq 'https://perme-contatori-produzione.cpcpcp106.workers.dev' /tmp/per-me-analytics.js || ! grep -Fq '/v1/events' /tmp/per-me-analytics.js || ! grep -Fq '/v1/counts' /tmp/per-me-analytics.js; then
+            echo "::error::Script contatori D1 pubblico assente o non coerente"
             failed=1
           fi
-          # Diagnostica non bloccante: sola lettura delle nuove chiavi,
-          # HTTP 404 valido se non è stato ancora registrato alcun evento.
-          for item in "visita:perme-visite-dal-20261018-43bcc26da793" "installazione:perme-installazioni-dal-20261018-43bcc26da793"; do
-            action="${item%%:*}"
-            key="${item#*:}"
-            http=$(curl -sSL --max-time 12 -H 'Origin: https://cpcpcp106-coder.github.io' \
-              -D "/tmp/per-me-${action}.headers" -o "/tmp/per-me-${action}.json" -w '%{http_code}' \
-              "https://countapi.mileshilliard.com/api/v1/get/${key}?test=${GITHUB_RUN_ID}" || true)
-            echo "Contatore ${action}: HTTP ${http} (200=valore, 404=nuova chiave vuota)"
-            head -c 200 "/tmp/per-me-${action}.json" 2>/dev/null || true
-            echo
-            grep -i '^access-control-allow-origin:' "/tmp/per-me-${action}.headers" || true
-          done
+          # Diagnostica di sola lettura, non bloccante come nel test precedente.
+          # Non inviare eventi e non interrogare il vecchio servizio archiviato.
+          http=$(curl -sS --max-time 12 -H 'Origin: https://cpcpcp106-coder.github.io' \
+            -D /tmp/per-me-counts.headers -o /tmp/per-me-counts.json -w '%{http_code}' \
+            'https://perme-contatori-produzione.cpcpcp106.workers.dev/v1/counts?metric=visite&metric=installazioni' || true)
+          echo "Contatori D1: HTTP ${http}"
+          if [[ "$http" == "200" ]] && python3 -c 'import json; d=json.load(open("/tmp/per-me-counts.json")); c=d.get("counts",{}); assert d.get("series")=="nuova-v1" and set(c)=={"visite","installazioni"} and all(type(v) is int and v>=0 for v in c.values()); print("Serie nuova-v1 (sola lettura):",c)' ; then
+            echo "Risposta D1 valida"
+          else
+            echo "::warning::Diagnostica D1 non conclusiva; verificare il workflow dedicato"
+          fi
+          grep -i '^access-control-allow-origin:' /tmp/per-me-counts.headers || true
           exit "$failed"
