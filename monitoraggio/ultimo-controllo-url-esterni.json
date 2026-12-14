@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-14T07:25:16.591191+00:00",
+  "date_utc": "2026-12-14T07:57:34.285723+00:00",
   "scope": {
     "pages": 230,
     "unique_external_urls": 1304,
     "occurrences": 4035
   },
   "counts": {
-    "raggiungibile": 1098,
-    "non_verificato_trasporto": 54,
-    "bloccato_o_riservato": 149,
-    "errore_http": 3
+    "raggiungibile": 1110,
+    "non_verificato_trasporto": 51,
+    "bloccato_o_riservato": 142,
+    "errore_http": 1
   },
   "results": [
     {
@@ -2887,8 +2887,9 @@
     },
     {
       "url": "https://mvr.bg/migration/en/legislation/citizens-of-eu",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://mvr.bg/migration/en/legislation/citizens-of-eu",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -2897,7 +2898,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S369734085:1797233064923750",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S755138242:1797234989279505",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3036,8 +3037,9 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/trigger-finger/",
-      "status": "errore_http",
-      "http": 520,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.orthoinfo.org/bodypart/hand-wrist/trigger-finger/",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -4427,8 +4429,9 @@
     },
     {
       "url": "https://www.acf.consob.it/-/attenzione-a-false-telefonate-e-e-mail-a-nome-acf-",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.acf.consob.it/-/attenzione-a-false-telefonate-e-e-mail-a-nome-acf-",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -5169,9 +5172,8 @@
     },
     {
       "url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
@@ -6746,7 +6748,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -7021,16 +7023,18 @@
     },
     {
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
     },
     {
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://validate.perfdrive.com/?ssa=8f08f1e4-99bd-44b9-8710-a01e86618712&ssb=30013253653&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=fe4fbe2a-ch6v-4484-8c96-4d951cae7c7f&ssk=botmanager_support@radware.com&ssm=73962033559308330105288145223784&ssn=5106d644f4bc0952bddcc85ae4977efac94cbc153bdf-dc13-49a4-909921&sso=dce3cf11-35551a80aa31555cf9e7347f9b5a0451283c1cb1286dea1c&ssp=46442251721797278711179729142529660&ssq=86432363503889675047335038890091352971479&ssr=MTMuNzEuMjI4Ljg4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBiYzE1M2JkZi1kYzEzLTQ5YTQtOWYxMS0zNTU1MWE4MGFhMzExLTE3OTcyMzUwMzg5ODIwLTAwNTc2MjA3YWRhZDRkZjlhNWIxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMGY2OGM1ZTc4LTYxN2ItNDYwZi05ZmFlLWQ0M2MyNjRlNjk2ZDEtMTc5NzIzNTAzODk4MjAtMDEyOGYzMzVjMjhhNzE3MzY4MzEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -7176,8 +7180,9 @@
     },
     {
       "url": "https://www.efsa.europa.eu/it/safe2eat/proper-food-handling",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.efsa.europa.eu/it/safe2eat/proper-food-handling",
       "pages": [
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -7567,16 +7572,18 @@
     },
     {
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
     },
     {
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=82654875-3f3a-4c35-a180-e934711be505&ssb=69586248569&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=5fb7040e-dcxq-4fb9-ba63-82c0186fe608&ssk=botmanager_support@radware.com&ssm=50232368362105389105698110054152&ssn=a622db239086933b351184db56c90f8d2e50bba77d7e-9fe6-419a-869b05&sso=145965fe-a7f2a6872f8afe4c7e5330e92537eb1de5894f94fbbe6d02&ssp=88621400921797204441179725638234656&ssq=12446203501882408300435018922915189770326&ssr=MTMuNzEuMjI4Ljg4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMGM3NTRlODctM2RiZS00MmExLWFkMGEtMWIwNDYwOTc2OGU1MS0xNzk3MjM1MDE4NDM5MC0wMTIyN2I1NmU1MjkxYjg3NWZlMTAiLCJfX3V6bWYiOiI3ZjkwMDBiYmE3N2Q3ZS05ZmU2LTQxOWEtODVmZS1hN2YyYTY4NzJmOGExLTE3OTcyMzUwMTg0MzkwLTAwNTZhNjg3ZWU5MDNjNjY1ZjcxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8800,24 +8807,27 @@
     },
     {
       "url": "https://www.inail.it/portale/assicurazione/it/Soggetti_tutelati/Lavoratore-Dipendente-Industria-Artigianato-Terziario-Altre-Attivita/infortunio-sul-lavoro/riconoscimento-dell-infortunio-lavoratore-dipendente.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inail.it/portale/assicurazione/it/Soggetti_tutelati/Lavoratore-Dipendente-Industria-Artigianato-Terziario-Altre-Attivita/infortunio-sul-lavoro/riconoscimento-dell-infortunio-lavoratore-dipendente.html",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
       "url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/assicurazione/moduli-prestazioni/denuncia-infortunio.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/assicurazione/moduli-prestazioni/denuncia-infortunio.html",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
       "url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/prevenzione/comunicazione-di-infortunio.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/prevenzione/comunicazione-di-infortunio.html",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
@@ -12930,8 +12940,9 @@
     },
     {
       "url": "https://www.pra.gov.ph/srrvisa/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.pra.gov.ph/srrvisa/",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -13800,8 +13811,9 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
