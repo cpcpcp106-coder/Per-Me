@@ -334,7 +334,7 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
             campaign:u.searchParams.get('utm_campaign'),destination:u.pathname.split('/').pop()};
         })
       }));
-      row('instagram_entry_width_'+width,state.scrollWidth<=state.width+1&&state.choices.length===9&&state.choices.some(c=>c.destination==='occhio-alle-truffe.html')&&
+      row('instagram_entry_width_'+width,state.scrollWidth<=state.width+1&&state.choices.length===11&&['occhio-alle-truffe.html','menu-mediterraneo-21-27-dicembre-2026.html','digitale-telefono-leggibile.html'].every(file=>state.choices.some(c=>c.destination===file))&&
         state.choices.every(c=>c.height>=56&&c.left>=0&&c.right<=state.width+1&&c.font>=18&&
           c.source==='instagram'&&c.medium==='profile'&&c.campaign==='instagram_perme_20261212'),state);
       await entry.evaluate(()=>document.documentElement.style.fontSize=

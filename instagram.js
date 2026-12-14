@@ -13,6 +13,8 @@
     agenda: 'agenda-personale.html',
     lettere: 'un-passo-alla-volta.html',
     menu: 'menu-mediterraneo-14-20-dicembre-2026.html',
+    menu_prossimo: 'menu-mediterraneo-21-27-dicembre-2026.html',
+    telefono: 'digitale-telefono-leggibile.html',
     offline: 'per-me-guide-offline-cerca-preferiti.html',
     aiutami: 'aiutami-ad-aiutarti.html',
     tutte_le_guide: './'
