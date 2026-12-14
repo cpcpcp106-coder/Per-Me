@@ -74,7 +74,9 @@ async function check(name, run) {
 }
 async function virtualContext(options = {}) {
   const ctx = await browser.newContext({ viewport: { width: options.width || 390, height: 844 },
-    isMobile: true, hasTouch: true, serviceWorkers: 'block' });
+    isMobile: true, hasTouch: true, serviceWorkers: 'block', userAgent:'Mozilla/5.0 (Linux; Android 13; SM-A536B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36' });
+  // Lettore simulato: il router sotto intercetta tutte le scritture.
+  await ctx.addInitScript(()=>Object.defineProperty(navigator,'webdriver',{get:()=>false}));
   const t = { ctx, hits: [], reads: [], blocked: [], values: new Map(), missing: new Set(), failReads: false };
   await ctx.addInitScript(() => {
     // Orologio deterministico, avanzabile senza aspettare trenta minuti.
@@ -109,7 +111,7 @@ async function virtualContext(options = {}) {
         if(t.failReads)return route.fulfill({status:503,headers,json:{error:'QA'}});
         const counts=Object.fromEntries((url.searchParams.getAll('metric').length?url.searchParams.getAll('metric'):Object.keys(baseline)).map(k=>[k,t.values.get('d1:'+k)??0]));
         network.mockReads++;
-        return route.fulfill({status:200,headers,json:{series:'nuova-v1',counts}});
+        return route.fulfill({status:200,headers,json:{series:'nuova-v1',...(url.searchParams.getAll('metric').some(key=>key.endsWith('-v1'))?{activityVersion:'attivita-v1'}:{}),counts}});
       }
       assert.equal(url.pathname,'/v1/events');assert.equal(request.method(),'POST');
       const event=JSON.parse(request.postData());
@@ -119,7 +121,8 @@ async function virtualContext(options = {}) {
       if(event.type==='visit'){
         keys=[VISITS,event.source==='instagram'?INSTAGRAM:'logical-source-'+event.source];
         if(event.source==='instagram'&&Object.hasOwn(DETAILS,event.medium))keys.push(DETAILS[event.medium]);
-      }else if(event.type==='interaction'&&Object.hasOwn(ACTIONS,event.action))keys=[ACTIONS[event.action]];
+      }else if(event.type==='active-visit')keys=['visite-attive-v1','attive-'+event.source+'-v1'];
+      else if(event.type==='interaction'&&Object.hasOwn(ACTIONS,event.action))keys=[ACTIONS[event.action]];
       else throw Error('Evento inatteso: '+JSON.stringify(event));
       // Le voci di hits sono incrementi logici di una singola richiesta atomica.
       // Il test del trasporto e delle ricevute è separato.
@@ -233,6 +236,7 @@ function safeHit(record) {
   const event=JSON.parse(record.postData);
   assert.match(event.id,/^\d{13}:[0-9a-f-]{36}$/);
   if(event.type==='visit')assert.ok(Object.keys(event).every(k=>['id','type','source','medium'].includes(k)));
+  else if(event.type==='active-visit')assert.deepEqual(Object.keys(event).sort(),['id','source','type']);
   else if(event.type==='interaction')assert.deepEqual(Object.keys(event).sort(),['action','id','type']);
   else throw Error('Tipo inatteso');
   assert.ok(!/ALFA-97621|BETA-84267|cliente-privato|incoming_private/i.test(record.postData));
@@ -261,7 +265,8 @@ async function offlineApp() {
   });
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   origin = 'http://127.0.0.1:' + server.address().port;
-  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'allow' });
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'allow', userAgent:'Mozilla/5.0 (Linux; Android 13; SM-A536B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36' });
+  await ctx.addInitScript(()=>Object.defineProperty(navigator,'webdriver',{get:()=>false}));
   await ctx.route('**/*', route => new URL(route.request().url()).origin === origin
     ? route.continue() : route.abort('blockedbyclient'));
   try {

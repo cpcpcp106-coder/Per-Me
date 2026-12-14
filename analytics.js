@@ -1,6 +1,6 @@
 /* Per Me - visite/installazioni dal 18 ottobre; origini aggregate dal 23 ottobre 2026.
    Instagram e dettaglio canale WhatsApp dal 20 novembre 2026; Pinterest dal 22 novembre.
-   API verificata in GitHub Actions: countapi.mileshilliard.com; le vecchie chiavi CounterAPI restano archiviate nella cronologia Git.
+   Cloudflare D1; lo storico resta archiviato. Attività separata dal 14 dicembre 2026.
    Senza librerie e senza modifiche al service worker.
    Escludi questo browser aprendo /Per-Me/?perme_escludimi=1 */
 (() => {
@@ -132,6 +132,8 @@ async function d1Counts(metrics){
   const OWNER_COOKIE = 'perme_no_count';
   const VISIT_TIME_KEY = 'per-me-ultima-visita-30min-v1';
   const VISIT_INTERVAL_MS = 30 * 60 * 1000;
+  const AUTOMATION = /HeadlessChrome|PhantomJS|Googlebot|Google-InspectionTool|bingbot|Baiduspider|YandexBot|DuckDuckBot|facebookexternalhit|Facebot|Twitterbot|Pinterestbot|GPTBot|OAI-SearchBot|ChatGPT-User|ClaudeBot|Bytespider|PetalBot|Lighthouse|PageSpeed|Pingdom|UptimeRobot/i;
+  const isAutomation = navigator.webdriver === true || AUTOMATION.test(navigator.userAgent || '');
 
   // Esclusione volontaria del proprietario, valida per questo browser.
   const url = new URL(location.href);
@@ -156,6 +158,14 @@ async function d1Counts(metrics){
       .some(item => item.trim() === OWNER_COOKIE + '=1');
   } catch (_) {}
 
+  // Ricontrolla l'esclusione anche nelle schede già aperte prima del pannello.
+  function excluded() {
+    if (isOwner || isAutomation) return true;
+    try { if (localStorage.getItem(OWNER_KEY) === '1') return true; } catch (_) {}
+    try { return document.cookie.split(';').some(item => item.trim() === OWNER_COOKIE + '=1'); }
+    catch (_) { return false; }
+  }
+
   if (excludeNow) {
     const message = document.createElement('p');
     message.setAttribute('role', 'status');
@@ -174,7 +184,7 @@ async function d1Counts(metrics){
   // non che il servizio abbia confermato il conteggio. API disponibile anche
   // nei browser esclusi, dove restituisce false senza inviare richieste.
   window.PerMeAnalytics = Object.freeze({ trackInteraction });
-  if (isOwner) return;
+  if (excluded()) return;
 
   // Cloudflare Web Analytics: manual snippet from the site's owner.
   // Not loaded on owner/excluded browser sessions.
@@ -188,7 +198,7 @@ async function d1Counts(metrics){
   // Il solo evento viene registrato presso il fornitore esterno.
   // La richiesta HTTP può esporre al fornitore dati tecnici di rete.
   function track(action, key) {
-    if (!navigator.onLine) return false;
+    if (excluded() || !navigator.onLine) return false;
     let payload;
     if(action==='installazione')payload={type:'install'};
     else if(action==='primo-avvio-autonomo')payload={type:'first-launch'};
@@ -220,7 +230,7 @@ async function d1Counts(metrics){
   function trackInteraction(action) {
     if (typeof action !== 'string' ||
         !Object.prototype.hasOwnProperty.call(INTERACTION_KEYS, action) ||
-        isOwner || window.matchMedia?.('(display-mode: standalone)').matches ||
+        excluded() || window.matchMedia?.('(display-mode: standalone)').matches ||
         navigator.standalone === true || !navigator.onLine) return false;
     if (!claimInteraction(action, Date.now())) return false;
     try {
@@ -273,23 +283,28 @@ async function d1Counts(metrics){
   }
 
   function visit() {
-    if (standalone || attemptedThisPage || !navigator.onLine) return;
+    if (excluded() || standalone || attemptedThisPage || !navigator.onLine || document.prerendering) return;
     withLock(VISIT_TIME_KEY, countVisit);
   }
 
   function countVisit() {
-    if (attemptedThisPage || !navigator.onLine) return;
+    if (excluded() || attemptedThisPage || !navigator.onLine || document.prerendering) return;
     const now = Date.now();
+    let visitStorage;
     try {
       if (!reserveVisit(localStorage, now)) return;
+      visitStorage = localStorage;
     } catch (_) {
       try {
         if (!reserveVisit(sessionStorage, now)) return;
+        visitStorage = sessionStorage;
       } catch (_) { return; /* Senza archivio non si può evitare il doppio conteggio. */ }
     }
     const source=sourceForVisit();
     const medium=(new URL(location.href).searchParams.get('utm_medium')||'').trim().toLowerCase();
     const event={type:'visit',source};
+    // Conserva solo categoria e ora per l'attribuzione fra pagine della visita.
+    try { visitStorage.setItem('perme-origine-sessione-v1', JSON.stringify({source,at:now})); } catch (_) {}
     if((source==='whatsapp'&&medium==='channel')||(source==='instagram'&&['profile','story','channel'].includes(medium)))event.medium=medium;
     try{
       event.id=d1Id();attemptedThisPage=true;
@@ -299,6 +314,73 @@ async function d1Counts(metrics){
 
   visit();
   window.addEventListener('online', visit);
+  document.addEventListener?.('prerenderingchange', visit);
+
+  // Segnale di utilizzo, NON certificazione di lettura o di persona unica.
+  // Servono 10 secondi visibili online nella pagina e un gesto del browser.
+  // Il solo caricamento, dispatchEvent e il tempo in background non bastano.
+  if (!standalone) {
+    const ACTIVE_KEY = 'perme-visita-attiva-30min-v1';
+    const MIN_VISIBLE_MS = 10000;
+    const clock = () => globalThis.performance?.now?.() ?? Date.now();
+    let visibleMs = 0, visibleSince = null, gesture = false, activeAttempted = false, activeTimer;
+    const visible = () => document.visibilityState === 'visible' && !document.prerendering && navigator.onLine;
+    function accrue() {
+      if (visibleSince !== null) visibleMs += Math.max(0, clock() - visibleSince);
+      visibleSince = null;
+    }
+    function activeSource() {
+      for (const getStorage of [() => localStorage, () => sessionStorage]) {
+        try {
+          const storage = getStorage();
+          const saved = JSON.parse(storage.getItem('perme-origine-sessione-v1') || 'null');
+          const age = Date.now() - saved?.at;
+          if (saved && Object.hasOwn(SOURCE_KEYS, saved.source) && age >= 0 && age < VISIT_INTERVAL_MS) return saved.source;
+        } catch (_) {}
+      }
+      return sourceForVisit();
+    }
+    function countActive() {
+      if (activeAttempted || excluded() || !visible()) return;
+      const now = Date.now();
+      function claim(storage) {
+        const raw = storage.getItem(ACTIVE_KEY), last = raw === null ? NaN : Number(raw);
+        if (Number.isFinite(last) && now - last < VISIT_INTERVAL_MS) return false;
+        storage.setItem(ACTIVE_KEY, String(now));
+        if (storage.getItem(ACTIVE_KEY) !== String(now)) throw Error('Archivio non disponibile');
+        return true;
+      }
+      try { if (!claim(localStorage)) return; }
+      catch (_) { try { if (!claim(sessionStorage)) return; } catch (_) { return; } }
+      activeAttempted = true;
+      try { d1Send({id:d1Id(),type:'active-visit',source:activeSource()}).catch(()=>{}); } catch (_) {}
+    }
+    function observeActivity() {
+      clearTimeout(activeTimer);
+      accrue();
+      if (activeAttempted || excluded() || !visible()) return;
+      visibleSince = clock();
+      if (gesture && visibleMs >= MIN_VISIBLE_MS) {
+        withLock(ACTIVE_KEY, countActive);
+      } else if (visibleMs < MIN_VISIBLE_MS) {
+        activeTimer = setTimeout(observeActivity, MIN_VISIBLE_MS - visibleMs);
+      }
+    }
+    function onGesture(event) {
+      if (!event.isTrusted || !visible() || excluded()) return;
+      gesture = true;
+      observeActivity();
+    }
+    for (const name of ['pointerdown','touchstart','keydown','wheel','click'])
+      document.addEventListener?.(name, onGesture, {passive:true,capture:true});
+    document.addEventListener?.('visibilitychange', observeActivity);
+    document.addEventListener?.('prerenderingchange', observeActivity);
+    window.addEventListener('online', observeActivity);
+    window.addEventListener('offline', observeActivity);
+    window.addEventListener('pagehide', () => { accrue(); clearTimeout(activeTimer); });
+    window.addEventListener('pageshow', observeActivity);
+    observeActivity();
+  }
 
   // Segnali distinti: appinstalled (anche prima del completamento WebAPK)
   // e primo avvio autonomo osservato per archivio locale, non per persona.

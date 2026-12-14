@@ -22,7 +22,7 @@ function simulate({query='',referrer='',owner=false,cookie='',online=true,standa
   history:{state:null,replaceState(){}},
   document:{referrer,cookie,head:{appendChild:x=>appended.push(x)},
    createElement:()=>({style:{},setAttribute(){}}),querySelector:()=>app?{href:root+"app/manifest.webmanifest"}:{prepend(){}}},
-  window:{matchMedia:()=>({matches:standalone}),addEventListener:(name,fn)=>{events[name]=fn;}},
+  window:{matchMedia:()=>({matches:standalone}),addEventListener:(name,fn)=>{const previous=events[name];events[name]=(...args)=>{previous?.(...args);fn(...args);};}},
   fetch:(url,opts)=>{if(fetchThrows)throw Error('fetch non disponibile');assert.equal(url,'https://perme-contatori-produzione.cpcpcp106.workers.dev/v1/events');assert.equal(opts.method,'POST');const e=JSON.parse(opts.body);hits.push(e);return Promise.resolve({ok:true,status:200,json:()=>Promise.resolve({accepted:true,id:e.id,series:'nuova-v1'})});}
  };
  vm.runInNewContext(source,env);

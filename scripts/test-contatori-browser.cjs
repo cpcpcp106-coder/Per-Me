@@ -19,7 +19,9 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
    executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH||undefined});
  try{
   async function contextWithMock(){
-   const ctx=await browser.newContext({serviceWorkers:'block'});
+   const ctx=await browser.newContext({serviceWorkers:'block',userAgent:'Mozilla/5.0 (Linux; Android 13; SM-A536B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36'});
+   // Simulazione di lettore solo con endpoint di scrittura intercettati.
+   await ctx.addInitScript(()=>Object.defineProperty(navigator,'webdriver',{get:()=>false}));
    const hits=[];
    // Il collaudo NON deve inviare neppure eventi Cloudflare.
    await ctx.route('**/beacon.min.js*',route=>route.fulfill({
@@ -109,7 +111,8 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
 
   // Il test non deve mai inviare POST reali al servizio Cloudflare.
   // Carica il vero script Cloudflare e intercetta la raccolta dei dati prima della rete.
-  const cfCtx=await browser.newContext({serviceWorkers:'block'});
+  const cfCtx=await browser.newContext({serviceWorkers:'block',userAgent:'Mozilla/5.0 (Linux; Android 13; SM-A536B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36'});
+  await cfCtx.addInitScript(()=>Object.defineProperty(navigator,'webdriver',{get:()=>false}));
   // Osserva sendBeacon sul browser stesso; blocca sempre l'invio reale a Cloudflare.
   await cfCtx.addInitScript(()=>{
     window.__perme_cf_attempts=[];
