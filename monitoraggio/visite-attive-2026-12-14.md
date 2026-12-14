@@ -22,6 +22,10 @@ Il controllo HTTP storico cercava ancora il vecchio endpoint CountAPI nel JavaSc
 
 ## Rilascio client
 
-[PR #94](https://github.com/cpcpcp106-coder/Per-Me/pull/94) preparata e collaudata; rilascio pubblico del client e controllo finale dei file online ancora da completare al momento di questa registrazione. Non dichiarare attiva la nuova misurazione lato lettore fino alla verifica della pubblicazione.
+[PR #94](https://github.com/cpcpcp106-coder/Per-Me/pull/94) integrata su main nel commit `dd7f7fddec5f292c5207ca770e0b209bba0d27e3`. [Pubblicazione Pages riuscita](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/49238818020), sul successivo commit automatico di evidenze `660ff0e1470ca5df8645ee06535b6c5ebf8a3ecc`.
+
+Verifica pubblica finale del 14 dicembre: sette file HTTP 200 identici byte per byte alla versione collaudata (analytics, due pannelli, script della nuova attività, due service worker e informativa). I due pannelli nel browser mostrano nuova misurazione aggiornata, zero attività della serie appena avviata, storico 1.023 più 6 eventi successivi (1.029 aperture complessive), esclusione automatica del browser confermata. La sola lettura dei pannelli non ha incrementato questi conteggi. Zero attività da questo avvio non significa zero lettori nei mesi precedenti.
+
+Sul commit integrato sono riusciti [73 test e otto prove browser](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/49236732623), [browser contatori e percorsi Instagram](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/49236732587), affidabilità, sincronizzazione app e HTTP pubblico. Quattro audit generali rimangono bloccati per il nuovo menù 21–27 dicembre, già in main: link interno alla variante index.html, collegamento Salta al contenuto, layout condiviso e immagine non registrata. Verificato che menù, immagine, registro immagini e script layout sono identici a main prima di questo rilascio; questi errori non sono presentati come risolti o come introdotti dai contatori.
 
 La cache dell'app e quella del pannello cambiano versione. Il collaudo non è una prova su telefono Samsung fisico e non è una certificazione WCAG.
