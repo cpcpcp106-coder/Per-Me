@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-13T15:51:02.710Z",
+  "checked_at_utc": "2026-12-14T07:20:20.633Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 219,
+        "count": 220,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 219,
+        "checked": 220,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 219,
+        "checked": 220,
         "failed": [],
         "errors": []
       }
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "206 pagine salvate per la lettura offline · controllo online 13 dic, 15:52.",
+        "status": "207 pagine salvate per la lettura offline · controllo online 14 dic, 07:22.",
         "stored": {
-          "guides": 206,
-          "updated": "2026-12-13T15:52:48.404Z",
-          "bytes": 3712923,
+          "guides": 207,
+          "updated": "2026-12-14T07:22:11.898Z",
+          "bytes": 3714158,
           "includesNew09": true
         }
       }
@@ -177,7 +177,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 206
+        "count": 207
       }
     },
     {
@@ -1391,6 +1391,12 @@
     },
     {
       "page": "menu-mediterraneo-14-20-dicembre-2026.html",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 2
+    },
+    {
+      "page": "menu-mediterraneo-21-27-dicembre-2026.html",
       "violations": [],
       "passes": 28,
       "incomplete": 2
