@@ -1,0 +1,60 @@
+name: Per Me - Verifica approfondimenti guide
+on:
+  push:
+    branches: [main]
+    paths:
+      - '*.html'
+      - '*.css'
+      - 'app/**'
+      - 'assets/**'
+      - 'locazioni.js'
+      - 'scripts/collaudo-approfondimenti-20261215.cjs'
+      - 'scripts/verifica-approfondimenti-pubblicati.py'
+      - 'monitoraggio/approfondimenti-2026-12-15-manifest.json'
+      - '.github/workflows/approfondimenti-guide-20261215.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - '*.html'
+      - '*.css'
+      - 'app/**'
+      - 'assets/**'
+      - 'locazioni.js'
+      - 'scripts/collaudo-approfondimenti-20261215.cjs'
+      - 'scripts/verifica-approfondimenti-pubblicati.py'
+      - 'monitoraggio/approfondimenti-2026-12-15-manifest.json'
+      - '.github/workflows/approfondimenti-guide-20261215.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: approfondimenti-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  controlli:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepara Chromium e axe
+        run: |
+          npm install --no-save playwright@1.56.1 axe-core
+          npx playwright install --with-deps chromium
+      - name: Verifica guide aggiornate e lettura senza rete
+        run: node scripts/collaudo-approfondimenti-20261215.cjs
+      - name: Test del lettore e dei calcoli esistenti
+        run: node --test app/tests/*.test.cjs
+      - name: Verifica i byte pubblicati e le fotografie dopo il deploy
+        if: github.ref == 'refs/heads/main'
+        run: python3 scripts/verifica-approfondimenti-pubblicati.py
+      - name: Conserva esiti e limiti
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: approfondimenti-guide-${{ github.run_id }}
+          path: |
+            monitoraggio/approfondimenti-2026-12-15-collaudo.json
+            monitoraggio/approfondimenti-2026-12-15-pubblico.json
