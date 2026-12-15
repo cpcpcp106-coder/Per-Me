@@ -8,7 +8,7 @@
 | Instagram · @permeguide | Post con foto verificato nella riga [Meta Business Suite](https://business.facebook.com/latest/posts/published_posts?asset_id=1075712805623980&business_id=1116645454603609) che riporta entrambe le destinazioni, ID 122104655300542978. |
 | YouTube · @permeguide | [Post della Community con foto, pubblicato e verificato](https://www.youtube.com/post/Ugkxq5wN8vgBaQvmol3eFrkPZFSRuUhattRD). YouTube richiede una verifica per rendere cliccabili gli indirizzi esterni. Il post indica come usare l’indirizzo. |
 | Pinterest · Lavoro e stipendio | Un invio con foto, descrizione, testo alternativo e link alla nota. Il compositore si è svuotato dopo l’invio senza esporre un URL del Pin. Le richieste HTTP 429 hanno impedito la verifica nel profilo e nella bacheca. Esito incerto. |
-| WhatsApp · Canale Per Me | Testo e [foto scaricabile](https://chatgpt.com/library?file_id=libfile_56dd3a8fbd188191af9c27eda238801c&account_id=personal) preparati per Enrico, che gestisce l’invio. |
+| WhatsApp · Canale Per Me | Testo e [foto originale in JPEG](https://chatgpt.com/library?file_id=libfile_b34559ad0f888191917ec37bc7c3a9fc&account_id=personal) preparati per Enrico, che gestisce l’invio. Foto generata appositamente per questo annuncio, con una persona immaginaria che controlla il cedolino. |
 
 ## Gruppi Facebook
 
