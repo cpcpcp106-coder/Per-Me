@@ -345,8 +345,16 @@ for(const name of practicalGuides){
    const top=document.getElementById(id).getBoundingClientRect().top;
    return top>=-5 && top<innerHeight;
   },id,{timeout:3000});
-  if(!(await page.locator('#reader-content').innerText()).includes('Revisione documentale del')){
-   offlineGuideIssues.push({name,error:'Testo revisionato assente'});
+  // Confronta la nota reale del sorgente: il suo aggiornamento non richiede una formula fissa.
+  const expectedRevision=await page.evaluate(source=>{
+   const doc=new DOMParser().parseFromString(source,'text/html');
+   const section=doc.querySelector('#fonti');
+   const note=section?.querySelector('p')||(section?.matches('h2')?section.nextElementSibling:null);
+   return (note?.textContent||'').replace(/\s+/g,' ').trim();
+  },fs.readFileSync(name,'utf8'));
+  const offlineRevision=(await page.locator('#reader-content').innerText()).replace(/\s+/g,' ').trim();
+  if(expectedRevision.length<30||!offlineRevision.includes(expectedRevision)){
+   offlineGuideIssues.push({name,error:'Nota di revisione del sorgente non preservata offline',expected:expectedRevision});
   }
  }catch(e){offlineGuideIssues.push({name,error:String(e).slice(0,260)})}
 }
@@ -430,3 +438,4 @@ report.status='COMPLETED';
 finally{try{await browserInstance?.close()}catch(e){};try{server?.kill()}catch(e){};save();console.log(JSON.stringify({status:report.status,error:report.error,tests:report.tests,axe:report.axe.map(x=>({page:x.page,violations:x.violations?.length,error:x.error})),errors:report.page_errors},null,2));
 const failed=report.status!=='COMPLETED'||report.tests.some(x=>x.result!=='PASS')||report.axe.some(x=>x.error||(x.violations&&x.violations.length>0))||report.page_errors.length>0;
 if(failed){console.error('COLLAUDO NON SUPERATO: esiti FAIL o violazioni axe presenti nel rapporto');process.exitCode=1;}}})();
+
