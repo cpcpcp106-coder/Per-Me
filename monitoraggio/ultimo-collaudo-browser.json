@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-15T08:33:51.241Z",
+  "checked_at_utc": "2026-12-15T16:04:45.801Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "207 pagine salvate per la lettura offline · controllo online 15 dic, 08:35.",
+        "status": "207 pagine salvate per la lettura offline · controllo online 15 dic, 16:06.",
         "stored": {
           "guides": 207,
-          "updated": "2026-12-15T08:35:10.238Z",
-          "bytes": 3716638,
+          "updated": "2026-12-15T16:06:12.575Z",
+          "bytes": 3804609,
           "includesNew09": true
         }
       }
@@ -200,7 +200,7 @@
       "name": "guide20_text_updated_and_readable_offline",
       "result": "PASS",
       "details": {
-        "characters": 27978,
+        "characters": 29822,
         "mode": "Testi salvati; il lettore offline non conserva le fotografie delle guide"
       }
     },
@@ -756,7 +756,7 @@
     {
       "page": "caregiver-familiari-fvg-contributi.html",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 2
     },
     {
@@ -1368,7 +1368,7 @@
     {
       "page": "libretto-famiglia-aiuti-occasionali.html",
       "violations": [],
-      "passes": 27,
+      "passes": 29,
       "incomplete": 2
     },
     {

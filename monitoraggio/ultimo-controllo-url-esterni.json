@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-15T08:38:32.125257+00:00",
+  "date_utc": "2026-12-15T16:09:28.510654+00:00",
   "scope": {
     "pages": 230,
-    "unique_external_urls": 1306,
-    "occurrences": 4043
+    "unique_external_urls": 1342,
+    "occurrences": 4121
   },
   "counts": {
-    "raggiungibile": 1115,
-    "non_verificato_trasporto": 50,
-    "bloccato_o_riservato": 139,
-    "errore_http": 2
+    "raggiungibile": 1156,
+    "non_verificato_trasporto": 43,
+    "bloccato_o_riservato": 140,
+    "errore_http": 3
   },
   "results": [
     {
@@ -148,6 +148,15 @@
       "final_url": "https://apptel.agenziaentrate.gov.it/RliWeb/",
       "pages": [
         "agevolazioni-guida-09-locazioni-abitative.html"
+      ]
+    },
+    {
+      "url": "https://arcs.sanita.fvg.it/it/reti-cliniche/reti-cliniche-di-patologia/diabete",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
+        "salute-guida-08-patente-malattie-croniche-certificati.html",
+        "salute-guida-08-patente-malattie-croniche-certificati.html"
       ]
     },
     {
@@ -322,6 +331,15 @@
         "agevolazioni-guida-04-esenzioni-ticket-fvg.html",
         "agevolazioni-guida-04-esenzioni-ticket-fvg.html",
         "agevolazioni-guida-04-esenzioni-ticket-fvg.html"
+      ]
+    },
+    {
+      "url": "https://asufc.sanita.fvg.it/it/servizi/certificazioni-medico-legali/patente_guida.html",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
+        "salute-guida-08-patente-malattie-croniche-certificati.html",
+        "salute-guida-08-patente-malattie-croniche-certificati.html"
       ]
     },
     {
@@ -525,6 +543,16 @@
       ]
     },
     {
+      "url": "https://cliclavoro.gov.it/focus-on/tipologie-di-rapporti-di-lavoro/prestazioni-occasionali",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cliclavoro.gov.it/focus-on/tipologie-di-rapporti-di-lavoro/prestazioni-occasionali",
+      "pages": [
+        "libretto-famiglia-aiuti-occasionali.html",
+        "libretto-famiglia-aiuti-occasionali.html"
+      ]
+    },
+    {
       "url": "https://cnas.ro/case-judetene/",
       "status": "errore_http",
       "http": 503,
@@ -576,6 +604,15 @@
       "final_url": "https://creafuturo.crea.gov.it/15290/",
       "pages": [
         "farine-quale-scegliere.html"
+      ]
+    },
+    {
+      "url": "https://cultura.gov.it/agevolazioni/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/agevolazioni/",
+      "pages": [
+        "cultura-museo-gratis-accessibilita.html"
       ]
     },
     {
@@ -1651,6 +1688,7 @@
       "http": 200,
       "final_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/rail/index_it.htm",
       "pages": [
+        "viaggi-treno-coincidenze-assistenza.html",
         "viaggi-treno-coincidenze-assistenza.html"
       ]
     },
@@ -1754,6 +1792,16 @@
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html",
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
+      ]
+    },
+    {
+      "url": "https://fse20.fascicolo-sanitario.it/consensi",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://fse20.fascicolo-sanitario.it/consensi",
+      "pages": [
+        "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html",
+        "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html"
       ]
     },
     {
@@ -2434,12 +2482,32 @@
       ]
     },
     {
+      "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/dati-sostituto",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/dati-sostituto",
+      "pages": [
+        "fisco-730-precompilato-controlli.html",
+        "fisco-730-precompilato-controlli.html"
+      ]
+    },
+    {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/documents/d/guest/pf2_istruzioni_2026.pdf#page=56",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/documents/d/guest/pf2_istruzioni_2026.pdf#page=56",
       "pages": [
         "pensionati-estero-trasferimento.html"
+      ]
+    },
+    {
+      "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/invio-della-dichiarazione1",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/invio-della-dichiarazione1",
+      "pages": [
+        "fisco-730-precompilato-controlli.html",
+        "fisco-730-precompilato-controlli.html"
       ]
     },
     {
@@ -2519,6 +2587,16 @@
       ]
     },
     {
+      "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/web/guest/stampa-e-invia",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/web/guest/stampa-e-invia",
+      "pages": [
+        "fisco-730-precompilato-controlli.html",
+        "fisco-730-precompilato-controlli.html"
+      ]
+    },
+    {
       "url": "https://innovazione.gov.it/notizie/articoli/sanita-digitale-informazione-e-supporto-per-lutilizzo-del-fascicolo-sanitario-elettronico/",
       "status": "raggiungibile",
       "http": 200,
@@ -2534,6 +2612,15 @@
       "final_url": "https://ioapp.it/",
       "pages": [
         "digitale-io-pagopa-avvisi-ricevute.html"
+      ]
+    },
+    {
+      "url": "https://istanzedigitali.mit.gov.it/rwe2/module_preview.jsp?MODULE_TAG=FondoSostegnoAbitativoGenitoriSeparati",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://istanzedigitali.mit.gov.it/rwe2/module_preview.jsp?MODULE_TAG=FondoSostegnoAbitativoGenitoriSeparati",
+      "pages": [
+        "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
       ]
     },
     {
@@ -2879,6 +2966,16 @@
       ]
     },
     {
+      "url": "https://musei.cultura.gov.it/faq",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://musei.cultura.gov.it/faq",
+      "pages": [
+        "cultura-museo-gratis-accessibilita.html",
+        "cultura-museo-gratis-accessibilita.html"
+      ]
+    },
+    {
       "url": "https://musei.cultura.gov.it/progetti/piano-strategico-per-leliminazione-delle-barriere-architettoniche",
       "status": "raggiungibile",
       "http": 200,
@@ -2900,7 +2997,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S606435046:1797323857112564",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S606435046:1797350905072566",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3250,6 +3347,25 @@
       ]
     },
     {
+      "url": "https://professional.diabetes.org/standards-of-care",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://professional.diabetes.org/standards-of-care",
+      "pages": [
+        "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
+        "diabete-guida-03-farmaci-insulina-sicurezza.html",
+        "diabete-guida-05-coronarie-rischio-prevenzione.html",
+        "diabete-guida-11-reni-albuminuria-funzione-renale.html",
+        "diabete-guida-12-neuropatie-periferiche-piede-sensibilita.html",
+        "diabete-guida-16-piede-diabetico-ulcere-infezioni-charcot.html",
+        "diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html",
+        "diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html",
+        "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
+        "diabete-guida-29-gravidanza-fertilita-ormoni.html",
+        "diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html"
+      ]
+    },
+    {
       "url": "https://professional.heart.org/en/science-news/2024-guideline-for-the-management-of-lower-extremity-peripheral-artery-disease/top-things-to-know",
       "status": "bloccato_o_riservato",
       "http": 403,
@@ -3502,6 +3618,14 @@
       ]
     },
     {
+      "url": "https://salabluonline.rfi.it/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "viaggi-treno-coincidenze-assistenza.html"
+      ]
+    },
+    {
       "url": "https://salute.regione.emilia-romagna.it/cure-primarie/ticket-esenzioni/esenzioni/esenzione-ticket-per-reddito/faq",
       "status": "raggiungibile",
       "http": 200,
@@ -3518,6 +3642,25 @@
       "final_url": "https://sapermangiare.an.crea.gov.it/483/linee-guida.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
+      ]
+    },
+    {
+      "url": "https://servizi.cassaforense.it/CFor/ElencoNazionaleAvvocati/elenconazionaleavvocati_pg.cfm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://servizi.cassaforense.it/CFor/ElencoNazionaleAvvocati/elenconazionaleavvocati_pg.cfm",
+      "pages": [
+        "debiti-guida-09-a-chi-rivolgersi.html",
+        "debiti-guida-09-a-chi-rivolgersi.html"
+      ]
+    },
+    {
+      "url": "https://servizi.gpdp.it/diritti/s/revenge-porn-scelta-auth",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://servizi.gpdp.it/diritti/s/revenge-porn-scelta-auth",
+      "pages": [
+        "truffe-sentimentali-ricatti.html"
       ]
     },
     {
@@ -3647,6 +3790,15 @@
       ]
     },
     {
+      "url": "https://servizi2.inps.it/servizi/Bussola/visualizzadoc.aspx?svirtualurl=%2Fcircolari%2Fcircolare+numero+168+del+30-12-2011.htm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://servizi2.inps.it/servizi/Bussola/visualizzadoc.aspx?svirtualurl=%2Fcircolari%2Fcircolare+numero+168+del+30-12-2011.htm",
+      "pages": [
+        "riesame-ricorso-inps-termini.html"
+      ]
+    },
+    {
       "url": "https://servizi2.inps.it/servizi/ISEEPrecompilato/WfInfoModulistica.aspx/Home.aspx",
       "status": "raggiungibile",
       "http": 200,
@@ -3702,15 +3854,6 @@
       "pages": [
         "diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html",
         "diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html"
-      ]
-    },
-    {
-      "url": "https://sostegnoabitativogenitoriseparati.mit.gov.it/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://sostegnoabitativogenitoriseparati.mit.gov.it/",
-      "pages": [
-        "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
       ]
     },
     {
@@ -4059,6 +4202,15 @@
       ]
     },
     {
+      "url": "https://trec.trentinosalute.net/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://trec.trentinosalute.net/",
+      "pages": [
+        "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html"
+      ]
+    },
+    {
       "url": "https://tribunale-foggia.giustizia.it/cmsresources/cms/documents/SENT_5_6_2025_RISTRUTT_-_anonima.pdf",
       "status": "raggiungibile",
       "http": 200,
@@ -4379,6 +4531,15 @@
       "final_url": "https://www.aade.gr/egkyklioi-kai-apofaseis/1192-22-09-2026",
       "pages": [
         "pensionati-estero-mete.html"
+      ]
+    },
+    {
+      "url": "https://www.aao.org/Assets/9ed4d7e9-3652-45bc-9e08-be1fa61ecc68/638748048296800000/retinal-and-ophthalmic-artery-occlus",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aao.org/Assets/9ed4d7e9-3652-45bc-9e08-be1fa61ecc68/638748048296800000/retinal-and-ophthalmic-artery-occlus",
+      "pages": [
+        "diabete-guida-09-retinopatia-edema-maculare-vista.html"
       ]
     },
     {
@@ -5149,24 +5310,27 @@
     },
     {
       "url": "https://www.aifa.gov.it/-/aggiornamento-scheda-multifarmaco-di-monitoraggio-semplificato-intravitreali-anti-vegf_eydenzelt",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/-/aggiornamento-scheda-multifarmaco-di-monitoraggio-semplificato-intravitreali-anti-vegf_eydenzelt",
       "pages": [
         "diabete-guida-09-retinopatia-edema-maculare-vista.html"
       ]
     },
     {
       "url": "https://www.aifa.gov.it/-/diabete-mellito-2-nuove-posologie-semaglutide",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/-/diabete-mellito-2-nuove-posologie-semaglutide",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html"
       ]
     },
     {
       "url": "https://www.aifa.gov.it/-/metoclopramide-il-chmp-conferma-restrizioni-d-uso",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/-/metoclopramide-il-chmp-conferma-restrizioni-d-uso",
       "pages": [
         "diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html",
         "diabete-guida-14-neuropatia-digestiva-gastroparesi-intestino.html"
@@ -5174,8 +5338,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/content/segnalazioni%E2%80%93reazioni%E2%80%93avverse",
       "pages": [
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
@@ -5184,8 +5349,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/1810048/2023.10.25_NII_Creon-Creonipe_IT.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/documents/20142/1810048/2023.10.25_NII_Creon-Creonipe_IT.pdf",
       "pages": [
         "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html",
         "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html"
@@ -5193,8 +5359,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/2694929/Comunicato_AIFA_4-2025.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/documents/20142/2694929/Comunicato_AIFA_4-2025.pdf",
       "pages": [
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html",
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html"
@@ -5202,8 +5369,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/516919/nii_pioglitazone.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/documents/20142/516919/nii_pioglitazone.pdf",
       "pages": [
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html",
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html"
@@ -5211,8 +5379,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/en/-/chiusura-registro-di-monitoraggio-xiapex",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/en/-/chiusura-registro-di-monitoraggio-xiapex",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -5220,8 +5389,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/it/note-aifa",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/it/note-aifa",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html"
@@ -5229,8 +5399,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/moduli-segnalazione-reazioni-avverse",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/moduli-segnalazione-reazioni-avverse",
       "pages": [
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html",
         "diabete-guida-28-effetti-indesiderati-sicurezza-farmaci.html"
@@ -5238,8 +5409,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-100",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/nota-100",
       "pages": [
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
@@ -5252,8 +5424,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-79",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/nota-79",
       "pages": [
         "diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html",
         "diabete-guida-23-ossa-osteoporosi-sarcopenia-fratture-fragilita.html"
@@ -5261,8 +5434,9 @@
     },
     {
       "url": "https://www.aifa.gov.it/nota-98",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/nota-98",
       "pages": [
         "diabete-guida-09-retinopatia-edema-maculare-vista.html",
         "diabete-guida-09-retinopatia-edema-maculare-vista.html"
@@ -5292,6 +5466,8 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/presentazione-dati",
       "pages": [
+        "dieta-guida-03-carboidrati-fibre-indice-carico-glicemico.html",
+        "dieta-guida-03-carboidrati-fibre-indice-carico-glicemico.html",
         "dieta-guida-04-porzioni-pesi-crudo-cotto-tabelle-crea.html",
         "dieta-guida-04-porzioni-pesi-crudo-cotto-tabelle-crea.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
@@ -5415,6 +5591,8 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000850",
       "pages": [
+        "dieta-guida-03-carboidrati-fibre-indice-carico-glicemico.html",
+        "dieta-guida-03-carboidrati-fibre-indice-carico-glicemico.html",
         "dieta-ricette-minestre-legumi.html",
         "dieta-ricette-piatti-legumi.html",
         "dieta-ricette-ricotta.html",
@@ -6264,6 +6442,16 @@
       ]
     },
     {
+      "url": "https://www.arera.it/fileadmin/allegati/docs/16/218-16timsi.pdf#page=17",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.arera.it/fileadmin/allegati/docs/16/218-16timsi.pdf#page=17",
+      "pages": [
+        "casa-perdita-acqua-rubinetti.html",
+        "casa-perdita-acqua-rubinetti.html"
+      ]
+    },
+    {
       "url": "https://www.asst-rhodense.it/v2/ambiti-territoriali/scelta-revoca.html",
       "status": "raggiungibile",
       "http": 200,
@@ -6308,10 +6496,18 @@
       ]
     },
     {
-      "url": "https://www.autostrade.it/it/campagna-phishing",
+      "url": "https://www.autorita-trasporti.it/wp-content/uploads/2026/11/Impegni-delibera-n.-223_2026_signed.pdf#page=2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.autostrade.it/it/campagna-phishing",
+      "final_url": "https://www.autorita-trasporti.it/wp-content/uploads/2026/11/Impegni-delibera-n.-223_2026_signed.pdf#page=2",
+      "pages": [
+        "viaggi-treno-coincidenze-assistenza.html"
+      ]
+    },
+    {
+      "url": "https://www.autostrade.it/it/campagna-phishing",
+      "status": "errore_http",
+      "http": 502,
       "pages": [
         "truffe-false-multe-pedaggi.html"
       ]
@@ -6395,7 +6591,29 @@
       "final_url": "https://www.bancaditalia.it/servizi-cittadino/servizi/accesso-cr/faq-cr/faq-cr.html",
       "pages": [
         "debiti-guida-07-banche-bollette.html",
-        "debiti-guida-07-banche-bollette.html"
+        "debiti-guida-07-banche-bollette.html",
+        "truffe-furto-identita-conti-prestiti.html",
+        "truffe-furto-identita-conti-prestiti.html"
+      ]
+    },
+    {
+      "url": "https://www.bancaditalia.it/servizi-cittadino/servizi/accesso-cr/index.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/servizi-cittadino/servizi/accesso-cr/index.html",
+      "pages": [
+        "truffe-furto-identita-conti-prestiti.html",
+        "truffe-furto-identita-conti-prestiti.html"
+      ]
+    },
+    {
+      "url": "https://www.bancaditalia.it/servizi-cittadino/servizi/albi-elenchi/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/servizi-cittadino/servizi/albi-elenchi/",
+      "pages": [
+        "truffe-falsi-investimenti.html",
+        "truffe-falsi-investimenti.html"
       ]
     },
     {
@@ -7033,10 +7251,20 @@
       ]
     },
     {
+      "url": "https://www.consob.it/documents/1912911/1924797/SIM_112_IT.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.consob.it/documents/1912911/1924797/SIM_112_IT.html",
+      "pages": [
+        "truffe-falsi-investimenti.html",
+        "truffe-falsi-investimenti.html"
+      ]
+    },
+    {
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=85540090-5565-4d17-9d22-c1e252e2192a&ssb=98852239549&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=12fa1821-ch6v-46fe-b32b-0c5902d02a04&ssk=botmanager_support@radware.com&ssm=49233545737297882109652308052766&ssn=a4c378c92d40969206d5c0ad3ba2084b9fe72ef3ebda-dff7-4391-bffa15&sso=d5fcf38b-66d7edee93df58f0cb9d049263225575c41b801e1ffb6433&ssp=32200718441797376261179736275503685&ssq=31547862389735234040723897594932184351280&ssr=NTIuMTQxLjEzNy40Mg==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwODlhODMyODYtNDEzMi00NDBkLWJmZmUtZmM2NGU1OWEzMDYwMS0xNzk3MzIzODk3OTY1MC0wMTJkNGY5MmQ3NjkzYjFjNGUwMTAiLCJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDJlZjNlYmRhLWRmZjctNDM5MS1iMzhiLTY2ZDdlZGVlOTNkZjEtMTc5NzMyMzg5Nzk2NTAtMDA1ZTM5YWVjMmMxMjJhNWY3ODEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=4b26514a-621b-4faa-9e16-b66224c709b6&ssb=02836233343&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=5ed9e029-ch6v-4b2c-9364-2934b9ce82ca&ssk=botmanager_support@radware.com&ssm=68430095636629702109323229612117&ssn=b9cb2561886b7cc24a04943bc0ddb1689b511ab66a91-6396-4216-b4e340&sso=c559278f-7af4e4741702ecc7701d592388b7046778eceb765ddce993&ssp=02695681061797324024179735827521150&ssq=46499975095647850599950956298357447742169&ssr=NC4xNTAuMjA0LjExNg==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDFhYjY2YTkxLTYzOTYtNDIxNi1iNzhmLTdhZjRlNDc0MTcwMjEtMTc5NzM1MDk1NjA3NDAtMDA1ZWYxNjVkNGVmZTQ1YmM3ZTEwIiwidXpteCI6IjdmYzAwMGM5Njk3MWM2LWQxMDYtNDVkMi04NDcwLTRlY2NhZjg1NTAyZDEtMTc5NzM1MDk1NjA3NDAtMDEyMGNjMWFiNWQ1ZWYzNzMwYjEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -7134,6 +7362,25 @@
       ]
     },
     {
+      "url": "https://www.crif.it/consumatori/domande-frequenti/cancellazione-rettifica-ed-integrazione-dei-dati/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.crif.it/consumatori/domande-frequenti/cancellazione-rettifica-ed-integrazione-dei-dati/",
+      "pages": [
+        "truffe-furto-identita-conti-prestiti.html"
+      ]
+    },
+    {
+      "url": "https://www.crif.it/consumatori/sistema-informazioni-creditizie-sic/accedi-ai-tuoi-dati-consumatori/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.crif.it/consumatori/sistema-informazioni-creditizie-sic/accedi-ai-tuoi-dati-consumatori/",
+      "pages": [
+        "truffe-furto-identita-conti-prestiti.html",
+        "truffe-furto-identita-conti-prestiti.html"
+      ]
+    },
+    {
       "url": "https://www.cuore.iss.it/altro/cuore",
       "status": "raggiungibile",
       "http": 200,
@@ -7188,7 +7435,8 @@
       "pages": [
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
-        "menu-mediterraneo-7-13-dicembre-2026.html"
+        "menu-mediterraneo-7-13-dicembre-2026.html",
+        "ricetta-insalata-borlotti-riso-integrale-pomodori.html"
       ]
     },
     {
@@ -7585,7 +7833,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=2989fbe6-375c-48a2-9ffb-d0fdff0f9e91&ssb=30596237910&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=64bba162-dcxq-492d-aa7f-598a7258b38e&ssk=botmanager_support@radware.com&ssm=31322306146570188108751699320544&ssn=eb8c23ddba68314d693f5c73aa35609413a32026443c-a1c4-4d40-8e05fc&sso=f1f05f7b-bb2fb90ff6d4e4ffa9f9486b32156b13bb7f6c31a0048860&ssp=21062256591797390635179731202026154&ssq=94553762388033346097223880849720181464928&ssr=NTIuMTQxLjEzNy40Mg==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyMDI2NDQzYy1hMWM0LTRkNDAtOGY3Yi1iYjJmYjkwZmY2ZDQxLTE3OTczMjM4ODAzNjAwLTAwNWVkMjEyNWM0ZTNmYzdiNjMxMCIsInV6bXgiOiI3ZmMwMDBlNDZmZTE2Yi03MTMyLTRmZGItODk4My1mZWU5ZGMyMDc4OGQxLTE3OTczMjM4ODAzNjAwLTAxMmJkM2U2N2FiMjgxYjQ1MTExMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=a42407fa-e1c6-4ef9-b2a6-3d78571fb022&ssb=63457264826&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=35de745c-dcxq-44e9-afd5-19604c877397&ssk=botmanager_support@radware.com&ssm=68287147076011740103899777859515&ssn=a4c5fe3d6d3d6d37cd621373103f477bda3e04360331-65f6-4c22-a8c484&sso=ee5d53bc-2360bef9b7b5ebc9f6b8a4042da87199cd0deef58949def4&ssp=02855578691797347241179733613039746&ssq=35597705093423202103450934240253061740974&ssr=NC4xNTAuMjA0LjExNg==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDA0MzYwMzMxLTY1ZjYtNGMyMi1hM2JjLTIzNjBiZWY5YjdiNTEtMTc5NzM1MDkzNDA2ODAtMDA1NmI4OTk3ZjZiZTZlOTUxMDEwIiwidXpteCI6IjdmYzAwMDcxOGZiZjIxLTNmMjUtNDVjNi1iM2I0LTcxYmM3MTkzNTMwZjEtMTc5NzM1MDkzNDA2ODAtMDEyNjg4NzFjYzE5ZGY4NWYyOTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8299,6 +8547,16 @@
       ]
     },
     {
+      "url": "https://www.garanteprivacy.it/it/temi/revengeporn",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.garanteprivacy.it/it/temi/revengeporn",
+      "pages": [
+        "truffe-sentimentali-ricatti.html",
+        "truffe-sentimentali-ricatti.html"
+      ]
+    },
+    {
       "url": "https://www.garanteprivacy.it/temi/assistenti-digitali",
       "status": "raggiungibile",
       "http": 200,
@@ -8712,6 +8970,15 @@
       ]
     },
     {
+      "url": "https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker#rice",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker#rice",
+      "pages": [
+        "ricetta-insalata-borlotti-riso-integrale-pomodori.html"
+      ]
+    },
+    {
       "url": "https://www.heart.org/-/media/files/health-topics/answers-by-heart/how-can-i-recover-from-heart-surgery.pdf",
       "status": "bloccato_o_riservato",
       "http": 403,
@@ -8870,9 +9137,6 @@
         "debiti-cartelle.html",
         "debiti-guida-03-cartella-errata.html",
         "debiti-guida-04-rateizzazione.html",
-        "debiti-guida-09-a-chi-rivolgersi.html",
-        "debiti-guida-09-a-chi-rivolgersi.html",
-        "debiti-guida-09-a-chi-rivolgersi.html",
         "gestione-separata-rimborso-contributi-massimale.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
@@ -8951,6 +9215,7 @@
       "pages": [
         "riesame-ricorso-inps-termini.html",
         "riesame-ricorso-inps-termini.html",
+        "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html"
       ]
     },
@@ -9053,6 +9318,15 @@
       "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/11/Circolare_16428/Allegati/18085_Messaggio-numero-3900-del-26-11-2026.pdf",
       "pages": [
         "contributi-inps-estratto-conto-pensione-vicina.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/sentenze/2025/08/corte-di-cassazione-8-agosto-2025-n-22941/cassazione-n-22941-25.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/sentenze/2025/08/corte-di-cassazione-8-agosto-2025-n-22941/cassazione-n-22941-25.pdf",
+      "pages": [
+        "riesame-ricorso-inps-termini.html"
       ]
     },
     {
@@ -9319,6 +9593,7 @@
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-aree-tematiche.prestazioni-di-lavoro-occasionale-libretto-famiglia-51098.prestazioni-di-lavoro-occasionale-libretto-famiglia.html",
       "pages": [
         "libretto-famiglia-aiuti-occasionali.html",
+        "libretto-famiglia-aiuti-occasionali.html",
         "libretto-famiglia-aiuti-occasionali.html"
       ]
     },
@@ -9502,6 +9777,8 @@
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-08-assegno-unico-aiuti-famiglie-2026.html",
+        "debiti-guida-09-a-chi-rivolgersi.html",
+        "debiti-guida-09-a-chi-rivolgersi.html",
         "fisco-semplice.html",
         "scadenze-del-mese.html"
       ]
@@ -9944,7 +10221,6 @@
       "http": 200,
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.trattamento-integrativo---rinuncia.html",
       "pages": [
-        "lavoro-guida-11-naspi-domanda-scadenze.html",
         "lavoro-guida-11-naspi-domanda-scadenze.html"
       ]
     },
@@ -11120,9 +11396,8 @@
     },
     {
       "url": "https://www.kidney.org/what-criteria-ckd",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.kidney.org/what-criteria-ckd",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-11-reni-albuminuria-funzione-renale.html"
       ]
@@ -11395,6 +11670,16 @@
       ]
     },
     {
+      "url": "https://www.lavoro.gov.it/temi-e-priorita/previdenza/focus-on/vigilanza-istituti-patronato/pagine/istituti-di-patronato",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.lavoro.gov.it/temi-e-priorita/previdenza/focus-on/vigilanza-istituti-patronato/pagine/istituti-di-patronato",
+      "pages": [
+        "debiti-guida-09-a-chi-rivolgersi.html",
+        "debiti-guida-09-a-chi-rivolgersi.html"
+      ]
+    },
+    {
       "url": "https://www.lavoro.gov.it/temi-e-priorita/rapporti-di-lavoro-e-relazioni-industriali/focus-on/disciplina-rapporto-lavoro/pagine/lavoro-a-tempo-parziale",
       "status": "raggiungibile",
       "http": 200,
@@ -11488,10 +11773,38 @@
       ]
     },
     {
+      "url": "https://www.mit.gov.it/comunicazione/news/casa-genitori-separati-online-la-piattaforma-per-il-contributo-affitto",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mit.gov.it/comunicazione/news/casa-genitori-separati-online-la-piattaforma-per-il-contributo-affitto",
+      "pages": [
+        "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
+      ]
+    },
+    {
+      "url": "https://www.mit.gov.it/comunicazione/news/genitori-separati-pubblicato-il-decreto-di-ammissibilita-delle-domande-di",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mit.gov.it/comunicazione/news/genitori-separati-pubblicato-il-decreto-di-ammissibilita-delle-domande-di",
+      "pages": [
+        "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
+        "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
+      ]
+    },
+    {
       "url": "https://www.mit.gov.it/documentazione/fondo-per-la-morosita-incolpevole",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.mit.gov.it/documentazione/fondo-per-la-morosita-incolpevole",
+      "pages": [
+        "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
+      ]
+    },
+    {
+      "url": "https://www.mit.gov.it/index.php/comunicazione/news/genitori-separati-mit-completati-tutti-i-pagamenti",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mit.gov.it/index.php/comunicazione/news/genitori-separati-mit-completati-tutti-i-pagamenti",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
       ]
@@ -12087,7 +12400,8 @@
       "http": 200,
       "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=003G0303&atto.dataPubblicazioneGazzetta=2003-10-02",
       "pages": [
-        "inps-prestazione-sospesa-respinta-cosa-fare.html"
+        "inps-prestazione-sospesa-respinta-cosa-fare.html",
+        "verbale-invalidita-civile-legge-104-come-leggerlo.html"
       ]
     },
     {
@@ -13017,6 +13331,15 @@
       "error": "<urlopen error timed out>",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html",
+        "caregiver-familiari-fvg-contributi.html",
+        "caregiver-familiari-fvg-contributi.html"
+      ]
+    },
+    {
+      "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/salute-sociale/sistema-sociale-sanitario/FOGLIA105/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
         "caregiver-familiari-fvg-contributi.html"
       ]
     },
@@ -13026,6 +13349,22 @@
       "error": "<urlopen error timed out>",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html",
+        "caregiver-familiari-fvg-contributi.html"
+      ]
+    },
+    {
+      "url": "https://www.regione.fvg.it/rafvg/export/sites/default/RAFVG/salute-sociale/interventi-socio-sanitari/FOGLIA30/FOGLIA1/allegati/2026RELAZIONE_FAP_REV.PDF",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
+        "caregiver-familiari-fvg-contributi.html"
+      ]
+    },
+    {
+      "url": "https://www.regione.fvg.it/rafvg/export/sites/default/RAFVG/salute-sociale/interventi-socio-sanitari/FOGLIA30/FOGLIA1/allegati/CIRCOLARE_FAP_2024.PDF#page=13",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
         "caregiver-familiari-fvg-contributi.html"
       ]
     },
@@ -13791,7 +14130,9 @@
       "http": 403,
       "pages": [
         "diabete-guida-07-ictus-tia-prevenzione.html",
-        "diabete-guida-07-ictus-tia-prevenzione.html"
+        "diabete-guida-07-ictus-tia-prevenzione.html",
+        "diabete-guida-09-retinopatia-edema-maculare-vista.html",
+        "diabete-guida-09-retinopatia-edema-maculare-vista.html"
       ]
     },
     {
@@ -13823,6 +14164,36 @@
         "agevolazioni-guida-03-trasporti-fvg.html",
         "agevolazioni-guida-03-trasporti-italia.html",
         "agevolazioni-guida-03-trasporti-italia.html"
+      ]
+    },
+    {
+      "url": "https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/offerte-commerciali.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/offerte-commerciali.html",
+      "pages": [
+        "agevolazioni-guida-03-trasporti-italia.html",
+        "agevolazioni-guida-03-trasporti-italia.html"
+      ]
+    },
+    {
+      "url": "https://www.trenitalia.com/it/offerte/frecciasenior.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.trenitalia.com/it/offerte/frecciasenior.html",
+      "pages": [
+        "agevolazioni-guida-03-trasporti-italia.html",
+        "agevolazioni-guida-03-trasporti-italia.html"
+      ]
+    },
+    {
+      "url": "https://www.trentinosalute.net/Argomenti/INNOVAZIONE-E-SANITA-DIGITALE/Ecosistema-sanita-digitale-TreC/Servizi-e-funzioni-di-TreC/TreC-guida-agli-utenti-edizione-2026-2",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.trentinosalute.net/Argomenti/INNOVAZIONE-E-SANITA-DIGITALE/Ecosistema-sanita-digitale-TreC/Servizi-e-funzioni-di-TreC/TreC-guida-agli-utenti-edizione-2026-2",
+      "pages": [
+        "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html",
+        "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html"
       ]
     },
     {
