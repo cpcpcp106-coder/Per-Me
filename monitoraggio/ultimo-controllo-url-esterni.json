@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-16T08:08:33.580351+00:00",
+  "date_utc": "2026-12-16T08:39:06.215348+00:00",
   "scope": {
     "pages": 231,
     "unique_external_urls": 1360,
     "occurrences": 4146
   },
   "counts": {
-    "raggiungibile": 1164,
-    "bloccato_o_riservato": 146,
-    "non_verificato_trasporto": 47,
+    "raggiungibile": 1169,
+    "non_verificato_trasporto": 46,
+    "bloccato_o_riservato": 142,
     "errore_http": 3
   },
   "results": [
@@ -3022,7 +3022,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S789191617:1797408458463940",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1562148858:1797410281059654",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -4160,16 +4160,18 @@
     },
     {
       "url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
       "pages": [
         "dal-lordo-al-netto.html"
       ]
     },
     {
       "url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -4608,8 +4610,9 @@
     },
     {
       "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/05/09/15/00/2024-guideline-for-lower-extremity-pad",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/05/09/15/00/2024-guideline-for-lower-extremity-pad",
       "pages": [
         "diabete-guida-08-arteriopatia-periferica-gambe.html"
       ]
@@ -7009,7 +7012,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -7305,7 +7308,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=6b76d211-aa65-4c75-bb70-f0f969c93dc9&ssb=32353297794&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=ae5f305c-ch6v-45bb-8eda-1015228d0f0a&ssk=botmanager_support@radware.com&ssm=73015567768500834108756819324757&ssn=2738939ac5fb129335ac2a10974952d51ceb8bc30de6-acb9-4ad8-b406f1&sso=1dd37b7f-c2deabce7895ea22af7081a90f49dad18c173021229cba6e&ssp=48338037961797429673179743623888303&ssq=61267900850195034165608501594803165816669&ssr=NjguMjIwLjE1Ny4x&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsInV6bXgiOiI3ZmMwMDAzYWRmZmQwNC1lM2YxLTRlMGUtOGU0NC03MDU3NmM5NWI3ZjUxLTE3OTc0MDg1MDExNjkwLTAxMjg2NDc3MTcyMWJiYjRmOTUxMCIsIl9fdXptZiI6IjdmOTAwMDhiYzMwZGU2LWFjYjktNGFkOC1iYjdmLWMyZGVhYmNlNzg5NTEtMTc5NzQwODUwMTE2OTAtMDA1NDBlZGQ3NjU3NjQ3ZDcyMTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=6bb027c5-0cd1-4f99-8203-8a05e6583c33&ssb=57985224866&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=7ed24968-ch6v-4906-852f-5b08d446f6bc&ssk=botmanager_support@radware.com&ssm=53337626726147586104537985879996&ssn=a874a970c1d52728a9cc2ae00b0d3f189ed13ba761cf-ab84-4fb1-a38f67&sso=9483a68d-5b99aef49786f8d5b7dd3f0b0ed308887a8c8f15d90dfdcc&ssp=94007255071797477268179743958314706&ssq=69327161033429410965910334632534225488139&ssr=NDAuODAuMjEyLjEzOA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMzBmZDRkMWItMzEzMy00NzZjLWI3ZDUtNWI0YTkyNjU5Y2IzMS0xNzk3NDEwMzM0MjE5MC0wMTJkMmFhZmE2ZmE3ZjdmMDI1MTAiLCJfX3V6bWYiOiI3ZjkwMDAzYmE3NjFjZi1hYjg0LTRmYjEtYTY4ZC01Yjk5YWVmNDk3ODYxLTE3OTc0MTAzMzQyMTkwLTAwNTJiZWIwNTZhZDE0YzVlZmIxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -7883,15 +7886,16 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=f71cf87d-48fd-4802-a826-f690362df734&ssb=18647215054&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=11e0fa2d-dcxq-4d17-a484-0c3806584d3e&ssk=botmanager_support@radware.com&ssm=54271336070694225106937554586875&ssn=00950b817a10a37422c2a60aa3c9861aa74bd26aa9c7-92be-4dd3-be9147&sso=0893dd74-4fc4c76531c6bf48c6477b14031d711b0020cca123d6f5e3&ssp=99424909391797401041179743458012554&ssq=29024110847702682007408477462862557823766&ssr=NjguMjIwLjE1Ny4x&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDAxZjljZDA3Zi02YzliLTRjYWMtOGJiNS01NmRjZDYyMTRhOTYxLTE3OTc0MDg0NzcyNDEwLTAxMjBmOGQ4YjYwNmNjMWMzNmUxMCIsIl9fdXptZiI6IjdmOTAwMGQyNmFhOWM3LTkyYmUtNGRkMy1iZDc0LTRmYzRjNzY1MzFjNjEtMTc5NzQwODQ3NzI0MTAtMDA1MWZiZTc4MWVkYmRiZGJkNDEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=d81c80cd-843b-4d69-a749-a590ca480b19&ssb=51371273330&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=46119a1f-dcxq-47db-bc72-fa94ee5b5908&ssk=botmanager_support@radware.com&ssm=03587095091630561106678388247906&ssn=7e9d000730eb24551c4b0a0ca813440cac902bed76d8-d4f7-4e2b-8cf256&sso=ddb68f76-f4c8d4bfa6a7b412bfd1e785e3b15e9fab816569faec6291&ssp=45324698721797423396179749175576193&ssq=58517681030579286761510305214995820650807&ssr=NDAuODAuMjEyLjEzOA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDBkMTZjN2U0YS1mOGEyLTQzOTEtOThlZi0xZDlhMjg1MGJjZjQxLTE3OTc0MTAzMDU2NTMwLTAxMmIwMjA1MWU1MzRiMzVmZWIxMCIsIl9fdXptZiI6IjdmOTAwMDJiZWQ3NmQ4LWQ0ZjctNGUyYi04Zjc2LWY0YzhkNGJmYTZhNzEtMTc5NzQxMDMwNTY1MzAtMDA1ZGVkN2FhNTkxNjIwNDBhMTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
     },
     {
       "url": "https://www.esur.org/esur-guidelines-2025/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.esur.org/esur-guidelines-2025/",
       "pages": [
         "salute-guida-04-esami-cardiologici-ecg-eco-holter.html",
         "salute-guida-04-esami-cardiologici-ecg-eco-holter.html"
@@ -11063,8 +11067,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
