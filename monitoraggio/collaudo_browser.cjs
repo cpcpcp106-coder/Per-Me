@@ -427,6 +427,7 @@ await require('../scripts/collaudo-calcolatore-pensione.cjs')(browserInstance,UR
 await require('../scripts/collaudo-strumenti-quotidiani.cjs')(browserInstance,URL,record);
 await require('../scripts/collaudo-un-passo.cjs')(browserInstance,URL,record);
 await require('../scripts/collaudo-aiutami.cjs')(browserInstance,URL,record);
+await require('../scripts/collaudo-donne-rete.cjs')(browserInstance,URL,record,axeTest);
 
 const deployed=await context.newPage();
 for (const [label,remote,locator] of [
@@ -461,4 +462,5 @@ report.status='COMPLETED';
 finally{try{await browserInstance?.close()}catch(e){};try{server?.kill()}catch(e){};save();console.log(JSON.stringify({status:report.status,error:report.error,tests:report.tests,axe:report.axe.map(x=>({page:x.page,violations:x.violations?.length,error:x.error})),errors:report.page_errors},null,2));
 const failed=report.status!=='COMPLETED'||report.tests.some(x=>x.result!=='PASS')||report.axe.some(x=>x.error||(x.violations&&x.violations.length>0))||report.page_errors.length>0;
 if(failed){console.error('COLLAUDO NON SUPERATO: esiti FAIL o violazioni axe presenti nel rapporto');process.exitCode=1;}}})();
+
 
