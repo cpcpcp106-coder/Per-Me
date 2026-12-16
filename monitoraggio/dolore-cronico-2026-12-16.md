@@ -33,3 +33,11 @@ La vecchia URL del PDF ASUFC sotto `ASUIUD/asuiud-santamaria` restituiva HTTP 50
 Il primo tentativo del collaudo dedicato si è interrotto prima dei test per HTTP 403 del repository Microsoft durante l’installazione delle dipendenze del browser. Il workflow utilizza ora Chrome già presente nel runner quando disponibile, con Chromium scaricato come alternativa. Le verifiche browser rimangono obbligatorie e complete.
 
 Il secondo tentativo ha avviato correttamente Chrome. Il controllo delle aree cliccabili includeva erroneamente un link nascosto del modulo di segnalazione: è stato corretto per misurare i comandi visibili, mantenendo la soglia di 44 pixel. Il collaudo generale ha inoltre rilevato una partenza lenta del server locale prima dei test; l’attesa fissa di 1,5 secondi è stata sostituita da una verifica HTTP 200 con timeout e diagnostica del processo. Nessuna verifica della pagina viene saltata.
+
+## Pubblicazione verificata
+
+Guida pubblicata tramite [PR 102](https://github.com/cpcpcp106-coder/Per-Me/pull/102), commit 084ddeadeb10c3c3cb9864ba29bac0ca7672919b. Tutti i 21 workflow della PR sono passati sul commit finale ebe653b83231679e3b86d4a3b6dd2d8cc580865f. [Collaudo dedicato prima della pubblicazione](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/49744879371) e [dopo la pubblicazione](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/49745557340): PASS. [Deploy Pages verificato](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/49745603494): completato con successo.
+
+Il controllo HTTP concluso il 16 dicembre 2026 alle 08:39 Europe/Rome ha verificato HTTP 200 per pagina, foto, indice Salute, guida sulle neuropatie, catalogo articoli e sitemap. Testo e fotografia sono identici byte per byte ai file collaudati; la foto misura 1536×1024 pixel. Canonical e robots sono corretti; la nuova URL compare una volta nella sitemap e nel catalogo. Il controllo HTTP non esegue contatori o voti. Il controllo visivo sul sito pubblico ha confermato pagina, foto, collegamento Facebook e messaggio del comando Copia; la copia effettiva e il ripiego sono stati verificati nel collaudo Chromium.
+
+La pubblicazione e l’indicizzabilità tecnica sono confermate. L’indicizzazione effettiva da parte di Google non è stata accertata. Non sono stati pubblicati annunci sui social nell’ambito di questo intervento.
