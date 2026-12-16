@@ -7,6 +7,8 @@
     .trim().toLowerCase();
   const medium = allowedMedia.has(incomingMedium) ? incomingMedium : 'profile';
   const destinations = Object.freeze({
+    emozioni_digitali: 'digitale-emozioni-messaggi-social.html',
+    dolore_cronico: 'salute-guida-09-dolore-cronico-terapia.html',
     spesa: 'strumenti/costo-spesa-settimanale.html',
     risparmio: 'spendere-meno-vivere-meglio.html',
     agenti_ai: 'agenti-ai-incarichi-risultati.html',
@@ -19,6 +21,10 @@
     aiutami: 'aiutami-ad-aiutarti.html',
     tutte_le_guide: './'
   });
+  const campaigns = Object.freeze({
+    emozioni_digitali: 'emozioni20261216',
+    dolore_cronico: 'dolorecronico20261216'
+  });
 
   for (const link of document.querySelectorAll('a[data-instagram-guide]')) {
     const guide = link.dataset.instagramGuide;
@@ -26,7 +32,7 @@
     const destination = new URL(destinations[guide], location.href);
     destination.searchParams.set('utm_source', 'instagram');
     destination.searchParams.set('utm_medium', medium);
-    destination.searchParams.set('utm_campaign', 'instagram_perme_20261212');
+    destination.searchParams.set('utm_campaign', campaigns[guide] || 'instagram_perme_20261212');
     destination.searchParams.set('utm_content', guide);
     link.href = destination.href;
   }
