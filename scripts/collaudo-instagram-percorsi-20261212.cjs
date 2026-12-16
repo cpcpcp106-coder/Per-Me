@@ -305,7 +305,7 @@ async function offlineApp() {
     args: ['--no-sandbox', '--disable-background-networking',
       '--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1, EXCLUDE localhost'] });
   try {
-    await check('otto azioni, undici accessi e medium ammessi senza propagare input arbitrari', async () => {
+    await check('otto azioni, tredici accessi e medium ammessi senza propagare input arbitrari', async () => {
       for (const medium of ['profile', 'story', 'channel', ' CHANNEL ', 'nonammesso']) {
         await withContext({}, async t => {
           const page = await entry(t, encodeURIComponent(medium),
@@ -313,7 +313,8 @@ async function offlineApp() {
           const links = await page.locator('a[data-instagram-guide]').evaluateAll(nodes => nodes.map(a => ({
             event: a.dataset.permeEvent || null, guide: a.dataset.instagramGuide, href: a.href
           })));
-          assert.equal(links.length, 11);
+          assert.equal(links.length, 13);
+          const campaigns={emozioni_digitali:'emozioni20261216',dolore_cronico:'dolorecronico20261216'};
           assert.deepEqual(links.filter(a => a.event).map(a => a.event).sort(), Object.keys(DESTINATIONS).sort());
           const expectedMedium = ['profile', 'story', 'channel'].includes(medium.trim().toLowerCase())
             ? medium.trim().toLowerCase() : 'profile';
@@ -322,14 +323,14 @@ async function offlineApp() {
             assert.equal(url.origin, ORIGIN); assert.ok(file && fs.existsSync(file), link.href);
             assert.equal(url.searchParams.get('utm_source'), 'instagram');
             assert.equal(url.searchParams.get('utm_medium'), expectedMedium);
-            assert.equal(url.searchParams.get('utm_campaign'), 'instagram_perme_20261212');
+            assert.equal(url.searchParams.get('utm_campaign'), campaigns[link.guide] || 'instagram_perme_20261212');
             assert.equal(url.searchParams.get('utm_content'), link.guide);
             assert.equal(url.searchParams.has('email'), false);
           }
           assert.equal(actionCount(t), 0, 'un caricamento non è una scelta');
         });
       }
-      return { media: 5, destinations: 11 };
+      return { media: 5, destinations: 13 };
     });
     for (const width of [320, 390]) await check('scelte mobili e testo realmente raddoppiato ' + width, () =>
       withContext({ width }, async t => {
