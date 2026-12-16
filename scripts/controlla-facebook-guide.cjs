@@ -29,6 +29,14 @@ for (const item of catalog) {
 let guides = 0;
 for (const file of files) {
   const html = read(file);
+  if (file === 'donne-che-fanno-rete.html') {
+    guides++;
+    if (!/<a\b[^>]*\bhref=["']https:\/\/www\.facebook\.com\/PerMeGuide\/["']/i.test(html)) {
+      issues.push(file + ': collegamento Facebook statico assente');
+    }
+    if (hasSharedScript(html)) issues.push(file + ': non caricare gradimento nella rubrica sensibile');
+    continue;
+  }
   const guide = !notGuides.has(file) && (known.has(file) || hasArticle(html) || /(?:^|-)guida(?:-|\.)/.test(file));
   if (!guide) continue;
   guides++;
@@ -42,3 +50,4 @@ if (issues.length) {
 } else {
   console.log('OK: ' + guides + ' pagine/guide con componente Facebook condiviso. Le nuove guide vengono controllate a ogni pubblicazione.');
 }
+

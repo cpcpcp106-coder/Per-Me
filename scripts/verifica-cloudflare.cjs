@@ -20,15 +20,17 @@ pages.push(...fs.readdirSync(path.join(root, 'app')).filter(name => name.endsWit
 pages.push('strumenti/costo-spesa-settimanale.html');
 // Il calcolatore tratta dati finanziari nel browser e non usa tracciamento.
 const calculator = 'calcolatore-pensione-italia-estero.html';
+// La rubrica su violenza di genere offre contatti di aiuto: nessun contatore.
+const sensitive = 'donne-che-fanno-rete.html';
 const excluded = [];
 let covered = 0;
 for (const name of pages) {
   const file = fs.readFileSync(path.join(root, name), 'utf8');
   // Il pannello amministrativo tecnico non misura le proprie aperture.
   if (name === 'contatori-personali/index.html') continue;
-  if (name === calculator) {
+  if (name === calculator || name === sensitive) {
     if (/<script\b[^>]*\bsrc\s*=|analytics\.js|gradimento\.js|static\.cloudflareinsights\.com|countapi\.mileshilliard\.com/i.test(file)) {
-      errors.push(name + ': il calcolatore non deve caricare script esterni o contatori');
+      errors.push(name + ': la pagina riservata non deve caricare script esterni o contatori');
     } else {
       excluded.push(name);
     }
@@ -39,5 +41,7 @@ for (const name of pages) {
   } else covered++;
 }
 if (!pages.includes(calculator)) errors.push(calculator + ': pagina da controllare non trovata');
+if (!pages.includes(sensitive)) errors.push(sensitive + ': pagina da controllare non trovata');
 console.log(JSON.stringify({checked: pages.length, covered, excluded, errors},null,2));
 if (errors.length) process.exitCode=1;
+
