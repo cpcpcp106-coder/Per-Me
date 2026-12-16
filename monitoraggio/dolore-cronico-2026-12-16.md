@@ -41,3 +41,11 @@ Guida pubblicata tramite [PR 102](https://github.com/cpcpcp106-coder/Per-Me/pull
 Il controllo HTTP concluso il 16 dicembre 2026 alle 08:39 Europe/Rome ha verificato HTTP 200 per pagina, foto, indice Salute, guida sulle neuropatie, catalogo articoli e sitemap. Testo e fotografia sono identici byte per byte ai file collaudati; la foto misura 1536×1024 pixel. Canonical e robots sono corretti; la nuova URL compare una volta nella sitemap e nel catalogo. Il controllo HTTP non esegue contatori o voti. Il controllo visivo sul sito pubblico ha confermato pagina, foto, collegamento Facebook e messaggio del comando Copia; la copia effettiva e il ripiego sono stati verificati nel collaudo Chromium.
 
 La pubblicazione e l’indicizzabilità tecnica sono confermate. L’indicizzazione effettiva da parte di Google non è stata accertata. Non sono stati pubblicati annunci sui social nell’ambito di questo intervento.
+
+## Annunci social dopo la richiesta di Enrico
+
+Il 16 dicembre Enrico ha richiesto «Notifica su tutti i social». Sono stati pubblicati e verificati gli annunci con foto su [Facebook](https://www.facebook.com/PerMeGuide/posts/pfbid02vMowQXmP39QvaW1DXQft5b2AdrMkVQEGq4FpQ56snxaFUCGgWuCwrZViNvrE4bDtl), [Instagram](https://www.instagram.com/p/DhAIrmsBtdv/) e [YouTube](https://www.youtube.com/post/Ugkx9TMSETQ0oGmfyuCx3o27o8YY6BaIdB_r). La verifica Instagram è stata svolta nell’anteprima autenticata Meta Business Suite (ID 18140142475670830); l’accesso diretto Instagram richiede il login. YouTube mostra il collegamento esterno come testo copiabile in attesa della verifica del canale.
+
+La pagina di ingresso Instagram contiene ora la nuova guida in prima posizione, commit dcfa57075c1402e54575b4ac641d4cf0b35d64c4. Il collegamento è stato aperto sul sito pubblico e porta alla guida corretta.
+
+Pinterest: un solo invio alla bacheca Salute e autonomia, con foto, testo alternativo e dichiarazioni native IA. Dopo Publishing il compositore si è svuotato, ma profilo e bacheche non restituiscono i contenuti; manca un permalink verificabile. Esito incerto, nessun reinvio per evitare doppioni. WhatsApp: annuncio non inviato perché il controllo di sicurezza del browser blocca l’apertura del canale; foto e messaggio preparati in un file condivisibile per Enrico. Costo totale: zero euro.
