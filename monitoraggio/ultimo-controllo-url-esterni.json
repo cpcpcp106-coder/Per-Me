@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-16T07:42:56.747639+00:00",
+  "date_utc": "2026-12-16T08:08:33.580351+00:00",
   "scope": {
     "pages": 231,
     "unique_external_urls": 1360,
     "occurrences": 4146
   },
   "counts": {
-    "raggiungibile": 1169,
-    "non_verificato_trasporto": 46,
-    "bloccato_o_riservato": 142,
+    "raggiungibile": 1164,
+    "bloccato_o_riservato": 146,
+    "non_verificato_trasporto": 47,
     "errore_http": 3
   },
   "results": [
@@ -88,8 +88,9 @@
     },
     {
       "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -3021,7 +3022,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S757288605:1797406919032551",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S789191617:1797408458463940",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -4159,18 +4160,16 @@
     },
     {
       "url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "dal-lordo-al-netto.html"
       ]
     },
     {
       "url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -4609,9 +4608,8 @@
     },
     {
       "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/05/09/15/00/2024-guideline-for-lower-extremity-pad",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/05/09/15/00/2024-guideline-for-lower-extremity-pad",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "diabete-guida-08-arteriopatia-periferica-gambe.html"
       ]
@@ -7011,7 +7009,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -7307,7 +7305,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=7b7be8a5-2d07-437a-a3bd-adebff4442ad&ssb=58534205389&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=d1387d04-ch6v-41d0-9c36-ecf85f4d402f&ssk=botmanager_support@radware.com&ssm=08870844696665084103525248582707&ssn=420193cd7a70d3afdb8b2e71a42d8f6e840ce1c1bc8d-7180-4d14-a8e689&sso=d921a637-9d5b7ef159b7c66fd8d43be2e754b419c23315c3939101ad&ssp=28676857391797490151179742934593877&ssq=10786000696277877686706962777371438561937&ssr=MjAuMTg2LjExOS4yMA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMGUxYzFiYzhkLTcxODAtNGQxNC1hNjM3LTlkNWI3ZWYxNTliNzEtMTc5NzQwNjk2Mjc2NTAtMDA1ODAxZjE0YTBjZTk5NGM4NzEwIiwidXpteCI6IjdmYzAwMDM1YzQzYjM0LWM5NGYtNGUyYy05ODc4LTU0OGZhZmM4NzQxMTEtMTc5NzQwNjk2Mjc2NTAtMDEyMTQ5YjY5ODliMDMzNDE5ZDEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=6b76d211-aa65-4c75-bb70-f0f969c93dc9&ssb=32353297794&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=ae5f305c-ch6v-45bb-8eda-1015228d0f0a&ssk=botmanager_support@radware.com&ssm=73015567768500834108756819324757&ssn=2738939ac5fb129335ac2a10974952d51ceb8bc30de6-acb9-4ad8-b406f1&sso=1dd37b7f-c2deabce7895ea22af7081a90f49dad18c173021229cba6e&ssp=48338037961797429673179743623888303&ssq=61267900850195034165608501594803165816669&ssr=NjguMjIwLjE1Ny4x&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsInV6bXgiOiI3ZmMwMDAzYWRmZmQwNC1lM2YxLTRlMGUtOGU0NC03MDU3NmM5NWI3ZjUxLTE3OTc0MDg1MDExNjkwLTAxMjg2NDc3MTcyMWJiYjRmOTUxMCIsIl9fdXptZiI6IjdmOTAwMDhiYzMwZGU2LWFjYjktNGFkOC1iYjdmLWMyZGVhYmNlNzg5NTEtMTc5NzQwODUwMTE2OTAtMDA1NDBlZGQ3NjU3NjQ3ZDcyMTEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -7885,16 +7883,15 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=b6563f66-3297-44b3-9b02-33b7a6910ae4&ssb=34578249897&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=6b5bd66f-dcxq-489e-8b65-8a1c19c7ac2b&ssk=botmanager_support@radware.com&ssm=24019453679613153107184391170958&ssn=ee92da8b2515d57437c04c194b76c440edf04b74a78b-ba5b-40db-8a77c9&sso=58639f41-7cc4efa62e5bb9acbd70a4a5112bb959e127cd9ab1ae4759&ssp=96038824411797461375179748913365709&ssq=81870070693862857913006938096823007379529&ssr=MjAuMTg2LjExOS4yMA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZTk0NzM1YzYtZTNkOC00ZjE5LWIwMDgtZTc2NGI0NjQ0NmIyMS0xNzk3NDA2OTM4NTA1MC0wMTJkYTBmMGQ5Y2I1MTgzMTgxMTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDRiNzRhNzhiLWJhNWItNDBkYi04ZjQxLTdjYzRlZmE2MmU1YjEtMTc5NzQwNjkzODUwNTAtMDA1Yjc3N2M3N2NhMTI0NDQ4MzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=f71cf87d-48fd-4802-a826-f690362df734&ssb=18647215054&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=11e0fa2d-dcxq-4d17-a484-0c3806584d3e&ssk=botmanager_support@radware.com&ssm=54271336070694225106937554586875&ssn=00950b817a10a37422c2a60aa3c9861aa74bd26aa9c7-92be-4dd3-be9147&sso=0893dd74-4fc4c76531c6bf48c6477b14031d711b0020cca123d6f5e3&ssp=99424909391797401041179743458012554&ssq=29024110847702682007408477462862557823766&ssr=NjguMjIwLjE1Ny4x&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDAxZjljZDA3Zi02YzliLTRjYWMtOGJiNS01NmRjZDYyMTRhOTYxLTE3OTc0MDg0NzcyNDEwLTAxMjBmOGQ4YjYwNmNjMWMzNmUxMCIsIl9fdXptZiI6IjdmOTAwMGQyNmFhOWM3LTkyYmUtNGRkMy1iZDc0LTRmYzRjNzY1MzFjNjEtMTc5NzQwODQ3NzI0MTAtMDA1MWZiZTc4MWVkYmRiZGJkNDEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
     },
     {
       "url": "https://www.esur.org/esur-guidelines-2025/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.esur.org/esur-guidelines-2025/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-guida-04-esami-cardiologici-ecg-eco-holter.html",
         "salute-guida-04-esami-cardiologici-ecg-eco-holter.html"
@@ -11066,9 +11063,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -14381,9 +14377,8 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "tutor-ai.html"
       ]
