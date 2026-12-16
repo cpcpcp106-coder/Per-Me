@@ -1,0 +1,69 @@
+name: Per Me - Verifica dolore cronico
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'salute-guida-09-dolore-cronico-terapia.html'
+      - 'salute-autonomia.html'
+      - 'diabete-guida-12-neuropatie-periferiche-piede-sensibilita.html'
+      - 'style.css'
+      - 'guide-pratiche.css'
+      - 'app/**'
+      - 'assets/*dolore*'
+      - 'FONTI/registro-diritti-immagini.json'
+      - 'gradimento-articoli.json'
+      - 'sitemap.xml'
+      - 'sitemap.txt'
+      - 'scripts/collaudo-dolore-cronico.cjs'
+      - '.github/workflows/dolore-cronico.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'salute-guida-09-dolore-cronico-terapia.html'
+      - 'salute-autonomia.html'
+      - 'diabete-guida-12-neuropatie-periferiche-piede-sensibilita.html'
+      - 'style.css'
+      - 'guide-pratiche.css'
+      - 'app/**'
+      - 'assets/*dolore*'
+      - 'FONTI/registro-diritti-immagini.json'
+      - 'gradimento-articoli.json'
+      - 'sitemap.xml'
+      - 'sitemap.txt'
+      - 'scripts/collaudo-dolore-cronico.cjs'
+      - '.github/workflows/dolore-cronico.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: dolore-cronico-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  controlli:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepara Chromium e axe
+        run: |
+          npm install --no-save playwright@1.56.1 axe-core
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo "PERME_BROWSER_CHANNEL=chrome" >> "$GITHUB_ENV"
+            google-chrome --version
+          else
+            npx playwright install chromium
+          fi
+      - name: Foto, accessibilità, copia scheda e lettura senza rete
+        run: node scripts/collaudo-dolore-cronico.cjs
+      - name: Regressione lettore e sincronizzazione
+        run: node --test app/tests/offline-flow.test.cjs app/tests/sync-summary.test.cjs
+      - name: Conserva esiti e limiti del collaudo
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dolore-cronico-${{ github.run_id }}
+          path: monitoraggio/dolore-cronico-collaudo.json
+          retention-days: 14
