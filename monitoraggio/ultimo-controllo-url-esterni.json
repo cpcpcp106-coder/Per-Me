@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-16T09:07:23.888564+00:00",
+  "date_utc": "2026-12-16T10:30:43.671372+00:00",
   "scope": {
-    "pages": 232,
-    "unique_external_urls": 1416,
-    "occurrences": 4210
+    "pages": 233,
+    "unique_external_urls": 1429,
+    "occurrences": 4233
   },
   "counts": {
-    "raggiungibile": 1202,
-    "non_verificato_trasporto": 46,
-    "bloccato_o_riservato": 163,
-    "errore_http": 5
+    "raggiungibile": 1214,
+    "non_verificato_trasporto": 48,
+    "bloccato_o_riservato": 164,
+    "errore_http": 3
   },
   "results": [
     {
@@ -142,9 +142,8 @@
     },
     {
       "url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://anagrafe.iccu.sbn.it/it/ricerca/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "relazioni-cultura-tempo-libero.html"
       ]
@@ -178,9 +177,8 @@
     },
     {
       "url": "https://asp.gov.al/wp-content/uploads/2025/11/Ligj-PER-TE-HUAJT-2021-06-24-79-perditesuar-2025-PDF.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://asp.gov.al/wp-content/uploads/2025/11/Ligj-PER-TE-HUAJT-2021-06-24-79-perditesuar-2025-PDF.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -1833,6 +1831,15 @@
       ]
     },
     {
+      "url": "https://familyviolencelaw.gov.au/using-this-website-safely/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://familyviolencelaw.gov.au/using-this-website-safely/",
+      "pages": [
+        "donne-che-fanno-rete.html"
+      ]
+    },
+    {
       "url": "https://faq.whatsapp.com/1131652977717250",
       "status": "raggiungibile",
       "http": 200,
@@ -2832,6 +2839,7 @@
         "digitale-sicurezza-messaggi-accessi.html",
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-telefono-leggibile.html",
+        "donne-che-fanno-rete.html",
         "dove-chiedere-aiuto.html",
         "farine-quale-scegliere.html",
         "fisco-730-precompilato-controlli.html",
@@ -3154,7 +3162,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=f7c75ae2-e6d3-4774-af57-9b1a0f6671a8",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=78839d6d-ec04-44da-a33f-9d6858426030",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3163,7 +3171,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=782da1fc-5f99-4876-94e8-421af0a2c867",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=f961ec97-a072-47a7-ae05-e2522a76e051",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3217,7 +3225,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S36979247:1797411982537927",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1494525828:1797416970717003",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3275,6 +3283,14 @@
       "final_url": "https://oliobarbera.it/olio/filtrato/",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
+      ]
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/cccr.12139",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "donne-che-fanno-rete.html"
       ]
     },
     {
@@ -4700,6 +4716,7 @@
         "digitale-sicurezza-messaggi-accessi.html",
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-telefono-leggibile.html",
+        "donne-che-fanno-rete.html",
         "dove-chiedere-aiuto.html",
         "farine-quale-scegliere.html",
         "fisco-730-precompilato-controlli.html",
@@ -4823,6 +4840,37 @@
       ]
     },
     {
+      "url": "https://www.1522.eu/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.1522.eu/",
+      "pages": [
+        "donne-che-fanno-rete.html",
+        "donne-che-fanno-rete.html",
+        "donne-che-fanno-rete.html",
+        "donne-che-fanno-rete.html",
+        "donne-che-fanno-rete.html"
+      ]
+    },
+    {
+      "url": "https://www.1522.eu/centri-antiviolenza/presentazione.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.1522.eu/centri-antiviolenza/presentazione.html",
+      "pages": [
+        "donne-che-fanno-rete.html"
+      ]
+    },
+    {
+      "url": "https://www.1522.eu/numero-antiviolenza/faq-more.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.1522.eu/numero-antiviolenza/faq-more.html",
+      "pages": [
+        "donne-che-fanno-rete.html"
+      ]
+    },
+    {
       "url": "https://www.20minutes.fr/high-tech/2014171-20170215-hyper-connectes-plus-vraie-vie-laquelle-revenir",
       "status": "raggiungibile",
       "http": 200,
@@ -4939,8 +4987,9 @@
     },
     {
       "url": "https://www.ada.org/resources/ada-library/oral-health-topics/oral-anticoagulant-and-antiplatelet-medications-and-dental-procedures",
-      "status": "errore_http",
-      "http": 502,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ada.org/resources/ada-library/oral-health-topics/oral-anticoagulant-and-antiplatelet-medications-and-dental-procedures",
       "pages": [
         "diabete-guida-17-bocca-denti-gengive-parodontite.html",
         "diabete-guida-17-bocca-denti-gengive-parodontite.html"
@@ -4948,8 +4997,9 @@
     },
     {
       "url": "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays-radiographs",
-      "status": "errore_http",
-      "http": 502,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays-radiographs",
       "pages": [
         "diabete-guida-17-bocca-denti-gengive-parodontite.html"
       ]
@@ -7626,7 +7676,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=91b83a00-e430-41cb-9bcc-0da4ca361cb6&ssb=52954296526&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=5cf865a7-ch6v-43e1-8ad7-112d1b34e961&ssk=botmanager_support@radware.com&ssm=63232037571852294103011165525267&ssn=f15b21a7e2ee03399451ccd63bf80c301ac88b20e75b-b0f9-4b34-b6124d&sso=ce8837fb-b665803ce185e8e75c55397a4c07f3bac9025ea1468636d8&ssp=14887476831797482447179743919745426&ssq=18440191203197102109212031480410403602827&ssr=MTcyLjIwNi4yMy41OA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA4YjIwZTc1Yi1iMGY5LTRiMzQtYjdmYi1iNjY1ODAzY2UxODUxLTE3OTc0MTIwMzE3NDEwLTAwNWNjZjdmODliOTkwMGU5YWIxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMDNhNzViNDJlLWFjN2QtNDU1My05MTA2LTA1NjA0ZTFlZDU4YTEtMTc5NzQxMjAzMTc0MTAtMDEyMjI4ZjFjN2I3N2M4MDFkZTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=c36cd22f-c1fa-4838-8e66-1bcc0c8215d1&ssb=86800245889&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=061e9549-ch6v-48a8-9cc5-8242b46d10c7&ssk=botmanager_support@radware.com&ssm=00123449265597514103962110492373&ssn=91cd551b83904f281dce641a38541883ab3cf576adc0-10c5-4491-92b702&sso=7f3f7cf9-860a1d4a6a09ea8805c30704cb67b92c077fce0422c59b08&ssp=93170466791797425899179741092965260&ssq=71808481703076053721117030205747887630213&ssr=MjAuNjQuMTQ5LjI0Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBmNTc2YWRjMC0xMGM1LTQ0OTEtOWNmOS04NjBhMWQ0YTZhMDkxLTE3OTc0MTcwMzAwMzUwLTAwNWE2ZmM4YTkxOGJmNTk4MjQxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMDkyN2MzM2Y2LTE1YzAtNDQ4Zi05NjQ0LTRjN2U1OGM5YjQ0NDEtMTc5NzQxNzAzMDAzNTAtMDEyMjVmY2FjODQ3OWRjMjUyMzEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8139,6 +8189,15 @@
       ]
     },
     {
+      "url": "https://www.esafety.gov.au/key-topics/domestic-family-violence/how-to-help-someone-deal-with-tech-based-abuse",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.esafety.gov.au/key-topics/domestic-family-violence/how-to-help-someone-deal-with-tech-based-abuse",
+      "pages": [
+        "donne-che-fanno-rete.html"
+      ]
+    },
+    {
       "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/atrial-fibrillation/",
       "status": "raggiungibile",
       "http": 200,
@@ -8204,7 +8263,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=5b8230de-46d1-4c4d-9118-13b4a516188e&ssb=13840217577&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=b9171141-dcxq-4e08-9504-0a4f4906bd9c&ssk=botmanager_support@radware.com&ssm=70552567539453896103815410082455&ssn=ed1e5ed8b2bc355dbb770c806b31207905558fd55615-0c91-4204-a549c9&sso=5c12eb67-5e138312f3ed3bfe3e0cf5d33c0b4c3662dc7c2771cf088c&ssp=26099490661797457426179749596199734&ssq=78474191200807363314712008544794896404631&ssr=MTcyLjIwNi4yMy41OA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMWI4MTdlMzktMjY4ZS00NjEyLWFiMWMtZGVhNWFjNTNhZDM2MS0xNzk3NDEyMDA4NDkxMC0wMTIzNWZkOWQ2N2ZiMmQ0NzU0MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDhmZDU1NjE1LTBjOTEtNDIwNC1hYjY3LTVlMTM4MzEyZjNlZDEtMTc5NzQxMjAwODQ5MTAtMDA1YTYxMzU3OWZiOWY1YjkyNzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=db5ca808-39ee-4a45-9fad-10f33ec15e85&ssb=16957299707&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=48589520-dcxq-4b3b-98c5-b492e42a423f&ssk=botmanager_support@radware.com&ssm=93316212330505672109231823032432&ssn=e8c6d33d65278209fb7249f49b6c57db40d84d3b1541-6f6e-4cb2-a3bcae&sso=bb865e8c-3be39a0b6bc7087a666828aec4a0b18dd7595ab0caec019d&ssp=96306131111797470702179744683438813&ssq=26076371699912314802416999231125279856988&ssr=MjAuNjQuMTQ5LjI0Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwODhmYmMyNWYtNmI1Mi00OTFmLTgyZGItMzQ1N2FhNDAwZThmMS0xNzk3NDE2OTk5MTExMC0wMTJkYWM1NmRiZmNiNzAyOTViMTAiLCJfX3V6bWYiOiI3ZjkwMDA0ZDNiMTU0MS02ZjZlLTRjYjItYWU4Yy0zYmUzOWEwYjZiYzcxLTE3OTc0MTY5OTkxMTEwLTAwNTA2NTVkMmIyMWQ4ZDZiNjAxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8488,6 +8547,8 @@
         "digitale-telefono-leggibile.html",
         "digitale-telefono-leggibile.html",
         "digitale-telefono-leggibile.html",
+        "donne-che-fanno-rete.html",
+        "donne-che-fanno-rete.html",
         "dove-chiedere-aiuto.html",
         "dove-chiedere-aiuto.html",
         "dove-chiedere-aiuto.html",
@@ -8836,6 +8897,15 @@
       "final_url": "https://www.ferrovieudinecividale.it/tariffe-2020-udine-cividale-del-friuli/#toggle-id-2",
       "pages": [
         "agevolazioni-guida-03-trasporti-fvg.html"
+      ]
+    },
+    {
+      "url": "https://www.finalcutforreal.dk/gulabi-gang",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.finalcutforreal.dk/gulabi-gang",
+      "pages": [
+        "donne-che-fanno-rete.html"
       ]
     },
     {
@@ -9374,6 +9444,24 @@
       ]
     },
     {
+      "url": "https://www.gulabigang.in/about-us.php",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gulabigang.in/about-us.php",
+      "pages": [
+        "donne-che-fanno-rete.html"
+      ]
+    },
+    {
+      "url": "https://www.gulabigang.in/history.php",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gulabigang.in/history.php",
+      "pages": [
+        "donne-che-fanno-rete.html"
+      ]
+    },
+    {
       "url": "https://www.hachettebookgroup.com/titles/pamela-pavliscak/all-the-feels/9781643753966/?lens=algonquin-books",
       "status": "raggiungibile",
       "http": 200,
@@ -9452,9 +9540,8 @@
     },
     {
       "url": "https://www.iccu.sbn.it/it/ILL-SBN/informativa-utenti/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.iccu.sbn.it/it/ILL-SBN/informativa-utenti/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "cultura-biblioteca-prestito-gruppi.html"
       ]
@@ -11530,6 +11617,7 @@
         "digitale-sicurezza-messaggi-accessi.html",
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-telefono-leggibile.html",
+        "donne-che-fanno-rete.html",
         "dove-chiedere-aiuto.html",
         "farine-quale-scegliere.html",
         "fisco-730-precompilato-controlli.html",
@@ -12337,7 +12425,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=08de58a3-e99b-486b-bda4-520eb25faf10",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=0162bbd1-9753-457d-be57-a18b1a447647",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12346,7 +12434,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=79fcdaef-7097-446e-ac2d-0e6d94dfa45c",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=746b503e-4e61-42ab-a75a-85b89eb2354e",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12355,7 +12443,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=3c8cde36-f0b3-49e9-ad5f-059537134e46",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=c955eee7-d3df-469f-9498-78f2630cacb4",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13340,6 +13428,15 @@
       "final_url": "https://www.pamelapavliscak.com/book",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://www.pariopportunita.gov.it/it/numeri-utili/1522-numero-antiviolenza-e-antistalking/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.pariopportunita.gov.it/it/numeri-utili/1522-numero-antiviolenza-e-antistalking/",
+      "pages": [
+        "donne-che-fanno-rete.html"
       ]
     },
     {
@@ -14682,6 +14779,15 @@
       ]
     },
     {
+      "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/womens-vigilantism-india-case-study-pink-sari-gang.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/womens-vigilantism-india-case-study-pink-sari-gang.html",
+      "pages": [
+        "donne-che-fanno-rete.html"
+      ]
+    },
+    {
       "url": "https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=60529",
       "status": "raggiungibile",
       "http": 202,
@@ -14756,6 +14862,15 @@
       "final_url": "https://www.statoregioni.it/it/conferenza-stato-regioni/sedute-2020/seduta-del-27072020/atti/repertorio-atto-n-119csr/",
       "pages": [
         "salute-guida-09-dolore-cronico-terapia.html"
+      ]
+    },
+    {
+      "url": "https://www.statoregioni.it/it/conferenza-unificata/sedute-2022/seduta-del-14092022/atti/repertorio-atto-n-146cu/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.statoregioni.it/it/conferenza-unificata/sedute-2022/seduta-del-14092022/atti/repertorio-atto-n-146cu/",
+      "pages": [
+        "donne-che-fanno-rete.html"
       ]
     },
     {
@@ -14861,8 +14976,9 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
       "pages": [
         "tutor-ai.html"
       ]
@@ -14973,6 +15089,15 @@
       "final_url": "https://www.w3.org/WAI/older-users/",
       "pages": [
         "agenti-ai-incarichi-risultati.html"
+      ]
+    },
+    {
+      "url": "https://www.who.int/campaigns/16-days-of-activism-against-gender-based-violence/2023",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.who.int/campaigns/16-days-of-activism-against-gender-based-violence/2023",
+      "pages": [
+        "donne-che-fanno-rete.html"
       ]
     },
     {
@@ -15160,6 +15285,7 @@
         "digitale-sicurezza-messaggi-accessi.html",
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-telefono-leggibile.html",
+        "donne-che-fanno-rete.html",
         "dove-chiedere-aiuto.html",
         "farine-quale-scegliere.html",
         "fisco-730-precompilato-controlli.html",

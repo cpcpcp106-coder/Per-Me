@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-16T09:02:50.486Z",
+  "checked_at_utc": "2026-12-16T10:25:55.381Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 222,
+        "count": 223,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 222,
+        "checked": 223,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 222,
+        "checked": 223,
         "failed": [],
         "errors": []
       }
@@ -159,10 +159,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "209 pagine salvate per la lettura offline · controllo online 16 dic, 09:04.",
+        "status": "209 pagine salvate per la lettura offline · controllo online 16 dic, 10:27.",
         "stored": {
           "guides": 209,
-          "updated": "2026-12-16T09:04:18.828Z",
+          "updated": "2026-12-16T10:27:06.540Z",
           "bytes": 3923159,
           "includesNew09": true
         }
@@ -461,6 +461,97 @@
         "nojs": true,
         "reflow": "320px al 200% destinatario e mittente",
         "nessun_invio_reale": true
+      }
+    },
+    {
+      "name": "donne_rete_privacy_and_sources",
+      "result": "PASS",
+      "details": {
+        "status": 200,
+        "externalRequests": [],
+        "storage": [],
+        "images": [
+          {
+            "src": "assets/logo-per-me.png",
+            "loaded": true,
+            "alt": ""
+          },
+          {
+            "src": "assets/donne-che-fanno-rete.jpg",
+            "loaded": true,
+            "alt": "Tre donne adulte sedute a un tavolo si ascoltano durante una conversazione."
+          }
+        ],
+        "activeScripts": 0
+      }
+    },
+    {
+      "name": "donne_rete_reflow_320_390_768_text200",
+      "result": "PASS",
+      "details": [
+        {
+          "width": 320,
+          "textZoomPercent": 100,
+          "horizontalOverflow": 0,
+          "screenshot": "monitoraggio/agenti-ai-schermate/donne-rete-320-100.png"
+        },
+        {
+          "width": 320,
+          "textZoomPercent": 200,
+          "horizontalOverflow": 0,
+          "screenshot": "monitoraggio/agenti-ai-schermate/donne-rete-320-200.png"
+        },
+        {
+          "width": 390,
+          "textZoomPercent": 100,
+          "horizontalOverflow": 0,
+          "screenshot": "monitoraggio/agenti-ai-schermate/donne-rete-390-100.png"
+        },
+        {
+          "width": 390,
+          "textZoomPercent": 200,
+          "horizontalOverflow": 0,
+          "screenshot": "monitoraggio/agenti-ai-schermate/donne-rete-390-200.png"
+        },
+        {
+          "width": 768,
+          "textZoomPercent": 100,
+          "horizontalOverflow": 0,
+          "screenshot": null
+        },
+        {
+          "width": 768,
+          "textZoomPercent": 200,
+          "horizontalOverflow": 0,
+          "screenshot": null
+        }
+      ]
+    },
+    {
+      "name": "donne_rete_keyboard_and_sections",
+      "result": "PASS",
+      "details": {
+        "skipLink": true,
+        "firstStory": true,
+        "helpSection": true
+      }
+    },
+    {
+      "name": "donne_rete_home_instagram_paths",
+      "result": "PASS",
+      "details": {
+        "home": true,
+        "instagram": true,
+        "queryParameters": false
+      }
+    },
+    {
+      "name": "donne_rete_not_saved_automatically_in_app",
+      "result": "PASS",
+      "details": {
+        "catalogPages": 209,
+        "sensitivePageIncluded": false,
+        "appChanged": false
       }
     },
     {
@@ -21608,6 +21699,13 @@
           ]
         }
       ]
+    },
+    {
+      "page": "donne-che-fanno-rete.html",
+      "violations": [],
+      "passes": 20,
+      "incomplete": 0,
+      "incompleteDetails": []
     },
     {
       "page": "dove-chiedere-aiuto.html",
@@ -43915,6 +44013,37 @@
                 {
                   "id": "color-contrast",
                   "message": "Element's background color could not be determined due to a background image"
+                }
+              ],
+              "all": [],
+              "none": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": "donne_che_fanno_rete_390",
+      "violations": [],
+      "passes": 20,
+      "incomplete": 1,
+      "incompleteDetails": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "#gulabi-gang > .source-note"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
                 }
               ],
               "all": [],
