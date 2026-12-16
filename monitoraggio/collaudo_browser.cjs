@@ -192,8 +192,31 @@ async function mediterraneanMenuTest(browser){
  }finally{await context.close();}
 }
 async function start(){
-server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1'],{stdio:'ignore'});
-await new Promise(r=>setTimeout(r,1500));
+const http=require('node:http');
+let serverFailure=null,serverStderr='',lastProbe='nessuna risposta HTTP';
+server=spawn('python3',['-m','http.server','8765','--bind','127.0.0.1'],{stdio:['ignore','ignore','pipe']});
+server.stderr?.on('data',chunk=>{serverStderr=(serverStderr+chunk.toString()).slice(-1600)});
+server.once('error',error=>{serverFailure='Impossibile avviare python3: '+error.message});
+server.once('exit',(code,signal)=>{serverFailure='Server HTTP locale terminato: codice '+code+', segnale '+(signal||'nessuno')});
+const serverError=reason=>new Error(reason+'; ultimo controllo: '+lastProbe+(serverStderr.trim()?'\n'+serverStderr.trim():''));
+const startupDeadline=Date.now()+30000;
+let ready=false;
+while(!ready&&Date.now()<startupDeadline){
+ if(serverFailure)throw serverError(serverFailure);
+ ready=await new Promise(resolve=>{
+  const request=http.get(URL+'index.html',{agent:false},response=>{
+   lastProbe='HTTP '+response.statusCode;
+   response.resume();
+   response.once('end',()=>resolve(response.statusCode===200));
+   response.once('error',error=>{lastProbe=error.message;resolve(false)});
+  });
+  request.setTimeout(1000,()=>request.destroy(new Error('Timeout della richiesta HTTP locale')));
+  request.once('error',error=>{lastProbe=error.code||error.message;resolve(false)});
+ });
+ if(serverFailure)throw serverError(serverFailure);
+ if(!ready)await new Promise(resolve=>setTimeout(resolve,150));
+}
+if(!ready)throw serverError('Il server HTTP locale non è pronto entro 30 secondi');
 browserInstance=await chromium.launch({headless:true,args:['--no-sandbox'],...(process.env.PERME_BROWSER_CHANNEL?{channel:process.env.PERME_BROWSER_CHANNEL}:{})});
 const context=await browserInstance.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2,serviceWorkers:'allow'});
 // I collaudi del sito pubblicato non sono visite di lettori.

@@ -137,7 +137,7 @@ async function browserChecks(){
    const r=await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}});
    return {violations:r.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)})),incomplete:r.incomplete.map(v=>({id:v.id,nodes:v.nodes.length}))};
   });
-  const buttons=await page.locator('main [data-copia="scheda-dolore"],main a[href^="https://www.facebook.com/PerMeGuide/"]').evaluateAll(nodes=>nodes.map(e=>({label:e.textContent.trim(),height:e.getBoundingClientRect().height})));
+  const buttons=await page.locator('main [data-copia="scheda-dolore"]:visible,main a[href^="https://www.facebook.com/PerMeGuide/"]:visible').evaluateAll(nodes=>nodes.map(e=>({label:e.textContent.trim(),height:e.getBoundingClientRect().height})));
   assert.ok(buttons.length>=2,'Copia e Facebook presenti nel contenuto');
   for(const button of buttons)assert.ok(button.height>=44,'Comando facile da toccare: '+button.label);
   report.pages.push({width,layout,a11y,buttons});save();assert.deepEqual(a11y.violations,[],'Accessibilità automatica '+width+'px');
