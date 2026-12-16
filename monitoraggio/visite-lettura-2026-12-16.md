@@ -33,4 +33,14 @@ Conservare questa lettura come riferimento datato. Confrontare gli incrementi de
 
 Riferimenti: [pannello](https://cpcpcp106-coder.github.io/Per-Me/contatori-personali/), [regole delle attività](visite-attive-2026-12-14.md), [Google: contenuti utili e soddisfazione del lettore](https://developers.google.com/search/docs/fundamentals/creating-helpful-content). Il connettore GSC Wizard ha restituito `payment_required`; nessun abbonamento attivato. Non è stato svolto un nuovo controllo autenticato di Google Search Console.
 
-Lo stato di pubblicazione e i risultati browser vanno riportati dopo la loro conferma.
+## Pubblicazione della homepage confermata
+
+[PR 100](https://github.com/cpcpcp106-coder/Per-Me/pull/100) integrata nel commit `ac6e02be242f48632c943ef6864406f65971acd4`. Tutte le 24 esecuzioni dei workflow sul candidato sono riuscite: comprendono i collaudi strumenti avviati sia dal push sia dalla pull request. Confermati i controlli della homepage a 320/390 px e testo raddoppiato, ricerca e percorsi, contatori isolati, accessibilità automatica e lettura offline. Non è una certificazione dell'accessibilità o una prova fisica Samsung.
+
+La prima esecuzione Pages è stata sostituita da quella sul commit automatico delle evidenze `ef935efe9b278962fedad0bac38edf03bd4944e7`: [pubblicazione riuscita](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/49739728284). La homepage HTTP 200 è identica byte per byte al file collaudato, 54.962 byte, SHA256 `e54e741a19c2ea236660d16a5526907364ab4cb9f5013b44fbf619b49473481f`. Verificati anche nel browser l'ordine dei blocchi, i nuovi pulsanti e l'apertura della guida sulle lettere. Nessuna crescita delle visite viene dedotta dai collaudi.
+
+## Disallineamento del generatore delle ricette
+
+Il successivo controllo nutrizionale eseguito soltanto su main ha segnalato un indice non sincronizzato. Riprodotto lo stesso errore nel checkout precedente all'intervento: il generatore avrebbe tolto il collegamento al menù 21–27 dicembre e descritto il 14–20 dicembre come settimana futura. Non è un errore nei valori nutrizionali e non è introdotto dalla homepage.
+
+La [correzione dedicata, PR 101](https://github.com/cpcpcp106-coder/Per-Me/pull/101), allinea il solo template del generatore all'indice già pubblicato. La generazione di 28 ricette in sette pagine, il controllo dei nutrienti, la sintassi JavaScript e il controllo del diff passano localmente. La pagina pubblica e i valori rimangono identici. Correzione integrata nel commit `c1a74756da32100a21dea07c69cfac8109c93897`, dopo le cinque esecuzioni dei workflow riuscite sul candidato. Anche il [controllo nutrizionale successivo su main](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/49740592765) è riuscito. Il problema aggiuntivo è risolto; la correzione riguarda il generatore e conserva l’indice pubblico esistente.
