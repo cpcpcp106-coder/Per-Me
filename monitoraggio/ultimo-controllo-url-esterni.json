@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-16T08:39:06.215348+00:00",
+  "date_utc": "2026-12-16T09:07:23.888564+00:00",
   "scope": {
-    "pages": 231,
-    "unique_external_urls": 1360,
-    "occurrences": 4146
+    "pages": 232,
+    "unique_external_urls": 1416,
+    "occurrences": 4210
   },
   "counts": {
-    "raggiungibile": 1169,
+    "raggiungibile": 1202,
     "non_verificato_trasporto": 46,
-    "bloccato_o_riservato": 142,
-    "errore_http": 3
+    "bloccato_o_riservato": 163,
+    "errore_http": 5
   },
   "results": [
     {
@@ -87,6 +87,14 @@
       ]
     },
     {
+      "url": "https://acamh.onlinelibrary.wiley.com/doi/10.1111/camh.70118",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
       "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
       "status": "raggiungibile",
       "http": 200,
@@ -160,12 +168,30 @@
       ]
     },
     {
+      "url": "https://arxiv.org/html/2503.17473v2",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://arxiv.org/html/2503.17473v2",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
       "url": "https://asp.gov.al/wp-content/uploads/2025/11/Ligj-PER-TE-HUAJT-2021-06-24-79-perditesuar-2025-PDF.pdf",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://asp.gov.al/wp-content/uploads/2025/11/Ligj-PER-TE-HUAJT-2021-06-24-79-perditesuar-2025-PDF.pdf",
       "pages": [
         "pensionati-estero-mete.html"
+      ]
+    },
+    {
+      "url": "https://assets.pubpub.org/v4fk4vax/21646154347755.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://assets.pubpub.org/v4fk4vax/21646154347755.pdf",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -410,6 +436,15 @@
       "final_url": "https://bda.ieo.it/?page_id=102",
       "pages": [
         "dieta-guida-04-porzioni-pesi-crudo-cotto-tabelle-crea.html"
+      ]
+    },
+    {
+      "url": "https://biblio.ugent.be/publication/01K9PY06DPNVP5PZXXRA6JBHA6",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://biblio.ugent.be/publication/01K9PY06DPNVP5PZXXRA6JBHA6",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -658,6 +693,24 @@
         "cultura-museo-gratis-accessibilita.html",
         "relazioni-cultura-tempo-libero.html",
         "relazioni-cultura-tempo-libero.html"
+      ]
+    },
+    {
+      "url": "https://culture-emotion-lab.stanford.edu/sites/culture_emotion_lab/files/media/file/science.adu5584.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://culture-emotion-lab.stanford.edu/sites/culture_emotion_lab/files/media/file/science.adu5584.pdf",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://cyberpsychology.eu/article/view/38321",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cyberpsychology.eu/article/view/38321",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -972,6 +1025,14 @@
         "salute-guida-03-dopo-infarto-stent-bypass-riabilitazione.html",
         "salute-guida-04-esami-cardiologici-ecg-eco-holter.html",
         "salute-guida-04-esami-cardiologici-ecg-eco-holter.html"
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1093/scan/nsw154",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -1806,6 +1867,22 @@
       "final_url": "https://faq.whatsapp.com/573786218075805",
       "pages": [
         "truffe-whatsapp-prestito-urgente.html"
+      ]
+    },
+    {
+      "url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -2749,6 +2826,7 @@
         "dieta-ricette-ricotta.html",
         "dieta-ricette-uova-carne-bianca.html",
         "digitale-documenti-telefono-pdf-allegati.html",
+        "digitale-emozioni-messaggi-social.html",
         "digitale-io-pagopa-avvisi-ricevute.html",
         "digitale-quotidiano.html",
         "digitale-sicurezza-messaggi-accessi.html",
@@ -2896,6 +2974,22 @@
       ]
     },
     {
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2821176",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2834349",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
       "url": "https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digital-competence-framework-digcomp/digcomp-30_en",
       "status": "raggiungibile",
       "http": 200,
@@ -2907,6 +3001,89 @@
         "tutor-ai-riassumere-confrontare.html",
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html"
+      ]
+    },
+    {
+      "url": "https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2025.2022",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2025.2022",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0272416",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0272416",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0297379",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0297379",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/00936502211038196",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/09567976261427747",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/0963721414550708",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/0963721420920592",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/17540739231198636",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/17540739261459807",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/20501579251353639",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -2974,6 +3151,24 @@
       ]
     },
     {
+      "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=f7c75ae2-e6d3-4774-af57-9b1a0f6671a8",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=782da1fc-5f99-4876-94e8-421af0a2c867",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
       "url": "https://louisvillewaterhelp.zendesk.com/hc/en-us/articles/10319989459860-How-do-I-turn-off-the-water-in-my-home-if-I-have-a-major-leak",
       "status": "bloccato_o_riservato",
       "http": 403,
@@ -3022,7 +3217,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1562148858:1797410281059654",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S36979247:1797411982537927",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3089,6 +3284,22 @@
       "pages": [
         "diabete-guida-12-neuropatie-periferiche-piede-sensibilita.html",
         "diabete-guida-12-neuropatie-periferiche-piede-sensibilita.html"
+      ]
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jad.70237",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jcc4.12162",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -3241,6 +3452,15 @@
       "pages": [
         "diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html",
         "diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834938/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834938/",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -3465,6 +3685,15 @@
       ]
     },
     {
+      "url": "https://psybeh.tjnu.edu.cn/CN/10.12139/j.1672-0628.2023.03.011",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://psybeh.tjnu.edu.cn/CN/10.12139/j.1672-0628.2023.03.011",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
       "url": "https://pubmed.ncbi.nlm.nih.gov/16843159/",
       "status": "raggiungibile",
       "http": 203,
@@ -3503,6 +3732,15 @@
       ]
     },
     {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37811912/",
+      "status": "raggiungibile",
+      "http": 203,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/37811912/",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
       "url": "https://pubmed.ncbi.nlm.nih.gov/38585386/",
       "status": "raggiungibile",
       "http": 203,
@@ -3510,6 +3748,24 @@
       "pages": [
         "diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html",
         "diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38635162/",
+      "status": "raggiungibile",
+      "http": 203,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/38635162/",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38854853/",
+      "status": "raggiungibile",
+      "http": 203,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/38854853/",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -3522,6 +3778,15 @@
         "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html",
         "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html",
         "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39435262/",
+      "status": "raggiungibile",
+      "http": 203,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/39435262/",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -3626,11 +3891,29 @@
       ]
     },
     {
+      "url": "https://r-libre.teluq.ca/1204/1/rfsic-2928.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://r-libre.teluq.ca/1204/1/rfsic-2928.pdf",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
       "url": "https://refertionline.sanita.fvg.it/SERVIZIFVG_RefertiOnLine/cercaRichiesta",
       "status": "non_verificato_trasporto",
       "error": "<urlopen error timed out>",
       "pages": [
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html"
+      ]
+    },
+    {
+      "url": "https://revista.methaodos.org/index.php/methaodos/es/article/view/955",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://revista.methaodos.org/index.php/methaodos/es/article/view/955",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -3667,6 +3950,15 @@
       "final_url": "https://sapermangiare.an.crea.gov.it/483/linee-guida.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
+      ]
+    },
+    {
+      "url": "https://selfdeterminationtheory.org/wp-content/uploads/2014/04/2013_PrzybylskiMurayamaDeHaanGladwell_CIHB.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://selfdeterminationtheory.org/wp-content/uploads/2014/04/2013_PrzybylskiMurayamaDeHaanGladwell_CIHB.pdf",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -4402,6 +4694,7 @@
         "dieta-ricette-ricotta.html",
         "dieta-ricette-uova-carne-bianca.html",
         "digitale-documenti-telefono-pdf-allegati.html",
+        "digitale-emozioni-messaggi-social.html",
         "digitale-io-pagopa-avvisi-ricevute.html",
         "digitale-quotidiano.html",
         "digitale-sicurezza-messaggi-accessi.html",
@@ -4530,6 +4823,15 @@
       ]
     },
     {
+      "url": "https://www.20minutes.fr/high-tech/2014171-20170215-hyper-connectes-plus-vraie-vie-laquelle-revenir",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.20minutes.fr/high-tech/2014171-20170215-hyper-connectes-plus-vraie-vie-laquelle-revenir",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
       "url": "https://www.aad.org/public/diseases/a-z/acanthosis-nigricans-treatment",
       "status": "raggiungibile",
       "http": 200,
@@ -4637,9 +4939,8 @@
     },
     {
       "url": "https://www.ada.org/resources/ada-library/oral-health-topics/oral-anticoagulant-and-antiplatelet-medications-and-dental-procedures",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.ada.org/resources/ada-library/oral-health-topics/oral-anticoagulant-and-antiplatelet-medications-and-dental-procedures",
+      "status": "errore_http",
+      "http": 502,
       "pages": [
         "diabete-guida-17-bocca-denti-gengive-parodontite.html",
         "diabete-guida-17-bocca-denti-gengive-parodontite.html"
@@ -4647,11 +4948,19 @@
     },
     {
       "url": "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays-radiographs",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays-radiographs",
+      "status": "errore_http",
+      "http": 502,
       "pages": [
         "diabete-guida-17-bocca-denti-gengive-parodontite.html"
+      ]
+    },
+    {
+      "url": "https://www.aeaweb.org/articles?id=10.1257/pol.20240806",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aeaweb.org/articles?id=10.1257/pol.20240806",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -6661,6 +6970,15 @@
       ]
     },
     {
+      "url": "https://www.benjamins.com/catalog/ip.00129.dai",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.benjamins.com/catalog/ip.00129.dai",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
       "url": "https://www.bennet.com/Categories/DISPENSA/PESCE-E-CARNE-IN-SCATOLA/SGOMBRI-E-SALMONE-IN-SCATOLA/FIL-SGOMBRO-NAT-DELIC-/p/P_2371508",
       "status": "raggiungibile",
       "http": 200,
@@ -7308,7 +7626,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=6bb027c5-0cd1-4f99-8203-8a05e6583c33&ssb=57985224866&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=7ed24968-ch6v-4906-852f-5b08d446f6bc&ssk=botmanager_support@radware.com&ssm=53337626726147586104537985879996&ssn=a874a970c1d52728a9cc2ae00b0d3f189ed13ba761cf-ab84-4fb1-a38f67&sso=9483a68d-5b99aef49786f8d5b7dd3f0b0ed308887a8c8f15d90dfdcc&ssp=94007255071797477268179743958314706&ssq=69327161033429410965910334632534225488139&ssr=NDAuODAuMjEyLjEzOA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMzBmZDRkMWItMzEzMy00NzZjLWI3ZDUtNWI0YTkyNjU5Y2IzMS0xNzk3NDEwMzM0MjE5MC0wMTJkMmFhZmE2ZmE3ZjdmMDI1MTAiLCJfX3V6bWYiOiI3ZjkwMDAzYmE3NjFjZi1hYjg0LTRmYjEtYTY4ZC01Yjk5YWVmNDk3ODYxLTE3OTc0MTAzMzQyMTkwLTAwNTJiZWIwNTZhZDE0YzVlZmIxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=91b83a00-e430-41cb-9bcc-0da4ca361cb6&ssb=52954296526&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=5cf865a7-ch6v-43e1-8ad7-112d1b34e961&ssk=botmanager_support@radware.com&ssm=63232037571852294103011165525267&ssn=f15b21a7e2ee03399451ccd63bf80c301ac88b20e75b-b0f9-4b34-b6124d&sso=ce8837fb-b665803ce185e8e75c55397a4c07f3bac9025ea1468636d8&ssp=14887476831797482447179743919745426&ssq=18440191203197102109212031480410403602827&ssr=MTcyLjIwNi4yMy41OA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA4YjIwZTc1Yi1iMGY5LTRiMzQtYjdmYi1iNjY1ODAzY2UxODUxLTE3OTc0MTIwMzE3NDEwLTAwNWNjZjdmODliOTkwMGU5YWIxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMDNhNzViNDJlLWFjN2QtNDU1My05MTA2LTA1NjA0ZTFlZDU4YTEtMTc5NzQxMjAzMTc0MTAtMDEyMjI4ZjFjN2I3N2M4MDFkZTEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -7886,7 +8204,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=d81c80cd-843b-4d69-a749-a590ca480b19&ssb=51371273330&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=46119a1f-dcxq-47db-bc72-fa94ee5b5908&ssk=botmanager_support@radware.com&ssm=03587095091630561106678388247906&ssn=7e9d000730eb24551c4b0a0ca813440cac902bed76d8-d4f7-4e2b-8cf256&sso=ddb68f76-f4c8d4bfa6a7b412bfd1e785e3b15e9fab816569faec6291&ssp=45324698721797423396179749175576193&ssq=58517681030579286761510305214995820650807&ssr=NDAuODAuMjEyLjEzOA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDBkMTZjN2U0YS1mOGEyLTQzOTEtOThlZi0xZDlhMjg1MGJjZjQxLTE3OTc0MTAzMDU2NTMwLTAxMmIwMjA1MWU1MzRiMzVmZWIxMCIsIl9fdXptZiI6IjdmOTAwMDJiZWQ3NmQ4LWQ0ZjctNGUyYi04Zjc2LWY0YzhkNGJmYTZhNzEtMTc5NzQxMDMwNTY1MzAtMDA1ZGVkN2FhNTkxNjIwNDBhMTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=5b8230de-46d1-4c4d-9118-13b4a516188e&ssb=13840217577&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=b9171141-dcxq-4e08-9504-0a4f4906bd9c&ssk=botmanager_support@radware.com&ssm=70552567539453896103815410082455&ssn=ed1e5ed8b2bc355dbb770c806b31207905558fd55615-0c91-4204-a549c9&sso=5c12eb67-5e138312f3ed3bfe3e0cf5d33c0b4c3662dc7c2771cf088c&ssp=26099490661797457426179749596199734&ssq=78474191200807363314712008544794896404631&ssr=MTcyLjIwNi4yMy41OA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMWI4MTdlMzktMjY4ZS00NjEyLWFiMWMtZGVhNWFjNTNhZDM2MS0xNzk3NDEyMDA4NDkxMC0wMTIzNWZkOWQ2N2ZiMmQ0NzU0MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDhmZDU1NjE1LTBjOTEtNDIwNC1hYjY3LTVlMTM4MzEyZjNlZDEtMTc5NzQxMjAwODQ5MTAtMDA1YTYxMzU3OWZiOWY1YjkyNzEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8152,6 +8470,9 @@
         "digitale-documenti-telefono-pdf-allegati.html",
         "digitale-documenti-telefono-pdf-allegati.html",
         "digitale-documenti-telefono-pdf-allegati.html",
+        "digitale-emozioni-messaggi-social.html",
+        "digitale-emozioni-messaggi-social.html",
+        "digitale-emozioni-messaggi-social.html",
         "digitale-io-pagopa-avvisi-ricevute.html",
         "digitale-io-pagopa-avvisi-ricevute.html",
         "digitale-io-pagopa-avvisi-ricevute.html",
@@ -8553,6 +8874,24 @@
         "ricetta-frittata-zucca-spinaci-pane-integrale.html",
         "ricetta-merluzzo-patate-finocchio-limone.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html"
+      ]
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.840845/full",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.840845/full",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1548504/full",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1548504/full",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -9032,6 +9371,24 @@
       "final_url": "https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker#rice",
       "pages": [
         "ricetta-insalata-borlotti-riso-integrale-pomodori.html"
+      ]
+    },
+    {
+      "url": "https://www.hachettebookgroup.com/titles/pamela-pavliscak/all-the-feels/9781643753966/?lens=algonquin-books",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.hachettebookgroup.com/titles/pamela-pavliscak/all-the-feels/9781643753966/?lens=algonquin-books",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://www.hbs.edu/ris/Publication%20Files/AI%20Companions%20Reduce%20Loneliness%2011.7.2025_57451c02-8047-4e0d-abfc-55841f64166d.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.hbs.edu/ris/Publication%20Files/AI%20Companions%20Reduce%20Loneliness%2011.7.2025_57451c02-8047-4e0d-abfc-55841f64166d.pdf",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -11167,6 +11524,7 @@
         "dieta-ricette-ricotta.html",
         "dieta-ricette-uova-carne-bianca.html",
         "digitale-documenti-telefono-pdf-allegati.html",
+        "digitale-emozioni-messaggi-social.html",
         "digitale-io-pagopa-avvisi-ricevute.html",
         "digitale-quotidiano.html",
         "digitale-sicurezza-messaggi-accessi.html",
@@ -11458,6 +11816,15 @@
       ]
     },
     {
+      "url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
       "url": "https://www.kidney.org/kidney-failure-risk-factor-urine-albumin-creatinine-ratio-uacr",
       "status": "raggiungibile",
       "http": 200,
@@ -11592,6 +11959,15 @@
       "final_url": "https://www.kingarthurbaking.com/recipes/whole-wheat-sourdough-bread-recipe",
       "pages": [
         "pane-500g-friggitrice-8-litri.html"
+      ]
+    },
+    {
+      "url": "https://www.kostakos.org/papers/chi22c.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.kostakos.org/papers/chi22c.pdf",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -11946,6 +12322,42 @@
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html"
+      ]
+    },
+    {
+      "url": "https://www.mynewsdesk.com/uk/oxford-university-press/pressreleases/oxford-word-of-the-year-2022-is-goblin-mode-3226414",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mynewsdesk.com/uk/oxford-university-press/pressreleases/oxford-word-of-the-year-2022-is-goblin-mode-3226414",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s41591-024-02864-4",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=08de58a3-e99b-486b-bda4-520eb25faf10",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-025-90984-3",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=79fcdaef-7097-446e-ac2d-0e6d94dfa45c",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-026-40371-3",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=3c8cde36-f0b3-49e9-ad5f-059537134e46",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -12922,6 +13334,15 @@
       ]
     },
     {
+      "url": "https://www.pamelapavliscak.com/book",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.pamelapavliscak.com/book",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
       "url": "https://www.parlamento.it/parlam/leggi/00328l.htm",
       "status": "raggiungibile",
       "http": 200,
@@ -13378,6 +13799,22 @@
       ]
     },
     {
+      "url": "https://www.pnas.org/doi/10.1073/pnas.1618923114",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://www.pnas.org/doi/pdf/10.1073/pnas.1320040111",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
       "url": "https://www.poste.it/assistenza/faq-poste-id",
       "status": "raggiungibile",
       "http": 200,
@@ -13422,6 +13859,15 @@
       "final_url": "https://www.pra.gov.ph/srrvisa/",
       "pages": [
         "pensionati-estero-mete.html"
+      ]
+    },
+    {
+      "url": "https://www.pratt.edu/prattfolio/stories/emotionally-online-pamela-pavliscak-on-the-future-of-feelings/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.pratt.edu/prattfolio/stories/emotionally-online-pamela-pavliscak-on-the-future-of-feelings/",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -14098,7 +14544,8 @@
       "final_url": "https://www.salute.gov.it/new/it/tema/salute-mentale/la-rete-dei-servizi-la-salute-mentale/",
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
-        "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
+        "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -14200,6 +14647,38 @@
       "pages": [
         "pensionati-estero-mete.html",
         "pensionati-estero-mete.html"
+      ]
+    },
+    {
+      "url": "https://www.science.org/doi/10.1126/sciadv.abe5641",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://www.science.org/doi/10.1126/science.abp9364",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S073658532400090X",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0001691826010462",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
@@ -14675,6 +15154,7 @@
         "dieta-ricette-ricotta.html",
         "dieta-ricette-uova-carne-bianca.html",
         "digitale-documenti-telefono-pdf-allegati.html",
+        "digitale-emozioni-messaggi-social.html",
         "digitale-io-pagopa-avvisi-ricevute.html",
         "digitale-quotidiano.html",
         "digitale-sicurezza-messaggi-accessi.html",
@@ -14845,6 +15325,15 @@
       "pages": [
         "fisco-semplice.html",
         "scadenze-del-mese.html"
+      ]
+    },
+    {
+      "url": "https://youthrex.com/wp-content/uploads/2026/04/Is-a-random-human-peer-better-than-a-highly-supportive-chatbot-in-reducing-loneliness-over-time.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://youthrex.com/wp-content/uploads/2026/04/Is-a-random-human-peer-better-than-a-highly-supportive-chatbot-in-reducing-loneliness-over-time.pdf",
+      "pages": [
+        "digitale-emozioni-messaggi-social.html"
       ]
     }
   ],
