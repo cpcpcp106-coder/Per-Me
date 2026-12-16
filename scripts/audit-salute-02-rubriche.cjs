@@ -128,7 +128,11 @@ assert.ok(med.includes('non era un esperimento sulla dieta mediterranea'),'Limit
 assert.ok(med.includes('10.1016/S0140-6736(19)30041-8'),'DOI Lancet mancante');
 assert.ok(med.includes('10.1056/NEJMoa1800389'),'Trial PREDIMED non distinto');
 const onlineRubrics=appPage.match(/<nav aria-label="Rubriche del sito Per Me">[\s\S]*?<\/nav>/)?.[0]||'';
-assert.equal((home.match(/<article class="card">/g)||[]).length,(onlineRubrics.match(/<li>/g)||[]).length,'Home e app devono presentare lo stesso numero di rubriche');
+// La rubrica su violenza di genere resta online, senza salvataggio automatico.
+const onlineOnly=(home.match(/<article class="card" data-online-only="donne-che-fanno-rete">/g)||[]).length;
+assert.equal(onlineOnly,1,'Rubrica sensibile dichiarata esplicitamente come solo online');
+assert.ok(!onlineRubrics.includes('donne-che-fanno-rete.html'),'Non aggiungere la rubrica sensibile ai salvataggi automatici');
+assert.equal((home.match(/<article class="card"[^>]*>/g)||[]).length,(onlineRubrics.match(/<li>/g)||[]).length+onlineOnly,'Home e app devono avere le stesse rubriche, salvo la sola rubrica sensibile online');
 for(const file of [guide,diabetes,diet])assert.ok(home.includes(file)||hub.includes(file),'Non raggiungibile dalla home/rubrica: '+file);
 for(const [file,label] of [[diabetes,'Diabete tipo 2'],[diet,'Dieta mediterranea scientifica']]){
  assert.ok(catalogo.includes("['"+file+"', '"+label+"']"),'Rubrica non aggiunta alla PWA: '+file);
@@ -139,3 +143,4 @@ assert.ok(versionInApp&&versionInWorker&&versionInApp===versionInWorker,'Version
 new vm.Script(pwa,{filename:'app/main.js'});
 console.log('PASS Guida 02 e rubriche Diabete e Dieta: fonti, foto, SEO, Lancet, sicurezza, PWA.');
 console.log('LIMITI: controllo statico, non un collaudo clinico o Android fisico.');
+
