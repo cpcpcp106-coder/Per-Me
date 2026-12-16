@@ -99,7 +99,7 @@ async function browserChecks(){
  const {chromium}=require('playwright'),axe=require('axe-core');
  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
  const origin='http://127.0.0.1:'+server.address().port,base=origin+'/Per-Me/';
- browser=await chromium.launch({headless:true,args:['--no-sandbox']});
+ browser=await chromium.launch({headless:true,args:['--no-sandbox'],...(process.env.PERME_BROWSER_CHANNEL?{channel:process.env.PERME_BROWSER_CHANNEL}:{})});
  const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'});
  await blockExternal(context,origin);
  await context.grantPermissions(['clipboard-read','clipboard-write'],{origin});

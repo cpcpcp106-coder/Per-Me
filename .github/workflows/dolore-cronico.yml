@@ -50,7 +50,12 @@ jobs:
       - name: Prepara Chromium e axe
         run: |
           npm install --no-save playwright@1.56.1 axe-core
-          npx playwright install --with-deps chromium
+          if command -v google-chrome >/dev/null 2>&1; then
+            echo "PERME_BROWSER_CHANNEL=chrome" >> "$GITHUB_ENV"
+            google-chrome --version
+          else
+            npx playwright install chromium
+          fi
       - name: Foto, accessibilità, copia scheda e lettura senza rete
         run: node scripts/collaudo-dolore-cronico.cjs
       - name: Regressione lettore e sincronizzazione

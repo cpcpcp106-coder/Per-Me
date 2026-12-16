@@ -25,3 +25,9 @@ Prima dell'invio alla verifica browser sono passati struttura/link locali, compo
 Il collaudo browser mirato è eseguito dal workflow `Per Me - Verifica dolore cronico`: Chromium a 320/390 px e caratteri raddoppiati, axe, caricamento della fotografia, copia effettiva e ripiego, sincronizzazione completa dell'app, chiusura e riapertura senza rete, modello/fonti/sezioni conservati e navigazione verso la guida sulle neuropatie. Le richieste esterne e gli invii sono bloccati nella copia di prova.
 
 Il risultato browser effettivo è nell'artifact `dolore-cronico-<run_id>` del relativo workflow: il rapporto locale `PASS_STATIC` non è una prova browser e non viene pubblicato come tale. I controlli automatici non certificano un Samsung fisico, TalkBack o l'appropriatezza clinica individuale. Le copie offline conservano testi e collegamenti; le fonti esterne richiedono rete per essere aperte.
+
+## Verifica delle destinazioni e preparazione del browser
+
+La vecchia URL del PDF ASUFC sotto `ASUIUD/asuiud-santamaria` restituiva HTTP 500. Il collegamento è stato corretto con la destinazione effettivamente pubblicata nella pagina ufficiale del servizio, sotto `dir_sanitaria/guide_servizi_ASUFC/dip_area_emergenza_smm`: nuovo PDF verificato HTTP 200 e firma PDF valida. IASP ha risposto 403 alla verifica HTTP automatica ma i contenuti sono stati letti dallo strumento di ricerca; non è stato classificato come collegamento morto. Il Ministero applica un controllo di accesso automatico: sono disponibili anche i riferimenti dei servizi territoriali.
+
+Il primo tentativo del collaudo dedicato si è interrotto prima dei test per HTTP 403 del repository Microsoft durante l’installazione delle dipendenze del browser. Il workflow utilizza ora Chrome già presente nel runner quando disponibile, con Chromium scaricato come alternativa. Le verifiche browser rimangono obbligatorie e complete.
