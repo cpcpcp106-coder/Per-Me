@@ -11,7 +11,7 @@ function save(){fs.mkdirSync('monitoraggio',{recursive:true});fs.writeFileSync(o
 let server,browserInstance;
 async function axeTest(page,label){
 try{await page.addScriptTag({content:axe.source});let r=await page.evaluate(async()=>window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));
-report.axe.push({page:label,violations:r.violations.map(x=>({id:x.id,impact:x.impact,description:x.description,help:x.help,affected:x.nodes.map(n=>n.target).slice(0,10),total:x.nodes.length})),passes:r.passes.length,incomplete:r.incomplete.length});}
+report.axe.push({page:label,violations:r.violations.map(x=>({id:x.id,impact:x.impact,description:x.description,help:x.help,affected:x.nodes.map(n=>n.target).slice(0,10),total:x.nodes.length})),passes:r.passes.length,incomplete:r.incomplete.length,incompleteDetails:r.incomplete.map(x=>({id:x.id,impact:x.impact,description:x.description,help:x.help,helpUrl:x.helpUrl,nodes:x.nodes.map(n=>({target:n.target,failureSummary:n.failureSummary,any:n.any.map(c=>({id:c.id,message:c.message})),all:n.all.map(c=>({id:c.id,message:c.message})),none:n.none.map(c=>({id:c.id,message:c.message}))}))}))});}
 catch(e){report.axe.push({page:label,error:String(e).slice(0,300)})}}
 async function homeSearchTest(context){
  const page=await context.newPage();
