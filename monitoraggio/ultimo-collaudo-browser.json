@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-16T07:06:30.324Z",
+  "checked_at_utc": "2026-12-16T07:38:43.356Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 220,
+        "count": 221,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 220,
+        "checked": 221,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 220,
+        "checked": 221,
         "failed": [],
         "errors": []
       }
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "207 pagine salvate per la lettura offline · controllo online 16 dic, 07:08.",
+        "status": "208 pagine salvate per la lettura offline · controllo online 16 dic, 07:40.",
         "stored": {
-          "guides": 207,
-          "updated": "2026-12-16T07:08:00.499Z",
-          "bytes": 3804609,
+          "guides": 208,
+          "updated": "2026-12-16T07:40:06.687Z",
+          "bytes": 3830868,
           "includesNew09": true
         }
       }
@@ -177,7 +177,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 207
+        "count": 208
       }
     },
     {
@@ -1651,6 +1651,12 @@
       "page": "salute-guida-08-patente-malattie-croniche-certificati.html",
       "violations": [],
       "passes": 26,
+      "incomplete": 2
+    },
+    {
+      "page": "salute-guida-09-dolore-cronico-terapia.html",
+      "violations": [],
+      "passes": 28,
       "incomplete": 2
     },
     {

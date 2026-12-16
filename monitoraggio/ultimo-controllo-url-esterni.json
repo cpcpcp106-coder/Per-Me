@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-16T07:10:50.939355+00:00",
+  "date_utc": "2026-12-16T07:42:56.747639+00:00",
   "scope": {
-    "pages": 230,
-    "unique_external_urls": 1342,
-    "occurrences": 4121
+    "pages": 231,
+    "unique_external_urls": 1360,
+    "occurrences": 4146
   },
   "counts": {
-    "raggiungibile": 1153,
+    "raggiungibile": 1169,
+    "non_verificato_trasporto": 46,
     "bloccato_o_riservato": 142,
-    "non_verificato_trasporto": 44,
     "errore_http": 3
   },
   "results": [
@@ -314,6 +314,14 @@
       ]
     },
     {
+      "url": "https://asufc.sanita.fvg.it/export/sites/asufc/it/strutture/dir_sanitaria/guide_servizi_ASUFC/dip_area_emergenza_smm/ud-terapia-antalgica-anestesia-day-surgery/2023_GS_terapia-dolore.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
+      ]
+    },
+    {
       "url": "https://asufc.sanita.fvg.it/it/schede/ticket.html",
       "status": "non_verificato_trasporto",
       "error": "<urlopen error timed out>",
@@ -363,6 +371,14 @@
       ]
     },
     {
+      "url": "https://asufc.sanita.fvg.it/it/strutture/dir_sanitaria/dip_assistenza_ospedaliera/dip_anestesia-rianimazione/ud-terapia-antalgica-anestesia-day-surgery/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
+      ]
+    },
+    {
       "url": "https://asufc.sanita.fvg.it/it/strutture/dir_sanitaria/dip_assistenza_territoriale/distretto_cividale/servizi_amministrativi_cividale/cup_cividale/",
       "status": "non_verificato_trasporto",
       "error": "<urlopen error timed out>",
@@ -376,6 +392,14 @@
       "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-04-esenzioni-ticket-fvg.html"
+      ]
+    },
+    {
+      "url": "https://asugi.sanita.fvg.it/it/schede/s_dao/go_dao_cardio_dolore_toracico.html",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
       ]
     },
     {
@@ -1899,8 +1923,9 @@
     },
     {
       "url": "https://github.com/cpcpcp106-coder/Per-Me/commits/main/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://github.com/cpcpcp106-coder/Per-Me/commits/main/",
       "pages": [
         "metodo.html"
       ]
@@ -2799,6 +2824,7 @@
         "salute-guida-06-dimissione-ospedale-ritorno-casa.html",
         "salute-guida-07-cup-prenotazioni-liste-attesa.html",
         "salute-guida-08-patente-malattie-croniche-certificati.html",
+        "salute-guida-09-dolore-cronico-terapia.html",
         "scadenze-del-mese.html",
         "soldi-lavoro.html",
         "spendere-meno-vivere-meglio.html",
@@ -2995,7 +3021,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1557742012:1797404999561047",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S757288605:1797406919032551",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -4452,6 +4478,7 @@
         "salute-guida-06-dimissione-ospedale-ritorno-casa.html",
         "salute-guida-07-cup-prenotazioni-liste-attesa.html",
         "salute-guida-08-patente-malattie-croniche-certificati.html",
+        "salute-guida-09-dolore-cronico-terapia.html",
         "scadenze-del-mese.html",
         "soldi-lavoro.html",
         "spendere-meno-vivere-meglio.html",
@@ -5417,6 +5444,15 @@
         "diabete-guida-06-scompenso-miocardio-aritmie.html",
         "diabete-guida-06-scompenso-miocardio-aritmie.html",
         "diabete-guida-07-ictus-tia-prevenzione.html"
+      ]
+    },
+    {
+      "url": "https://www.aifa.gov.it/nota-66",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/nota-66",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
       ]
     },
     {
@@ -6458,6 +6494,15 @@
       ]
     },
     {
+      "url": "https://www.ats-brescia.it/continuita-assistenziale-ex-guardia-medica",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ats-brescia.it/continuita-assistenziale-ex-guardia-medica",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
+      ]
+    },
+    {
       "url": "https://www.ats-pavia.it/riconciliazione-della-terapia-farmacologica-cosa-e-importante-sapere",
       "status": "raggiungibile",
       "http": 200,
@@ -7243,7 +7288,7 @@
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=f7c3441b-cdbf-4928-b9ac-01de260d6796&ssb=25065294259&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=e5cc78eb-ch6v-400f-b9d3-780cd2889632&ssk=botmanager_support@radware.com&ssm=50486290040153117108516543455443&ssn=bece4e795094603206add22d828257d42778619b94fe-ccdc-40e2-9fa1eb&sso=43616572-65fab4d434af5019cc7626f3e86ff66bd00041d23b4286e7&ssp=29725642851797405749179744881148862&ssq=53867820503528567783805035429060646042819&ssr=MTcyLjE3Mi4yMzguMTIx&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDYxOWI5NGZlLWNjZGMtNDBlMi05NTcyLTY1ZmFiNGQ0MzRhZjEtMTc5NzQwNTAzNTUyMTAtMDA1YjY4YjE3MGIxYWI4OWUyZTEwIiwidXpteCI6IjdmYzAwMGY1YjBmNTBhLWZlYWEtNGExNy1iM2Y3LWExOTI5MjJmNDIzMTEtMTc5NzQwNTAzNTUyMTAtMDEyNGJjMzkyNTc3ZTc0YTE3NDEwIn0=",
+      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -7262,7 +7307,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=2ca9ea7a-ab15-4e3b-a1a0-d3c3a03839ac&ssb=76779285075&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=c2209bc7-ch6v-4356-8b8d-b77a9cca5a80&ssk=botmanager_support@radware.com&ssm=32340455771359401103673065481835&ssn=b03d1d4b30bf05b34c81ce4964911aeb3777ff3882fd-5418-4fa8-a9b342&sso=c9cce0bf-9f36ffef82895b0d821088505f9bb25b497475a353e4a6e5&ssp=73295935481797489224179748043094235&ssq=36030210503834809974705038046033625555106&ssr=MTcyLjE3Mi4yMzguMTIx&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMGZmMzg4MmZkLTU0MTgtNGZhOC1hMGJmLTlmMzZmZmVmODI4OTEtMTc5NzQwNTAzODQ1NDAtMDA1NzNkZTgxZDIwYzdmMGQ1YzEwIiwidXpteCI6IjdmYzAwMDZhMTMwMWIwLWZjM2EtNGY0Ni1iNWJiLWI4OTc3YTcwOWFmNDEtMTc5NzQwNTAzODQ1NDAtMDEyYTA1NDM0N2NkYjYxMWI1MTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=7b7be8a5-2d07-437a-a3bd-adebff4442ad&ssb=58534205389&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=d1387d04-ch6v-41d0-9c36-ecf85f4d402f&ssk=botmanager_support@radware.com&ssm=08870844696665084103525248582707&ssn=420193cd7a70d3afdb8b2e71a42d8f6e840ce1c1bc8d-7180-4d14-a8e689&sso=d921a637-9d5b7ef159b7c66fd8d43be2e754b419c23315c3939101ad&ssp=28676857391797490151179742934593877&ssq=10786000696277877686706962777371438561937&ssr=MjAuMTg2LjExOS4yMA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMGUxYzFiYzhkLTcxODAtNGQxNC1hNjM3LTlkNWI3ZWYxNTliNzEtMTc5NzQwNjk2Mjc2NTAtMDA1ODAxZjE0YTBjZTk5NGM4NzEwIiwidXpteCI6IjdmYzAwMDM1YzQzYjM0LWM5NGYtNGUyYy05ODc4LTU0OGZhZmM4NzQxMTEtMTc5NzQwNjk2Mjc2NTAtMDEyMTQ5YjY5ODliMDMzNDE5ZDEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -7680,6 +7725,15 @@
       ]
     },
     {
+      "url": "https://www.england.nhs.uk/wp-content/uploads/2024/09/PRN00675-ii-making-decisions-to-help-you-live-well-with-chronic-primary-pain.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.england.nhs.uk/wp-content/uploads/2024/09/PRN00675-ii-making-decisions-to-help-you-live-well-with-chronic-primary-pain.pdf",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
+      ]
+    },
+    {
       "url": "https://www.epicentro.iss.it/croniche/primo-studio-ita-masld",
       "status": "raggiungibile",
       "http": 200,
@@ -7831,7 +7885,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=981c4b8c-55a6-4942-b256-536d543fecc1&ssb=28252298565&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=dd1abc7e-dcxq-4d95-9002-3ffecbeb816b&ssk=botmanager_support@radware.com&ssm=56657466588221361104239935465983&ssn=1dc91cedd141248f53a32ffb0bbb4d1e2611de5f1e9e-37a8-4fea-8de235&sso=9e871c0d-2f2e5e8ee2243035d4a2f82b0485c65813caaae64a2f8cd3&ssp=28095907201797451321179749495780797&ssq=88433800501993321932805019996523190329683&ssr=MTcyLjE3Mi4yMzguMTIx&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZDA5NjE0Y2YtZDhhNi00NWM0LWFjYmUtMmY4ZDAwNjVlMmJiMS0xNzk3NDA1MDE5Nzg5MC0wMTJmYjhiYzJhYzlkNGUyYjJhMTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGRlNWYxZTllLTM3YTgtNGZlYS04YzBkLTJmMmU1ZThlZTIyNDEtMTc5NzQwNTAxOTc4OTAtMDA1MTBlMGZjYmM0OTIyZDJlZjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=b6563f66-3297-44b3-9b02-33b7a6910ae4&ssb=34578249897&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=6b5bd66f-dcxq-489e-8b65-8a1c19c7ac2b&ssk=botmanager_support@radware.com&ssm=24019453679613153107184391170958&ssn=ee92da8b2515d57437c04c194b76c440edf04b74a78b-ba5b-40db-8a77c9&sso=58639f41-7cc4efa62e5bb9acbd70a4a5112bb959e127cd9ab1ae4759&ssp=96038824411797461375179748913365709&ssq=81870070693862857913006938096823007379529&ssr=MjAuMTg2LjExOS4yMA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZTk0NzM1YzYtZTNkOC00ZjE5LWIwMDgtZTc2NGI0NjQ0NmIyMS0xNzk3NDA2OTM4NTA1MC0wMTJkYTBmMGQ5Y2I1MTgzMTgxMTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDRiNzRhNzhiLWJhNWItNDBkYi04ZjQxLTdjYzRlZmE2MmU1YjEtMTc5NzQwNjkzODUwNTAtMDA1Yjc3N2M3N2NhMTI0NDQ4MzEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8311,6 +8365,9 @@
         "salute-guida-08-patente-malattie-croniche-certificati.html",
         "salute-guida-08-patente-malattie-croniche-certificati.html",
         "salute-guida-08-patente-malattie-croniche-certificati.html",
+        "salute-guida-09-dolore-cronico-terapia.html",
+        "salute-guida-09-dolore-cronico-terapia.html",
+        "salute-guida-09-dolore-cronico-terapia.html",
         "scadenze-del-mese.html",
         "scadenze-del-mese.html",
         "scadenze-del-mese.html",
@@ -9017,6 +9074,22 @@
       "pages": [
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html",
         "diabete-guida-26-tumori-rischio-screening-prevenzione.html"
+      ]
+    },
+    {
+      "url": "https://www.iasp-pain.org/advocacy/definitions-of-chronic-pain-syndromes/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
+      ]
+    },
+    {
+      "url": "https://www.iasp-pain.org/resources/terminology/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
       ]
     },
     {
@@ -10993,8 +11066,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -11168,6 +11242,7 @@
         "salute-guida-06-dimissione-ospedale-ritorno-casa.html",
         "salute-guida-07-cup-prenotazioni-liste-attesa.html",
         "salute-guida-08-patente-malattie-croniche-certificati.html",
+        "salute-guida-09-dolore-cronico-terapia.html",
         "scadenze-del-mese.html",
         "soldi-lavoro.html",
         "spendere-meno-vivere-meglio.html",
@@ -11883,6 +11958,24 @@
       ]
     },
     {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK569960/?report=reader",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK569960/?report=reader",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK580680/?report=reader",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK580680/?report=reader",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
+      ]
+    },
+    {
       "url": "https://www.nei.nih.gov/eye-health-information/clinical-trials/age-related-eye-disease-studies-aredsareds2/about-areds-and-areds2",
       "status": "raggiungibile",
       "http": 200,
@@ -11997,6 +12090,15 @@
       ]
     },
     {
+      "url": "https://www.nhs.uk/conditions/back-pain/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.nhs.uk/conditions/back-pain/",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
+      ]
+    },
+    {
       "url": "https://www.nhs.uk/conditions/cellulitis/",
       "status": "raggiungibile",
       "http": 200,
@@ -12033,6 +12135,24 @@
       "final_url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/",
       "pages": [
         "diabete-guida-17-bocca-denti-gengive-parodontite.html"
+      ]
+    },
+    {
+      "url": "https://www.nhs.uk/live-well/pain/how-to-get-nhs-help-for-your-pain/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.nhs.uk/live-well/pain/how-to-get-nhs-help-for-your-pain/",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
+      ]
+    },
+    {
+      "url": "https://www.nhs.uk/symptoms/chest-pain/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.nhs.uk/symptoms/chest-pain/",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
       ]
     },
     {
@@ -12528,6 +12648,15 @@
       ]
     },
     {
+      "url": "https://www.normattiva.it/eli/id/2010/03/19/010G0056/CONSOLIDATED",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.normattiva.it/eli/id/2010/03/19/010G0056/CONSOLIDATED",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
+      ]
+    },
+    {
       "url": "https://www.normattiva.it/eli/id/2012/12/29/012G0252/CONSOLIDATED",
       "status": "raggiungibile",
       "http": 200,
@@ -12799,6 +12928,15 @@
       "pages": [
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html",
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html"
+      ]
+    },
+    {
+      "url": "https://www.parlamento.it/parlam/leggi/10038l.htm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.parlamento.it/parlam/leggi/10038l.htm",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
       ]
     },
     {
@@ -13915,6 +14053,15 @@
       ]
     },
     {
+      "url": "https://www.salute.gov.it/new/it/tema/nuova-assistenza-distrettuale/numero-europeo-cure-non-urgenti-116117/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.salute.gov.it/new/it/tema/nuova-assistenza-distrettuale/numero-europeo-cure-non-urgenti-116117/",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
+      ]
+    },
+    {
       "url": "https://www.salute.gov.it/new/it/tema/prevenzione-ipovisione-e-cecita/prevenzione-e-riabilitazione-delle-malattie-dellocchio/",
       "status": "raggiungibile",
       "http": 200,
@@ -14123,6 +14270,15 @@
       ]
     },
     {
+      "url": "https://www.statoregioni.it/it/conferenza-stato-regioni/sedute-2020/seduta-del-27072020/atti/repertorio-atto-n-119csr/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.statoregioni.it/it/conferenza-stato-regioni/sedute-2020/seduta-del-27072020/atti/repertorio-atto-n-119csr/",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
+      ]
+    },
+    {
       "url": "https://www.stroke.org/en/about-stroke/stroke-symptoms",
       "status": "bloccato_o_riservato",
       "http": 403,
@@ -14206,8 +14362,9 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
@@ -14378,6 +14535,15 @@
       "final_url": "https://www.who.int/news-room/questions-and-answers/item/diabetes",
       "pages": [
         "diabete-guida-01-cause-sintomi-diagnosi.html"
+      ]
+    },
+    {
+      "url": "https://www.who.int/news/item/07-12-2023-who-releases-guidelines-on-chronic-low-back-pain",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.who.int/news/item/07-12-2023-who-releases-guidelines-on-chronic-low-back-pain",
+      "pages": [
+        "salute-guida-09-dolore-cronico-terapia.html"
       ]
     },
     {
@@ -14585,6 +14751,7 @@
         "salute-guida-06-dimissione-ospedale-ritorno-casa.html",
         "salute-guida-07-cup-prenotazioni-liste-attesa.html",
         "salute-guida-08-patente-malattie-croniche-certificati.html",
+        "salute-guida-09-dolore-cronico-terapia.html",
         "scadenze-del-mese.html",
         "soldi-lavoro.html",
         "spendere-meno-vivere-meglio.html",
