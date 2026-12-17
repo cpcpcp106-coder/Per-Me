@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-17T07:22:31.866Z",
+  "checked_at_utc": "2026-12-17T07:28:44.134Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -159,10 +159,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "209 pagine salvate per la lettura offline · controllo online 17 dic, 07:24.",
+        "status": "209 pagine salvate per la lettura offline · controllo online 17 dic, 07:30.",
         "stored": {
           "guides": 209,
-          "updated": "2026-12-17T07:24:18.951Z",
+          "updated": "2026-12-17T07:30:10.140Z",
           "bytes": 3923382,
           "includesNew09": true
         }
@@ -4346,31 +4346,8 @@
       "page": "assegno-ordinario-invalidita-requisiti-conferma.html",
       "violations": [],
       "passes": 29,
-      "incomplete": 3,
+      "incomplete": 2,
       "incompleteDetails": [
-        {
-          "id": "aria-prohibited-attr",
-          "impact": "serious",
-          "description": "Ensure ARIA attributes are not prohibited for an element's role",
-          "help": "Elements must only use permitted ARIA attributes",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
-          "nodes": [
-            {
-              "target": [
-                ".timeline-aoi"
-              ],
-              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
-              "any": [],
-              "all": [],
-              "none": [
-                {
-                  "id": "aria-prohibited-attr",
-                  "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
-                }
-              ]
-            }
-          ]
-        },
         {
           "id": "color-contrast",
           "impact": "serious",
@@ -6027,31 +6004,8 @@
       "page": "come-leggere-busta-paga.html",
       "violations": [],
       "passes": 29,
-      "incomplete": 3,
+      "incomplete": 2,
       "incompleteDetails": [
-        {
-          "id": "aria-prohibited-attr",
-          "impact": "serious",
-          "description": "Ensure ARIA attributes are not prohibited for an element's role",
-          "help": "Elements must only use permitted ARIA attributes",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
-          "nodes": [
-            {
-              "target": [
-                ".cedolino-demo"
-              ],
-              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
-              "any": [],
-              "all": [],
-              "none": [
-                {
-                  "id": "aria-prohibited-attr",
-                  "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
-                }
-              ]
-            }
-          ]
-        },
         {
           "id": "color-contrast",
           "impact": "serious",
@@ -15164,31 +15118,8 @@
       "page": "diabete-guida-19-infezioni-vaccini-giorni-malattia.html",
       "violations": [],
       "passes": 26,
-      "incomplete": 3,
+      "incomplete": 2,
       "incompleteDetails": [
-        {
-          "id": "aria-prohibited-attr",
-          "impact": "serious",
-          "description": "Ensure ARIA attributes are not prohibited for an element's role",
-          "help": "Elements must only use permitted ARIA attributes",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
-          "nodes": [
-            {
-              "target": [
-                ".actions19"
-              ],
-              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
-              "any": [],
-              "all": [],
-              "none": [
-                {
-                  "id": "aria-prohibited-attr",
-                  "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
-                }
-              ]
-            }
-          ]
-        },
         {
           "id": "color-contrast",
           "impact": "serious",
@@ -18247,31 +18178,8 @@
       "page": "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
       "violations": [],
       "passes": 26,
-      "incomplete": 3,
+      "incomplete": 2,
       "incompleteDetails": [
-        {
-          "id": "aria-prohibited-attr",
-          "impact": "serious",
-          "description": "Ensure ARIA attributes are not prohibited for an element's role",
-          "help": "Elements must only use permitted ARIA attributes",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
-          "nodes": [
-            {
-              "target": [
-                ".figure-pairs"
-              ],
-              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
-              "any": [],
-              "all": [],
-              "none": [
-                {
-                  "id": "aria-prohibited-attr",
-                  "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
-                }
-              ]
-            }
-          ]
-        },
         {
           "id": "color-contrast",
           "impact": "serious",
@@ -25410,45 +25318,8 @@
       "page": "licoli-da-zero.html",
       "violations": [],
       "passes": 28,
-      "incomplete": 3,
+      "incomplete": 2,
       "incompleteDetails": [
-        {
-          "id": "aria-prohibited-attr",
-          "impact": "serious",
-          "description": "Ensure ARIA attributes are not prohibited for an element's role",
-          "help": "Elements must only use permitted ARIA attributes",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
-          "nodes": [
-            {
-              "target": [
-                ".scheda-rapida"
-              ],
-              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
-              "any": [],
-              "all": [],
-              "none": [
-                {
-                  "id": "aria-prohibited-attr",
-                  "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
-                }
-              ]
-            },
-            {
-              "target": [
-                ".calendario"
-              ],
-              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
-              "any": [],
-              "all": [],
-              "none": [
-                {
-                  "id": "aria-prohibited-attr",
-                  "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
-                }
-              ]
-            }
-          ]
-        },
         {
           "id": "color-contrast",
           "impact": "serious",
@@ -27262,59 +27133,8 @@
       "page": "pane-500g-friggitrice-8-litri.html",
       "violations": [],
       "passes": 28,
-      "incomplete": 3,
+      "incomplete": 2,
       "incompleteDetails": [
-        {
-          "id": "aria-prohibited-attr",
-          "impact": "serious",
-          "description": "Ensure ARIA attributes are not prohibited for an element's role",
-          "help": "Elements must only use permitted ARIA attributes",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
-          "nodes": [
-            {
-              "target": [
-                ".scheda-rapida"
-              ],
-              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
-              "any": [],
-              "all": [],
-              "none": [
-                {
-                  "id": "aria-prohibited-attr",
-                  "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
-                }
-              ]
-            },
-            {
-              "target": [
-                ".calendario"
-              ],
-              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
-              "any": [],
-              "all": [],
-              "none": [
-                {
-                  "id": "aria-prohibited-attr",
-                  "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
-                }
-              ]
-            },
-            {
-              "target": [
-                ".verifica"
-              ],
-              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
-              "any": [],
-              "all": [],
-              "none": [
-                {
-                  "id": "aria-prohibited-attr",
-                  "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
-                }
-              ]
-            }
-          ]
-        },
         {
           "id": "color-contrast",
           "impact": "serious",
@@ -27717,45 +27537,8 @@
       "page": "pasta-madre-solida-da-zero.html",
       "violations": [],
       "passes": 28,
-      "incomplete": 3,
+      "incomplete": 2,
       "incompleteDetails": [
-        {
-          "id": "aria-prohibited-attr",
-          "impact": "serious",
-          "description": "Ensure ARIA attributes are not prohibited for an element's role",
-          "help": "Elements must only use permitted ARIA attributes",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
-          "nodes": [
-            {
-              "target": [
-                ".scheda-rapida"
-              ],
-              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
-              "any": [],
-              "all": [],
-              "none": [
-                {
-                  "id": "aria-prohibited-attr",
-                  "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
-                }
-              ]
-            },
-            {
-              "target": [
-                ".calendario"
-              ],
-              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
-              "any": [],
-              "all": [],
-              "none": [
-                {
-                  "id": "aria-prohibited-attr",
-                  "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
-                }
-              ]
-            }
-          ]
-        },
         {
           "id": "color-contrast",
           "impact": "serious",
@@ -29610,45 +29393,8 @@
       "page": "pizza-napoletana-con-licoli.html",
       "violations": [],
       "passes": 28,
-      "incomplete": 3,
+      "incomplete": 2,
       "incompleteDetails": [
-        {
-          "id": "aria-prohibited-attr",
-          "impact": "serious",
-          "description": "Ensure ARIA attributes are not prohibited for an element's role",
-          "help": "Elements must only use permitted ARIA attributes",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
-          "nodes": [
-            {
-              "target": [
-                ".scheda-rapida"
-              ],
-              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
-              "any": [],
-              "all": [],
-              "none": [
-                {
-                  "id": "aria-prohibited-attr",
-                  "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
-                }
-              ]
-            },
-            {
-              "target": [
-                ".calendario"
-              ],
-              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
-              "any": [],
-              "all": [],
-              "none": [
-                {
-                  "id": "aria-prohibited-attr",
-                  "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
-                }
-              ]
-            }
-          ]
-        },
         {
           "id": "color-contrast",
           "impact": "serious",
@@ -30682,31 +30428,8 @@
       "page": "ricetta-insalata-borlotti-riso-integrale-pomodori.html",
       "violations": [],
       "passes": 28,
-      "incomplete": 3,
+      "incomplete": 2,
       "incompleteDetails": [
-        {
-          "id": "aria-prohibited-attr",
-          "impact": "serious",
-          "description": "Ensure ARIA attributes are not prohibited for an element's role",
-          "help": "Elements must only use permitted ARIA attributes",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
-          "nodes": [
-            {
-              "target": [
-                ".nutri"
-              ],
-              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
-              "any": [],
-              "all": [],
-              "none": [
-                {
-                  "id": "aria-prohibited-attr",
-                  "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
-                }
-              ]
-            }
-          ]
-        },
         {
           "id": "color-contrast",
           "impact": "serious",
@@ -36190,31 +35913,8 @@
       "page": "tangzhong-autolisi-biga-poolish.html",
       "violations": [],
       "passes": 28,
-      "incomplete": 3,
+      "incomplete": 2,
       "incompleteDetails": [
-        {
-          "id": "aria-prohibited-attr",
-          "impact": "serious",
-          "description": "Ensure ARIA attributes are not prohibited for an element's role",
-          "help": "Elements must only use permitted ARIA attributes",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
-          "nodes": [
-            {
-              "target": [
-                ".scheda-rapida"
-              ],
-              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
-              "any": [],
-              "all": [],
-              "none": [
-                {
-                  "id": "aria-prohibited-attr",
-                  "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
-                }
-              ]
-            }
-          ]
-        },
         {
           "id": "color-contrast",
           "impact": "serious",

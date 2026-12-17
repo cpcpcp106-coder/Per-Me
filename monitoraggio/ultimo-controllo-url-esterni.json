@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-17T07:28:12.257835+00:00",
+  "date_utc": "2026-12-17T07:33:16.134770+00:00",
   "scope": {
     "pages": 233,
     "unique_external_urls": 1429,
     "occurrences": 4233
   },
   "counts": {
-    "raggiungibile": 1211,
-    "bloccato_o_riservato": 167,
+    "raggiungibile": 1212,
     "non_verificato_trasporto": 49,
+    "bloccato_o_riservato": 166,
     "errore_http": 2
   },
   "results": [
@@ -683,9 +683,8 @@
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/domenicalmuseo",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -3163,7 +3162,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=4f4ca5a1-24b6-449f-b0ff-129edb627fe4",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=7837ee03-6e77-4f94-a282-42f774505ac1",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3172,7 +3171,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=62678343-68d7-4309-bee2-97b6318e93ca",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=9b77321e-c2dd-4f08-ac09-13964aa29318",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3226,7 +3225,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S103791435:1797492414952990",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1810722354:1797492734614961",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -7656,7 +7655,7 @@
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=93163001-7b66-470c-87c6-16796fefa6ef&ssb=72227283649&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=80f7b126-ch6v-49d2-a6e1-3903dae253d1&ssk=botmanager_support@radware.com&ssm=27290354063062021105060136963796&ssn=6a568b03b37fef3b6212093a44b338f346717d8278c0-c2a4-46ec-a79bbc&sso=a7e74939-39fcfc21b0bbd3136f984c43f351d82edecfba0f0e36dc20&ssp=21169918011797486619179747668449455&ssq=19794449247419352114692474285540767072435&ssr=MTMuNjYuMTM1LjQ4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDdkODI3OGMwLWMyYTQtNDZlYy1hOTM5LTM5ZmNmYzIxYjBiYjEtMTc5NzQ5MjQ3NDc2MTAtMDA1MDQyMmIzZTYzYzUyMzM0YjEwIiwidXpteCI6IjdmYzAwMGYwM2QyZTZjLTM5ZTgtNDE4ZS04YjdmLTBjNDBiNDRlNDIxMzEtMTc5NzQ5MjQ3NDc2MTAtMDEyMmJlNzVmN2FjMDBmNTE5NTEwIn0=",
+      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -7675,7 +7674,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=2b58a673-e3a2-4ddd-9002-2e7cdc1d4aa1&ssb=21126280926&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=9ca38491-ch6v-47ad-8748-fd119030cab4&ssk=botmanager_support@radware.com&ssm=28424541658754793105263983494676&ssn=da594da25b110d37e949cf5f42ff201b48b667de8ddf-2537-4e01-b1e453&sso=7c782558-7117b969a6ab9be0ca8107e8f993adf32eb27f84b2ab60c4&ssp=56580473751797424677179745654130067&ssq=06201699247728335903992477677962431438657&ssr=MTMuNjYuMTM1LjQ4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDY3ZGU4ZGRmLTI1MzctNGUwMS1iNTU4LTcxMTdiOTY5YTZhYjEtMTc5NzQ5MjQ3NzE0NjAtMDA1ODMwY2I3YWIyOTljMGY2YjEwIiwidXpteCI6IjdmYzAwMDc3NGQwYzFjLTEwN2UtNDQ2YS05YzkxLTc4NDZiMDk0NDhkZTEtMTc5NzQ5MjQ3NzE0NjAtMDEyYjcyYmZmODNkMmVmYjMzZjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=4ca356b5-576d-488f-b0f2-1efdab061e20&ssb=44649212269&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=a7b8966a-ch6v-4b2f-b83d-43f08ce03c1a&ssk=botmanager_support@radware.com&ssm=00093277524057893102570617302468&ssn=7b9e8af0e1b794a197e9db7e72ae70a00816f186a150-a7b5-494a-ba7bb6&sso=9935b00d-2379ea22047fe634ebdeb68f5e19e48378e532761bf1676c&ssp=47703718021797497078179746763411668&ssq=11508959278337173844892783249600386508001&ssr=MjAuMTYxLjcwLjc0&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBmMTg2YTE1MC1hN2I1LTQ5NGEtYjAwZC0yMzc5ZWEyMjA0N2YxLTE3OTc0OTI3ODM4NTIwLTAwNTI3ZWRhN2ExMTVmNzJjYmIxMCIsInV6bXgiOiI3ZmMwMDA3YTk3ZWVhYi1hOWYxLTRkODctODM2Ny02OTRhNmRjZTZjNjcxLTE3OTc0OTI3ODM4NTIwLTAxMmEwMmMzNzIxMzhmNGYwODkxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8262,7 +8261,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=fdafa643-0521-49ff-bbc4-8cc601f1c593&ssb=57231246369&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=2449a874-dcxq-4704-8a0e-ef024fc9ae72&ssk=botmanager_support@radware.com&ssm=16173689930472741108728754846846&ssn=36d17d447cf8d1726a78109d29ed6299a4be4311b932-3627-4f8c-9ec9d2&sso=a5ac8dec-4c955d23e4012cfe8bb214ff5c28f554788650fa6d262379&ssp=51891673391797435947179748423115606&ssq=43496649244769491769692447173706043134347&ssr=MTMuNjYuMTM1LjQ4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA0MzExYjkzMi0zNjI3LTRmOGMtOWRlYy00Yzk1NWQyM2U0MDExLTE3OTc0OTI0NDc4NTAwLTAwNTc5NjE1NjkwOTdkNmYzZjkxMCIsInV6bXgiOiI3ZmMwMDBjN2JjN2M4Ni0zNTE3LTQwZjAtYjBjNi1jMjgxM2VlODc3NzAxLTE3OTc0OTI0NDc4NDkwLTAxMjE5NGFjZDY1MDRmZGIxNWQxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=fcd4384e-a40a-4ba0-9968-025e7a51c0d9&ssb=13551212657&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=8216b5df-dcxq-4446-8855-9b46c575933b&ssk=botmanager_support@radware.com&ssm=52994602438149153103265926998861&ssn=53c0c4397cb4cb22e6441b6e47016598828b3b4ebfb0-0ba1-48ed-95787c&sso=8870d4dd-d6b8647661fa780262ac605c980f362476386a38fdebfbfe&ssp=47940652451797478024179749630792668&ssq=71606909275643312173892756104592542614574&ssr=MjAuMTYxLjcwLjc0&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZDY2NzM4OGItZDAwNS00NWY2LTlhMDQtYjU2MWI1MDQyZTQ4MS0xNzk3NDkyNzU2MDQzMC0wMTIzYjdhYzFkOTZkMGUwMDRhMTAiLCJfX3V6bWYiOiI3ZjkwMDAzYjRlYmZiMC0wYmExLTQ4ZWQtOTRkZC1kNmI4NjQ3NjYxZmExLTE3OTc0OTI3NTYwNDMwLTAwNWYzODBhZTVlN2ZhZmI2MWQxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8307,7 +8306,7 @@
       "url": "https://www.facebook.com/PerMeGuide/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/PerMeGuide/",
+      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide%2F",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-contratti.html",
@@ -11510,8 +11509,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -12423,7 +12423,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=0276192f-214b-4c8e-8975-bf11192e375a",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=2e94bbdf-3c62-45ce-a861-2282c26992ef",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12432,7 +12432,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=c3724afa-5351-4f79-ac30-94c21421c5da",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=cce8cbc4-1cff-4158-9cb1-49027ce74366",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12441,7 +12441,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=1a077e12-f33d-4666-a35b-244acde2923e",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=7e7969ab-e5e7-4c83-b7c8-0da083d9349a",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14955,8 +14955,9 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
