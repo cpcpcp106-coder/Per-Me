@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-17T07:33:16.134770+00:00",
+  "date_utc": "2026-12-18T07:34:13.812460+00:00",
   "scope": {
     "pages": 233,
-    "unique_external_urls": 1429,
-    "occurrences": 4233
+    "unique_external_urls": 1432,
+    "occurrences": 4236
   },
   "counts": {
-    "raggiungibile": 1212,
-    "non_verificato_trasporto": 49,
-    "bloccato_o_riservato": 166,
-    "errore_http": 2
+    "raggiungibile": 1200,
+    "non_verificato_trasporto": 56,
+    "errore_http": 9,
+    "bloccato_o_riservato": 167
   },
   "results": [
     {
@@ -683,8 +683,9 @@
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/domenicalmuseo",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -3162,7 +3163,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=7837ee03-6e77-4f94-a282-42f774505ac1",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=ac2d7d33-1ae9-4760-8ae4-823b6f1f54de",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3171,7 +3172,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=9b77321e-c2dd-4f08-ac09-13964aa29318",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=faec713f-64c8-498b-96de-f41f1be7ed40",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3225,7 +3226,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1810722354:1797492734614961",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S741845081:1797579187417635",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -7655,7 +7656,7 @@
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
+      "final_url": "https://validate.perfdrive.com/?ssa=58cea675-06f6-4553-895b-6a092d92e9e3&ssb=52159205524&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=e2f9aa2a-ch6v-48a8-8043-f07aedeaf672&ssk=botmanager_support@radware.com&ssm=26316930323645877109615928990240&ssn=6bc118f6374106263ae83f3b755e2bd153240e926fef-0274-43e4-8310e5&sso=ef207ec7-248edbfeb04b993a4f720a5802984abfbd367153bb78d089&ssp=25850713391797540215179750555685273&ssq=55095447923471923023679234627217436727154&ssr=MjAuMTAyLjEwMi42NQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDBlOTI2ZmVmLTAyNzQtNDNlNC04ZWM3LTI0OGVkYmZlYjA0YjEtMTc5NzU3OTIzNDU5NDAtMDA1NDdmYjg4OWNhY2YxNDg5ODEwIiwidXpteCI6IjdmYzAwMGE0MTczY2RjLWU0MjktNGViMS05NzIyLTZhYjAxMjE5ZDVkOTEtMTc5NzU3OTIzNDU5NDAtMDEyNDk3YjkwYzgzNzBmMTJmOTEwIn0=",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -7674,7 +7675,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=4ca356b5-576d-488f-b0f2-1efdab061e20&ssb=44649212269&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=a7b8966a-ch6v-4b2f-b83d-43f08ce03c1a&ssk=botmanager_support@radware.com&ssm=00093277524057893102570617302468&ssn=7b9e8af0e1b794a197e9db7e72ae70a00816f186a150-a7b5-494a-ba7bb6&sso=9935b00d-2379ea22047fe634ebdeb68f5e19e48378e532761bf1676c&ssp=47703718021797497078179746763411668&ssq=11508959278337173844892783249600386508001&ssr=MjAuMTYxLjcwLjc0&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBmMTg2YTE1MC1hN2I1LTQ5NGEtYjAwZC0yMzc5ZWEyMjA0N2YxLTE3OTc0OTI3ODM4NTIwLTAwNTI3ZWRhN2ExMTVmNzJjYmIxMCIsInV6bXgiOiI3ZmMwMDA3YTk3ZWVhYi1hOWYxLTRkODctODM2Ny02OTRhNmRjZTZjNjcxLTE3OTc0OTI3ODM4NTIwLTAxMmEwMmMzNzIxMzhmNGYwODkxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=2f7b8c5d-6366-43ea-b2bc-996d7a30dae4&ssb=41258246881&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=6fb2aba5-ch6v-491c-8d0d-b7ba722772ee&ssk=botmanager_support@radware.com&ssm=69945869046671967107171290900039&ssn=b332d4c21d6601cf90a67ec432d3755f1dee1b220d5d-7849-4828-989d5a&sso=c2fb9a79-e6354b41dd78a446c55255d25b2a312ddf2a425ef6dfc607&ssp=04630766661797537307179756387064468&ssq=87182617923646838882179236835439498282103&ssr=MjAuMTAyLjEwMi42NQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAxYjIyMGQ1ZC03ODQ5LTQ4MjgtOWE3OS1lNjM1NGI0MWRkNzgxLTE3OTc1NzkyMzY2NzIwLTAwNTVmODZkYjE4Njc1OTY0MDExMCIsInV6bXgiOiI3ZmMwMDA5YjRlYmQ2Ni04N2FiLTRiMmUtYjg4Zi02YTI2NTJkZmNmNjYxLTE3OTc1NzkyMzY2NzIwLTAxMjQ1ZjY3YzkzYWIwNTIxYzQxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8261,7 +8262,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=fcd4384e-a40a-4ba0-9968-025e7a51c0d9&ssb=13551212657&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=8216b5df-dcxq-4446-8855-9b46c575933b&ssk=botmanager_support@radware.com&ssm=52994602438149153103265926998861&ssn=53c0c4397cb4cb22e6441b6e47016598828b3b4ebfb0-0ba1-48ed-95787c&sso=8870d4dd-d6b8647661fa780262ac605c980f362476386a38fdebfbfe&ssp=47940652451797478024179749630792668&ssq=71606909275643312173892756104592542614574&ssr=MjAuMTYxLjcwLjc0&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZDY2NzM4OGItZDAwNS00NWY2LTlhMDQtYjU2MWI1MDQyZTQ4MS0xNzk3NDkyNzU2MDQzMC0wMTIzYjdhYzFkOTZkMGUwMDRhMTAiLCJfX3V6bWYiOiI3ZjkwMDAzYjRlYmZiMC0wYmExLTQ4ZWQtOTRkZC1kNmI4NjQ3NjYxZmExLTE3OTc0OTI3NTYwNDMwLTAwNWYzODBhZTVlN2ZhZmI2MWQxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=b8b164da-1fce-456b-805b-604b0321a3c1&ssb=40868260962&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=9e3bbdd5-dcxq-4891-9ba0-287b72ce7b7f&ssk=botmanager_support@radware.com&ssm=62593192283604338102976492055904&ssn=cd78a86e7a23c391fad3b1345c373ac26c55f0afbed9-b899-4325-a4ebad&sso=d21b8060-85c21c6183aebed1dc0667cb841fabd6a84ed21c57b03d85&ssp=34743278061797580112179757017140064&ssq=98362307920978936143579209839131041909344&ssr=MjAuMTAyLjEwMi42NQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGYwYWZiZWQ5LWI4OTktNDMyNS1hMDYwLTg1YzIxYzYxODNhZTEtMTc5NzU3OTIwOTM0NzAtMDA1ZGRhZDVlZDY2ZTA2OGU4MjEwIiwidXpteCI6IjdmYzAwMGVjNzAzNTMyLTA1MzktNDI5Ny1iMDUwLTVkMTY2Y2NmN2FkNTEtMTc5NzU3OTIwOTM0NzAtMDEyZjY4ODk4NjdmNTk3NTAwMTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8306,7 +8307,7 @@
       "url": "https://www.facebook.com/PerMeGuide/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide%2F",
+      "final_url": "https://www.facebook.com/PerMeGuide/",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-contratti.html",
@@ -8964,9 +8965,8 @@
     },
     {
       "url": "https://www.garanteprivacy.it/faq/fascicolo-sanitario",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.garanteprivacy.it/faq/fascicolo-sanitario",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html",
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html"
@@ -8974,36 +8974,32 @@
     },
     {
       "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10241943",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10241943",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "agenti-ai-incarichi-risultati.html"
       ]
     },
     {
       "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10262105",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10262105",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "agenti-ai-incarichi-risultati.html"
       ]
     },
     {
       "url": "https://www.garanteprivacy.it/home/principi-fondamentali-del-trattamento",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.garanteprivacy.it/home/principi-fondamentali-del-trattamento",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "agenti-ai-incarichi-risultati.html"
       ]
     },
     {
       "url": "https://www.garanteprivacy.it/it/temi/recupero-crediti",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.garanteprivacy.it/it/temi/recupero-crediti",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "debiti-guida-07-banche-bollette.html",
         "debiti-guida-07-banche-bollette.html"
@@ -9011,9 +9007,8 @@
     },
     {
       "url": "https://www.garanteprivacy.it/it/temi/revengeporn",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.garanteprivacy.it/it/temi/revengeporn",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "truffe-sentimentali-ricatti.html",
         "truffe-sentimentali-ricatti.html"
@@ -9021,9 +9016,8 @@
     },
     {
       "url": "https://www.garanteprivacy.it/temi/assistenti-digitali",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.garanteprivacy.it/temi/assistenti-digitali",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "tutor-ai-privacy-truffe.html",
         "tutor-ai-quando-chiedere-aiuto.html",
@@ -9032,27 +9026,24 @@
     },
     {
       "url": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10303585",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10303585",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "agenti-ai-incarichi-risultati.html"
       ]
     },
     {
       "url": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10306949",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10306949",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "tutor-ai-privacy-truffe.html"
       ]
     },
     {
       "url": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/2542348",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/2542348",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "agenti-ai-incarichi-risultati.html",
         "agenti-ai-incarichi-risultati.html"
@@ -9060,9 +9051,8 @@
     },
     {
       "url": "https://www.garanteprivacy.it/web/guest/temi/cybersecurity/smishing",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.garanteprivacy.it/web/guest/temi/cybersecurity/smishing",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "truffe-falso-pacco-consegna.html"
       ]
@@ -9137,6 +9127,15 @@
       "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.codiceRedazionale=25G00212&atto.dataPubblicazioneGazzetta=2025-12-30&atto.tipoProvvedimento=LEGGE",
       "pages": [
         "scadenze-del-mese.html"
+      ]
+    },
+    {
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.codiceRedazionale=26A06133&atto.dataPubblicazioneGazzetta=2026-11-24&atto.tipoProvvedimento=DECRETO",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.codiceRedazionale=26A06133&atto.dataPubblicazioneGazzetta=2026-11-24&atto.tipoProvvedimento=DECRETO",
+      "pages": [
+        "agevolazioni-diritti.html"
       ]
     },
     {
@@ -11373,6 +11372,15 @@
       ]
     },
     {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html",
+      "pages": [
+        "agevolazioni-diritti.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.libretto-famiglia-e-prestazioni-occasionali-indicazioni-operative.html",
       "status": "raggiungibile",
       "http": 200,
@@ -11839,6 +11847,15 @@
       ]
     },
     {
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-novembre-2026/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-novembre-2026/",
+      "pages": [
+        "agevolazioni-diritti.html"
+      ]
+    },
+    {
       "url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-ottobre-2026/",
       "status": "raggiungibile",
       "http": 200,
@@ -11903,9 +11920,8 @@
     },
     {
       "url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
+      "status": "errore_http",
+      "http": 502,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12423,7 +12439,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=2e94bbdf-3c62-45ce-a861-2282c26992ef",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=65fcbbcd-b1a5-4ac3-89a9-b40b261f3b89",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12432,7 +12448,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=cce8cbc4-1cff-4158-9cb1-49027ce74366",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=8ef786b7-22d7-465a-ad90-014f0a2248da",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12441,7 +12457,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=7e7969ab-e5e7-4c83-b7c8-0da083d9349a",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=49e0f91e-50d9-4481-ad7d-413eebbe3fb0",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12705,9 +12721,8 @@
     },
     {
       "url": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-12-neuropatie-periferiche-piede-sensibilita.html",
         "diabete-guida-12-neuropatie-periferiche-piede-sensibilita.html",
@@ -12760,9 +12775,8 @@
     },
     {
       "url": "https://www.nice.org.uk/guidance/ng85/chapter/Recommendations",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.nice.org.uk/guidance/ng85/chapter/Recommendations",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html",
         "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html"
@@ -14057,9 +14071,8 @@
     },
     {
       "url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-04-esenzioni-ticket-italia.html"
       ]
@@ -14974,9 +14987,8 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "tutor-ai.html"
       ]
