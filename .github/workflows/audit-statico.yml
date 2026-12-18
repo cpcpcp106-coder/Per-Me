@@ -15,6 +15,7 @@ on:
       - "gradimento-articoli.json"
       - "scripts/controlla-facebook-guide.cjs"
       - "sitemap.xml"
+      - "sitemap.txt"
       - "monitoraggio/audit_statico.py"
       - "monitoraggio/pubblica_report.sh"
       - ".github/workflows/audit-statico.yml"
