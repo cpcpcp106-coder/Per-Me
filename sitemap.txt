@@ -1,9 +1,5 @@
 ---
 layout: null
 ---
-{% capture xml %}{% include_relative sitemap.xml %}{% endcapture %}{% assign urls = xml | split: '<loc>' %}{% for item in urls offset:1 %}{{ item | split: '</loc>' | first | strip }}
+{% comment %}Modificare solo sitemap.xml. Non aggiungere URL a questo file.{% endcomment %}{% capture xml %}{% include_relative sitemap.xml %}{% endcapture %}{% assign urls = xml | split: '<loc>' %}{% for item in urls offset:1 %}{{ item | split: '</loc>' | first | strip }}
 {% endfor %}
-https://cpcpcp106-coder.github.io/Per-Me/calcolatore-pensione-italia-estero.html
-https://cpcpcp106-coder.github.io/Per-Me/agenti-ai-incarichi-risultati.html
-https://cpcpcp106-coder.github.io/Per-Me/instagram.html
-https://cpcpcp106-coder.github.io/Per-Me/donne-che-fanno-rete.html
