@@ -59,6 +59,18 @@ def resolve(source,ref):
     if path.startswith("../"):return path,u.fragment,"outside_root"
     return path,unquote(u.fragment),"local"
 
+def check_sitemap_txt(template):
+    """Il TXT deve sempre derivare dall'XML, senza indirizzi aggiunti a mano."""
+    if not template.startswith("---\n") or "\n---\n" not in template:
+        raise SystemExit("sitemap.txt richiede il front matter di Jekyll")
+    body = template.split("\n---\n", 1)[1]
+    if not re.search(r"{%-?\s*include_relative\s+sitemap\.xml\s*-?%}", body):
+        raise SystemExit("sitemap.txt deve leggere sitemap.xml con include_relative")
+    if re.search(r"https?://", body, re.IGNORECASE):
+        raise SystemExit("URL manuale in sitemap.txt. Aggiornare solo sitemap.xml.")
+    if not re.search(r"{%-?\s*endfor\s*-?%}\s*\Z", body):
+        raise SystemExit("Non aggiungere righe dopo il ciclo in sitemap.txt")
+
 def main():
     now=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     pages=sorted(path for path in ROOT.rglob("*.html")
@@ -111,6 +123,7 @@ def main():
         target=ROOT/"app"/name
         if target.is_dir():target=target/"index.html"
         if not target.is_file():shell_missing.append(src)
+    check_sitemap_txt((ROOT / "sitemap.txt").read_text(encoding="utf-8"))
     sitemap=(ROOT/"sitemap.xml").read_text(encoding="utf-8")
     sitemap_paths=set()
     for url in re.findall(r"<loc>([^<]+)</loc>",sitemap):
