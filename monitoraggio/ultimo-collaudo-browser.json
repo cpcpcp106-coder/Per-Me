@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T06:41:51.056Z",
+  "checked_at_utc": "2026-12-19T08:59:32.460Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 224,
+        "count": 225,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 224,
+        "checked": 225,
         "violations": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 224,
+        "checked": 225,
         "failed": [],
         "errors": []
       }
@@ -159,11 +159,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "210 pagine salvate per la lettura offline · controllo online 19 dic, 06:43.",
+        "status": "211 pagine salvate per la lettura offline · controllo online 19 dic, 09:01.",
         "stored": {
-          "guides": 210,
-          "updated": "2026-12-19T06:43:08.532Z",
-          "bytes": 3939578,
+          "guides": 211,
+          "updated": "2026-12-19T09:01:18.591Z",
+          "bytes": 3952282,
           "includesNew09": true
         }
       }
@@ -177,7 +177,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 210
+        "count": 211
       }
     },
     {
@@ -549,7 +549,7 @@
       "name": "donne_rete_not_saved_automatically_in_app",
       "result": "PASS",
       "details": {
-        "catalogPages": 210,
+        "catalogPages": 211,
         "sensitivePageIncluded": false,
         "appChanged": false
       }
@@ -4346,6 +4346,186 @@
       "page": "assegno-ordinario-invalidita-requisiti-conferma.html",
       "violations": [],
       "passes": 29,
+      "incomplete": 2,
+      "incompleteDetails": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                ".lead"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined due to a background gradient"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                "button[title=\"1 stella\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                "button[title=\"2 stelle\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                "button[title=\"3 stelle\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                "button[title=\"4 stelle\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                "button[title=\"5 stelle\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": []
+            }
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+          "help": "Elements must have their visible text as part of their accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "button[title=\"1 stella\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Unable to determine if the visible text is part of the accessible name",
+              "any": [
+                {
+                  "id": "label-content-name-mismatch",
+                  "message": "Unable to determine if the visible text is part of the accessible name"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                "button[title=\"2 stelle\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Unable to determine if the visible text is part of the accessible name",
+              "any": [
+                {
+                  "id": "label-content-name-mismatch",
+                  "message": "Unable to determine if the visible text is part of the accessible name"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                "button[title=\"3 stelle\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Unable to determine if the visible text is part of the accessible name",
+              "any": [
+                {
+                  "id": "label-content-name-mismatch",
+                  "message": "Unable to determine if the visible text is part of the accessible name"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                "button[title=\"4 stelle\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Unable to determine if the visible text is part of the accessible name",
+              "any": [
+                {
+                  "id": "label-content-name-mismatch",
+                  "message": "Unable to determine if the visible text is part of the accessible name"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                "button[title=\"5 stelle\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Unable to determine if the visible text is part of the accessible name",
+              "any": [
+                {
+                  "id": "label-content-name-mismatch",
+                  "message": "Unable to determine if the visible text is part of the accessible name"
+                }
+              ],
+              "all": [],
+              "none": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": "assegno-sociale-redditi-domanda-inps.html",
+      "violations": [],
+      "passes": 26,
       "incomplete": 2,
       "incompleteDetails": [
         {
