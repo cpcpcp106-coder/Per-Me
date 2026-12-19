@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T08:59:32.460Z",
+  "checked_at_utc": "2026-12-19T09:29:12.723Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 225,
+        "count": 226,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 225,
+        "checked": 226,
         "violations": []
       }
     },
@@ -118,10 +118,20 @@
     },
     {
       "name": "all_root_html_axe_wcag_auto",
-      "result": "PASS",
+      "result": "FAIL",
       "details": {
-        "checked": 225,
-        "failed": [],
+        "checked": 226,
+        "failed": [
+          {
+            "page": "digitale-memoria-telefono-foto.html",
+            "violations": [
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          }
+        ],
         "errors": []
       }
     },
@@ -159,11 +169,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "211 pagine salvate per la lettura offline · controllo online 19 dic, 09:01.",
+        "status": "212 pagine salvate per la lettura offline · controllo online 19 dic, 09:30.",
         "stored": {
-          "guides": 211,
-          "updated": "2026-12-19T09:01:18.591Z",
-          "bytes": 3952282,
+          "guides": 212,
+          "updated": "2026-12-19T09:30:39.258Z",
+          "bytes": 3972969,
           "includesNew09": true
         }
       }
@@ -177,7 +187,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 211
+        "count": 212
       }
     },
     {
@@ -549,7 +559,7 @@
       "name": "donne_rete_not_saved_automatically_in_app",
       "result": "PASS",
       "details": {
-        "catalogPages": 211,
+        "catalogPages": 212,
         "sensitivePageIncluded": false,
         "appChanged": false
       }
@@ -21059,6 +21069,50 @@
                 {
                   "id": "label-content-name-mismatch",
                   "message": "Unable to determine if the visible text is part of the accessible name"
+                }
+              ],
+              "all": [],
+              "none": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": "digitale-memoria-telefono-foto.html",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "affected": [
+            [
+              "a[href$=\"metodo.html\"]"
+            ]
+          ],
+          "total": 1
+        }
+      ],
+      "passes": 22,
+      "incomplete": 1,
+      "incompleteDetails": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                ".lead"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined due to a background gradient"
                 }
               ],
               "all": [],
