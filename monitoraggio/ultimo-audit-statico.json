@@ -1,16 +1,16 @@
 {
-  "date_utc": "2026-12-19T06:41:06+00:00",
+  "date_utc": "2026-12-19T08:59:09+00:00",
   "method": "HTMLParser su sorgente main + risoluzione locale; verifica solamente statica",
   "scope": {
-    "html_total": 234,
-    "editorial_pages": 230,
+    "html_total": 235,
+    "editorial_pages": 231,
     "technical_pages": 4,
     "guide_pages": 34
   },
   "links": {
-    "local_occurrences": 8553,
-    "external_occurrences": 4248,
-    "external_unique": 1439,
+    "local_occurrences": 8586,
+    "external_occurrences": 4263,
+    "external_unique": 1446,
     "actions": 29,
     "broken_local": [],
     "broken_anchors": []
@@ -39,6 +39,7 @@
       "app/index.html",
       "app/menu-mediterraneo.html",
       "assegno-ordinario-invalidita-requisiti-conferma.html",
+      "assegno-sociale-redditi-domanda-inps.html",
       "bonus-mamme-2026-domanda-requisiti.html",
       "calcolatore-pensione-italia-estero.html",
       "caregiver-familiari-anziani-disabilita-legge-104.html",
@@ -271,6 +272,7 @@
       "app/index.html",
       "app/menu-mediterraneo.html",
       "assegno-ordinario-invalidita-requisiti-conferma.html",
+      "assegno-sociale-redditi-domanda-inps.html",
       "bonus-mamme-2026-domanda-requisiti.html",
       "calcolatore-pensione-italia-estero.html",
       "caregiver-familiari-anziani-disabilita-legge-104.html",
@@ -858,6 +860,21 @@
       "candidate_numeric_legal_mentions": 28
     },
     {
+      "file": "assegno-sociale-redditi-domanda-inps.html",
+      "title": "Assegno sociale: come controllare i redditi nella domanda INPS | Per Me",
+      "h1": 1,
+      "images": 2,
+      "images_without_alt": 0,
+      "links_local": 27,
+      "links_external": 10,
+      "missing_local": 0,
+      "noindex": false,
+      "canonical": true,
+      "description": true,
+      "skip_link": true,
+      "candidate_numeric_legal_mentions": 1
+    },
+    {
       "file": "bonus-mamme-2026-domanda-requisiti.html",
       "title": "Bonus mamme 2026: requisiti e domanda INPS | Per Me",
       "h1": 1,
@@ -894,13 +911,13 @@
       "images": 2,
       "images_without_alt": 0,
       "links_local": 77,
-      "links_external": 45,
+      "links_external": 47,
       "missing_local": 0,
       "noindex": false,
       "canonical": true,
       "description": true,
       "skip_link": true,
-      "candidate_numeric_legal_mentions": 48
+      "candidate_numeric_legal_mentions": 52
     },
     {
       "file": "caregiver-familiari-fvg-contributi.html",
@@ -983,14 +1000,14 @@
       "h1": 1,
       "images": 2,
       "images_without_alt": 0,
-      "links_local": 53,
-      "links_external": 26,
+      "links_local": 55,
+      "links_external": 28,
       "missing_local": 0,
       "noindex": false,
       "canonical": true,
       "description": true,
       "skip_link": true,
-      "candidate_numeric_legal_mentions": 6
+      "candidate_numeric_legal_mentions": 8
     },
     {
       "file": "chi-siamo.html",
@@ -2289,7 +2306,7 @@
       "images": 2,
       "images_without_alt": 0,
       "links_local": 53,
-      "links_external": 18,
+      "links_external": 19,
       "missing_local": 0,
       "noindex": false,
       "canonical": true,
@@ -2813,7 +2830,7 @@
       "h1": 1,
       "images": 2,
       "images_without_alt": 0,
-      "links_local": 48,
+      "links_local": 52,
       "links_external": 13,
       "missing_local": 0,
       "noindex": false,
