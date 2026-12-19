@@ -13,6 +13,36 @@ async function axeTest(page,label){
 try{await page.addScriptTag({content:axe.source});let r=await page.evaluate(async()=>window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));
 report.axe.push({page:label,violations:r.violations.map(x=>({id:x.id,impact:x.impact,description:x.description,help:x.help,affected:x.nodes.map(n=>n.target).slice(0,10),total:x.nodes.length})),passes:r.passes.length,incomplete:r.incomplete.length,incompleteDetails:r.incomplete.map(x=>({id:x.id,impact:x.impact,description:x.description,help:x.help,helpUrl:x.helpUrl,nodes:x.nodes.map(n=>({target:n.target,failureSummary:n.failureSummary,any:n.any.map(c=>({id:c.id,message:c.message})),all:n.all.map(c=>({id:c.id,message:c.message})),none:n.none.map(c=>({id:c.id,message:c.message}))}))}))});}
 catch(e){report.axe.push({page:label,error:String(e).slice(0,300)})}}
+async function ratingAccessibleNumbersTest(browser){
+ const ctx=await browser.newContext({viewport:{width:320,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'});
+ const page=await ctx.newPage();
+ try{
+  // Nessun voto o evento di visita al servizio pubblico durante questa prova.
+  await ctx.route('https://perme-contatori-produzione.cpcpcp106.workers.dev/**',r=>r.abort());
+  await page.goto(URL+'acquisti-contratti.html',{waitUntil:'domcontentloaded'});
+  const group=page.getByRole('group',{name:'Seleziona le stelle'});
+  await group.waitFor({state:'visible'});
+  assert.equal(await group.getByRole('button').count(),5);
+  for(const width of [320,390]){
+   await page.setViewportSize({width,height:844});
+   await page.evaluate(()=>{document.documentElement.style.fontSize='200%'});
+   for(let n=1;n<=5;n++){
+    const name=n+(n===1?' stella':' stelle')+': aggiungi un clic';
+    const b=group.getByRole('button',{name,exact:true});
+    assert.equal(await b.innerText(),String(n));
+    const box=await b.boundingBox();
+    assert.ok(box&&box.width>0&&box.height>=44);
+    assert.ok(await b.evaluate(el=>el.scrollWidth<=el.clientWidth+1&&el.scrollHeight<=el.clientHeight+1),'Numero leggibile '+n);
+   }
+   assert.ok(await group.evaluate(el=>el.scrollWidth<=el.clientWidth+1),'Gruppo senza overflow');
+  }
+  await group.getByRole('button',{name:'1 stella: aggiungi un clic',exact:true}).focus();
+  await page.keyboard.press('Tab');
+  assert.ok(await group.getByRole('button',{name:'2 stelle: aggiungi un clic',exact:true}).evaluate(el=>el===document.activeElement));
+  record('rating_visible_numbers_accessible_names',true,{numbers:[1,2,3,4,5],widths:[320,390],textZoom:'200%',keyboard:'Chromium Tab',liveVotes:0});
+ }catch(e){record('rating_visible_numbers_accessible_names',false,{error:String(e.stack||e).slice(0,900)});}
+ finally{await ctx.close();}
+}
 async function homeSearchTest(context){
  const page=await context.newPage();
  page.on('pageerror',err=>report.page_errors.push(String(err).slice(0,280)));
@@ -229,6 +259,7 @@ record('home_load',await page.locator('h1').count()===1,await page.title());
 record('home_overflow_mobile',await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+3),await page.evaluate(()=>({width:innerWidth,scrollWidth:document.documentElement.scrollWidth})));
 await axeTest(page,'home');
 await homeSearchTest(context);
+await ratingAccessibleNumbersTest(browserInstance);
 const readersPage=await context.newPage();
 readersPage.on('pageerror',err=>report.page_errors.push(String(err).slice(0,280)));
 await readersPage.goto(URL+'index.html',{waitUntil:'domcontentloaded'});
