@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T09:29:12.723Z",
+  "checked_at_utc": "2026-12-19T10:22:24.301Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -59,7 +59,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 226,
+        "count": 227,
         "failures": []
       }
     },
@@ -100,7 +100,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 226,
+        "checked": 227,
         "violations": []
       }
     },
@@ -120,8 +120,17 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "FAIL",
       "details": {
-        "checked": 226,
+        "checked": 227,
         "failed": [
+          {
+            "page": "coltivaitalia-terreni-incolti.html",
+            "violations": [
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          },
           {
             "page": "digitale-memoria-telefono-foto.html",
             "violations": [
@@ -169,11 +178,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "212 pagine salvate per la lettura offline · controllo online 19 dic, 09:30.",
+        "status": "213 pagine salvate per la lettura offline · controllo online 19 dic, 10:24.",
         "stored": {
-          "guides": 212,
-          "updated": "2026-12-19T09:30:39.258Z",
-          "bytes": 3972969,
+          "guides": 213,
+          "updated": "2026-12-19T10:24:15.191Z",
+          "bytes": 3978969,
           "includesNew09": true
         }
       }
@@ -187,7 +196,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 212
+        "count": 213
       }
     },
     {
@@ -559,7 +568,7 @@
       "name": "donne_rete_not_saved_automatically_in_app",
       "result": "PASS",
       "details": {
-        "catalogPages": 212,
+        "catalogPages": 213,
         "sensitivePageIncluded": false,
         "appChanged": false
       }
@@ -6187,6 +6196,26 @@
       "page": "chi-siamo.html",
       "violations": [],
       "passes": 18,
+      "incomplete": 0,
+      "incompleteDetails": []
+    },
+    {
+      "page": "coltivaitalia-terreni-incolti.html",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "affected": [
+            [
+              "a[href$=\"metodo.html\"]"
+            ]
+          ],
+          "total": 1
+        }
+      ],
+      "passes": 22,
       "incomplete": 0,
       "incompleteDetails": []
     },
