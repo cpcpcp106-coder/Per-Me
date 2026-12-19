@@ -30,7 +30,10 @@ for(const file of htmlNames){
  const html=get(file);
  assert.ok(!/Io mi sono appoggiato|mi sono rivolto al CAF UIL|Patronato ITAL UIL|CAF UIL/i.test(html),file+': testo promozionale in una pagina pubblica');
  if(file!=='index.html')assert.ok(!/Enrico Tirabasso|10\/gennaio\/1961|1961-01-10/i.test(html),file+': dati biografici ripetuti fuori dalla presentazione in home');
- if(!exceptions.has(file))assert.ok(!/Tarcento|Racchiuso|Attimis/i.test(html),file+': luogo personale presente in pagina non regionale');
+ // La sola riga del comune nel catalogo TUReSTA è informazione turistica pubblica, non una biografia.
+ const catalogoTuresta=file==='turesta-fvg.html'&&html.includes('SOLO FRIULI VENEZIA GIULIA — SCHEDA REGIONALE')&&html.includes('Ultimo_Aggiornamento_Strutture_Ricettive_accreditate.pdf');
+ const testoPrivacy=catalogoTuresta?html.replace(/<tr><th scope="row">Attimis<\/th><td>\d+<\/td><td>\d+<\/td><td>\d+ €<\/td><\/tr>/,''):html;
+ if(!exceptions.has(file))assert.ok(!/Tarcento|Racchiuso|Attimis/i.test(testoPrivacy),file+': luogo personale presente in pagina non regionale');
  assert.ok(!/Sito in costruzione\s*·\s*Contenuti in verifica|Versione di lavoro non pubblicata/i.test(html),file+': vecchio footer fuorviante');
 }
 const legacy=get('app-content.json');
