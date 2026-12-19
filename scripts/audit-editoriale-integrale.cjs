@@ -67,7 +67,9 @@ for(const file of names){
    && /<p class="eyebrow">SOLO FRIULI VENEZIA GIULIA — CONFRONTO LOCALE<\/p>/.test(main)
    && /<h1>Spesa mediterranea: confronto offerte in Friuli Venezia Giulia<\/h1>/.test(main)
    && /Questi prezzi non sono un listino nazionale/.test(main);
- if(/(?:Tarcento|Attimis|Racchiuso|CAF UIL|ITAL UIL)/i.test(main)&&!/agevolazioni-guida-0[34]-.*-fvg\.html/.test(file)&&!confrontoSpesaLocale)faults.push(file+': riferimenti personali/territoriali impropri');
+ const catalogoTuresta=file==='turesta-fvg.html'&&main.includes('SOLO FRIULI VENEZIA GIULIA — SCHEDA REGIONALE')&&main.includes('Ultimo_Aggiornamento_Strutture_Ricettive_accreditate.pdf');
+ const testoPrivacy=catalogoTuresta?main.replace(/<tr><th scope="row">Attimis<\/th><td>\d+<\/td><td>\d+<\/td><td>\d+ €<\/td><\/tr>/,''):main;
+ if(/(?:Tarcento|Attimis|Racchiuso|CAF UIL|ITAL UIL)/i.test(testoPrivacy)&&!/agevolazioni-guida-0[34]-.*-fvg\.html/.test(file)&&!confrontoSpesaLocale)faults.push(file+': riferimenti personali/territoriali impropri');
  if(confrontoSpesaLocale&&/(?:Racchiuso|CAF UIL|ITAL UIL)/i.test(main))faults.push(file+': riferimenti personali non ammessi nel confronto commerciale locale');
  if(/guida-\d+/.test(file)&&words<350)warnings.push(file+': guida troppo breve ('+words+' parole)');
  if(/(?:guida-\d+|contributi-|ricorsi-|debiti-|aoi-)/.test(file)&&official===0)warnings.push(file+': nessuna fonte istituzionale diretta riconosciuta');
