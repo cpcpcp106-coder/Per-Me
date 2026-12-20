@@ -1,0 +1,24 @@
+# Fase 4 — 20 dicembre 2026
+
+Riletti piano 20 novembre, cinque miglioramenti, registri Google 7/10/13 dicembre, aggiornamento 18 dicembre e piano diffusione. Fasi 1–3 non riavviate. Il rapporto 19 dicembre non è presente al percorso omonimo (404).
+
+## Consolidamento tecnico
+
+- Ultimo deployment osservato del 19/12: [50475996431](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/50475996431), riuscito, commit 5ecf3be390f3043a8effd23ba09ceaf150e43471.
+- [Audit online 50493423716](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/50493423716): 233 pagine pubbliche e URL sitemap, 233 raggiungibili dalla home, 240 URL verificati, tre pagine con meno di due origini, nessuna oltre tre passaggi. Fallito per collegamento index.html anziché ./ in turesta-fvg.html.
+- Rapporto browser del 19/12: 74 PASS, un FAIL, 233 scansioni axe, 434 esiti incompleti, due violazioni di contrasto riproducibili nei link metodo.html di ColtivaItalia e memoria del telefono. Altre anomalie: footer/header non standard, comandi lettura mancanti, home 14 risorse invece delle 15 effettive (12 nazionali, 3 FVG), conteggi obsoleti nei test, tre foto non registrate.
+- [PR 114](https://github.com/cpcpcp106-coder/Per-Me/pull/114), commit d5ace83417bf3182f71c74a975d4fbf098a7995d: corretti layout, lettura, conteggi verificati e registro immagini; integrate nel candidato le correzioni PR 110 e 112, dopo confronto dei sei blob interessati fra base precedente e ramo aggiornato. Non integrare separatamente le due PR senza riconciliare il lavoro.
+- Evidenza fotografica: WebP memoria identico per Git blob al file del pacchetto di collaudo con manifest di provenienza; TUReSTA e ColtivaItalia confrontate visivamente con gli originali recuperati, composizione e dettagli coincidenti; ridimensionamenti con hash diversi, trasformazione esatta e catena completa degli input non accertate. Impronte registrate con limiti espliciti, nessuna certificazione legale.
+- Artefatto PR 110 [50252727361](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/50252727361): 76 PASS, 229 scansioni, zero violazioni, 215 esiti incompleti (213 contrasto, 2 sottotitoli), nessuna incompletezza sui nomi dei pulsanti. Verifiche Chromium delle cinque stelle, etichette, Tab, viewport 320/390, zoom testo 200%, zero voti live. Evidenza del candidato precedente, non del sito pubblicato né di TalkBack.
+- Ultimo controllo sul candidato consolidato: 23 workflow riusciti, 3 in corso ([browser](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/50595128851), [strumenti](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/50595129075), [approfondimenti](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/50595128893)). Verificati successi indicizzabilità tecnica, struttura nazionale, diritti immagini, revisione normativa, digitale e offline. Nessun merge forzato; al momento della registrazione non ancora pubblicato.
+
+## Google e diffusione
+
+Ultima lettura ufficiale registrata il 18/12, dati 14/12: 11 indicizzate, 5 scansionate non indicizzate, tre sitemap con errore di recupero e zero URL rilevati. Windsor, proprietà URL-prefix esatta, filtro Web, periodo 13/10–18/12: 29 impressioni, 3 clic; cache_age vuoto. Le azioni list_sitemaps e URL inspection risultano bloccate dal controllo autorizzazioni Windsor anche per lettura; nessuna modifica alle autorizzazioni. Browser autenticato indisponibile a costo zero (saldo negativo); nessuna nuova verifica ufficiale delle quattro richieste, azioni manuali o sicurezza. Nessun reinvio. Dashboard https://status.search.google.com/ consultata: nessun nuovo incidente generale di scansione/indicizzazione trovato; aggiornamento ranking non identifica la causa.
+Contatori: GET in sola lettura non riuscita dal lettore web; nessun hit. Resta ultimo dato documentato 16/12, 1109 aperture e 33 attività, non utenti unici. Entrambe le caselle controllate per otto enti dal 5/12: zero nuovi messaggi. Nessun invio, campagna duplicata, IndexNow ripetuto o pagamento.
+
+## Revisione documentale
+
+Verificati riferimenti ufficiali ARERA, CREA, Ministero della Salute e ISTAT: https://www.arera.it/ ; https://www.crea.gov.it/ ; https://www.salute.gov.it/ ; https://www.istat.it/ . Nessuna modifica speculativa. INPS 4111 del 9 dicembre: pagina ufficiale ancora con avviso di rettifica e testo vigente non recuperato; non modificata la guida AOI. Paniere storico del 20/11, 22 prodotti, 115,19 EUR consumati e 149,06 EUR confezioni; nessun prezzo attuale o disponibilità CAP/lotto EVO verificati. Non ricreato.
+
+Revisione professionale indipendente e prove assistive reali ancora aperte. Nessuna prova Samsung richiesta o simulata. Nessun cambiamento alla bozza privata, nessuna diffusione di dati del curatore. Fase 4 aperta. Nessuna nuova spesa autorizzata o effettuata in questa verifica.
