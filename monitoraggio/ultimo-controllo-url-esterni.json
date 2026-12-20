@@ -1,15 +1,14 @@
 {
-  "date_utc": "2026-12-20T13:23:07.251098+00:00",
+  "date_utc": "2026-12-20T13:34:37.218014+00:00",
   "scope": {
     "pages": 237,
-    "unique_external_urls": 1464,
-    "occurrences": 4295
+    "unique_external_urls": 1463,
+    "occurrences": 4294
   },
   "counts": {
-    "raggiungibile": 1179,
-    "bloccato_o_riservato": 173,
-    "non_verificato_trasporto": 110,
-    "errore_http": 2
+    "raggiungibile": 1250,
+    "bloccato_o_riservato": 169,
+    "non_verificato_trasporto": 44
   },
   "results": [
     {
@@ -149,8 +148,9 @@
     },
     {
       "url": "https://apptel.agenziaentrate.gov.it/RliWeb/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://apptel.agenziaentrate.gov.it/RliWeb/",
       "pages": [
         "agevolazioni-guida-09-locazioni-abitative.html"
       ]
@@ -437,8 +437,9 @@
     },
     {
       "url": "https://biblio.ugent.be/publication/01K9PY06DPNVP5PZXXRA6JBHA6",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://biblio.ugent.be/publication/01K9PY06DPNVP5PZXXRA6JBHA6",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -468,6 +469,15 @@
       "pages": [
         "agenti-ai-incarichi-risultati.html",
         "agenti-ai-incarichi-risultati.html"
+      ]
+    },
+    {
+      "url": "https://bv.prefectura.mai.gov.ro/wp-content/uploads/sites/27/2019/01/SPD.pdf#page=2",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://bv.prefectura.mai.gov.ro/wp-content/uploads/sites/27/2019/01/SPD.pdf#page=2",
+      "pages": [
+        "pensionati-estero-mete.html"
       ]
     },
     {
@@ -608,14 +618,6 @@
       ]
     },
     {
-      "url": "https://cnas.ro/case-judetene/",
-      "status": "errore_http",
-      "http": 503,
-      "pages": [
-        "pensionati-estero-mete.html"
-      ]
-    },
-    {
       "url": "https://conciliaweb.agcom.it/conciliaweb/cliente/index.htm?lang=it",
       "status": "raggiungibile",
       "http": 200,
@@ -626,8 +628,9 @@
     },
     {
       "url": "https://consfrancoforte.esteri.it/it/news/dal_consolato/2026/10/pagamento-delle-pensioni-inps-allestero-campagna-di-accertamento-dellesistenza-in-vita/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://consfrancoforte.esteri.it/it/news/dal_consolato/2026/10/pagamento-delle-pensioni-inps-allestero-campagna-di-accertamento-dellesistenza-in-vita/",
       "pages": [
         "pensionati-estero-trasferimento.html",
         "pensionati-estero.html"
@@ -635,8 +638,9 @@
     },
     {
       "url": "https://consfrancoforte.esteri.it/wp-content/uploads/2026/10/INPS2026_Messaggio-n.2825_Accertamento.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://consfrancoforte.esteri.it/wp-content/uploads/2026/10/INPS2026_Messaggio-n.2825_Accertamento.pdf",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -1368,40 +1372,45 @@
     },
     {
       "url": "https://economiapertutti.bancaditalia.it/aree-tematiche/diritti-e-tutele/arbitro-bancario-finanziario/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/aree-tematiche/diritti-e-tutele/arbitro-bancario-finanziario/",
       "pages": [
         "debiti-guida-07-banche-bollette.html"
       ]
     },
     {
       "url": "https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/bonifico-istantaneo/index.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/bonifico-istantaneo/index.html",
       "pages": [
         "truffe-iban-contraffatto.html"
       ]
     },
     {
       "url": "https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/truffe-nei-pagamenti-e-cybersicurezza/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/truffe-nei-pagamenti-e-cybersicurezza/",
       "pages": [
         "truffe-iban-contraffatto.html"
       ]
     },
     {
       "url": "https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/truffe-nei-pagamenti-e-cybersicurezza/index.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/truffe-nei-pagamenti-e-cybersicurezza/index.html",
       "pages": [
         "truffe-falsi-rimborsi-inps-tari.html"
       ]
     },
     {
       "url": "https://economiapertutti.bancaditalia.it/aree-tematiche/prestiti/sovraindebitamento/index.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/aree-tematiche/prestiti/sovraindebitamento/index.html",
       "pages": [
         "debiti-guida-07-banche-bollette.html",
         "debiti-guida-07-banche-bollette.html"
@@ -1409,64 +1418,72 @@
     },
     {
       "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/come-proteggerti-dalla-truffa-sentimentale-sugli-investimenti/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/come-proteggerti-dalla-truffa-sentimentale-sugli-investimenti/",
       "pages": [
         "truffe-sentimentali-ricatti.html"
       ]
     },
     {
       "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/cos-la-truffa-dell-emergenza-familiare-e-come-difenderci/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/cos-la-truffa-dell-emergenza-familiare-e-come-difenderci/",
       "pages": [
         "truffe-finto-carabiniere-incidente.html"
       ]
     },
     {
       "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/entrano-in-vigore-nuove-regole-sui-bonifici-per-aiutarci-contro-le-truffe/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/entrano-in-vigore-nuove-regole-sui-bonifici-per-aiutarci-contro-le-truffe/",
       "pages": [
         "truffe-iban-contraffatto.html"
       ]
     },
     {
       "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/i-consigli-della-polizia-di-stato-per-evitare-le-truffe-online-sulle-case-vacanza/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/i-consigli-della-polizia-di-stato-per-evitare-le-truffe-online-sulle-case-vacanza/",
       "pages": [
         "truffe-case-vacanza-inesistenti.html"
       ]
     },
     {
       "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/operazioni-di-pagamento-non-autorizzate/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/operazioni-di-pagamento-non-autorizzate/",
       "pages": [
         "truffe-whatsapp-prestito-urgente.html"
       ]
     },
     {
       "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/prestiti-dalla-banca-d-italia-come-funziona-la-nuova-truffa-e-come-proteggerti/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/prestiti-dalla-banca-d-italia-come-funziona-la-nuova-truffa-e-come-proteggerti/",
       "pages": [
         "truffe-prestiti-inesistenti.html"
       ]
     },
     {
       "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/sicurezza-dei-pagamenti-elettronici-in-italia-cosa-ci-dicono-i-dati/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/sicurezza-dei-pagamenti-elettronici-in-italia-cosa-ci-dicono-i-dati/",
       "pages": [
         "truffe-falso-operatore-banca-conto-sicuro.html"
       ]
     },
     {
       "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/truffe-attenzione-ai-deepfake/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/truffe-attenzione-ai-deepfake/",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -1491,8 +1508,9 @@
     },
     {
       "url": "https://enfidhahammametairport.com/en-EN/to-from-the-airport/how-to-reach-the-airport/page/to-from-enfidha-airport",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://enfidhahammametairport.com/en-EN/to-from-the-airport/how-to-reach-the-airport/page/to-from-enfidha-airport",
       "pages": [
         "pensionati-estero-mete.html",
         "pensionati-estero-mete.html"
@@ -1719,16 +1737,18 @@
     },
     {
       "url": "https://extension.usu.edu/news_sections/home_family_and_food/gearing-up-for-holiday-baking",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://extension.usu.edu/news_sections/home_family_and_food/gearing-up-for-holiday-baking",
       "pages": [
         "farine-quale-scegliere.html"
       ]
     },
     {
       "url": "https://famiglia.governo.it/it/politiche-e-attivita/natalita-e-conciliazione/conciliazione-famiglia-lavoro/altri-strumenti/permessi-lavorativi-ex-legge-104-del-1992/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://famiglia.governo.it/it/politiche-e-attivita/natalita-e-conciliazione/conciliazione-famiglia-lavoro/altri-strumenti/permessi-lavorativi-ex-legge-104-del-1992/",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -1817,18 +1837,16 @@
     },
     {
       "url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
       "url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -2080,16 +2098,18 @@
     },
     {
       "url": "https://igi.mai.gov.ro/en/residence-registration/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://igi.mai.gov.ro/en/residence-registration/",
       "pages": [
         "pensionati-estero-mete.html"
       ]
     },
     {
       "url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -3121,7 +3141,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=67475d97-3f21-4762-84f8-1e5d3d0cafad",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=5526b5c1-341e-462a-981d-9689188d1a9a",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3130,7 +3150,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=f9ac43c7-a9b9-4a98-8fad-25056fba80cf",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=1f09a853-438a-4e00-8a62-1183de0ab868",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3184,7 +3204,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1222977219:1797772843690553",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S285660358:1797773607046009",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3876,8 +3896,9 @@
     },
     {
       "url": "https://r-libre.teluq.ca/1204/1/rfsic-2928.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://r-libre.teluq.ca/1204/1/rfsic-2928.pdf",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -4110,8 +4131,9 @@
     },
     {
       "url": "https://serviziconsolari.esteri.it/home",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://serviziconsolari.esteri.it/home",
       "pages": [
         "pensionati-estero-trasferimento.html",
         "pensionati-estero-trasferimento.html"
@@ -4549,24 +4571,27 @@
     },
     {
       "url": "https://telematici.agenziaentrate.gov.it/Main/Adesione.jsp",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://telematici.agenziaentrate.gov.it/Main/Adesione.jsp",
       "pages": [
         "fisco-f24-verifica-pagamento.html"
       ]
     },
     {
       "url": "https://telematici.agenziaentrate.gov.it/Main/Avviso?id=20261112135937",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://telematici.agenziaentrate.gov.it/Main/Avviso?id=20261112135937",
       "pages": [
         "fisco-f24-verifica-pagamento.html"
       ]
     },
     {
       "url": "https://telematici.agenziaentrate.gov.it/Main/Cassetto.jsp",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://telematici.agenziaentrate.gov.it/Main/Cassetto.jsp",
       "pages": [
         "fisco-f24-verifica-pagamento.html",
         "fisco-semplice.html"
@@ -4574,8 +4599,9 @@
     },
     {
       "url": "https://telematici.agenziaentrate.gov.it/Main/F24web.jsp",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://telematici.agenziaentrate.gov.it/Main/F24web.jsp",
       "pages": [
         "fisco-f24-verifica-pagamento.html",
         "fisco-semplice.html"
@@ -4583,16 +4609,18 @@
     },
     {
       "url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
       "pages": [
         "dal-lordo-al-netto.html"
       ]
     },
     {
       "url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -5077,8 +5105,9 @@
     },
     {
       "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/05/09/15/00/2024-guideline-for-lower-extremity-pad",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/05/09/15/00/2024-guideline-for-lower-extremity-pad",
       "pages": [
         "diabete-guida-08-arteriopatia-periferica-gambe.html"
       ]
@@ -5225,14 +5254,6 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/definizione-agevolata-rottamazione-quinquies-enti-territoriali/ambito-applicativo/",
-      "pages": [
-        "debiti-guida-05-rottamazione.html"
-      ]
-    },
-    {
-      "url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/definizione-agevolata-rottamazione-quinquies-enti-territoriali/prospetto-informativo/index.html",
-      "status": "errore_http",
-      "http": 404,
       "pages": [
         "debiti-guida-05-rottamazione.html"
       ]
@@ -6723,16 +6744,18 @@
     },
     {
       "url": "https://www.arbitrobancariofinanziario.it/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.arbitrobancariofinanziario.it/",
       "pages": [
         "debiti-guida-07-banche-bollette.html"
       ]
     },
     {
       "url": "https://www.arbitrobancariofinanziario.it/presentare-ricorso/verifiche-preliminari/index.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.arbitrobancariofinanziario.it/presentare-ricorso/verifiche-preliminari/index.html",
       "pages": [
         "debiti-guida-07-banche-bollette.html",
         "debiti-guida-07-banche-bollette.html",
@@ -6996,8 +7019,9 @@
     },
     {
       "url": "https://www.ausl.bologna.it/guida-ai-servizi/luoghi/16626/323423",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error [Errno 101] Network is unreachable>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ausl.bologna.it/guida-ai-servizi/luoghi/16626/323423",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -7040,16 +7064,18 @@
     },
     {
       "url": "https://www.bancaditalia.it/compiti/vigilanza/albi-elenchi/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/compiti/vigilanza/albi-elenchi/",
       "pages": [
         "truffe-prestiti-inesistenti.html"
       ]
     },
     {
       "url": "https://www.bancaditalia.it/focus/cybersicurezza/truffe-cyber/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/focus/cybersicurezza/truffe-cyber/",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html",
         "truffe-bancomat-falso-acquirente.html",
@@ -7064,32 +7090,36 @@
     },
     {
       "url": "https://www.bancaditalia.it/media/notizia/avviso-falsi-contratti-di-prestito-con-utilizzo-fraudolento-del-nome-della-banca-d-italia-e-di-suoi-esponenti/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/media/notizia/avviso-falsi-contratti-di-prestito-con-utilizzo-fraudolento-del-nome-della-banca-d-italia-e-di-suoi-esponenti/",
       "pages": [
         "truffe-prestiti-inesistenti.html"
       ]
     },
     {
       "url": "https://www.bancaditalia.it/media/notizie/2026/FRODI-E-TRUFFE-FINANZIARIE-ONLINE-NELL-ERA-DELL-INTELLIGENZA-ARTIFICIALE.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/media/notizie/2026/FRODI-E-TRUFFE-FINANZIARIE-ONLINE-NELL-ERA-DELL-INTELLIGENZA-ARTIFICIALE.pdf",
       "pages": [
         "truffe-marketplace-falso-pagamento-sicuro.html"
       ]
     },
     {
       "url": "https://www.bancaditalia.it/pubblicazioni/relazione-esposti/2026/index.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/pubblicazioni/relazione-esposti/2026/index.html",
       "pages": [
         "truffe-furto-identita-conti-prestiti.html"
       ]
     },
     {
       "url": "https://www.bancaditalia.it/servizi-cittadino/servizi/accesso-cr/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/servizi-cittadino/servizi/accesso-cr/",
       "pages": [
         "debiti-guida-07-banche-bollette.html",
         "debiti-guida-07-banche-bollette.html"
@@ -7097,8 +7127,9 @@
     },
     {
       "url": "https://www.bancaditalia.it/servizi-cittadino/servizi/accesso-cr/faq-cr/faq-cr.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/servizi-cittadino/servizi/accesso-cr/faq-cr/faq-cr.html",
       "pages": [
         "debiti-guida-07-banche-bollette.html",
         "debiti-guida-07-banche-bollette.html",
@@ -7108,8 +7139,9 @@
     },
     {
       "url": "https://www.bancaditalia.it/servizi-cittadino/servizi/accesso-cr/index.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/servizi-cittadino/servizi/accesso-cr/index.html",
       "pages": [
         "truffe-furto-identita-conti-prestiti.html",
         "truffe-furto-identita-conti-prestiti.html"
@@ -7117,8 +7149,9 @@
     },
     {
       "url": "https://www.bancaditalia.it/servizi-cittadino/servizi/albi-elenchi/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/servizi-cittadino/servizi/albi-elenchi/",
       "pages": [
         "truffe-falsi-investimenti.html",
         "truffe-falsi-investimenti.html"
@@ -7276,8 +7309,9 @@
     },
     {
       "url": "https://www.cartaidentita.interno.gov.it/assistenza/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cartaidentita.interno.gov.it/assistenza/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html",
@@ -7286,24 +7320,27 @@
     },
     {
       "url": "https://www.cartaidentita.interno.gov.it/info-utili/codici-di-sicurezza-pin-e-puk/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cartaidentita.interno.gov.it/info-utili/codici-di-sicurezza-pin-e-puk/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
     },
     {
       "url": "https://www.cartaidentita.interno.gov.it/info-utili/entra-con-cie-3/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cartaidentita.interno.gov.it/info-utili/entra-con-cie-3/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
     },
     {
       "url": "https://www.cartaidentita.interno.gov.it/info-utili/entra-con-cie-livelli-1-e-2/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cartaidentita.interno.gov.it/info-utili/entra-con-cie-livelli-1-e-2/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html"
@@ -7311,8 +7348,9 @@
     },
     {
       "url": "https://www.cartaidentita.interno.gov.it/info-utili/recupero-puk/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cartaidentita.interno.gov.it/info-utili/recupero-puk/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
@@ -7477,7 +7515,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -7715,8 +7753,9 @@
     },
     {
       "url": "https://www.conferenzastatocitta.gov.it/home/approfondimenti/tematiche-di-interesse/il-piano-casa/il-piano-casa-dl-662026-convertito-con-modificazioni-dalla-legge-1162026/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.conferenzastatocitta.gov.it/home/approfondimenti/tematiche-di-interesse/il-piano-casa/il-piano-casa-dl-662026-convertito-con-modificazioni-dalla-legge-1162026/",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
       ]
@@ -7772,7 +7811,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=4abe9038-964f-4629-9007-9e5584f4f78a&ssb=07039230645&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=2f51d22f-ch6v-40d6-bfcf-82775d130da1&ssk=botmanager_support@radware.com&ssm=60307731580849577107862220302829&ssn=fc7a9e8c9b74dbf8b38df8b02b2a866a559618ab01c4-c2b8-437e-bc038d&sso=b813f282-6bd539ae8258762365ba7f79a2612254baced3e0aea57e8b&ssp=85495196921797792137179774560847790&ssq=60205557294198138335872941160895278899119&ssr=My40Mi4xNTcuMzE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDE4YWIwMWM0LWMyYjgtNDM3ZS1iMjgyLTZiZDUzOWFlODI1ODEtMTc5Nzc3Mjk0MTczNzAtMDA2NjY1NGNjN2MwY2U0ZDhiZTEwIiwidXpteCI6IjdmYzAwMGQ1YTI2OTg3LTA3ODEtNGQ0My1iYjQ1LWVlMDVjOGY1MTYyNzEtMTc5Nzc3Mjk0MTczNzAtMDEyMTQzYzcwMmEwZjhjNmE5MzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=617a67c0-1524-43c2-94ef-3493ff60f01a&ssb=85360208862&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=9d0e0218-ch6v-4180-a217-792318ebb813&ssk=botmanager_support@radware.com&ssm=19262249376937894102487099097147&ssn=08690734401c2e9961ec08dcb2666acbe0ec2238527b-4b49-4f6a-ac38ce&sso=1d4271c1-336e9622665793b14e403e12f46156adb985932bb3311c5d&ssp=26470171461797710327179779194315060&ssq=29107667365918228107173659540704457056328&ssr=MTcyLjIwNi4yMy4xMTU=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsInV6bXgiOiI3ZmMwMDA4N2Y3M2ZhNC05ZmJlLTQyY2YtYWU0ZS00MzFhZjZlZjE1M2MxLTE3OTc3NzM2NTk5MjIwLTAxMjY3ZDU1MzM5NGMzYTRiNTAxMCIsIl9fdXptZiI6IjdmOTAwMDIyMzg1MjdiLTRiNDktNGY2YS1hMWMxLTMzNmU5NjIyNjY1NzEtMTc5Nzc3MzY1OTkyMjAtMDA2OGRhNTQ2NTcyYzdjZGViMjEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8359,7 +8398,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=e4f1548b-551e-457e-87ed-c847ef0393ba&ssb=88059298309&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=fbf85b16-dcxq-4bbd-8127-bcefde2c8dff&ssk=botmanager_support@radware.com&ssm=21439742978066924101062408036444&ssn=7f9e6b722db67e4d5768dfe3c102e129901bf0eab000-6576-4ba5-b6849b&sso=68fcf616-9a0d919ff3f3adf407fd07d4d1f7c8182ab321cd2eb87273&ssp=56803230771797780580179776267340829&ssq=67635087290720398472172907640976549385128&ssr=My40Mi4xNTcuMzE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDA1M2MzMGQzOC1kMmQ5LTQzZDgtYTUyOC1kNDA0NDgzNTFiZDYxLTE3OTc3NzI5MDcxMzEwLTAxMjVkMTZmY2E4NjIyOWU2OWIxMCIsIl9fdXptZiI6IjdmOTAwMGYwZWFiMDAwLTY1NzYtNGJhNS1iNjE2LTlhMGQ5MTlmZjNmMzEtMTc5Nzc3MjkwNzEzMTAtMDA1NTBhYjVlZGYxZTQ4NDI1ZTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=0a3d0552-ded2-40c0-9ef5-429ba8720e57&ssb=77436259490&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=bb9c25a4-dcxq-4c53-bc54-beb99aec38a4&ssk=botmanager_support@radware.com&ssm=05728178655488317103754192778522&ssn=11e9ae94b1c079f46fbe555f901f8b981189cf1703ea-cb31-405b-876e9e&sso=2272701c-b9874ffbb98ee6a78ebcf742cf90f4af059624190f1f3d17&ssp=56534532121797746728179776011359931&ssq=55660727363344937375173633198453467508074&ssr=MTcyLjIwNi4yMy4xMTU=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGNmMTcwM2VhLWNiMzEtNDA1Yi04MDFjLWI5ODc0ZmZiYjk4ZTEtMTc5Nzc3MzYzMzE0MjAtMDA1ODQzNmU5NmVjZWNjM2NkMTEwIiwidXpteCI6IjdmYzAwMDNkYTcxMmFiLTA4M2YtNDkzMC1iODFmLTM5ZTlmZjYzZGI4OTEtMTc5Nzc3MzYzMzE0MjAtMDEyN2ZiZTJiMzNiZjAxZGY1YTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9597,16 +9636,18 @@
     },
     {
       "url": "https://www.gulabigang.in/about-us.php",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gulabigang.in/about-us.php",
       "pages": [
         "donne-che-fanno-rete.html"
       ]
     },
     {
       "url": "https://www.gulabigang.in/history.php",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gulabigang.in/history.php",
       "pages": [
         "donne-che-fanno-rete.html"
       ]
@@ -9744,32 +9785,36 @@
     },
     {
       "url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
       "pages": [
         "pensionati-estero-mete.html"
       ]
     },
     {
       "url": "https://www.inail.it/portale/assicurazione/it/Soggetti_tutelati/Lavoratore-Dipendente-Industria-Artigianato-Terziario-Altre-Attivita/infortunio-sul-lavoro/riconoscimento-dell-infortunio-lavoratore-dipendente.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inail.it/portale/assicurazione/it/Soggetti_tutelati/Lavoratore-Dipendente-Industria-Artigianato-Terziario-Altre-Attivita/infortunio-sul-lavoro/riconoscimento-dell-infortunio-lavoratore-dipendente.html",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
       "url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/assicurazione/moduli-prestazioni/denuncia-infortunio.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/assicurazione/moduli-prestazioni/denuncia-infortunio.html",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
       "url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/prevenzione/comunicazione-di-infortunio.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/prevenzione/comunicazione-di-infortunio.html",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
@@ -12088,32 +12133,36 @@
     },
     {
       "url": "https://www.ivass.it/consumatori/imparaconivass/guide/Guida_2_Difendiamoci_dalle_truffe_versione_web.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ivass.it/consumatori/imparaconivass/guide/Guida_2_Difendiamoci_dalle_truffe_versione_web.pdf",
       "pages": [
         "truffe-polizze-contraffatte.html"
       ]
     },
     {
       "url": "https://www.ivass.it/consumatori/proteggi/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ivass.it/consumatori/proteggi/",
       "pages": [
         "truffe-polizze-contraffatte.html"
       ]
     },
     {
       "url": "https://www.ivass.it/consumatori/siti-imprese-intermediari/index.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ivass.it/consumatori/siti-imprese-intermediari/index.html",
       "pages": [
         "truffe-polizze-contraffatte.html"
       ]
     },
     {
       "url": "https://www.ivass.it/media/comunicati/documenti/2026/ivcs850.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ivass.it/media/comunicati/documenti/2026/ivcs850.pdf",
       "pages": [
         "truffe-polizze-contraffatte.html"
       ]
@@ -12514,8 +12563,9 @@
     },
     {
       "url": "https://www.mimit.gov.it/it/assistenza/domande-frequenti/le-garanzie-post-vendita-domande-frequenti-faq",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mimit.gov.it/it/assistenza/domande-frequenti/le-garanzie-post-vendita-domande-frequenti-faq",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html"
@@ -12523,16 +12573,18 @@
     },
     {
       "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/codice-del-consumo",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/codice-del-consumo",
       "pages": [
         "risparmio-spesa-una-due-persone.html"
       ]
     },
     {
       "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/diritti-del-consumatore/diritto-di-recesso",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/diritti-del-consumatore/diritto-di-recesso",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-recesso-resi-rimborsi.html"
@@ -12623,8 +12675,9 @@
     },
     {
       "url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -12652,7 +12705,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=b38ecb71-f117-4f6a-987e-eecf08d011aa",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=eeed238d-7c7f-4164-8a05-b47f9dea0741",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12661,7 +12714,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=41225f6c-3020-4a36-baf9-65b5672810ce",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=a107b0c2-7953-4a58-bf04-15fc5aa95e0c",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12670,7 +12723,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=27ea8113-ed32-4b8f-be7f-ccdf1e82c765",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=3097d3af-265a-4486-b086-29b91e19a9f6",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13632,9 +13685,8 @@
     },
     {
       "url": "https://www.oferteimobiliare.ro/indici-imobiliare/brasov",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.oferteimobiliare.ro/indici-imobiliare/brasov",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -13659,8 +13711,9 @@
     },
     {
       "url": "https://www.pariopportunita.gov.it/it/numeri-utili/1522-numero-antiviolenza-e-antistalking/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.pariopportunita.gov.it/it/numeri-utili/1522-numero-antiviolenza-e-antistalking/",
       "pages": [
         "donne-che-fanno-rete.html"
       ]
@@ -14319,8 +14372,9 @@
     },
     {
       "url": "https://www.regione.umbria.it/link",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.regione.umbria.it/link",
       "pages": [
         "dove-chiedere-aiuto.html"
       ]
@@ -15134,16 +15188,18 @@
     },
     {
       "url": "https://www.statoregioni.it/it/conferenza-stato-regioni/sedute-2020/seduta-del-27072020/atti/repertorio-atto-n-119csr/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.statoregioni.it/it/conferenza-stato-regioni/sedute-2020/seduta-del-27072020/atti/repertorio-atto-n-119csr/",
       "pages": [
         "salute-guida-09-dolore-cronico-terapia.html"
       ]
     },
     {
       "url": "https://www.statoregioni.it/it/conferenza-unificata/sedute-2022/seduta-del-14092022/atti/repertorio-atto-n-146cu/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.statoregioni.it/it/conferenza-unificata/sedute-2022/seduta-del-14092022/atti/repertorio-atto-n-146cu/",
       "pages": [
         "donne-che-fanno-rete.html"
       ]
@@ -15250,8 +15306,9 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
       "pages": [
         "tutor-ai.html"
       ]
@@ -15686,40 +15743,45 @@
     },
     {
       "url": "https://www1.agenziaentrate.gov.it/servizi/scadenzario/main.php?entroil=30-09-2026&mesesel=09-2026&op=3&tipologia=b1&vista=0",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www1.agenziaentrate.gov.it/servizi/scadenzario/main.php?entroil=30-09-2026&mesesel=09-2026&op=3&tipologia=b1&vista=0",
       "pages": [
         "fisco-730-precompilato-controlli.html"
       ]
     },
     {
       "url": "https://www1.agenziaentrate.gov.it/web_app_entrate/accesso_servizi_online.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www1.agenziaentrate.gov.it/web_app_entrate/accesso_servizi_online.html",
       "pages": [
         "fisco-730-precompilato-controlli.html"
       ]
     },
     {
       "url": "https://www1.agenziaentrate.gov.it/web_app_entrate/agevolazioni_disabilita.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www1.agenziaentrate.gov.it/web_app_entrate/agevolazioni_disabilita.html",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
     },
     {
       "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/dati/download.htm?anno=2026",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/dati/download.htm?anno=2026",
       "pages": [
         "fisco-semplice.html"
       ]
     },
     {
       "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/sceltaregione.htm",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/sceltaregione.htm",
       "pages": [
         "fisco-semplice.html",
         "scadenze-del-mese.html"
