@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T13:29:56.419Z",
+  "checked_at_utc": "2026-12-21T07:39:09.965Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -79,7 +79,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 227,
+        "count": 228,
         "failures": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 227,
+        "checked": 228,
         "violations": []
       }
     },
@@ -140,7 +140,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 227,
+        "checked": 228,
         "failed": [],
         "errors": []
       }
@@ -179,11 +179,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "213 pagine salvate per la lettura offline · controllo online 20 dic, 13:31.",
+        "status": "214 pagine salvate per la lettura offline · controllo online 21 dic, 07:40.",
         "stored": {
-          "guides": 213,
-          "updated": "2026-12-20T13:31:21.208Z",
-          "bytes": 3974274,
+          "guides": 214,
+          "updated": "2026-12-21T07:40:31.878Z",
+          "bytes": 4020192,
           "includesNew09": true
         }
       }
@@ -197,7 +197,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 213
+        "count": 214
       }
     },
     {
@@ -569,7 +569,7 @@
       "name": "donne_rete_not_saved_automatically_in_app",
       "result": "PASS",
       "details": {
-        "catalogPages": 213,
+        "catalogPages": 214,
         "sensitivePageIncluded": false,
         "appChanged": false
       }
@@ -7905,6 +7905,13 @@
           ]
         }
       ]
+    },
+    {
+      "page": "menu-capodanno-2027.html",
+      "violations": [],
+      "passes": 31,
+      "incomplete": 0,
+      "incompleteDetails": []
     },
     {
       "page": "menu-lista-spesa-calcolatore-stampa.html",

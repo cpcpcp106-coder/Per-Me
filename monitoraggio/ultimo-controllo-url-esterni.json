@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-20T13:34:37.218014+00:00",
+  "date_utc": "2026-12-21T07:44:05.470846+00:00",
   "scope": {
-    "pages": 237,
+    "pages": 238,
     "unique_external_urls": 1463,
-    "occurrences": 4294
+    "occurrences": 4328
   },
   "counts": {
-    "raggiungibile": 1250,
-    "bloccato_o_riservato": 169,
-    "non_verificato_trasporto": 44
+    "raggiungibile": 1241,
+    "bloccato_o_riservato": 171,
+    "non_verificato_trasporto": 51
   },
   "results": [
     {
@@ -473,9 +473,8 @@
     },
     {
       "url": "https://bv.prefectura.mai.gov.ro/wp-content/uploads/sites/27/2019/01/SPD.pdf#page=2",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://bv.prefectura.mai.gov.ro/wp-content/uploads/sites/27/2019/01/SPD.pdf#page=2",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -1737,9 +1736,8 @@
     },
     {
       "url": "https://extension.usu.edu/news_sections/home_family_and_food/gearing-up-for-holiday-baking",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://extension.usu.edu/news_sections/home_family_and_food/gearing-up-for-holiday-baking",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "farine-quale-scegliere.html"
       ]
@@ -1837,16 +1835,18 @@
     },
     {
       "url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
       "url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -2098,18 +2098,16 @@
     },
     {
       "url": "https://igi.mai.gov.ro/en/residence-registration/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://igi.mai.gov.ro/en/residence-registration/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "pensionati-estero-mete.html"
       ]
     },
     {
       "url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -2828,6 +2826,7 @@
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
+        "menu-capodanno-2027.html",
         "menu-lista-spesa-calcolatore-stampa.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
@@ -3141,7 +3140,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=5526b5c1-341e-462a-981d-9689188d1a9a",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=3995a099-799f-46e1-bd4f-02087c532d61",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3150,7 +3149,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=1f09a853-438a-4e00-8a62-1183de0ab868",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=30270bbe-1499-4111-8a97-94d06cba1ef7",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3204,7 +3203,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S285660358:1797773607046009",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1762010606:1797838966853554",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -4888,6 +4887,7 @@
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
+        "menu-capodanno-2027.html",
         "menu-lista-spesa-calcolatore-stampa.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
@@ -6001,6 +6001,7 @@
         "dieta-guida-03-carboidrati-fibre-indice-carico-glicemico.html",
         "dieta-guida-04-porzioni-pesi-crudo-cotto-tabelle-crea.html",
         "dieta-guida-04-porzioni-pesi-crudo-cotto-tabelle-crea.html",
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6044,6 +6045,7 @@
         "dieta-ricette-minestre-legumi.html",
         "dieta-ricette-pesce.html",
         "dieta-ricette-uova-carne-bianca.html",
+        "menu-capodanno-2027.html",
         "ricetta-zuppa-orzo-lenticchie-porro-carota.html"
       ]
     },
@@ -6085,6 +6087,7 @@
         "dieta-ricette-piatti-legumi.html",
         "dieta-ricette-ricotta.html",
         "dieta-ricette-uova-carne-bianca.html",
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6127,6 +6130,7 @@
         "dieta-ricette-minestre-legumi.html",
         "dieta-ricette-piatti-legumi.html",
         "dieta-ricette-ricotta.html",
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6143,6 +6147,7 @@
         "dieta-ricette-colazioni.html",
         "dieta-ricette-colazioni.html",
         "dieta-ricette-colazioni.html",
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6168,6 +6173,7 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004010",
       "pages": [
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html"
@@ -6190,6 +6196,7 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004130",
       "pages": [
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "ricetta-insalata-borlotti-riso-integrale-pomodori.html"
@@ -6225,6 +6232,7 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004510",
       "pages": [
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6249,6 +6257,7 @@
         "dieta-ricette-pesce.html",
         "dieta-ricette-piatti-legumi.html",
         "dieta-ricette-uova-carne-bianca.html",
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html"
       ]
     },
@@ -6263,6 +6272,7 @@
         "dieta-ricette-piatti-legumi.html",
         "dieta-ricette-ricotta.html",
         "dieta-ricette-uova-carne-bianca.html",
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6317,6 +6327,7 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005300",
       "pages": [
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6332,6 +6343,7 @@
         "dieta-ricette-pesce.html",
         "dieta-ricette-ricotta.html",
         "dieta-ricette-uova-carne-bianca.html",
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-merluzzo-patate-finocchio-limone.html"
@@ -6343,6 +6355,7 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005440",
       "pages": [
+        "menu-capodanno-2027.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html"
       ]
     },
@@ -6405,6 +6418,7 @@
       "pages": [
         "dieta-ricette-pesce.html",
         "dieta-ricette-uova-carne-bianca.html",
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6447,6 +6461,7 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/006680",
       "pages": [
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6481,7 +6496,8 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/007260",
       "pages": [
-        "dieta-ricette-colazioni.html"
+        "dieta-ricette-colazioni.html",
+        "menu-capodanno-2027.html"
       ]
     },
     {
@@ -6500,6 +6516,7 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/008000",
       "pages": [
         "dieta-ricette-colazioni.html",
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6528,7 +6545,8 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/008540",
       "pages": [
         "dieta-ricette-colazioni.html",
-        "dieta-ricette-colazioni.html"
+        "dieta-ricette-colazioni.html",
+        "menu-capodanno-2027.html"
       ]
     },
     {
@@ -6571,6 +6589,7 @@
         "dieta-ricette-uova-carne-bianca.html",
         "dieta-ricette-uova-carne-bianca.html",
         "dieta-ricette-uova-carne-bianca.html",
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6591,6 +6610,7 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/106500",
       "pages": [
         "dieta-ricette-uova-carne-bianca.html",
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6623,6 +6643,7 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/121430",
       "pages": [
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6645,6 +6666,7 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/123000",
       "pages": [
         "dieta-ricette-pesce.html",
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6675,6 +6697,7 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/135820",
       "pages": [
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6697,6 +6720,7 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/151000",
       "pages": [
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6712,6 +6736,7 @@
         "dieta-ricette-colazioni.html",
         "dieta-ricette-ricotta.html",
         "dieta-ricette-ricotta.html",
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -6726,6 +6751,7 @@
       "pages": [
         "dieta-ricette-uova-carne-bianca.html",
         "dieta-ricette-uova-carne-bianca.html",
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
@@ -7309,9 +7335,8 @@
     },
     {
       "url": "https://www.cartaidentita.interno.gov.it/assistenza/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.cartaidentita.interno.gov.it/assistenza/",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html",
@@ -7320,27 +7345,24 @@
     },
     {
       "url": "https://www.cartaidentita.interno.gov.it/info-utili/codici-di-sicurezza-pin-e-puk/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.cartaidentita.interno.gov.it/info-utili/codici-di-sicurezza-pin-e-puk/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
     },
     {
       "url": "https://www.cartaidentita.interno.gov.it/info-utili/entra-con-cie-3/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.cartaidentita.interno.gov.it/info-utili/entra-con-cie-3/",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
     },
     {
       "url": "https://www.cartaidentita.interno.gov.it/info-utili/entra-con-cie-livelli-1-e-2/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.cartaidentita.interno.gov.it/info-utili/entra-con-cie-livelli-1-e-2/",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html"
@@ -7348,9 +7370,8 @@
     },
     {
       "url": "https://www.cartaidentita.interno.gov.it/info-utili/recupero-puk/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.cartaidentita.interno.gov.it/info-utili/recupero-puk/",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
@@ -7515,7 +7536,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -7792,7 +7813,7 @@
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
+      "final_url": "https://validate.perfdrive.com/?ssa=25e378f5-366c-4b0f-8e9c-6f06acb2c7f4&ssb=72017224864&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=812502e2-ch6v-42e5-8b24-5ec66223145c&ssk=botmanager_support@radware.com&ssm=14039532855422724102765148398573&ssn=2632160b9d991db56211eb8f8cc6b9ec505279baafdb-8b66-4fb0-b2f48b&sso=6a6d75eb-984e850ddf470dfbf455478809765cd222cada545ad3dcc9&ssp=42162303331797881809179781782588989&ssq=26995183902611928527539026549018222918856&ssr=My40Mi4xNTcuMTM1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA3OWJhYWZkYi04YjY2LTRmYjAtYjVlYi05ODRlODUwZGRmNDcxLTE3OTc4MzkwMjY1MjEwLTAwNjE2MjNjNTQ2Yzg2ZjNhNjkxMCIsInV6bXgiOiI3ZmMwMDAyODAwZmMyNy01OWUxLTQ5OWYtYWU3NC0yMmM2ZTU2NTkyOTUxLTE3OTc4MzkwMjY1MjEwLTAxM2RjNWMxNjg1ZmQ4NmYxYzkxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -7811,7 +7832,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=617a67c0-1524-43c2-94ef-3493ff60f01a&ssb=85360208862&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=9d0e0218-ch6v-4180-a217-792318ebb813&ssk=botmanager_support@radware.com&ssm=19262249376937894102487099097147&ssn=08690734401c2e9961ec08dcb2666acbe0ec2238527b-4b49-4f6a-ac38ce&sso=1d4271c1-336e9622665793b14e403e12f46156adb985932bb3311c5d&ssp=26470171461797710327179779194315060&ssq=29107667365918228107173659540704457056328&ssr=MTcyLjIwNi4yMy4xMTU=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsInV6bXgiOiI3ZmMwMDA4N2Y3M2ZhNC05ZmJlLTQyY2YtYWU0ZS00MzFhZjZlZjE1M2MxLTE3OTc3NzM2NTk5MjIwLTAxMjY3ZDU1MzM5NGMzYTRiNTAxMCIsIl9fdXptZiI6IjdmOTAwMDIyMzg1MjdiLTRiNDktNGY2YS1hMWMxLTMzNmU5NjIyNjY1NzEtMTc5Nzc3MzY1OTkyMjAtMDA2OGRhNTQ2NTcyYzdjZGViMjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=d28b3b7b-8618-4e15-acb1-41cc81d0da42&ssb=53020253502&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=9c3a1e54-ch6v-4ba9-9615-cc2939377592&ssk=botmanager_support@radware.com&ssm=21259598073645765104825946786754&ssn=3ab12e3637c73adebf2165623d2c995f4f7a52f535e1-653d-4825-856f1b&sso=ccaec1fb-31fe4e1a0da7df9f6d299d3d1a62c00efdf02f3cbd806477&ssp=92141930841797874831179787843442136&ssq=46353103902875942612239028413929282356843&ssr=My40Mi4xNTcuMTM1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1MmY1MzVlMS02NTNkLTQ4MjUtODFmYi0zMWZlNGUxYTBkYTcxLTE3OTc4MzkwMjg1NDQwLTAwNmRmZmNkYTg1ZjRlMjU4YTYxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMDI1MGNkY2M1LTEyMjgtNGMxOC1hZDE1LTlmOWZkNWJkNGM1YzEtMTc5NzgzOTAyODU0NDAtMDEzNDcwOGMzNWI4ZDIxZDVmNzEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -7980,6 +8001,7 @@
       "http": 200,
       "final_url": "https://www.efsa.europa.eu/it/safe2eat/proper-food-handling",
       "pages": [
+        "menu-capodanno-2027.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
@@ -8398,7 +8420,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=0a3d0552-ded2-40c0-9ef5-429ba8720e57&ssb=77436259490&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=bb9c25a4-dcxq-4c53-bc54-beb99aec38a4&ssk=botmanager_support@radware.com&ssm=05728178655488317103754192778522&ssn=11e9ae94b1c079f46fbe555f901f8b981189cf1703ea-cb31-405b-876e9e&sso=2272701c-b9874ffbb98ee6a78ebcf742cf90f4af059624190f1f3d17&ssp=56534532121797746728179776011359931&ssq=55660727363344937375173633198453467508074&ssr=MTcyLjIwNi4yMy4xMTU=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGNmMTcwM2VhLWNiMzEtNDA1Yi04MDFjLWI5ODc0ZmZiYjk4ZTEtMTc5Nzc3MzYzMzE0MjAtMDA1ODQzNmU5NmVjZWNjM2NkMTEwIiwidXpteCI6IjdmYzAwMDNkYTcxMmFiLTA4M2YtNDkzMC1iODFmLTM5ZTlmZjYzZGI4OTEtMTc5Nzc3MzYzMzE0MjAtMDEyN2ZiZTJiMzNiZjAxZGY1YTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=d0f67a1e-77b2-4b4f-bdd4-cf84f112df1b&ssb=37144259810&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=b1666dee-dcxq-47e1-93dc-6a68b25718d6&ssk=botmanager_support@radware.com&ssm=59227272167364505106200640197406&ssn=4f6cc2a36aa9fc293a71864ed207fd82b9a8cfce0a24-3a67-4f2e-8cab8c&sso=c239dce2-ef5b5a1ca0d042e26b0ceb000f4f59d11fa6b61c2956723a&ssp=01676980131797868439179789869989502&ssq=53112373900131920433239001651014570297002&ssr=My40Mi4xNTcuMTM1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjZmNlMGEyNC0zYTY3LTRmMmUtOGNlMi1lZjViNWExY2EwZDAxLTE3OTc4MzkwMDE3MTQwLTAwNTZmMmI0NmJmNTgwN2Q5MzgxMCIsInV6bXgiOiI3ZmMwMDA0ZjIzMmQ4OC00Y2QwLTQwMjEtYjRjMi0wNjI4ZGFiM2Q3OTExLTE3OTc4MzkwMDE3MTQwLTAxM2M0YTdiMmJmYzM5ZTFmMWIxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8417,7 +8439,7 @@
       "url": "https://www.facebook.com/PerMeGuide",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/PerMeGuide",
+      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide",
       "pages": [
         "dieta-guida-01-modello-mediterraneo-diabete-evidenze.html",
         "dieta-guida-02-prevenzione-cardiovascolare-studi.html",
@@ -8443,7 +8465,7 @@
       "url": "https://www.facebook.com/PerMeGuide/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/PerMeGuide/",
+      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide%2F",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-contratti.html",
@@ -8766,6 +8788,9 @@
         "lievito-madre.html",
         "lievito-madre.html",
         "lievito-madre.html",
+        "menu-capodanno-2027.html",
+        "menu-capodanno-2027.html",
+        "menu-capodanno-2027.html",
         "menu-lista-spesa-calcolatore-stampa.html",
         "menu-lista-spesa-calcolatore-stampa.html",
         "menu-lista-spesa-calcolatore-stampa.html",
@@ -9636,18 +9661,16 @@
     },
     {
       "url": "https://www.gulabigang.in/about-us.php",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gulabigang.in/about-us.php",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "donne-che-fanno-rete.html"
       ]
     },
     {
       "url": "https://www.gulabigang.in/history.php",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gulabigang.in/history.php",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "donne-che-fanno-rete.html"
       ]
@@ -9785,9 +9808,8 @@
     },
     {
       "url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -11912,6 +11934,7 @@
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
+        "menu-capodanno-2027.html",
         "menu-lista-spesa-calcolatore-stampa.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
@@ -12705,7 +12728,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=eeed238d-7c7f-4164-8a05-b47f9dea0741",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=969652a1-db25-453c-ad22-e636ff377745",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12714,7 +12737,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=a107b0c2-7953-4a58-bf04-15fc5aa95e0c",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=2c2ef4ed-aab6-4e42-978d-c244c829df7c",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12723,7 +12746,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=3097d3af-265a-4486-b086-29b91e19a9f6",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=cda00e3c-bce5-4b00-ac80-45b7533378a9",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13685,8 +13708,9 @@
     },
     {
       "url": "https://www.oferteimobiliare.ro/indici-imobiliare/brasov",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.oferteimobiliare.ro/indici-imobiliare/brasov",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -15288,8 +15312,9 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
@@ -15306,9 +15331,8 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "tutor-ai.html"
       ]
@@ -15645,6 +15669,7 @@
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
+        "menu-capodanno-2027.html",
         "menu-lista-spesa-calcolatore-stampa.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
