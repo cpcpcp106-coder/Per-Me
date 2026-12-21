@@ -1,14 +1,15 @@
 {
-  "date_utc": "2026-12-21T07:44:05.470846+00:00",
+  "date_utc": "2026-12-21T07:49:48.982858+00:00",
   "scope": {
-    "pages": 238,
-    "unique_external_urls": 1463,
-    "occurrences": 4328
+    "pages": 239,
+    "unique_external_urls": 1466,
+    "occurrences": 4338
   },
   "counts": {
-    "raggiungibile": 1241,
-    "bloccato_o_riservato": 171,
-    "non_verificato_trasporto": 51
+    "raggiungibile": 1249,
+    "errore_http": 1,
+    "bloccato_o_riservato": 169,
+    "non_verificato_trasporto": 47
   },
   "results": [
     {
@@ -473,8 +474,9 @@
     },
     {
       "url": "https://bv.prefectura.mai.gov.ro/wp-content/uploads/sites/27/2019/01/SPD.pdf#page=2",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://bv.prefectura.mai.gov.ro/wp-content/uploads/sites/27/2019/01/SPD.pdf#page=2",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -1736,8 +1738,9 @@
     },
     {
       "url": "https://extension.usu.edu/news_sections/home_family_and_food/gearing-up-for-holiday-baking",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://extension.usu.edu/news_sections/home_family_and_food/gearing-up-for-holiday-baking",
       "pages": [
         "farine-quale-scegliere.html"
       ]
@@ -1835,18 +1838,16 @@
     },
     {
       "url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
       "url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -2098,16 +2099,18 @@
     },
     {
       "url": "https://igi.mai.gov.ro/en/residence-registration/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://igi.mai.gov.ro/en/residence-registration/",
       "pages": [
         "pensionati-estero-mete.html"
       ]
     },
     {
       "url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -2823,6 +2826,7 @@
         "lavoro-guida-11-naspi-domanda-scadenze.html",
         "lavoro-guida-12-tfr-pagamento-fondo-garanzia.html",
         "lavoro-guida-13-cercare-lavoro-dopo-50-anni.html",
+        "legge-di-brandolini.html",
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
@@ -3140,7 +3144,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=3995a099-799f-46e1-bd4f-02087c532d61",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=601ca82f-6d53-4a66-890d-c368452f7d4c",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3149,7 +3153,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=30270bbe-1499-4111-8a97-94d06cba1ef7",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=c19a6f2f-eb5a-4141-be9b-d4ed5d234a10",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3203,7 +3207,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1762010606:1797838966853554",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S2030618108:1797839313233990",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -4187,6 +4191,14 @@
       ]
     },
     {
+      "url": "https://statmodeling.stat.columbia.edu/2019/01/28/bullshit-asymmetry-principle/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "legge-di-brandolini.html"
+      ]
+    },
+    {
       "url": "https://storage.googleapis.com/proficonsult-webapp/base-legal/2025/Acuerdo%20Ministerial%20No.%20MDT-2025-195.pdf",
       "status": "raggiungibile",
       "http": 200,
@@ -4884,6 +4896,7 @@
         "lavoro-guida-11-naspi-domanda-scadenze.html",
         "lavoro-guida-12-tfr-pagamento-fondo-garanzia.html",
         "lavoro-guida-13-cercare-lavoro-dopo-50-anni.html",
+        "legge-di-brandolini.html",
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
@@ -7536,7 +7549,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -7813,7 +7826,7 @@
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=25e378f5-366c-4b0f-8e9c-6f06acb2c7f4&ssb=72017224864&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=812502e2-ch6v-42e5-8b24-5ec66223145c&ssk=botmanager_support@radware.com&ssm=14039532855422724102765148398573&ssn=2632160b9d991db56211eb8f8cc6b9ec505279baafdb-8b66-4fb0-b2f48b&sso=6a6d75eb-984e850ddf470dfbf455478809765cd222cada545ad3dcc9&ssp=42162303331797881809179781782588989&ssq=26995183902611928527539026549018222918856&ssr=My40Mi4xNTcuMTM1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA3OWJhYWZkYi04YjY2LTRmYjAtYjVlYi05ODRlODUwZGRmNDcxLTE3OTc4MzkwMjY1MjEwLTAwNjE2MjNjNTQ2Yzg2ZjNhNjkxMCIsInV6bXgiOiI3ZmMwMDAyODAwZmMyNy01OWUxLTQ5OWYtYWU3NC0yMmM2ZTU2NTkyOTUxLTE3OTc4MzkwMjY1MjEwLTAxM2RjNWMxNjg1ZmQ4NmYxYzkxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -7832,7 +7845,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=d28b3b7b-8618-4e15-acb1-41cc81d0da42&ssb=53020253502&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=9c3a1e54-ch6v-4ba9-9615-cc2939377592&ssk=botmanager_support@radware.com&ssm=21259598073645765104825946786754&ssn=3ab12e3637c73adebf2165623d2c995f4f7a52f535e1-653d-4825-856f1b&sso=ccaec1fb-31fe4e1a0da7df9f6d299d3d1a62c00efdf02f3cbd806477&ssp=92141930841797874831179787843442136&ssq=46353103902875942612239028413929282356843&ssr=My40Mi4xNTcuMTM1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1MmY1MzVlMS02NTNkLTQ4MjUtODFmYi0zMWZlNGUxYTBkYTcxLTE3OTc4MzkwMjg1NDQwLTAwNmRmZmNkYTg1ZjRlMjU4YTYxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMDI1MGNkY2M1LTEyMjgtNGMxOC1hZDE1LTlmOWZkNWJkNGM1YzEtMTc5NzgzOTAyODU0NDAtMDEzNDcwOGMzNWI4ZDIxZDVmNzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=1f46e791-6992-4a38-a103-ad57f04b115f&ssb=40466238691&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=586d8673-ch6v-440a-918a-58d1bf8ba8e7&ssk=botmanager_support@radware.com&ssm=41141364127106242100731886496401&ssn=70bea3509a30c56e2abf58c2dc9b10ce3d533fcf225e-9a09-4ca7-9ee131&sso=28c8428f-368d659a9c5ecab46afd6ab4fc135e853fcacd9e5e55d417&ssp=84617366841797820532179785729605631&ssq=51291583936943509357839369056488101142833&ssr=MTcyLjIwMi4xMTkuMTc4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzZmNmMjI1ZS05YTA5LTRjYTctOTI4Zi0zNjhkNjU5YTljNWUxLTE3OTc4MzkzNjk3NDMwLTAwNjkzYWZiOTk1YjRmNTVjZTUxMCIsInV6bXgiOiI3ZmMwMDA5ZDI3N2JjNC00OTBmLTRhZDYtYjE3NS1jMzQ0NDNjZmNmNjkxLTE3OTc4MzkzNjk3NDMwLTAxM2U3ZTZmMGFjMTU3ZTBmOTExMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8420,7 +8433,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=d0f67a1e-77b2-4b4f-bdd4-cf84f112df1b&ssb=37144259810&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=b1666dee-dcxq-47e1-93dc-6a68b25718d6&ssk=botmanager_support@radware.com&ssm=59227272167364505106200640197406&ssn=4f6cc2a36aa9fc293a71864ed207fd82b9a8cfce0a24-3a67-4f2e-8cab8c&sso=c239dce2-ef5b5a1ca0d042e26b0ceb000f4f59d11fa6b61c2956723a&ssp=01676980131797868439179789869989502&ssq=53112373900131920433239001651014570297002&ssr=My40Mi4xNTcuMTM1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjZmNlMGEyNC0zYTY3LTRmMmUtOGNlMi1lZjViNWExY2EwZDAxLTE3OTc4MzkwMDE3MTQwLTAwNTZmMmI0NmJmNTgwN2Q5MzgxMCIsInV6bXgiOiI3ZmMwMDA0ZjIzMmQ4OC00Y2QwLTQwMjEtYjRjMi0wNjI4ZGFiM2Q3OTExLTE3OTc4MzkwMDE3MTQwLTAxM2M0YTdiMmJmYzM5ZTFmMWIxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=20220769-8351-4677-a618-d13b8c1b66f7&ssb=97775252579&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=f8460b4e-dcxq-436d-bf45-61f8edf744cd&ssk=botmanager_support@radware.com&ssm=63611994573448393105300799025705&ssn=194a433cf1dc832ca35307f0ccf2c6bfe420d527edf2-88ef-4f2a-be7e7b&sso=7d7e5aec-d1af71741e0a9e0f4c150d57da1ae3262c0539755f0e603a&ssp=86811058161797808475179781257569148&ssq=77230783934039787069839340852090491717801&ssr=MTcyLjIwMi4xMTkuMTc4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMWZkOGUwZWYtMzU4Ny00MWUyLWI3NTItZDU4YjI1N2Y5MmFlMS0xNzk3ODM5MzQwODA0MC0wMTM0YzQxODQ0MjY2NjFmZjhjMTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGQ1MjdlZGYyLTg4ZWYtNGYyYS1iYWVjLWQxYWY3MTc0MWUwYTEtMTc5NzgzOTM0MDgwNDAtMDA1MWM4MTBmYjZjNjAwY2FkYjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8436,10 +8449,19 @@
       ]
     },
     {
+      "url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/762355/EPRS_ATA%282024%29762355_IT.pdf",
+      "status": "raggiungibile",
+      "http": 202,
+      "final_url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/762355/EPRS_ATA%282024%29762355_IT.pdf",
+      "pages": [
+        "legge-di-brandolini.html"
+      ]
+    },
+    {
       "url": "https://www.facebook.com/PerMeGuide",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide",
+      "final_url": "https://www.facebook.com/PerMeGuide",
       "pages": [
         "dieta-guida-01-modello-mediterraneo-diabete-evidenze.html",
         "dieta-guida-02-prevenzione-cardiovascolare-studi.html",
@@ -8465,7 +8487,7 @@
       "url": "https://www.facebook.com/PerMeGuide/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide%2F",
+      "final_url": "https://www.facebook.com/PerMeGuide/",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-contratti.html",
@@ -8779,6 +8801,9 @@
         "lavoro-guida-13-cercare-lavoro-dopo-50-anni.html",
         "lavoro-guida-13-cercare-lavoro-dopo-50-anni.html",
         "lavoro-guida-13-cercare-lavoro-dopo-50-anni.html",
+        "legge-di-brandolini.html",
+        "legge-di-brandolini.html",
+        "legge-di-brandolini.html",
         "libretto-famiglia-aiuti-occasionali.html",
         "libretto-famiglia-aiuti-occasionali.html",
         "libretto-famiglia-aiuti-occasionali.html",
@@ -9661,16 +9686,18 @@
     },
     {
       "url": "https://www.gulabigang.in/about-us.php",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gulabigang.in/about-us.php",
       "pages": [
         "donne-che-fanno-rete.html"
       ]
     },
     {
       "url": "https://www.gulabigang.in/history.php",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gulabigang.in/history.php",
       "pages": [
         "donne-che-fanno-rete.html"
       ]
@@ -9808,8 +9835,9 @@
     },
     {
       "url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -11128,6 +11156,15 @@
       ]
     },
     {
+      "url": "https://www.inps.it/it/it/inps-comunica/dossier/vademecum-antitruffe/truffe-tramite-sms-lo-smishing.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/dossier/vademecum-antitruffe/truffe-tramite-sms-lo-smishing.html",
+      "pages": [
+        "legge-di-brandolini.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/it/it/inps-comunica/dossier/vademecum-antitruffe/vademecum.html",
       "status": "raggiungibile",
       "http": 200,
@@ -11799,8 +11836,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -11931,6 +11969,7 @@
         "lavoro-guida-11-naspi-domanda-scadenze.html",
         "lavoro-guida-12-tfr-pagamento-fondo-garanzia.html",
         "lavoro-guida-13-cercare-lavoro-dopo-50-anni.html",
+        "legge-di-brandolini.html",
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
@@ -12474,9 +12513,8 @@
     },
     {
       "url": "https://www.lavoro.gov.it/strumenti-e-servizi/isee-istruzioni-2026",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/strumenti-e-servizi/isee-istruzioni-2026",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "agevolazioni-diritti.html",
         "agevolazioni-guida-01-isee-corrente.html",
@@ -12728,7 +12766,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=969652a1-db25-453c-ad22-e636ff377745",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=9ed72b47-8807-4403-a62f-d8e861fd3edb",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12737,7 +12775,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=2c2ef4ed-aab6-4e42-978d-c244c829df7c",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=c7c68df9-6861-4883-840a-281bc7d689cc",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12746,7 +12784,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=cda00e3c-bce5-4b00-ac80-45b7533378a9",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=303578ff-08c8-42c0-90da-566c6b608e68",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -15331,8 +15369,9 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
       "pages": [
         "tutor-ai.html"
       ]
@@ -15666,6 +15705,7 @@
         "lavoro-guida-11-naspi-domanda-scadenze.html",
         "lavoro-guida-12-tfr-pagamento-fondo-garanzia.html",
         "lavoro-guida-13-cercare-lavoro-dopo-50-anni.html",
+        "legge-di-brandolini.html",
         "libretto-famiglia-aiuti-occasionali.html",
         "licoli-da-zero.html",
         "lievito-madre.html",
