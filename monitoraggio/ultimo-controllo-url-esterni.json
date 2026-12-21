@@ -1,5 +1,5 @@
 {
-  "date_utc": "2026-12-21T07:49:48.982858+00:00",
+  "date_utc": "2026-12-21T07:55:54.752274+00:00",
   "scope": {
     "pages": 239,
     "unique_external_urls": 1466,
@@ -7,8 +7,7 @@
   },
   "counts": {
     "raggiungibile": 1249,
-    "errore_http": 1,
-    "bloccato_o_riservato": 169,
+    "bloccato_o_riservato": 170,
     "non_verificato_trasporto": 47
   },
   "results": [
@@ -3144,7 +3143,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=601ca82f-6d53-4a66-890d-c368452f7d4c",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=c045801a-39ad-4b9c-a914-7e60ca9c335d",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3153,7 +3152,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=c19a6f2f-eb5a-4141-be9b-d4ed5d234a10",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=8b235091-905e-434f-8390-62d7877d473e",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3207,7 +3206,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S2030618108:1797839313233990",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1476348562:1797839690230050",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -7349,7 +7348,7 @@
     {
       "url": "https://www.cartaidentita.interno.gov.it/assistenza/",
       "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "error": "The read operation timed out",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html",
@@ -7359,7 +7358,7 @@
     {
       "url": "https://www.cartaidentita.interno.gov.it/info-utili/codici-di-sicurezza-pin-e-puk/",
       "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "error": "Remote end closed connection without response",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
@@ -7845,7 +7844,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=1f46e791-6992-4a38-a103-ad57f04b115f&ssb=40466238691&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=586d8673-ch6v-440a-918a-58d1bf8ba8e7&ssk=botmanager_support@radware.com&ssm=41141364127106242100731886496401&ssn=70bea3509a30c56e2abf58c2dc9b10ce3d533fcf225e-9a09-4ca7-9ee131&sso=28c8428f-368d659a9c5ecab46afd6ab4fc135e853fcacd9e5e55d417&ssp=84617366841797820532179785729605631&ssq=51291583936943509357839369056488101142833&ssr=MTcyLjIwMi4xMTkuMTc4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzZmNmMjI1ZS05YTA5LTRjYTctOTI4Zi0zNjhkNjU5YTljNWUxLTE3OTc4MzkzNjk3NDMwLTAwNjkzYWZiOTk1YjRmNTVjZTUxMCIsInV6bXgiOiI3ZmMwMDA5ZDI3N2JjNC00OTBmLTRhZDYtYjE3NS1jMzQ0NDNjZmNmNjkxLTE3OTc4MzkzNjk3NDMwLTAxM2U3ZTZmMGFjMTU3ZTBmOTExMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=a04aeb9f-91a8-42f9-9264-e799014ccc4e&ssb=82409260466&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=6c9aaa8e-ch6v-4f8b-aaff-c20cb19f95da&ssk=botmanager_support@radware.com&ssm=28569701919939514103511260812385&ssn=b83f9b3f563b05db988cedbcd33eb533d9c4d34f9ca4-790e-4dd8-b68bf7&sso=c27c6fd7-a24c7f80ac877f315ab4dbc3b76a0afcae894747f892fe94&ssp=40806279901797858978179788221474494&ssq=84614103973810963655739738205652368076672&ssr=NDguMjE3LjIyOC4yMTE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMGQzNGY5Y2E0LTc5MGUtNGRkOC1iZmQ3LWEyNGM3ZjgwYWM4NzEtMTc5NzgzOTczODM1MDAtMDA2M2ExMDljODFhZjNhZGYzOTEwIiwidXpteCI6IjdmYzAwMDdiMTIyYzQ1LTc5YzItNDE5My04NmM3LTM3NGEwYjVmZDZmNTEtMTc5NzgzOTczODM1MDAtMDEzNTZjMjIzOGY4M2M4ZWM1NDEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8433,7 +8432,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=20220769-8351-4677-a618-d13b8c1b66f7&ssb=97775252579&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=f8460b4e-dcxq-436d-bf45-61f8edf744cd&ssk=botmanager_support@radware.com&ssm=63611994573448393105300799025705&ssn=194a433cf1dc832ca35307f0ccf2c6bfe420d527edf2-88ef-4f2a-be7e7b&sso=7d7e5aec-d1af71741e0a9e0f4c150d57da1ae3262c0539755f0e603a&ssp=86811058161797808475179781257569148&ssq=77230783934039787069839340852090491717801&ssr=MTcyLjIwMi4xMTkuMTc4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMWZkOGUwZWYtMzU4Ny00MWUyLWI3NTItZDU4YjI1N2Y5MmFlMS0xNzk3ODM5MzQwODA0MC0wMTM0YzQxODQ0MjY2NjFmZjhjMTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGQ1MjdlZGYyLTg4ZWYtNGYyYS1iYWVjLWQxYWY3MTc0MWUwYTEtMTc5NzgzOTM0MDgwNDAtMDA1MWM4MTBmYjZjNjAwY2FkYjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=f5526451-fabf-4077-84a6-e826bebd9477&ssb=15751221083&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=fe1bd963-dcxq-4935-bcfa-9aaf7bc36b62&ssk=botmanager_support@radware.com&ssm=34012815681432488102252818406544&ssn=da618dbb668d90506abdec4907dfef55b9f9b8dc0726-d545-41f8-b42671&sso=a91d66af-3064c0f4711402baaead115af855bb15ba1378aa5c8dfae4&ssp=95761882351797801608179787271034020&ssq=64161183971330569664339713256843711251261&ssr=NDguMjE3LjIyOC4yMTE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZGE1YzFjMTItZTQ5MC00OGY0LThjMmMtMmU5NmE3NGM5OGRkMS0xNzk3ODM5NzEzOTk4MC0wMTNlZDNlYjk3ZmE5OGYwOWE4MTAiLCJfX3V6bWYiOiI3ZjkwMDBiOGRjMDcyNi1kNTQ1LTQxZjgtYjZhZi0zMDY0YzBmNDcxMTQxLTE3OTc4Mzk3MTM5OTgwLTAwNTg3ODlmNzA4NjA3MWIwOTcxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -12513,8 +12512,9 @@
     },
     {
       "url": "https://www.lavoro.gov.it/strumenti-e-servizi/isee-istruzioni-2026",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.lavoro.gov.it/strumenti-e-servizi/isee-istruzioni-2026",
       "pages": [
         "agevolazioni-diritti.html",
         "agevolazioni-guida-01-isee-corrente.html",
@@ -12766,7 +12766,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=9ed72b47-8807-4403-a62f-d8e861fd3edb",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=9ecb683a-fae0-4af6-89be-23ab4b32669a",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12775,7 +12775,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=c7c68df9-6861-4883-840a-281bc7d689cc",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=98b87dd0-02e1-4bb0-bdd9-90cbdb9dc5a9",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12784,7 +12784,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=303578ff-08c8-42c0-90da-566c6b608e68",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=7b3ad94c-ba06-4368-a3f9-974726c2b30b",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14425,9 +14425,8 @@
     },
     {
       "url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-04-esenzioni-ticket-italia.html"
       ]
