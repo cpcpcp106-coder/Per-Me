@@ -7,6 +7,7 @@
     .trim().toLowerCase();
   const medium = allowedMedia.has(incomingMedium) ? incomingMedium : 'profile';
   const destinations = Object.freeze({
+    capodanno: 'menu-capodanno-2027.html',
     emozioni_digitali: 'digitale-emozioni-messaggi-social.html',
     dolore_cronico: 'salute-guida-09-dolore-cronico-terapia.html',
     spesa: 'strumenti/costo-spesa-settimanale.html',
@@ -22,6 +23,7 @@
     tutte_le_guide: './'
   });
   const campaigns = Object.freeze({
+    capodanno: 'capodanno2027',
     emozioni_digitali: 'emozioni20261216',
     dolore_cronico: 'dolorecronico20261216'
   });
