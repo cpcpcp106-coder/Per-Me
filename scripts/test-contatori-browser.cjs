@@ -335,11 +335,12 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
         })
       }));
       const campaignByDestination={
+        'legge-di-brandolini.html':'brandolini',
         'menu-capodanno-2027.html':'capodanno2027',
         'digitale-emozioni-messaggi-social.html':'emozioni20261216',
         'salute-guida-09-dolore-cronico-terapia.html':'dolorecronico20261216'
       };
-      row('instagram_entry_width_'+width,state.scrollWidth<=state.width+1&&state.choices.length===15&&['menu-capodanno-2027.html','occhio-alle-truffe.html','menu-mediterraneo-21-27-dicembre-2026.html','digitale-telefono-leggibile.html','digitale-emozioni-messaggi-social.html','salute-guida-09-dolore-cronico-terapia.html','donne-che-fanno-rete.html'].every(file=>state.choices.some(c=>c.destination===file))&&
+      row('instagram_entry_width_'+width,state.scrollWidth<=state.width+1&&state.choices.length===16&&['legge-di-brandolini.html','menu-capodanno-2027.html','occhio-alle-truffe.html','menu-mediterraneo-21-27-dicembre-2026.html','digitale-telefono-leggibile.html','digitale-emozioni-messaggi-social.html','salute-guida-09-dolore-cronico-terapia.html','donne-che-fanno-rete.html'].every(file=>state.choices.some(c=>c.destination===file))&&
         state.choices.every(c=>c.height>=56&&c.left>=0&&c.right<=state.width+1&&c.font>=18&&
           (c.destination==='donne-che-fanno-rete.html' ? c.source===null&&c.medium===null&&c.campaign===null :
           c.source==='instagram'&&c.medium==='profile'&&c.campaign===(campaignByDestination[c.destination]||'instagram_perme_20261212'))),state);
