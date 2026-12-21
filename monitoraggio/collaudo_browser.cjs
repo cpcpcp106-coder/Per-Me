@@ -286,6 +286,24 @@ try{
  if(width390.scroll>width390.inner+3 || width320.scroll>width320.inner+3)
   allPageOverflow.push({name,width390,width320});
  await page.setViewportSize({width:390,height:844});
+ if(name==='aiutami-ad-aiutarti.html'){
+  const contrast=[];
+  for(const width of [320,390]){
+   await page.setViewportSize({width,height:844});
+   const links=await page.locator('.aiuto-box a.aiuto-link').evaluateAll(nodes=>nodes.map(el=>{
+    const css=getComputedStyle(el);
+    const luminance=color=>{
+     const v=color.match(/[0-9.]+/g).slice(0,3).map(Number).map(n=>n/255).map(n=>n<=0.04045?n/12.92:Math.pow((n+0.055)/1.055,2.4));
+     return v[0]*0.2126+v[1]*0.7152+v[2]*0.0722;
+    };
+    const f=luminance(css.color),b=luminance(css.backgroundColor);
+    return {href:el.getAttribute('href'),text:el.textContent.trim(),color:css.color,background:css.backgroundColor,ratio:(Math.max(f,b)+0.05)/(Math.min(f,b)+0.05)};
+   }));
+   contrast.push({width,links});
+  }
+  record('aiutami_link_contrast',contrast.every(x=>x.links.length>=4&&x.links.every(a=>a.ratio>=4.5)),contrast);
+  await page.setViewportSize({width:390,height:844});
+ }
  if(name==='menu-mediterraneo-30-novembre-6-dicembre-2026.html'){
   const measurements=[];
   for(const width of [320,390]){
