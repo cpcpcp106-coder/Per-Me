@@ -313,8 +313,8 @@ async function offlineApp() {
           const links = await page.locator('a[data-instagram-guide]').evaluateAll(nodes => nodes.map(a => ({
             event: a.dataset.permeEvent || null, guide: a.dataset.instagramGuide, href: a.href
           })));
-          assert.equal(links.length, 15);
-          const campaigns={brandolini:'brandolini',capodanno:'capodanno2027',emozioni_digitali:'emozioni20261216',dolore_cronico:'dolorecronico20261216'};
+          assert.equal(links.length, 16);
+          const campaigns={carburanti_fvg:'carburanti_fvg',brandolini:'brandolini',capodanno:'capodanno2027',emozioni_digitali:'emozioni20261216',dolore_cronico:'dolorecronico20261216'};
           assert.deepEqual(links.filter(a => a.event).map(a => a.event).sort(), Object.keys(DESTINATIONS).sort());
           const expectedMedium = ['profile', 'story', 'channel'].includes(medium.trim().toLowerCase())
             ? medium.trim().toLowerCase() : 'profile';
@@ -330,7 +330,7 @@ async function offlineApp() {
           assert.equal(actionCount(t), 0, 'un caricamento non è una scelta');
         });
       }
-      return { media: 5, destinations: 14 };
+      return { media: 5, destinations: 15 };
     });
     for (const width of [320, 390]) await check('scelte mobili e testo realmente raddoppiato ' + width, () =>
       withContext({ width }, async t => {

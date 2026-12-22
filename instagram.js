@@ -7,6 +7,7 @@
     .trim().toLowerCase();
   const medium = allowedMedia.has(incomingMedium) ? incomingMedium : 'profile';
   const destinations = Object.freeze({
+    carburanti_fvg: 'sconto-carburanti-fvg.html',
     brandolini: 'legge-di-brandolini.html',
     capodanno: 'menu-capodanno-2027.html',
     emozioni_digitali: 'digitale-emozioni-messaggi-social.html',
@@ -24,6 +25,7 @@
     tutte_le_guide: './'
   });
   const campaigns = Object.freeze({
+    carburanti_fvg: 'carburanti_fvg',
     brandolini: 'brandolini',
     capodanno: 'capodanno2027',
     emozioni_digitali: 'emozioni20261216',
