@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21T07:51:19.595Z",
+  "checked_at_utc": "2026-12-22T06:20:05.636Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -79,7 +79,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 229,
+        "count": 230,
         "failures": []
       }
     },
@@ -120,7 +120,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 229,
+        "checked": 230,
         "violations": []
       }
     },
@@ -140,7 +140,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 229,
+        "checked": 230,
         "failed": [],
         "errors": []
       }
@@ -179,10 +179,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "215 pagine salvate per la lettura offline · controllo online 21 dic, 07:52.",
+        "status": "215 pagine salvate per la lettura offline · controllo online 22 dic, 06:21.",
         "stored": {
           "guides": 215,
-          "updated": "2026-12-21T07:52:49.654Z",
+          "updated": "2026-12-22T06:21:36.376Z",
           "bytes": 4024888,
           "includesNew09": true
         }
@@ -10968,6 +10968,13 @@
           ]
         }
       ]
+    },
+    {
+      "page": "sconto-carburanti-fvg.html",
+      "violations": [],
+      "passes": 19,
+      "incomplete": 0,
+      "incompleteDetails": []
     },
     {
       "page": "soldi-lavoro.html",
