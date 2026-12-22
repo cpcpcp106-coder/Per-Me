@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T06:32:05.861Z",
+  "checked_at_utc": "2026-12-22T07:13:25.729Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -82,6 +82,106 @@
         "count": 230,
         "failures": []
       }
+    },
+    {
+      "name": "aiutami_link_contrast",
+      "result": "PASS",
+      "details": [
+        {
+          "width": 320,
+          "links": [
+            {
+              "href": "#richiesta-aiuto",
+              "text": "Prepara il messaggio",
+              "color": "rgb(255, 255, 255)",
+              "background": "rgb(35, 68, 56)",
+              "ratio": 10.73938849302077
+            },
+            {
+              "href": "#prova-aiuto",
+              "text": "Prova senza inviare nulla",
+              "color": "rgb(255, 255, 255)",
+              "background": "rgb(35, 68, 56)",
+              "ratio": 10.73938849302077
+            },
+            {
+              "href": "#schede-titolo",
+              "text": "Leggi i tre passi",
+              "color": "rgb(255, 255, 255)",
+              "background": "rgb(35, 68, 56)",
+              "ratio": 10.73938849302077
+            },
+            {
+              "href": null,
+              "text": "Apri WhatsApp e scegli a chi inviare",
+              "color": "rgb(255, 255, 255)",
+              "background": "rgb(35, 68, 56)",
+              "ratio": 10.73938849302077
+            },
+            {
+              "href": "#scheda-lettera",
+              "text": "Apri la scheda di esempio come destinatario",
+              "color": "rgb(255, 255, 255)",
+              "background": "rgb(35, 68, 56)",
+              "ratio": 10.73938849302077
+            },
+            {
+              "href": "#richiesta-aiuto",
+              "text": "Prepara un altro messaggio",
+              "color": "rgb(255, 255, 255)",
+              "background": "rgb(35, 68, 56)",
+              "ratio": 10.73938849302077
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "links": [
+            {
+              "href": "#richiesta-aiuto",
+              "text": "Prepara il messaggio",
+              "color": "rgb(255, 255, 255)",
+              "background": "rgb(35, 68, 56)",
+              "ratio": 10.73938849302077
+            },
+            {
+              "href": "#prova-aiuto",
+              "text": "Prova senza inviare nulla",
+              "color": "rgb(255, 255, 255)",
+              "background": "rgb(35, 68, 56)",
+              "ratio": 10.73938849302077
+            },
+            {
+              "href": "#schede-titolo",
+              "text": "Leggi i tre passi",
+              "color": "rgb(255, 255, 255)",
+              "background": "rgb(35, 68, 56)",
+              "ratio": 10.73938849302077
+            },
+            {
+              "href": null,
+              "text": "Apri WhatsApp e scegli a chi inviare",
+              "color": "rgb(255, 255, 255)",
+              "background": "rgb(35, 68, 56)",
+              "ratio": 10.73938849302077
+            },
+            {
+              "href": "#scheda-lettera",
+              "text": "Apri la scheda di esempio come destinatario",
+              "color": "rgb(255, 255, 255)",
+              "background": "rgb(35, 68, 56)",
+              "ratio": 10.73938849302077
+            },
+            {
+              "href": "#richiesta-aiuto",
+              "text": "Prepara un altro messaggio",
+              "color": "rgb(255, 255, 255)",
+              "background": "rgb(35, 68, 56)",
+              "ratio": 10.73938849302077
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "guide20_photo_and_facebook",
@@ -179,10 +279,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "215 pagine salvate per la lettura offline · controllo online 22 dic, 06:33.",
+        "status": "215 pagine salvate per la lettura offline · controllo online 22 dic, 07:14.",
         "stored": {
           "guides": 215,
-          "updated": "2026-12-22T06:33:56.754Z",
+          "updated": "2026-12-22T07:14:57.026Z",
           "bytes": 4024888,
           "includesNew09": true
         }
@@ -1425,62 +1525,6 @@
                 {
                   "id": "color-contrast",
                   "message": "Element's background color could not be determined due to a background gradient"
-                }
-              ],
-              "all": [],
-              "none": []
-            },
-            {
-              "target": [
-                "#aiuto-intro > .aiuto-link[href$=\"#richiesta-aiuto\"]"
-              ],
-              "failureSummary": "Fix any of the following:\n  Element has a 1:1 contrast ratio with the background",
-              "any": [
-                {
-                  "id": "color-contrast",
-                  "message": "Element has a 1:1 contrast ratio with the background"
-                }
-              ],
-              "all": [],
-              "none": []
-            },
-            {
-              "target": [
-                "a[href$=\"#prova-aiuto\"]"
-              ],
-              "failureSummary": "Fix any of the following:\n  Element has a 1:1 contrast ratio with the background",
-              "any": [
-                {
-                  "id": "color-contrast",
-                  "message": "Element has a 1:1 contrast ratio with the background"
-                }
-              ],
-              "all": [],
-              "none": []
-            },
-            {
-              "target": [
-                "a[href$=\"#scheda-lettera\"]"
-              ],
-              "failureSummary": "Fix any of the following:\n  Element has a 1:1 contrast ratio with the background",
-              "any": [
-                {
-                  "id": "color-contrast",
-                  "message": "Element has a 1:1 contrast ratio with the background"
-                }
-              ],
-              "all": [],
-              "none": []
-            },
-            {
-              "target": [
-                "#azioni-schede > .aiuto-link[href$=\"#richiesta-aiuto\"]"
-              ],
-              "failureSummary": "Fix any of the following:\n  Element has a 1:1 contrast ratio with the background",
-              "any": [
-                {
-                  "id": "color-contrast",
-                  "message": "Element has a 1:1 contrast ratio with the background"
                 }
               ],
               "all": [],
