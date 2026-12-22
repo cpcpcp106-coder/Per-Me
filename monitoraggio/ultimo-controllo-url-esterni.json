@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-22T06:25:15.078724+00:00",
+  "date_utc": "2026-12-22T06:31:19.383433+00:00",
   "scope": {
     "pages": 240,
     "unique_external_urls": 1472,
-    "occurrences": 4347
+    "occurrences": 4353
   },
   "counts": {
     "raggiungibile": 1252,
-    "bloccato_o_riservato": 170,
-    "non_verificato_trasporto": 50
+    "bloccato_o_riservato": 169,
+    "non_verificato_trasporto": 51
   },
   "results": [
     {
@@ -683,8 +683,9 @@
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/domenicalmuseo",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -1862,9 +1863,8 @@
     },
     {
       "url": "https://fse20.fascicolo-sanitario.it/consensi",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://fse20.fascicolo-sanitario.it/consensi",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html",
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html"
@@ -2876,6 +2876,7 @@
         "salute-guida-08-patente-malattie-croniche-certificati.html",
         "salute-guida-09-dolore-cronico-terapia.html",
         "scadenze-del-mese.html",
+        "sconto-carburanti-fvg.html",
         "soldi-lavoro.html",
         "spendere-meno-vivere-meglio.html",
         "spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html",
@@ -3142,7 +3143,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=cd4527bd-a962-43db-ac0d-87c4c87ff681",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=0ae84196-0fcd-4588-9f69-59e3c6ff50cd",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3151,7 +3152,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=e41ee24b-5929-45f7-adbd-688d4513314f",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=ae498f12-933e-49d9-96f7-8c8249ad4e5b",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3205,7 +3206,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-671004696:1797920633450512",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1057560111:1797921003103522",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -4981,6 +4982,7 @@
         "salute-guida-08-patente-malattie-croniche-certificati.html",
         "salute-guida-09-dolore-cronico-terapia.html",
         "scadenze-del-mese.html",
+        "sconto-carburanti-fvg.html",
         "soldi-lavoro.html",
         "spendere-meno-vivere-meglio.html",
         "spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html",
@@ -7864,7 +7866,7 @@
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=69fe0e6a-ea0a-42f1-a9bb-c3d5766e029f&ssb=63322252755&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=fb5ad3fc-ch6v-4276-ae69-be1a89bcb0d2&ssk=botmanager_support@radware.com&ssm=08335493341612745107966995089806&ssn=ab585bf82a382893767108808a6113f79d80ef8ac75b-6959-46b4-a4deaa&sso=27494b5d-74dd799b982ab7a5bfc9234f55ad143ff517adf25d1be130&ssp=46337014141797982801179795782988325&ssq=69820252069432861369020694840518293629559&ssr=OS4yMzQuMjMuNDg=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMGVmOGFjNzViLTY5NTktNDZiNC1hYjVkLTc0ZGQ3OTliOTgyYTEtMTc5NzkyMDY5NDQ2MTAtMDA2NzBhNjliODljYTViODQ4NTEwIiwidXpteCI6IjdmYzAwMDhmMDBmOGRjLTY4NzItNGRjYS1iZGU2LTUyNDQ3MDdlM2E3NTEtMTc5NzkyMDY5NDQ2MTAtMDEzYzQ3ZDZlMTE0OTIwYzY1MTEwIn0=",
+      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -7883,7 +7885,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=ae231430-444c-4df3-b125-812fddc96ccd&ssb=88701219668&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=e8c783f5-ch6v-41f1-b1af-c09fe65463e9&ssk=botmanager_support@radware.com&ssm=25576313898921693108633540851948&ssn=d1a7c535a56bb039236e0c8ee6b37e734ba2819b40ef-aa30-4d84-9c27cc&sso=7ed8b30a-de69a7874e9a683cc93940193083c4a88e92944cfd7c390c&ssp=28598285531797976878179798219780754&ssq=54326662069624662799420696847531411698257&ssr=OS4yMzQuMjMuNDg=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDgxOWI0MGVmLWFhMzAtNGQ4NC05MzBhLWRlNjlhNzg3NGU5YTEtMTc5NzkyMDY5NjU5ODAtMDA2MzI1YmRmYWRjMTcyMTA3MDEwIiwidXpteCI6IjdmYzAwMGZjNDkxNWUxLTkzMzUtNGJlZi1iMDcxLTEzNGI4ZDdlM2Q0YzEtMTc5NzkyMDY5NjU5ODAtMDEzNmFmMDU2OTIwYmNlZDg4MzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=d1200779-d6a8-4e6a-9bdf-44c70d355f17&ssb=99511230853&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=787712de-ch6v-4277-b664-a51ad0eb279a&ssk=botmanager_support@radware.com&ssm=11993984449143849100558691486749&ssn=776cac8d28ad7fd8cb72b218f9d8d3a360a23f85fbd3-67e5-4642-b4ac5c&sso=6cfbd8cc-5eb41f613d6010422bb483662e0720280bc91828653d6489&ssp=88738519651797926550179791333915425&ssq=08538292106068859853921060708890117094407&ssr=NDguMjE3LjE4MC4xMzI=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMDRhNjllZjItMDE3ZS00ODM2LThlYjYtNDkxOTY4ODA1ZDRhMS0xNzk3OTIxMDYwMjQ0MC0wMTNjZTE5YjZmMWE4YzlhNGZhMTAiLCJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDNmODVmYmQzLTY3ZTUtNDY0Mi1iOGNjLTVlYjQxZjYxM2Q2MDEtMTc5NzkyMTA2MDI0NDAtMDA2ODE5ZGRkNDk4Njg4ZTM0MjEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8471,7 +8473,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=c704658e-7b40-47c6-bc74-5e506e11eb82&ssb=53881232907&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=f7132f97-dcxq-4dc4-b9ec-86f198543946&ssk=botmanager_support@radware.com&ssm=20191705853468091101974630893709&ssn=adb8badbcf8bec4d995e353f2b5ad5d061ea4f676b8f-8784-4e4b-b6b4fa&sso=80889e9a-d9156b165cc33ca8245d1338ca15b510f3fab78f8b78f945&ssp=26773027121797948869179799361682148&ssq=34846172065919187076720659720156500307398&ssr=OS4yMzQuMjMuNDg=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMzZiYmQ5YzAtNTRkMC00MGIyLWFmM2ItZGViMDVjMDhjMmY3MS0xNzk3OTIwNjU5NDYwMC0wMTM0MzZmYzhjODA5ZDkwOWY1MTAiLCJfX3V6bWYiOiI3ZjkwMDA0ZjY3NmI4Zi04Nzg0LTRlNGItYmU5YS1kOTE1NmIxNjVjYzMxLTE3OTc5MjA2NTk0NjAwLTAwNWQxNDY1NmEzZTg3MTYwNDYxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=7ef8f719-e0c0-4f29-8bda-c4e4518dad34&ssb=79979221696&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=d601fcb5-dcxq-4066-bc2e-825d62664c52&ssk=botmanager_support@radware.com&ssm=84324630955206616100653763533741&ssn=8e9be1d6eedebf0bbd85349e6c92ed2cfdaf152fe5d6-6bcb-4b5a-a320be&sso=4bf1fd02-c775f6b91d69d037d793373549f1fc533bd894d773f1a78d&ssp=26273412131797933384179797857356892&ssq=48053952102533576472321025289293868769842&ssr=NDguMjE3LjE4MC4xMzI=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDE1MmZlNWQ2LTZiY2ItNGI1YS1hZDAyLWM3NzVmNmI5MWQ2OTEtMTc5NzkyMTAyNTQ2MDAtMDA1ZWRkMjU1NGZhMGM5ZWJiOTEwIiwidXpteCI6IjdmYzAwMDU0YWIzMTI1LTRmMmEtNGRhYy05NTlmLWQxYjdhYzMxNWExYjEtMTc5NzkyMTAyNTQ2MDAtMDEzM2Y1OTc2M2E0Y2VjNzU5YzEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8986,6 +8988,8 @@
         "scadenze-del-mese.html",
         "scadenze-del-mese.html",
         "sconto-carburanti-fvg.html",
+        "sconto-carburanti-fvg.html",
+        "sconto-carburanti-fvg.html",
         "soldi-lavoro.html",
         "soldi-lavoro.html",
         "soldi-lavoro.html",
@@ -9247,9 +9251,8 @@
     },
     {
       "url": "https://www.garanteprivacy.it/it/temi/revengeporn",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.garanteprivacy.it/it/temi/revengeporn",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "truffe-sentimentali-ricatti.html",
         "truffe-sentimentali-ricatti.html"
@@ -11875,8 +11878,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -12059,6 +12063,7 @@
         "salute-guida-08-patente-malattie-croniche-certificati.html",
         "salute-guida-09-dolore-cronico-terapia.html",
         "scadenze-del-mese.html",
+        "sconto-carburanti-fvg.html",
         "soldi-lavoro.html",
         "spendere-meno-vivere-meglio.html",
         "spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html",
@@ -12805,7 +12810,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=ddc6dc70-3a27-495f-aaee-1ba0d4c57933",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=d198b378-1c73-4886-85f8-7db39e98fa70",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12814,7 +12819,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=314a057a-4fc8-4ed2-92b0-1b1b282aed93",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=c68173ce-8d5c-41e3-ae51-7898bca2ca05",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12823,7 +12828,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=7c0c4db5-8ad8-460c-a8fb-65c28201ce3e",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=eb9b2d77-b17d-4df4-9421-d7cd5853c7ec",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -15186,9 +15191,8 @@
     },
     {
       "url": "https://www.san.gva.es/es/web/portal-del-paciente/buscador-recursos",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.san.gva.es/es/web/portal-del-paciente/buscador-recursos",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "pensionati-estero-mete.html",
         "pensionati-estero-mete.html"
@@ -15305,8 +15309,9 @@
     },
     {
       "url": "https://www.statoregioni.it/it/conferenza-stato-regioni/sedute-2020/seduta-del-27072020/atti/repertorio-atto-n-119csr/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.statoregioni.it/it/conferenza-stato-regioni/sedute-2020/seduta-del-27072020/atti/repertorio-atto-n-119csr/",
       "pages": [
         "salute-guida-09-dolore-cronico-terapia.html"
       ]
@@ -15810,6 +15815,7 @@
         "salute-guida-08-patente-malattie-croniche-certificati.html",
         "salute-guida-09-dolore-cronico-terapia.html",
         "scadenze-del-mese.html",
+        "sconto-carburanti-fvg.html",
         "soldi-lavoro.html",
         "spendere-meno-vivere-meglio.html",
         "spesa-mediterranea-confronto-offerte-fvg-2026-12-01.html",
