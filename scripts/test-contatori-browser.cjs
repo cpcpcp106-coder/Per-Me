@@ -335,12 +335,13 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
         })
       }));
       const campaignByDestination={
+        'sconto-carburanti-fvg.html':'carburanti_fvg',
         'legge-di-brandolini.html':'brandolini',
         'menu-capodanno-2027.html':'capodanno2027',
         'digitale-emozioni-messaggi-social.html':'emozioni20261216',
         'salute-guida-09-dolore-cronico-terapia.html':'dolorecronico20261216'
       };
-      row('instagram_entry_width_'+width,state.scrollWidth<=state.width+1&&state.choices.length===16&&['legge-di-brandolini.html','menu-capodanno-2027.html','occhio-alle-truffe.html','menu-mediterraneo-21-27-dicembre-2026.html','digitale-telefono-leggibile.html','digitale-emozioni-messaggi-social.html','salute-guida-09-dolore-cronico-terapia.html','donne-che-fanno-rete.html'].every(file=>state.choices.some(c=>c.destination===file))&&
+      row('instagram_entry_width_'+width,state.scrollWidth<=state.width+1&&state.choices.length===17&&['sconto-carburanti-fvg.html','legge-di-brandolini.html','menu-capodanno-2027.html','occhio-alle-truffe.html','menu-mediterraneo-21-27-dicembre-2026.html','digitale-telefono-leggibile.html','digitale-emozioni-messaggi-social.html','salute-guida-09-dolore-cronico-terapia.html','donne-che-fanno-rete.html'].every(file=>state.choices.some(c=>c.destination===file))&&
         state.choices.every(c=>c.height>=56&&c.left>=0&&c.right<=state.width+1&&c.font>=18&&
           (c.destination==='donne-che-fanno-rete.html' ? c.source===null&&c.medium===null&&c.campaign===null :
           c.source==='instagram'&&c.medium==='profile'&&c.campaign===(campaignByDestination[c.destination]||'instagram_perme_20261212'))),state);
@@ -359,6 +360,23 @@ function row(name,pass,details){results.push({name,pass,details});console.log((p
       calculatorUrl.searchParams.get('utm_source')==='instagram'&&calculatorUrl.searchParams.get('utm_medium')==='profile'&&
       await entry.locator('script[src*="analytics.js"]').count()===1,{});
     await entry.close();
+    const samsung=await browser.newContext({hasTouch:true,isMobile:true,deviceScaleFactor:3,serviceWorkers:'block',userAgent:'Mozilla/5.0 (Linux; Android 13; SM-A536B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36'});
+    await samsung.route('**/hit/**',route=>route.abort());
+    const fuel=await samsung.newPage();
+    for(const [width,height] of [[320,680],[360,800],[384,854],[412,915],[800,360]]){
+      await fuel.setViewportSize({width,height});
+      await fuel.goto(base+'sconto-carburanti-fvg.html',{waitUntil:'load'});
+      for(const size of [100,200]){
+        await fuel.evaluate(v=>document.documentElement.style.fontSize=v+'%',size);
+        const ok=await fuel.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1&&document.querySelector('figure img').naturalWidth>0&&document.querySelector('.social').href==='https://www.facebook.com/PerMeGuide/'&&[...document.querySelectorAll('main nav a')].every(a=>a.offsetHeight>=44));
+        row('carburanti_layout_'+width+'_'+size,ok,{width,size});
+        for(const id of ['tessera','domanda','carta','pompa']){
+          await fuel.locator('main nav a[href="#'+id+'"]').tap({timeout:4000});
+          row('carburanti_tap_'+width+'_'+size+'_'+id,await fuel.evaluate(i=>location.hash==='#'+i,id),{width,size,id});
+        }
+      }
+    }
+    await samsung.close();
 
     const panel=await panelCtx.newPage();
     const expected=id=>((baseline[id]??0)+101).toLocaleString('it-IT');
