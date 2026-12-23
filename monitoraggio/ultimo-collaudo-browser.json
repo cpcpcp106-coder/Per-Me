@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-23T12:05:26.598Z",
+  "checked_at_utc": "2026-12-23T19:36:25.907Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -279,11 +279,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "216 pagine salvate per la lettura offline · controllo online 23 dic, 12:06.",
+        "status": "217 pagine salvate per la lettura offline · controllo online 23 dic, 19:37.",
         "stored": {
-          "guides": 216,
-          "updated": "2026-12-23T12:06:57.782Z",
-          "bytes": 4030128,
+          "guides": 217,
+          "updated": "2026-12-23T19:37:41.031Z",
+          "bytes": 4041073,
           "includesNew09": true
         }
       }
@@ -297,7 +297,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 216
+        "count": 217
       }
     },
     {
@@ -687,7 +687,7 @@
       "name": "donne_rete_not_saved_automatically_in_app",
       "result": "PASS",
       "details": {
-        "catalogPages": 216,
+        "catalogPages": 217,
         "sensitivePageIncluded": false,
         "appChanged": false
       }
@@ -760,7 +760,7 @@
       "result": "PASS",
       "details": {
         "http": 200,
-        "title": "Per Me · Guide offline",
+        "title": "Per Me · Guide gratuite da leggere anche senza Internet",
         "url": "https://cpcpcp106-coder.github.io/Per-Me/app/"
       }
     },
@@ -787,7 +787,7 @@
       "result": "PASS",
       "details": {
         "http": 200,
-        "title": "Ho ricevuto una lettera. Cosa faccio? | Per Me",
+        "title": "Hai ricevuto una raccomandata o una PEC? Cosa controllare | Per Me",
         "url": "https://cpcpcp106-coder.github.io/Per-Me/ho-ricevuto-una-lettera.html"
       }
     },
@@ -1723,6 +1723,48 @@
             {
               "target": [
                 ".lead"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined due to a background gradient"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                ".lead > a[href$=\"#domicilio\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined due to a background gradient"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                ".lead > a[href$=\"#deleghe\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined due to a background gradient"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                ".lead > a:nth-child(3)"
               ],
               "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
               "any": [
