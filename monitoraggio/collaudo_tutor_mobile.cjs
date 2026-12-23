@@ -7,6 +7,7 @@ const assert=require('node:assert/strict');
 const BASE='http://127.0.0.1:8787/';
 const OUT='monitoraggio/ultimo-collaudo-tutor-mobile.json';
 const expectedPrompts=32;
+const tutorTitle="Come usare l’intelligenza artificiale. 30 richieste da copiare";
 const extraPromptIds=['prompt-scadenza-fonte-dicembre','prompt-schermata-dicembre'];
 const report={date:new Date().toISOString(),environment:'Chromium Linux + viewport 390x844 / 320x720 + touch Android emulato',physical_android_test:false,checks:[],errors:[]};
 let server,browser;
@@ -48,7 +49,7 @@ async function checkSavedPrompt(page,id){
    await page.goto(BASE+'index.html',{waitUntil:'domcontentloaded'});
    await page.locator('.topics a[href="tutor-ai.html"]').first().click();
    await page.waitForURL('**/tutor-ai.html');
-   assert.match(await page.locator('main h1').innerText(),/Tutor AI essenziale/);
+   assert.equal((await page.locator('main h1').innerText()).trim(),tutorTitle);
   });
   let ids=[];
   await step('Trenta riquadri base e due esercizi aggiuntivi, tutti con pulsanti distinti',async()=>{
@@ -182,8 +183,8 @@ async function checkSavedPrompt(page,id){
    return {totalSaved:saved.total,tutorContentLength:saved.tutor.content.length};
   });
   await step('PWA online: 32 tasti di copia, percorso mensile navigabile',async()=>{
-   await page.locator('#guide-list .guide-card').filter({has:page.locator('strong').filter({hasText:/^Tutor AI essenziale$/})}).first().click();
-   assert.match(await page.locator('#reader-title').innerText(),/Tutor AI/);
+   await page.locator('#guide-list .guide-card').filter({has:page.getByText(tutorTitle,{exact:true})}).click();
+   assert.equal((await page.locator('#reader-title').innerText()).trim(),tutorTitle);
    assert.equal(await page.locator('#reader-content .prompt-copy').count(),expectedPrompts);
    await page.locator('#reader-content a[href$="#mese"]').first().click();
    await page.locator('#reader-content #settimana-1 summary').click();
@@ -222,8 +223,8 @@ async function checkSavedPrompt(page,id){
    await page.goto(BASE+'app/',{waitUntil:'domcontentloaded'}); 
    await context.setOffline(true);
    await page.reload({waitUntil:'domcontentloaded',timeout:30000});
-   await page.locator('#guide-list .guide-card').filter({has:page.locator('strong').filter({hasText:/^Tutor AI essenziale$/})}).first().click();
-   assert.match(await page.locator('#reader-title').innerText(),/Tutor AI/);
+   await page.locator('#guide-list .guide-card').filter({has:page.getByText(tutorTitle,{exact:true})}).click();
+   assert.equal((await page.locator('#reader-title').innerText()).trim(),tutorTitle);
    assert.equal(await page.locator('#reader-content .prompt-copy').count(),expectedPrompts);
    await page.locator('#reader-content #fine-mese summary').click();
    const sample=await checkSavedPrompt(page,'prompt-riuso-mensile');
