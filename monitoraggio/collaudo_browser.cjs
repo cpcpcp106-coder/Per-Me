@@ -445,7 +445,7 @@ for(const name of ['caregiver-familiari-anziani-disabilita-legge-104.html','care
   await page.evaluate(path=>{location.hash='guida='+encodeURIComponent(path)},name);
   await page.waitForFunction(path=>{
    const title=document.getElementById('reader-title')?.textContent||'';
-   return path.includes('fvg')?title.includes('Friuli Venezia Giulia'):title.includes('Assistere un familiare');
+   return path.includes('fvg')?title.includes('Friuli Venezia Giulia'):title.trim()==='Legge 104 e assistenza familiare. Permessi, congedo e aiuti';
   },name,{timeout:5000});
   const text=await page.locator('#reader-content').innerText();
   const expected=name.includes('-fvg-')?'Fondo per l’autonomia possibile':'INPS';

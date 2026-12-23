@@ -7,8 +7,8 @@ const root=path.resolve(__dirname,'..');
 const types={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.webp':'image/webp','.png':'image/png','.webmanifest':'application/manifest+json'};
 const files=fs.readdirSync(root).filter(file=>/^digitale-.*\.html$/.test(file)).sort();
 const nuoviPercorsi=[
- {file:'digitale-io-pagopa-avvisi-ricevute.html',link:'IO e pagoPA: pagamenti e ricevute',query:'App IO e pagoPA',ricerca:'pagamento ricevuta',text:/Prestatore di Servizi di Pagamento/,fonte:'31007589141393'},
- {file:'digitale-documenti-telefono-pdf-allegati.html',link:'Documenti sul telefono: PDF e allegati',query:'Documenti sul telefono',ricerca:'PDF allegato',text:/25 MB/,fonte:'6584'},
+ {file:'digitale-io-pagopa-avvisi-ricevute.html',link:'IO e pagoPA: pagamenti e ricevute',query:'App IO e pagoPA',titolo:'Come pagare con l’app IO e ritrovare la ricevuta pagoPA',ricerca:'pagamento ricevuta',text:/Prestatore di Servizi di Pagamento/,fonte:'31007589141393'},
+ {file:'digitale-documenti-telefono-pdf-allegati.html',link:'Documenti sul telefono: PDF e allegati',query:'Documenti sul telefono',titolo:'Dove trovo i PDF scaricati sul telefono e come li invio?',ricerca:'PDF allegato',text:/25 MB/,fonte:'6584'},
  {file:'digitale-sicurezza-messaggi-accessi.html',link:'Messaggi sospetti, truffe e accessi',query:'Messaggi sospetti e accessi',ricerca:'truffa',text:/Contatta subito la banca/,fonte:'bancaditalia.it'}
 ];
 const server=http.createServer((req,res)=>{
@@ -81,14 +81,14 @@ async function run(){
    await context.setOffline(true);
    await page.reload();
    await page.locator('#search').fill('SPID e CIE');
-   await page.getByRole('button',{name:/SPID e CIE: accesso, recupero e assistenza/}).click();
+   await page.getByRole('button',{name:/Non riesci a entrare con SPID o CIE\? Cosa controllare/}).click();
    assert.match(await page.locator('#reader-content').innerText(),/tre inserimenti consecutivi errati/);
    assert.ok(await page.locator('#reader-content a[href*="recupero-puk"]').count()>0,'fonte conservata offline');
    checks+=2;
    for(const percorso of nuoviPercorsi){
     await page.locator('#back').click();
     await page.locator('#search').fill(percorso.query);
-    const voce=page.getByRole('button').filter({has:page.locator('strong',{hasText:percorso.query})});
+    const voce=page.getByRole('button').filter({has:page.locator('strong',{hasText:percorso.titolo || percorso.query})});
     assert.equal(await voce.count(),1,'ricerca offline univoca: '+percorso.file);checks++;
     await voce.click();
     assert.match(await page.locator('#reader-content').innerText(),percorso.text,'contenuto offline: '+percorso.file);checks++;
