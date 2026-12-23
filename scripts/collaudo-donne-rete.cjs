@@ -33,6 +33,13 @@ module.exports = async function donneReteTest(browser, baseURL, record, axeTest)
     assert.equal(await page.locator('a[href="tel:1522"]').count() > 0, true);
     assert.equal(await page.locator('a[href="https://www.facebook.com/PerMeGuide/"]').count() > 0, true);
     assert.equal(await page.locator('a[href="https://www.1522.eu/"]').count() > 0, true);
+    // Le immagini lazy devono essere portate nell'area visibile prima della verifica.
+    // Verifichiamo tutte le immagini, senza alterare la pagina o il loro attributo loading.
+    for (const picture of await page.locator('img').all()) {
+      await picture.scrollIntoViewIfNeeded();
+      await picture.evaluate(async img => { await img.decode(); });
+    }
+    await page.evaluate(() => window.scrollTo(0, 0));
     const before = await page.evaluate(() => ({
       local: Object.keys(localStorage), session: Object.keys(sessionStorage), cookies: document.cookie,
       pictures: [...document.images].map(x => ({ src: x.getAttribute('src'), loaded: x.complete && x.naturalWidth > 0, alt: x.getAttribute('alt') })),
@@ -76,6 +83,18 @@ module.exports = async function donneReteTest(browser, baseURL, record, axeTest)
     assert.ok(page.url().endsWith('#gulabi-gang'));
     assert.ok(await page.locator('#titolo-gulabi').isVisible());
     await page.screenshot({ path: `${dir}/donne-rete-prima-puntata.png` });
+    await page.goto(baseURL + file + '#dire', { waitUntil: 'load' });
+    assert.equal(await page.locator('#dire').count(), 1);
+    assert.ok(await page.locator('#titolo-dire').isVisible());
+    const direPhoto = page.locator('#dire img[src="assets/dire-23-dicembre.jpg"]');
+    assert.equal(await direPhoto.count(), 1);
+    await direPhoto.scrollIntoViewIfNeeded();
+    await direPhoto.evaluate(async img => { await img.decode(); });
+    assert.ok(await direPhoto.evaluate(img => img.complete && img.naturalWidth === 1536 && img.naturalHeight === 1024));
+    assert.ok((await direPhoto.getAttribute('alt')).trim());
+    assert.match(await page.locator('#dire').innerText(), /25\.072/);
+    await page.screenshot({ path: `${dir}/donne-rete-seconda-puntata.png` });
+    record('donne_rete_seconda_puntata_ancora_foto', true, { directAnchor: true, imageLoaded: true, imageDimensions: [1536, 1024], alternativeText: true });
     await page.goto(baseURL + file + '#aiuti-italia', { waitUntil: 'load' });
     assert.ok(await page.locator('#titolo-aiuti').isVisible());
     assert.match(await page.locator('main').innerText(), /non cancella la cronologia/);
