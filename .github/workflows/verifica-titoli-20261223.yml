@@ -1,0 +1,112 @@
+name: Per Me - Titoli e percorsi del 23 dicembre
+on:
+  pull_request:
+    paths: ['.github/workflows/verifica-titoli-20261223.yml']
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verifica-titoli-20261223.yml']
+permissions:
+  contents: read
+jobs:
+  percorsi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Controlla titoli, collegamenti, immagini e lettura senza rete
+        if: github.event_name == 'pull_request'
+        run: |
+          npm install --no-save playwright
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/perme.log 2>&1 &
+          trap 'kill $!' EXIT
+          node <<'JS'
+          const {chromium}=require('playwright'), assert=require('node:assert/strict');
+          const titles=[["inps-prestazione-sospesa-respinta-cosa-fare.html","Pagamento INPS sospeso o domanda respinta? Cosa controllare | Per Me"],["spendere-meno-vivere-meglio.html","Come risparmiare su spesa, bollette e telefono | Per Me"],["agevolazioni-guida-09-locazioni-abitative.html","Casa in affitto, dal contratto alla restituzione della cauzione | Per Me"],["caregiver-familiari-anziani-disabilita-legge-104.html","Legge 104 e assistenza familiare. Permessi, congedo e aiuti | Per Me"],["inps-mobile-5-novita.html","INPS Mobile 5.0. Come aggiornare l’app e accedere ai servizi | Per Me"],["tutor-ai.html","Come usare l’intelligenza artificiale. 30 richieste da copiare | Per Me"],["app/index.html","Per Me · Guide gratuite da leggere anche senza Internet"],["ho-ricevuto-una-lettera.html","Hai ricevuto una raccomandata o una PEC? Cosa controllare | Per Me"],["contributi-inps-estratto-conto-pensione-vicina.html","Come controllare i contributi INPS prima della pensione | Per Me"],["cedolino-pensione-obism-arretrati-verificare-importi.html","Come leggere trattenute e arretrati nel cedolino pensione INPS | Per Me"],["redditi-red-comunicazioni-obbligatorie-inps.html","Modello RED INPS. Quando il 730 non basta | Per Me"],["sconto-carburanti-fvg.html","Sconto carburanti FVG. Come ottenere e stampare il codice QR | Per Me"],["digitale-documenti-telefono-pdf-allegati.html","Dove trovo i PDF scaricati sul telefono e come li invio? | Per Me"],["digitale-io-pagopa-avvisi-ricevute.html","Come pagare con l’app IO e ritrovare la ricevuta pagoPA | Per Me"],["digitale-spid-cie-accesso-recupero.html","Non riesci a entrare con SPID o CIE? Cosa controllare | Per Me"],["digitale-telefono-leggibile.html","Come ingrandire i caratteri su Samsung, Android e iPhone | Per Me"],["lavoro-guida-08-pagamento-cassa-integrazione-inps-ritardi.html","Cassa integrazione in ritardo. Chi paga e a chi chiedere | Per Me"],["lavoro-guida-13-cercare-lavoro-dopo-50-anni.html","Cercare lavoro dopo i 50 anni. Un esempio di candidatura | Per Me"],["nonni-per-la-prima-volta.html","Nonni per la prima volta. Quando andare a trovare il nipotino? | Per Me"],["truffe-falso-operatore-banca-conto-sicuro.html","Falso operatore della banca? Come riconoscere la truffa del bonifico | Per Me"],["truffe-voto-whatsapp-furto-account.html","Truffa del voto su WhatsApp. Come proteggere il tuo account | Per Me"],["truffe-whatsapp-prestito-urgente.html","Un amico ti chiede soldi su WhatsApp? Come verificare chi scrive | Per Me"]];
+          const links=[["da-dove-cominciare.html","inps-prestazione-sospesa-respinta-cosa-fare.html#richiesta-scritta","Modello di richiesta per un pagamento INPS sospeso"],["strumenti/bilancio-familiare.html","spendere-meno-vivere-meglio.html#inizia","Scegli una spesa da ridurre"],["ho-ricevuto-una-lettera.html","agevolazioni-guida-09-locazioni-abitative.html#cauzione","Cosa fare se la cauzione tarda ad arrivare"],["aiutami-ad-aiutarti.html","caregiver-familiari-anziani-disabilita-legge-104.html#deleghe","Aiutare un familiare quando serve una delega"],["inps-contatti-telefono-richieste-appuntamenti.html","inps-mobile-5-novita.html#aggiornare","Come aggiornare INPS Mobile"],["modelli-e-strumenti.html","coltivaitalia-terreni-incolti.html#comune","Terreno incolto? Copia il messaggio per il Comune"],["digitale-documenti-telefono-pdf-allegati.html","digitale-memoria-telefono-foto.html","Memoria piena? Libera spazio senza perdere le foto"]];
+          const base='http://127.0.0.1:8765/';
+          (async()=>{
+            const browser=await chromium.launch({channel:'chrome'});
+            try{
+              const ctx=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'});
+              await ctx.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+              const page=await ctx.newPage();
+              for(const [path,t] of titles){
+                await page.goto(base+path);
+                assert.equal(await page.title(),t,path);
+                if(path!=='app/index.html'){
+                  assert.equal((await page.locator('h1').textContent()).trim(),t.replace(' | Per Me',''),path);
+                  assert.ok(await page.locator('a[href^="https://www.facebook.com/PerMeGuide"]').count(),path+' Facebook');
+                  const photo=page.locator('main img').first();
+                  await photo.scrollIntoViewIfNeeded();
+                  await photo.evaluate(e=>e.decode());
+                }
+                for(const size of [100,200]){
+                  const overflow=await page.evaluate(n=>{document.documentElement.style.fontSize=n+'%';return document.documentElement.scrollWidth-document.documentElement.clientWidth},size);
+                  assert(overflow<=2,path+' overflow '+overflow+' at '+size+'%');
+                }
+                console.log('Titolo e schermo OK',path);
+              }
+              for(const [src,dest,label] of links){
+                await page.goto(base+src);
+                const link=page.getByRole('link',{name:label,exact:true}).first();
+                await link.click({timeout:6000});
+                await page.waitForURL(base+dest,{timeout:6000});
+                if(dest.includes('#'))assert.equal(await page.locator('#'+dest.split('#')[1]).count(),1);
+                console.log('Percorso OK',src,dest);
+              }
+              await ctx.close();
+              const app=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+              await app.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+              const reader=await app.newPage();
+              await reader.goto(base+'app/');
+              await reader.waitForFunction(()=>navigator.serviceWorker.controller && JSON.parse(localStorage.getItem('perme-app-offline-20261014')||'{}').updated,null,{timeout:120000});
+              const saved=await reader.evaluate(()=>JSON.parse(localStorage.getItem('perme-app-offline-20261014')).guides.map(g=>g.path));
+              await app.setOffline(true);
+              await reader.reload({waitUntil:'domcontentloaded'});
+              assert.equal(await reader.title(),titles[6][1]);
+              for(const [path,t] of titles){
+                if(path==='app/index.html')continue;
+                if(!saved.includes(path)){console.log('Fuori dal catalogo salvato',path);continue}
+                await reader.goto(base+'app/#guida='+path);
+                await reader.waitForFunction(title=>document.getElementById('reader-title').textContent===title,t.replace(' | Per Me',''),{timeout:5000});
+                assert((await reader.locator('#reader-content').innerText()).length>100);
+                console.log('Offline OK',path);
+              }
+              assert(saved.includes('tutor-ai.html')&&saved.includes('spendere-meno-vivere-meglio.html'));
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
+      - name: Confronta i file pubblici e le fotografie dopo il rilascio
+        if: github.event_name == 'push'
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from concurrent.futures import ThreadPoolExecutor
+          from urllib.request import urlopen
+          from urllib.parse import urljoin, urlsplit
+          import re, time
+          base = 'https://cpcpcp106-coder.github.io/Per-Me/'
+          paths = ["inps-prestazione-sospesa-respinta-cosa-fare.html","spendere-meno-vivere-meglio.html","agevolazioni-guida-09-locazioni-abitative.html","caregiver-familiari-anziani-disabilita-legge-104.html","inps-mobile-5-novita.html","tutor-ai.html","app/index.html","ho-ricevuto-una-lettera.html","contributi-inps-estratto-conto-pensione-vicina.html","cedolino-pensione-obism-arretrati-verificare-importi.html","redditi-red-comunicazioni-obbligatorie-inps.html","sconto-carburanti-fvg.html","digitale-documenti-telefono-pdf-allegati.html","digitale-io-pagopa-avvisi-ricevute.html","digitale-spid-cie-accesso-recupero.html","digitale-telefono-leggibile.html","lavoro-guida-08-pagamento-cassa-integrazione-inps-ritardi.html","lavoro-guida-13-cercare-lavoro-dopo-50-anni.html","nonni-per-la-prima-volta.html","truffe-falso-operatore-banca-conto-sicuro.html","truffe-voto-whatsapp-furto-account.html","truffe-whatsapp-prestito-urgente.html","da-dove-cominciare.html","strumenti/bilancio-familiare.html","aiutami-ad-aiutarti.html","inps-contatti-telefono-richieste-appuntamenti.html","modelli-e-strumenti.html","sitemap.xml"]
+          pending = {p.replace('app/index.html','app/'):Path(p) for p in paths}
+          for p in paths:
+              for src in re.findall(r'<img\b[^>]*?\bsrc="([^"]+)"', Path(p).read_text(), re.I):
+                  u=urljoin(base+p,src)
+                  if u.startswith(base):
+                      pending[u[len(base):]]=Path(urlsplit(u[len(base):]).path)
+          def check(item):
+              k,path=item
+              try:
+                  with urlopen(base+k,timeout=12) as res:
+                      return res.status==200 and res.geturl()==base+k and res.read()==path.read_bytes()
+              except Exception as e:
+                  print(k,str(e)[:160])
+                  return False
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              for attempt in range(18):
+                  if attempt: time.sleep(15)
+                  pending={k:v for (k,v),ok in zip(pending.items(),pool.map(check,pending.items())) if not ok}
+                  print('Verifica',attempt+1,'ancora da confermare',list(pending),flush=True)
+                  if not pending: break
+          assert not pending
+          print('Pagine, foto e sitemap online identiche ai file verificati')
+          PY
