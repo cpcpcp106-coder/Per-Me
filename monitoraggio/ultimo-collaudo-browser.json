@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-23T07:51:20.493Z",
+  "checked_at_utc": "2026-12-23T11:40:44.965Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -279,10 +279,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "215 pagine salvate per la lettura offline · controllo online 23 dic, 07:53.",
+        "status": "215 pagine salvate per la lettura offline · controllo online 23 dic, 11:42.",
         "stored": {
           "guides": 215,
-          "updated": "2026-12-23T07:53:11.011Z",
+          "updated": "2026-12-23T11:42:42.912Z",
           "bytes": 4024888,
           "includesNew09": true
         }
@@ -12553,7 +12553,20 @@
     },
     {
       "page": "donne_che_fanno_rete_390",
-      "violations": [],
+      "violations": [
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "description": "Ensure touch targets have sufficient size and space",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "affected": [
+            [
+              "p:nth-child(33) > .back[href$=\"#inizio\"]"
+            ]
+          ],
+          "total": 1
+        }
+      ],
       "passes": 20,
       "incomplete": 1,
       "incompleteDetails": [
@@ -12566,35 +12579,7 @@
           "nodes": [
             {
               "target": [
-                "#dire-fonte-3 > a[rel=\"noreferrer\"]"
-              ],
-              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
-              "any": [
-                {
-                  "id": "color-contrast",
-                  "message": "Element's background color could not be determined because it is overlapped by another element"
-                }
-              ],
-              "all": [],
-              "none": []
-            },
-            {
-              "target": [
-                "#dire-fonte-4"
-              ],
-              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
-              "any": [
-                {
-                  "id": "color-contrast",
-                  "message": "Element's background color could not be determined because it is overlapped by another element"
-                }
-              ],
-              "all": [],
-              "none": []
-            },
-            {
-              "target": [
-                "#dire-fonte-4 > a[rel=\"noreferrer\"]"
+                "p:nth-child(33) > .back[href$=\"#inizio\"]"
               ],
               "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
               "any": [
