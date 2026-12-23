@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-22T07:19:00.399314+00:00",
+  "date_utc": "2026-12-23T07:56:39.075560+00:00",
   "scope": {
     "pages": 240,
-    "unique_external_urls": 1472,
-    "occurrences": 4353
+    "unique_external_urls": 1477,
+    "occurrences": 4359
   },
   "counts": {
-    "raggiungibile": 1252,
-    "non_verificato_trasporto": 51,
-    "bloccato_o_riservato": 169
+    "raggiungibile": 1255,
+    "bloccato_o_riservato": 170,
+    "non_verificato_trasporto": 52
   },
   "results": [
     {
@@ -2979,9 +2979,8 @@
     },
     {
       "url": "https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2025.2022",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2025.2022",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3144,7 +3143,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=cbb343fc-f656-4309-9f07-100ae2a4623b",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=0a4472d3-bf3f-48c4-9d97-ce3ed26a8fcc",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3153,7 +3152,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=e35d905f-3179-420a-977a-a01bd142722e",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=88ec1190-d8c9-4beb-8dfd-a5b9f3f8cbff",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3207,7 +3206,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1221967857:1797923847108473",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S807105072:1798012520631206",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3379,9 +3378,8 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/trigger-finger/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.orthoinfo.org/bodypart/hand-wrist/trigger-finger/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -7867,7 +7865,7 @@
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=fe5483fb-9358-4660-8690-c9580229cd9b&ssb=03264247861&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=f0ddef30-ch6v-4d5e-b2dc-2fdae8ee97a5&ssk=botmanager_support@radware.com&ssm=84184878275505720107091564879979&ssn=dac752c87fddbc7749b81c7314d86edbff0e87585762-d22b-4e2c-8ea4da&sso=d3e0ce9f-b38a97930f821d85293a77eaef1cab37d393ffbe3990defd&ssp=69972118331797906870179797363306054&ssq=48355582391379916911123913461330778460300&ssr=MjAuODAuMTY2Ljky&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDg3NTg1NzYyLWQyMmItNGUyYy04ZTlmLWIzOGE5NzkzMGY4MjEtMTc5NzkyMzkxMzI3MTAtMDA2ZDllNGU3NmFhMGJiNzMzMjEwIiwidXpteCI6IjdmYzAwMDljN2U2ODkxLTY1YWEtNGM0ZC1iMTAzLTRmZjM1MTQyNjc2ZjEtMTc5NzkyMzkxMzI3MTAtMDEzNDVmY2IyYTJlZDc1NWJlYzEwIn0=",
+      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -7886,7 +7884,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=afe39dcc-5f0c-43e9-bcb9-4c014a4bad0c&ssb=25966242470&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=d57e40d3-ch6v-4405-bc95-5967eda6235c&ssk=botmanager_support@radware.com&ssm=67422966408052321106076060109855&ssn=1919d019fe3b12dda4f58ef74f524ecd62f9c9175e5a-33b7-42f2-bc1b1a&sso=fa624708-30ac848753a2c8e4382c407c979c7b8793cf32fdcde33078&ssp=86353645281797906921179793528864008&ssq=05164022391550098376423915196479198746347&ssr=MjAuODAuMTY2Ljky&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMGM5MTc1ZTVhLTMzYjctNDJmMi1iNzA4LTMwYWM4NDg3NTNhMjEtMTc5NzkyMzkxNTkzNDAtMDA2NjA5NTQ3NTZhODk0Y2NjMjEwIiwidXpteCI6IjdmYzAwMDE1YmVjNTdiLWM3ZTctNGM2YS1hNjIyLTY1NTI0MDE5ZTBlMjEtMTc5NzkyMzkxNTkzNDAtMDEzMzE1NzY2NThhZjYwNmY1MzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=dffb4898-c9c4-4c96-8d4e-1d357898420e&ssb=04920283741&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=21f6d5b1-ch6v-40b4-9024-8ffef55a8e4a&ssk=botmanager_support@radware.com&ssm=18648874097179748101707875759619&ssn=5ff775d7deaec5a6d92e5f72ea344113e7f635ad726c-00b7-45f7-b210c8&sso=f77a6b94-7fa2525e78c8475276ef380ae2ecd70d4036c222f38e22a3&ssp=23944084071798039824179805376746315&ssq=97166221258016630793012580490147805950137&ssr=OS4yMzQuMTUxLjE3&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzNWFkNzI2Yy0wMGI3LTQ1ZjctYmI5NC03ZmEyNTI1ZTc4YzgxLTE3OTgwMTI1ODA1MzMwLTAwNmZkMTJhZmY3ODYwMTgxM2MxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMDJmNDVjMDY3LWQyNjQtNGI2MS05ZTk0LTNlMThmMGY3ODA4ZjEtMTc5ODAxMjU4MDUzMzAtMDEzMmUzYTdiYTExY2UzOTBjMDEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8038,6 +8036,52 @@
       "pages": [
         "dieta-guida-03-carboidrati-fibre-indice-carico-glicemico.html",
         "dieta-guida-03-carboidrati-fibre-indice-carico-glicemico.html"
+      ]
+    },
+    {
+      "url": "https://www.direcontrolaviolenza.it/chi-siamo/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.direcontrolaviolenza.it/chi-siamo/",
+      "pages": [
+        "donne-che-fanno-rete.html"
+      ]
+    },
+    {
+      "url": "https://www.direcontrolaviolenza.it/conoscere-la-violenza-per-trasformare-le-politiche-il-rapporto-dati-d-i-re-2025/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.direcontrolaviolenza.it/conoscere-la-violenza-per-trasformare-le-politiche-il-rapporto-dati-d-i-re-2025/",
+      "pages": [
+        "donne-che-fanno-rete.html"
+      ]
+    },
+    {
+      "url": "https://www.direcontrolaviolenza.it/gruppo-avvocate/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.direcontrolaviolenza.it/gruppo-avvocate/",
+      "pages": [
+        "donne-che-fanno-rete.html"
+      ]
+    },
+    {
+      "url": "https://www.direcontrolaviolenza.it/i-centri-antiviolenza/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.direcontrolaviolenza.it/i-centri-antiviolenza/",
+      "pages": [
+        "donne-che-fanno-rete.html",
+        "donne-che-fanno-rete.html"
+      ]
+    },
+    {
+      "url": "https://www.direcontrolaviolenza.it/wp-content/uploads/2026/11/Report-D.i.Re-2025_impaginato.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.direcontrolaviolenza.it/wp-content/uploads/2026/11/Report-D.i.Re-2025_impaginato.pdf",
+      "pages": [
+        "donne-che-fanno-rete.html"
       ]
     },
     {
@@ -8474,7 +8518,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=fdc81782-dda0-4ca2-a226-2647e5f1cdfc&ssb=92572220818&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=bee6f359-dcxq-4ee6-9f6f-e45c488fa989&ssk=botmanager_support@radware.com&ssm=18920853899382888109684734338742&ssn=dcda78320163e8f3003367c8aa358c8a8abac15e915e-af0f-446d-8d22a3&sso=e1d529c0-af076162210f3613e5236864c00fe69b20d82c1f13992125&ssp=02155942531797925110179798494265904&ssq=47278452387681605393423876666616303341263&ssr=MjAuODAuMTY2Ljky&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjMTVlOTE1ZS1hZjBmLTQ0NmQtODljMC1hZjA3NjE2MjIxMGYxLTE3OTc5MjM4NzYyNDMwLTAwNWFiY2UzYmRmMjQ0NDZkNmIxMCIsInV6bXgiOiI3ZmMwMDBmYzdjNGM4Mi1hODU0LTQyNjMtODRjMi04OWZlMDQyYWQ2MDYxLTE3OTc5MjM4NzYyNDMwLTAxM2FkYWJlNmQyZDk2YjE2OWExMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=d4d512e2-842d-49cf-98da-97a5010fd43f&ssb=02388278768&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=31552f60-dcxq-4493-9f10-eebd6ea183b3&ssk=botmanager_support@radware.com&ssm=14198060694001592104245838127596&ssn=a9d549f6af72a6798bfffa31831c1e4551cc31a43fff-fac6-4134-a3e704&sso=5c113f3d-b7b66dd72cc509bec70ea7649f0d4e5201d7b1ec9201336a&ssp=17616800171798058086179806818686630&ssq=49673511254681150558512546394921428787107&ssr=OS4yMzQuMTUxLjE3&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDMxYTQzZmZmLWZhYzYtNDEzNC1hZjNkLWI3YjY2ZGQ3MmNjNTEtMTc5ODAxMjU0NjAxNzAtMDA1NWM3NWI1MDM3YTcwZWQzYzEwIiwidXpteCI6IjdmYzAwMDE1Zjg2MTc1LWUxZTItNDdmNC1hY2Y1LWRkNTkwMDc0Mzc5YzEtMTc5ODAxMjU0NjAxNzAtMDEzNWNmOTgyM2RmZWQ0MDE3ZTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9252,8 +9296,9 @@
     },
     {
       "url": "https://www.garanteprivacy.it/it/temi/revengeporn",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.garanteprivacy.it/it/temi/revengeporn",
       "pages": [
         "truffe-sentimentali-ricatti.html",
         "truffe-sentimentali-ricatti.html"
@@ -9290,8 +9335,9 @@
     },
     {
       "url": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/2542348",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/2542348",
       "pages": [
         "agenti-ai-incarichi-risultati.html",
         "agenti-ai-incarichi-risultati.html"
@@ -11878,9 +11924,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -12216,9 +12261,8 @@
     },
     {
       "url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-novembre-2026/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-novembre-2026/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-diritti.html",
         "diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html",
@@ -12227,9 +12271,8 @@
     },
     {
       "url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-ottobre-2026/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-ottobre-2026/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-diritti.html",
         "diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html",
@@ -12632,9 +12675,8 @@
     },
     {
       "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/SU_/Carta_Dedicata_a_te_2026-info/GPI/1",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/SU_/Carta_Dedicata_a_te_2026-info/GPI/1",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "agevolazioni-diritti.html"
       ]
@@ -12810,7 +12852,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=ee202ec8-4435-4167-b40f-1538d918a922",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=ca40cc52-5cea-480a-82b4-22f2e57bbeff",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12819,7 +12861,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=54c4015d-eea5-4888-93e7-0d18f6cab400",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=6c9a15b1-4534-4637-8261-afbbfb586965",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12828,7 +12870,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=53d63914-952d-472b-a78d-7237c25cf92c",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=f15df52c-ac35-4179-974b-77cd63f7e0d1",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -15310,8 +15352,9 @@
     },
     {
       "url": "https://www.statoregioni.it/it/conferenza-stato-regioni/sedute-2020/seduta-del-27072020/atti/repertorio-atto-n-119csr/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.statoregioni.it/it/conferenza-stato-regioni/sedute-2020/seduta-del-27072020/atti/repertorio-atto-n-119csr/",
       "pages": [
         "salute-guida-09-dolore-cronico-terapia.html"
       ]
@@ -15409,8 +15452,9 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"

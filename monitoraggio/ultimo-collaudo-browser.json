@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T07:13:25.729Z",
+  "checked_at_utc": "2026-12-23T07:51:20.493Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -279,10 +279,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "215 pagine salvate per la lettura offline · controllo online 22 dic, 07:14.",
+        "status": "215 pagine salvate per la lettura offline · controllo online 23 dic, 07:53.",
         "stored": {
           "guides": 215,
-          "updated": "2026-12-22T07:14:57.026Z",
+          "updated": "2026-12-23T07:53:11.011Z",
           "bytes": 4024888,
           "includesNew09": true
         }
@@ -600,6 +600,11 @@
             "src": "assets/donne-che-fanno-rete.jpg",
             "loaded": true,
             "alt": "Tre donne adulte sedute a un tavolo si ascoltano durante una conversazione."
+          },
+          {
+            "src": "assets/dire-23-dicembre.jpg",
+            "loaded": true,
+            "alt": "Quattro donne di età diverse discutono insieme attorno a un tavolo con fogli e una matita."
           }
         ],
         "activeScripts": 0
@@ -646,6 +651,19 @@
           "screenshot": null
         }
       ]
+    },
+    {
+      "name": "donne_rete_seconda_puntata_ancora_foto",
+      "result": "PASS",
+      "details": {
+        "directAnchor": true,
+        "imageLoaded": true,
+        "imageDimensions": [
+          1536,
+          1024
+        ],
+        "alternativeText": true
+      }
     },
     {
       "name": "donne_rete_keyboard_and_sections",
@@ -12548,7 +12566,35 @@
           "nodes": [
             {
               "target": [
-                "#gulabi-gang > .source-note"
+                "#dire-fonte-3 > a[rel=\"noreferrer\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                "#dire-fonte-4"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                "#dire-fonte-4 > a[rel=\"noreferrer\"]"
               ],
               "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
               "any": [
