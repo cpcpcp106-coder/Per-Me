@@ -1,0 +1,66 @@
+name: Per Me - Prova pubblicazione D.i.Re 23 dicembre
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verifica-dire-pubblicazione-2026-12-23.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Confronta pagina e JPG pubblici con i file collaudati
+        shell: bash
+        run: |
+          set -euo pipefail
+          root=https://cpcpcp106-coder.github.io/Per-Me
+          mkdir -p /tmp/dire-verifica
+          for i in {1..12}; do
+            if curl -fsS --max-time 12 -o /tmp/dire-verifica/pagina.html "$root/donne-che-fanno-rete.html" && \
+               curl -fsS --max-time 12 -o /tmp/dire-verifica/Per-Me-DiRe-WhatsApp.jpg "$root/assets/dire-23-dicembre.jpg" && \
+               cmp -s donne-che-fanno-rete.html /tmp/dire-verifica/pagina.html && \
+               cmp -s assets/dire-23-dicembre.jpg /tmp/dire-verifica/Per-Me-DiRe-WhatsApp.jpg; then
+              echo "HTTP 200: pagina e JPEG pubblici identici ai file del repository."
+              break
+            fi
+            if [[ "$i" == 12 ]]; then exit 1; fi
+            sleep 5
+          done
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          class Check(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.in_dire = False
+                  self.anchors = 0
+                  self.photos = 0
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == 'article' and a.get('id') == 'dire':
+                      self.in_dire = True
+                      self.anchors += 1
+                  if self.in_dire and tag == 'img' and a.get('src') == 'assets/dire-23-dicembre.jpg' and a.get('alt','').strip():
+                      self.photos += 1
+              def handle_endtag(self, tag):
+                  if tag == 'article':
+                      self.in_dire = False
+          p = Check()
+          p.feed(Path('/tmp/dire-verifica/pagina.html').read_text(encoding='utf-8'))
+          assert p.anchors == 1 and p.photos == 1, (p.anchors, p.photos)
+          jpg = Path('/tmp/dire-verifica/Per-Me-DiRe-WhatsApp.jpg').read_bytes()
+          assert jpg[:2] == bytes([255,216]) and jpg[-2:] == bytes([255,217])
+          print('PASS: #dire unico, fotografia JPEG effettiva, testo alternativo, identita dei byte.')
+          PY
+          sha256sum /tmp/dire-verifica/Per-Me-DiRe-WhatsApp.jpg
+      - name: Conserva il JPG verificato per la condivisione manuale
+        uses: actions/upload-artifact@v4
+        with:
+          name: Per-Me-DiRe-WhatsApp
+          path: /tmp/dire-verifica/Per-Me-DiRe-WhatsApp.jpg
+          retention-days: 7
+          if-no-files-found: error
