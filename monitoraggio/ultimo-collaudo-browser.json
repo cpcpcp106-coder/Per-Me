@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-23T11:45:31.390Z",
+  "checked_at_utc": "2026-12-23T11:59:43.110Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -79,7 +79,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 230,
+        "count": 231,
         "failures": []
       }
     },
@@ -220,7 +220,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 230,
+        "checked": 231,
         "violations": []
       }
     },
@@ -240,7 +240,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 230,
+        "checked": 231,
         "failed": [],
         "errors": []
       }
@@ -279,11 +279,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "215 pagine salvate per la lettura offline · controllo online 23 dic, 11:46.",
+        "status": "216 pagine salvate per la lettura offline · controllo online 23 dic, 12:00.",
         "stored": {
-          "guides": 215,
-          "updated": "2026-12-23T11:46:53.943Z",
-          "bytes": 4024888,
+          "guides": 216,
+          "updated": "2026-12-23T12:00:54.941Z",
+          "bytes": 4030128,
           "includesNew09": true
         }
       }
@@ -297,7 +297,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 215
+        "count": 216
       }
     },
     {
@@ -687,7 +687,7 @@
       "name": "donne_rete_not_saved_automatically_in_app",
       "result": "PASS",
       "details": {
-        "catalogPages": 215,
+        "catalogPages": 216,
         "sensitivePageIncluded": false,
         "appChanged": false
       }
@@ -8109,6 +8109,13 @@
           ]
         }
       ]
+    },
+    {
+      "page": "nonni-per-la-prima-volta.html",
+      "violations": [],
+      "passes": 24,
+      "incomplete": 0,
+      "incompleteDetails": []
     },
     {
       "page": "occhio-alle-truffe.html",

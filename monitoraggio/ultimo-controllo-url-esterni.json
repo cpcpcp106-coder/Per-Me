@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-23T11:50:34.605948+00:00",
+  "date_utc": "2026-12-23T12:04:50.133649+00:00",
   "scope": {
-    "pages": 240,
-    "unique_external_urls": 1477,
-    "occurrences": 4360
+    "pages": 241,
+    "unique_external_urls": 1479,
+    "occurrences": 4369
   },
   "counts": {
-    "raggiungibile": 1251,
-    "bloccato_o_riservato": 172,
-    "non_verificato_trasporto": 52,
-    "errore_http": 2
+    "raggiungibile": 1254,
+    "non_verificato_trasporto": 55,
+    "bloccato_o_riservato": 169,
+    "errore_http": 1
   },
   "results": [
     {
@@ -475,8 +475,9 @@
     },
     {
       "url": "https://bv.prefectura.mai.gov.ro/wp-content/uploads/sites/27/2019/01/SPD.pdf#page=2",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://bv.prefectura.mai.gov.ro/wp-content/uploads/sites/27/2019/01/SPD.pdf#page=2",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -644,6 +645,14 @@
       "final_url": "https://consfrancoforte.esteri.it/wp-content/uploads/2026/10/INPS2026_Messaggio-n.2825_Accertamento.pdf",
       "pages": [
         "pensionati-estero-trasferimento.html"
+      ]
+    },
+    {
+      "url": "https://consultori.fondazioneangelocustode.it/eventi/eventi/diventare-nonni-centro-famiglia-sebino-villongo.html",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
+        "nonni-per-la-prima-volta.html"
       ]
     },
     {
@@ -1838,18 +1847,16 @@
     },
     {
       "url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
       "url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -2101,16 +2108,18 @@
     },
     {
       "url": "https://igi.mai.gov.ro/en/residence-registration/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://igi.mai.gov.ro/en/residence-registration/",
       "pages": [
         "pensionati-estero-mete.html"
       ]
     },
     {
       "url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -2839,6 +2848,7 @@
         "metodo.html",
         "modelli-e-strumenti.html",
         "monitoraggio.html",
+        "nonni-per-la-prima-volta.html",
         "occhio-alle-truffe.html",
         "ore-ferie-permessi-malattia-straordinari.html",
         "pane-500g-friggitrice-8-litri.html",
@@ -3083,8 +3093,9 @@
     },
     {
       "url": "https://lavoro.gov.it/strumenti-e-servizi/smart-working/Pagine/default",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://lavoro.gov.it/strumenti-e-servizi/smart-working/Pagine/default",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -3144,7 +3155,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=254c4aa1-ca46-471f-80f5-45e0c04450ba",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=a496aef7-3255-4f40-89c7-71770a32f35b",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3153,7 +3164,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=582ff9d9-117c-4be3-a1f9-17b9440fa95b",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=b027ff24-57b4-4c56-84da-e4fe5a88e48e",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3207,7 +3218,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S2133414925:1798026551662424",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-16485550:1798027404096765",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -4944,6 +4955,7 @@
         "metodo.html",
         "modelli-e-strumenti.html",
         "monitoraggio.html",
+        "nonni-per-la-prima-volta.html",
         "occhio-alle-truffe.html",
         "ore-ferie-permessi-malattia-straordinari.html",
         "pane-500g-friggitrice-8-litri.html",
@@ -7059,6 +7071,15 @@
       ]
     },
     {
+      "url": "https://www.asst-cremona.it/news/nonni-e-nipoti-la-gioia-dell-incontro",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.asst-cremona.it/news/nonni-e-nipoti-la-gioia-dell-incontro",
+      "pages": [
+        "nonni-per-la-prima-volta.html"
+      ]
+    },
+    {
       "url": "https://www.asst-rhodense.it/v2/ambiti-territoriali/scelta-revoca.html",
       "status": "raggiungibile",
       "http": 200,
@@ -7591,7 +7612,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -7868,7 +7889,7 @@
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=80443670-218d-44ee-a630-a8b1a5475b8b&ssb=91708249074&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=621e3d91-ch6v-433b-8c75-8578a6b58c11&ssk=botmanager_support@radware.com&ssm=75875489427728240106621770215141&ssn=f2c0e0c40cca580810cd7db1545b383731d6d4deff96-0f02-4bff-abbb5a&sso=ce76830b-8666750439f5cbbb8dfbbefb7fb783f0376aa4e784e6f688&ssp=29425251201798006651179807850636712&ssq=00421062661567438073026615485646971504536&ssr=My40Mi4xNTcuMTM2&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBkNGRlZmY5Ni0wZjAyLTRiZmYtYTMwYi04NjY2NzUwNDM5ZjUxLTE3OTgwMjY2MTU1MTcwLTAwNjU1ZmFlNDU4ZDY4M2NkYWQxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMDhlNTdiNzkyLWUwYzktNDU2MC1hMDhhLWEyOTg1NWZhMjM5YjEtMTc5ODAyNjYxNTUxNzAtMDEzZDE3NTVlNTgwMzY4YTFjOTEwIn0=",
+      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -7887,7 +7908,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=763898a8-bf85-47cc-8c6e-76c7c1b11961&ssb=43557200469&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=4a7f6a96-ch6v-4062-af24-a2cd7b23241f&ssk=botmanager_support@radware.com&ssm=19008994046084296106335524208646&ssn=a600a9b7b3041ec5da65a9c9642ff629f932144b0943-a5c8-4949-a05cfb&sso=02a15a76-62c062eb36e41035d7da2087b9990ec33ed4bc8b55fbb064&ssp=51107696971798096205179802660695760&ssq=19519882661775425936326617006401460338805&ssr=My40Mi4xNTcuMTM2&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDE0NGIwOTQzLWE1YzgtNDk0OS1hYTc2LTYyYzA2MmViMzZlNDEtMTc5ODAyNjYxNzQzMjAtMDA2ODllYjE5NmMxZTE4NTI5ZjEwIiwidXpteCI6IjdmYzAwMGUxMGViNzFkLWEyNjQtNGU5ZS1hZjRlLTg0YTAzMjllYzBlYjEtMTc5ODAyNjYxNzQzMjAtMDEzODE4YWRlOTRmZDM3NzFjZjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=44f4dddf-4425-429f-94bb-dcc2ff33fc16&ssb=13742286310&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=5e191e4a-ch6v-4bef-9aa4-570776343812&ssk=botmanager_support@radware.com&ssm=12586537102764722109075205903391&ssn=31d357567158072df95eb7bf87379ff2ca47a9a91f5b-e1a3-47d6-9100fc&sso=7793bd4c-e6370238f835cabd0ef6c0d71f89ec817106f35f5d75757b&ssp=26635440271798006831179802856758112&ssq=07089732747241837074527472439256530805133&ssr=MTMuNjYuMTEuMTU3&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBhOWE5MWY1Yi1lMWEzLTQ3ZDYtOWQ0Yy1lNjM3MDIzOGY4MzUxLTE3OTgwMjc0NzIzNjkwLTAwNjIwNTBjNmM1ZmY4NzZmZGUxMCIsInV6bXgiOiI3ZmMwMDBlNzI0MjE0OC02YzFjLTQyNzctYWJlOC1mYzNiM2NkODg4MjgxLTE3OTgwMjc0NzIzNjkwLTAxM2JhZDBmZWQyZGI5NzJkOWIxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8521,7 +8542,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=6063a419-cf2c-454b-9566-fbc14f1f3968&ssb=16421224702&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=5a08951d-dcxq-4d82-b260-4fbafacb5620&ssk=botmanager_support@radware.com&ssm=87555802577396771100620707774059&ssn=ff9e973b372692ca1d7251afe9aebeb69dd6bf746b5c-fd9e-48bc-b8babe&sso=79d1092a-0b969f51539db5431b25f1d2a2e2020dbb49941255376eb1&ssp=16121433391798030468179800825915356&ssq=40451842658471910647326584378958194724037&ssr=My40Mi4xNTcuMTM2&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZmMyMmZhMjgtNmU4My00NmFjLWI1MzUtYjIwNTU0YjUzZTkyMS0xNzk4MDI2NTg0MTQ2MC0wMTNmN2ExOTZlZDZjMzEzODA5MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGJmNzQ2YjVjLWZkOWUtNDhiYy1iOTJhLTBiOTY5ZjUxNTM5ZDEtMTc5ODAyNjU4NDE0NjAtMDA1NGIyOThmNjg5NGY4NThlYTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=2ad3b5dc-415d-4b5b-86f3-a02f8d00a51d&ssb=51965273511&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=430e5525-dcxq-424b-b88a-6295c6980436&ssk=botmanager_support@radware.com&ssm=89121040163364432105846039440139&ssn=df2ae55f3f30215d45650693e162f9d7b86c7402a894-91c5-4113-81a7b2&sso=97824d3a-2479f2fe3196b4873ead66346ebb785fc6b48c25568e78f3&ssp=83934749711798030719179808389212751&ssq=90581772743634413217827436024842999956418&ssr=MTMuNjYuMTEuMTU3&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA3NDAyYTg5NC05MWM1LTQxMTMtOGQzYS0yNDc5ZjJmZTMxOTYxLTE3OTgwMjc0MzYxNzQwLTAwNTFjOTRjMjM4ODhiNDEzMWUxMCIsInV6bXgiOiI3ZmMwMDAxYTVhOGU5YS03ZGM2LTQ2ZGQtOTY3OC0zN2MwMGQ2NTQwYzYxLTE3OTgwMjc0MzYxNzQwLTAxM2IzNDNhNDU3MTVkM2Q1Y2YxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8539,7 +8560,7 @@
     {
       "url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/762355/EPRS_ATA%282024%29762355_IT.pdf",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/762355/EPRS_ATA%282024%29762355_IT.pdf",
       "pages": [
         "legge-di-brandolini.html"
@@ -8549,7 +8570,7 @@
       "url": "https://www.facebook.com/PerMeGuide",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide",
+      "final_url": "https://www.facebook.com/PerMeGuide",
       "pages": [
         "dieta-guida-01-modello-mediterraneo-diabete-evidenze.html",
         "dieta-guida-02-prevenzione-cardiovascolare-studi.html",
@@ -8575,7 +8596,7 @@
       "url": "https://www.facebook.com/PerMeGuide/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide%2F",
+      "final_url": "https://www.facebook.com/PerMeGuide/",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-contratti.html",
@@ -8927,6 +8948,9 @@
         "modelli-e-strumenti.html",
         "monitoraggio.html",
         "monitoraggio.html",
+        "nonni-per-la-prima-volta.html",
+        "nonni-per-la-prima-volta.html",
+        "nonni-per-la-prima-volta.html",
         "occhio-alle-truffe.html",
         "occhio-alle-truffe.html",
         "ore-ferie-permessi-malattia-straordinari.html",
@@ -9675,9 +9699,8 @@
     },
     {
       "url": "https://www.giustizia.it/giustizia/it/mg_1_40_0.page?contentId=IGC408413",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.giustizia.it/giustizia/it/mg_1_40_0.page?contentId=IGC408413",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html"
@@ -9685,9 +9708,8 @@
     },
     {
       "url": "https://www.giustizia.it/giustizia/it/mg_3_14_1.wp",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.giustizia.it/giustizia/it/mg_3_14_1.wp",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "debiti-cartelle.html",
         "debiti-guida-07-banche-bollette.html"
@@ -9695,9 +9717,8 @@
     },
     {
       "url": "https://www.giustizia.it/giustizia/it/mg_3_7_2.page?tab=w",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.giustizia.it/giustizia/it/mg_3_7_2.page?tab=w",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
@@ -9707,18 +9728,16 @@
     },
     {
       "url": "https://www.giustizia.it/giustizia/it/mg_3_7_7.page",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.giustizia.it/giustizia/it/mg_3_7_7.page",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "agevolazioni-guida-07-patrocinio-spese-stato.html"
       ]
     },
     {
       "url": "https://www.giustizia.it/giustizia/page/it/organismi_composizione_crisi_da_sovraindebitamento",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.giustizia.it/giustizia/page/it/organismi_composizione_crisi_da_sovraindebitamento",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html",
@@ -9729,9 +9748,8 @@
     },
     {
       "url": "https://www.giustizia.it/giustizia/page/it/patrocinio_a_spese_dello_stato_nei_giudizi_civili_e_amministrativi",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.giustizia.it/giustizia/page/it/patrocinio_a_spese_dello_stato_nei_giudizi_civili_e_amministrativi",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "debiti-guida-09-a-chi-rivolgersi.html",
         "debiti-guida-09-a-chi-rivolgersi.html"
@@ -9777,16 +9795,18 @@
     },
     {
       "url": "https://www.gulabigang.in/about-us.php",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gulabigang.in/about-us.php",
       "pages": [
         "donne-che-fanno-rete.html"
       ]
     },
     {
       "url": "https://www.gulabigang.in/history.php",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gulabigang.in/history.php",
       "pages": [
         "donne-che-fanno-rete.html"
       ]
@@ -9924,8 +9944,9 @@
     },
     {
       "url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -11924,8 +11945,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -12069,6 +12091,7 @@
         "metodo.html",
         "modelli-e-strumenti.html",
         "monitoraggio.html",
+        "nonni-per-la-prima-volta.html",
         "occhio-alle-truffe.html",
         "ore-ferie-permessi-malattia-straordinari.html",
         "pane-500g-friggitrice-8-litri.html",
@@ -12853,7 +12876,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=02d47f0e-c397-4f07-82eb-6421202bba78",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=8dfa0bd9-8d8b-4836-9c7d-226d0e17f9cf",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12862,7 +12885,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=8e0d15c7-da83-4efc-a575-7f3186efd331",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=9b27e52b-63b0-4aff-9eed-f14c820f9a97",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -12871,7 +12894,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=e31190a9-8c42-41cc-911a-86dea22082bd",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=b64fabcc-6b38-466b-954a-af68ef9d4c60",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14536,8 +14559,9 @@
     },
     {
       "url": "https://www.regione.umbria.it/link",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.regione.umbria.it/link",
       "pages": [
         "dove-chiedere-aiuto.html"
       ]
@@ -15470,8 +15494,9 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
       "pages": [
         "tutor-ai.html"
       ]
@@ -15818,6 +15843,7 @@
         "metodo.html",
         "modelli-e-strumenti.html",
         "monitoraggio.html",
+        "nonni-per-la-prima-volta.html",
         "occhio-alle-truffe.html",
         "ore-ferie-permessi-malattia-straordinari.html",
         "pane-500g-friggitrice-8-litri.html",
