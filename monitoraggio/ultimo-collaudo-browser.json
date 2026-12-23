@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-23T11:40:44.965Z",
+  "checked_at_utc": "2026-12-23T11:45:31.390Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -279,10 +279,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "215 pagine salvate per la lettura offline · controllo online 23 dic, 11:42.",
+        "status": "215 pagine salvate per la lettura offline · controllo online 23 dic, 11:46.",
         "stored": {
           "guides": 215,
-          "updated": "2026-12-23T11:42:42.912Z",
+          "updated": "2026-12-23T11:46:53.943Z",
           "bytes": 4024888,
           "includesNew09": true
         }
@@ -12553,20 +12553,7 @@
     },
     {
       "page": "donne_che_fanno_rete_390",
-      "violations": [
-        {
-          "id": "target-size",
-          "impact": "serious",
-          "description": "Ensure touch targets have sufficient size and space",
-          "help": "All touch targets must be 24px large, or leave sufficient space",
-          "affected": [
-            [
-              "p:nth-child(33) > .back[href$=\"#inizio\"]"
-            ]
-          ],
-          "total": 1
-        }
-      ],
+      "violations": [],
       "passes": 20,
       "incomplete": 1,
       "incompleteDetails": [
@@ -12579,7 +12566,7 @@
           "nodes": [
             {
               "target": [
-                "p:nth-child(33) > .back[href$=\"#inizio\"]"
+                "#dire-fonte-5 > a[rel=\"noreferrer\"]"
               ],
               "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
               "any": [
