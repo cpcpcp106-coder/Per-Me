@@ -1,0 +1,47 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Per Me · Guide nuove e aggiornate</title>
+  <link>https://cpcpcp106-coder.github.io/Per-Me/</link>
+  <description>Le ultime 30 guide e rubriche aggiornate di Per Me, da leggere gratuitamente.</description>
+  <language>it-IT</language>
+  <atom:link href="https://cpcpcp106-coder.github.io/Per-Me/aggiornamenti.xml" rel="self" type="application/rss+xml"/>
+{%- comment -%}
+  Come in sitemap.txt, la fonte degli indirizzi è sitemap.xml.
+  Il catalogo fornisce i titoli delle guide. Escludere le voci prive di titolo o data.
+{%- endcomment -%}
+{%- capture xml -%}{% include_relative sitemap.xml %}{%- endcapture -%}
+{%- capture catalogo -%}{% include_relative gradimento-articoli.json %}{%- endcapture -%}
+{%- assign voci = xml | split: '<url>' -%}
+{%- capture elenco -%}
+  {%- for voce in voci offset:1 -%}
+    {%- if voce contains '<lastmod>' and voce contains '<loc>' -%}
+      {%- assign url = voce | split: '<loc>' | last | split: '</loc>' | first | strip -%}
+      {%- assign giorno = voce | split: '<lastmod>' | last | split: '</lastmod>' | first | strip -%}
+      {%- assign percorso = url | remove_first: 'https://cpcpcp106-coder.github.io/Per-Me/' -%}
+      {%- assign chiave = '"path": "' | append: percorso | append: '"' -%}
+      {%- if catalogo contains chiave and giorno != empty -%}
+        {%- assign scheda = catalogo | split: chiave | last | split: '}' | first -%}
+        {%- if scheda contains '"title": "' -%}
+          {%- assign titolo = scheda | split: '"title": "' | last | split: '"' | first | strip -%}
+          {%- if titolo != empty -%}{{ giorno }}~{{ url }}~{{ titolo }}§{%- endif -%}
+        {%- endif -%}
+      {%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- assign recenti = elenco | split: '§' | sort | reverse -%}
+{% for riga in recenti limit:30 -%}
+  {%- assign campi = riga | split: '~' -%}
+  <item>
+    <title>{{ campi[2] | xml_escape }}</title>
+    <link>{{ campi[1] | xml_escape }}</link>
+    <guid isPermaLink="true">{{ campi[1] | xml_escape }}</guid>
+    <pubDate>{{ campi[0] | date_to_rfc822 }}</pubDate>
+  </item>
+{% endfor -%}
+</channel>
+</rss>
