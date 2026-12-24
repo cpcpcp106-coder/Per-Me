@@ -1,13 +1,13 @@
 {
-  "date_utc": "2026-12-24T13:47:40.145385+00:00",
+  "date_utc": "2026-12-24T13:53:05.598592+00:00",
   "scope": {
     "pages": 245,
     "unique_external_urls": 1502,
     "occurrences": 4423
   },
   "counts": {
-    "raggiungibile": 1251,
-    "bloccato_o_riservato": 195,
+    "raggiungibile": 1224,
+    "bloccato_o_riservato": 222,
     "non_verificato_trasporto": 49,
     "errore_http": 7
   },
@@ -3260,7 +3260,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-2045824846:1798119981105464",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-16485550:1798120305229803",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -4431,9 +4431,8 @@
     },
     {
       "url": "https://support.google.com/accessibility/android/answer/11183305?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/accessibility/android/answer/11183305?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-telefono-leggibile.html",
         "tutor-ai-android-primi-passi.html"
@@ -4441,45 +4440,40 @@
     },
     {
       "url": "https://support.google.com/accessibility/android/answer/13532420?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/accessibility/android/answer/13532420?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-telefono-leggibile.html"
       ]
     },
     {
       "url": "https://support.google.com/accessibility/android/answer/6006949?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/accessibility/android/answer/6006949?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-telefono-leggibile.html"
       ]
     },
     {
       "url": "https://support.google.com/accounts/answer/185839?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/accounts/answer/185839?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
     },
     {
       "url": "https://support.google.com/accounts/answer/32040?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/accounts/answer/32040?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
     },
     {
       "url": "https://support.google.com/accounts/answer/6294825?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/accounts/answer/6294825?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html",
         "truffe-marketplace-falso-pagamento-sicuro.html"
@@ -4487,18 +4481,16 @@
     },
     {
       "url": "https://support.google.com/accounts/answer/9924802?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/accounts/answer/9924802?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "truffe-falso-aggiornamento-io.html"
       ]
     },
     {
       "url": "https://support.google.com/analytics/answer/10917952?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/analytics/answer/10917952?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "agenti-ai-incarichi-risultati.html",
         "agenti-ai-incarichi-risultati.html"
@@ -4506,162 +4498,144 @@
     },
     {
       "url": "https://support.google.com/android/answer/15728899?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/android/answer/15728899?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://support.google.com/android/answer/9064445?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/android/answer/9064445?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://support.google.com/android/answer/9110661?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/android/answer/9110661?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-documenti-telefono-pdf-allegati.html"
       ]
     },
     {
       "url": "https://support.google.com/chrome/answer/1069693?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/chrome/answer/1069693?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "tutorial-smartphone.html"
       ]
     },
     {
       "url": "https://support.google.com/chrome/answer/95617?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/chrome/answer/95617?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
     },
     {
       "url": "https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "per-me-app-installare-salvare-guide.html"
       ]
     },
     {
       "url": "https://support.google.com/docs/answer/161768?co=GENIE.Platform%3DAndroid",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/docs/answer/161768?co=GENIE.Platform%3DAndroid",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "tutor-ai-android-primi-passi.html"
       ]
     },
     {
       "url": "https://support.google.com/drive/answer/3145835?co=GENIE.Platform%3DAndroid&hl=it-IT",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/drive/answer/3145835?co=GENIE.Platform%3DAndroid&hl=it-IT",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-documenti-telefono-pdf-allegati.html"
       ]
     },
     {
       "url": "https://support.google.com/googleplay/answer/2812853?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/googleplay/answer/2812853?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "truffe-falso-aggiornamento-io.html"
       ]
     },
     {
       "url": "https://support.google.com/mail/answer/30719?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/mail/answer/30719?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-documenti-telefono-pdf-allegati.html"
       ]
     },
     {
       "url": "https://support.google.com/mail/answer/6584?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/mail/answer/6584?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-documenti-telefono-pdf-allegati.html"
       ]
     },
     {
       "url": "https://support.google.com/photos/answer/10694388?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/photos/answer/10694388?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://support.google.com/photos/answer/6128843?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/photos/answer/6128843?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://support.google.com/photos/answer/6128858?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/photos/answer/6128858?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://support.google.com/photos/answer/6193313?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/photos/answer/6193313?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://support.google.com/photos/answer/9284827?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/photos/answer/9284827?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://support.google.com/webmasters/answer/7042828?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/webmasters/answer/7042828?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "agenti-ai-incarichi-risultati.html"
       ]
     },
     {
       "url": "https://support.google.com/webmasters/answer/9012289?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/webmasters/answer/9012289?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "agenti-ai-incarichi-risultati.html",
         "agenti-ai-incarichi-risultati.html"
@@ -7953,7 +7927,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=54f8573c-1e6e-4eae-aeec-f34d7c7ada2e&ssb=74555293876&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=65eb0719-ch6v-4e32-a19c-11fcdf88adac&ssk=botmanager_support@radware.com&ssm=97065461090485127106696064536384&ssn=4d12fa8de80d93e07bb2f8601c328e91b1c630351885-7c24-4977-876eb7&sso=8b70d8a2-5f07a02895e137c0690998b75a0cff4ebf26b4d889f23f31&ssp=45059574041798190176179812347451639&ssq=80022732004307563152320043640071207827151&ssr=NzQuMjQ5LjIxLjcw&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzMDM1MTg4NS03YzI0LTQ5NzctODhhMi01ZjA3YTAyODk1ZTExLTE3OTgxMjAwNDMzMjUwLTAwNjVhNjY2MzI0ODE3YTk4ZmUxMCIsInV6bXgiOiI3ZmMwMDA3MTUwN2RlYy03OTVlLTRhYWItODQ4NS0yMjUwMjhkNzVjMTAxLTE3OTgxMjAwNDMzMjUwLTAxM2QxNGM0NmZlMmIzNDA2ZjcxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=7176fa3a-c688-470a-b7a8-a1c81fd6c10e&ssb=50808245703&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=990091d6-ch6v-495e-b820-f73a0c5877a7&ssk=botmanager_support@radware.com&ssm=19864296156520990102070492528970&ssn=981916f7a784912bd8f6b10989e9954c81dad1b7dd5e-29c4-4430-8064c1&sso=00267678-b2cd2329d7ef35814ab7c54e752243dbb5925c5cfda5bd2d&ssp=09078247631798180491179816165736954&ssq=07623882036859862229620368734208140784734&ssr=NDAuMTI0LjE1NC4xNjg=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMGQxYjdkZDVlLTI5YzQtNDQzMC04Njc4LWIyY2QyMzI5ZDdlZjEtMTc5ODEyMDM2ODc3MDAtMDA2YmYwYWExYTY4NjRhNjNjYzEwIiwidXpteCI6IjdmYzAwMDYxYTgyYzEzLTczMWItNGRmYS04OTc3LTM4NGZlZDNiNjUwNTEtMTc5ODEyMDM2ODc3MDAtMDEzZDU2MWU5NWIxODVkYmFlZTEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8587,7 +8561,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=34d41499-607e-4437-8235-583da305c07c&ssb=60103223812&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=8460c78c-dcxq-42dc-ae05-e2be6414cb82&ssk=botmanager_support@radware.com&ssm=26594736313959201103152237593164&ssn=bc97da2eccb7988218b387b6ba67387e2f73019c49ef-1685-4be0-9d5180&sso=b8cf4bb2-c24afe8454bc6211f600742817c46bcacb88df3876359e89&ssp=50275387201798189476179812218272495&ssq=33770782001098003961020010168628153857395&ssr=NzQuMjQ5LjIxLjcw&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwN2UzNTBhZDAtZTU1Ni00YmQ0LTg5YjAtYzg3NWVjYjQxODg0MS0xNzk4MTIwMDEwMjE2MC0wMTMxZTI1NGYyZDFiMDNiNzljMTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDAxOWM0OWVmLTE2ODUtNGJlMC05YmIyLWMyNGFmZTg0NTRiYzEtMTc5ODEyMDAxMDIxNjAtMDA1ODQ1OGMwZjFlMDA4MWY3ODEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=968e942d-2471-46d4-a981-d324b823b3dd&ssb=63827262063&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=8105f33a-dcxq-4fb2-8c53-412cbdfac076&ssk=botmanager_support@radware.com&ssm=81448001019346731106876415737404&ssn=714099c0763c74726922c1de0db46de4a01c842c187c-3e35-4d09-8627ab&sso=633e7379-e573d7ec91da7c769667d0ce18aa2fb9f1d46d4a462164c7&ssp=03316096051798132302179811332803218&ssq=10323272033499872778520334730625506677421&ssr=NDAuMTI0LjE1NC4xNjg=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA4NDJjMTg3Yy0zZTM1LTRkMDktODM3OS1lNTczZDdlYzkxZGExLTE3OTgxMjAzMzQyMjUwLTAwNWM5NDU2NWI1MzA0ZjcwMjIxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGFhZWY2YmY4LTcyZmMtNGUxNy1hYWJhLTA3YjBhOTRmMWNkMDEtMTc5ODEyMDMzNDIyNTAtMDEzYjk3MWI2ZDZlMmNkNjZkMTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -12137,9 +12111,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
