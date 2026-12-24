@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-23T19:41:29.103101+00:00",
+  "date_utc": "2026-12-24T13:33:54.088504+00:00",
   "scope": {
-    "pages": 241,
-    "unique_external_urls": 1479,
-    "occurrences": 4369
+    "pages": 245,
+    "unique_external_urls": 1502,
+    "occurrences": 4423
   },
   "counts": {
-    "raggiungibile": 1252,
-    "bloccato_o_riservato": 170,
-    "non_verificato_trasporto": 56,
-    "errore_http": 1
+    "raggiungibile": 1247,
+    "bloccato_o_riservato": 196,
+    "non_verificato_trasporto": 49,
+    "errore_http": 10
   },
   "results": [
     {
@@ -611,9 +611,8 @@
     },
     {
       "url": "https://cliclavoro.gov.it/focus-on/tipologie-di-rapporti-di-lavoro/prestazioni-occasionali",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cliclavoro.gov.it/focus-on/tipologie-di-rapporti-di-lavoro/prestazioni-occasionali",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "libretto-famiglia-aiuti-occasionali.html",
         "libretto-famiglia-aiuti-occasionali.html"
@@ -675,24 +674,27 @@
     },
     {
       "url": "https://cultura.gov.it/agevolazioni/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/agevolazioni/",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
     },
     {
       "url": "https://cultura.gov.it/comunicato/26541",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/comunicato/26541",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/domenicalmuseo",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -1361,18 +1363,16 @@
     },
     {
       "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/2376.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/2376.pdf",
+      "status": "errore_http",
+      "http": 404,
       "pages": [
         "pensionati-estero-mete.html"
       ]
     },
     {
       "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/50524.pdf?v=7589952890783019",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/50524.pdf?v=7589952890783019",
+      "status": "errore_http",
+      "http": 404,
       "pages": [
         "pensionati-estero-budget.html"
       ]
@@ -1514,6 +1514,15 @@
       ]
     },
     {
+      "url": "https://enasc.it/wp-content/uploads/2026/12/18117_Circolare-numero-127-del-21-12-2026.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://enasc.it/wp-content/uploads/2026/12/18117_Circolare-numero-127-del-21-12-2026.pdf",
+      "pages": [
+        "inps-debiti-contributivi-dilazione-sanzioni.html"
+      ]
+    },
+    {
       "url": "https://enfidhahammametairport.com/en-EN/to-from-the-airport/how-to-reach-the-airport/page/to-from-enfidha-airport",
       "status": "raggiungibile",
       "http": 200,
@@ -1535,7 +1544,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1563,7 +1572,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1572,7 +1581,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -1581,7 +1590,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "pages": [
         "pizza-napoletana-con-licoli.html",
@@ -1591,7 +1600,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "pages": [
         "pizza-napoletana-con-licoli.html"
@@ -2149,6 +2158,15 @@
       ]
     },
     {
+      "url": "https://images.pexels.com/photos/11369361/pexels-photo-11369361.jpeg?cs=srgb&dl=pexels-shvetsa-11369361.jpg&fm=jpg",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://images.pexels.com/photos/11369361/pexels-photo-11369361.jpeg?cs=srgb&dl=pexels-shvetsa-11369361.jpg&fm=jpg",
+      "pages": [
+        "congedo-parentale-computo-indennita-inps.html"
+      ]
+    },
+    {
       "url": "https://images.pexels.com/photos/11391942/pexels-photo-11391942.jpeg?auto=compress&cs=tinysrgb&w=1400",
       "status": "raggiungibile",
       "http": 200,
@@ -2257,6 +2275,15 @@
       ]
     },
     {
+      "url": "https://images.pexels.com/photos/5905434/pexels-photo-5905434.jpeg?cs=srgb&dl=pexels-katerina-holmes-5905434.jpg&fm=jpg",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://images.pexels.com/photos/5905434/pexels-photo-5905434.jpeg?cs=srgb&dl=pexels-katerina-holmes-5905434.jpg&fm=jpg",
+      "pages": [
+        "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html"
+      ]
+    },
+    {
       "url": "https://images.pexels.com/photos/6285389/pexels-photo-6285389.jpeg?auto=compress&cs=tinysrgb&w=1400",
       "status": "raggiungibile",
       "http": 200,
@@ -2353,6 +2380,15 @@
       "final_url": "https://images.pexels.com/photos/7179233/pexels-photo-7179233.jpeg?auto=compress&cs=tinysrgb&w=1400",
       "pages": [
         "diabete-guida-10-cataratta-glaucoma-occhio-secco.html"
+      ]
+    },
+    {
+      "url": "https://images.pexels.com/photos/7260646/pexels-photo-7260646.jpeg?cs=srgb&dl=pexels-cristian-rojas-7260646.jpg&fm=jpg",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://images.pexels.com/photos/7260646/pexels-photo-7260646.jpeg?cs=srgb&dl=pexels-cristian-rojas-7260646.jpg&fm=jpg",
+      "pages": [
+        "inps-welforyou-prestazioni-welfare.html"
       ]
     },
     {
@@ -2506,6 +2542,15 @@
       "final_url": "https://images.pexels.com/photos/8962383/pexels-photo-8962383.jpeg?auto=compress&cs=tinysrgb&w=1400",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
+      ]
+    },
+    {
+      "url": "https://images.pexels.com/photos/9052475/pexels-photo-9052475.jpeg?cs=srgb&dl=pexels-shvets-production-9052475.jpg&fm=jpg",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://images.pexels.com/photos/9052475/pexels-photo-9052475.jpeg?cs=srgb&dl=pexels-shvets-production-9052475.jpg&fm=jpg",
+      "pages": [
+        "inps-debiti-contributivi-dilazione-sanzioni.html"
       ]
     },
     {
@@ -2736,6 +2781,7 @@
         "chi-siamo.html",
         "coltivaitalia-terreni-incolti.html",
         "come-leggere-busta-paga.html",
+        "congedo-parentale-computo-indennita-inps.html",
         "contributi-colf-badanti-pagamenti-2026.html",
         "contributi-inps-estratto-conto-pensione-vicina.html",
         "controllare-cedolino-cassa-integrazione-solidarieta.html",
@@ -2819,10 +2865,13 @@
         "ho-ricevuto-una-lettera.html",
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
+        "inps-debiti-contributivi-dilazione-sanzioni.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "inps-send-indebiti-notifiche-2027.html",
+        "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html",
+        "inps-welforyou-prestazioni-welfare.html",
         "instagram.html",
         "italia-turchia-previdenza-distacco-contributi.html",
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html",
@@ -3081,18 +3130,16 @@
     },
     {
       "url": "https://lavoro.gov.it/strumenti-e-servizi/pagine/piano-interventi-e-servizi-sociali",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://lavoro.gov.it/strumenti-e-servizi/pagine/piano-interventi-e-servizi-sociali",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html"
       ]
     },
     {
       "url": "https://lavoro.gov.it/strumenti-e-servizi/smart-working/Pagine/default",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://lavoro.gov.it/strumenti-e-servizi/smart-working/Pagine/default",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -3150,18 +3197,16 @@
     },
     {
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=38b9d2e6-ff49-4c09-9007-ff210e10cf0c",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=b6172b2d-3dd3-4a13-b850-7b2d2a2d1c6b",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3185,8 +3230,9 @@
     },
     {
       "url": "https://musei.cultura.gov.it/faq",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://musei.cultura.gov.it/faq",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html"
@@ -3194,8 +3240,9 @@
     },
     {
       "url": "https://musei.cultura.gov.it/progetti/piano-strategico-per-leliminazione-delle-barriere-architettoniche",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://musei.cultura.gov.it/progetti/piano-strategico-per-leliminazione-delle-barriere-architettoniche",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
@@ -3213,7 +3260,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-298418600:1798054802290585",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1093112387:1798119154547584",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3708,8 +3755,9 @@
     },
     {
       "url": "https://psybeh.tjnu.edu.cn/CN/10.12139/j.1672-0628.2023.03.011",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error [Errno 101] Network is unreachable>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://psybeh.tjnu.edu.cn/CN/10.12139/j.1672-0628.2023.03.011",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -4029,9 +4077,8 @@
     },
     {
       "url": "https://servizi.lavoro.gov.it/cerca-sportello",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://servizi.lavoro.gov.it/cerca-sportello",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "lavoro-guida-13-cercare-lavoro-dopo-50-anni.html"
       ]
@@ -4839,6 +4886,7 @@
         "chi-siamo.html",
         "coltivaitalia-terreni-incolti.html",
         "come-leggere-busta-paga.html",
+        "congedo-parentale-computo-indennita-inps.html",
         "contributi-colf-badanti-pagamenti-2026.html",
         "contributi-inps-estratto-conto-pensione-vicina.html",
         "controllare-cedolino-cassa-integrazione-solidarieta.html",
@@ -4923,10 +4971,13 @@
         "index.html",
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
+        "inps-debiti-contributivi-dilazione-sanzioni.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "inps-send-indebiti-notifiche-2027.html",
+        "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html",
+        "inps-welforyou-prestazioni-welfare.html",
         "instagram.html",
         "italia-turchia-previdenza-distacco-contributi.html",
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html",
@@ -7902,7 +7953,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=f4aeb558-a4d1-4dcf-920d-781e046993d8&ssb=47164231688&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=fff4e1dd-ch6v-49bc-8a94-0fba575814e1&ssk=botmanager_support@radware.com&ssm=44508001060419449107016930695399&ssn=12fc6dd16c3f5ceab8cc5b104634927dfe7f4fce81ec-a7b8-4815-a1e725&sso=0d3c9e35-91b1413feffe678d5ad055c6ee7f1b2cadd451759f214cf4&ssp=60187774561798002499179800552144058&ssq=74847615486995800112154869499232510315754&ssr=NTIuMTU0LjEzMy4xNTE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsInV6bXgiOiI3ZmMwMDBlNDEwMmY3Zi0zYWUzLTQyY2UtOWRkYi1iNDE5ODU4M2RjMTExLTE3OTgwNTQ4Njk0MTAwLTAxM2M3NTc2MjFhYjI0N2RlM2IxMCIsIl9fdXptZiI6IjdmOTAwMDRmY2U4MWVjLWE3YjgtNDgxNS1hZTM1LTkxYjE0MTNmZWZmZTEtMTc5ODA1NDg2OTQxMDAtMDA2ZDI4OTRlMDEwMDY5NzE3OTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=0f2f5bbe-a514-4125-af5b-07cfa00c7299&ssb=75593225373&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=098542aa-ch6v-4d56-9a44-399de573417a&ssk=botmanager_support@radware.com&ssm=28756588387135176108134299678173&ssn=7569ecb7a40f4c7da9a29659d2a8a66f10e0aea5f26b-fead-4478-aff4b8&sso=a10efadc-a5a8efec54edba6de5c493bb1f4bfffd679f71af77a05c9c&ssp=55759680181798127735179816011012730&ssq=40790971921685775523319216080914594963383&ssr=NTIuMTY1LjIxMS4xODM=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMGFlYTVmMjZiLWZlYWQtNDQ3OC1hYWRjLWE1YThlZmVjNTRlZDEtMTc5ODExOTIxNjgxMjAtMDA2M2I1ZmY1NjNhZmY5MDFkZDEwIiwidXpteCI6IjdmYzAwMDM1YjI3ZTcyLWQ5OTUtNGY4OC1hNDhiLWFhZDBiYTUwYWFjYzEtMTc5ODExOTIxNjgxMTAtMDEzMzk3YzlkNGE1YzZkZTZmNDEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8536,7 +8587,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=713a1250-b583-4e37-abe0-3d2ad60ece4f&ssb=51986247265&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=7ed7b32e-dcxq-4cab-86f6-763c2d4bbaed&ssk=botmanager_support@radware.com&ssm=45535601274933378108179089461944&ssn=71a9e2d2a453db537f5f6631681949e9eae3ae2ddeef-3e5f-4a06-b9b0ec&sso=f16b9632-98c36ab9d1f861070d590009921d74e24c203be58d9e4373&ssp=88336074601798019128179803557857941&ssq=22012825483410190242554834544684339866324&ssr=NTIuMTU0LjEzMy4xNTE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGFlMmRkZWVmLTNlNWYtNGEwNi1iNjMyLTk4YzM2YWI5ZDFmODEtMTc5ODA1NDgzNDE3OTAtMDA1MDFhODg4MjdjNWJmMDVkYjEwIiwidXpteCI6IjdmYzAwMDBjZjI1OWE2LWY1YmItNDMyOC1hZjEyLWQ1MTc4MThmZTBiNjEtMTc5ODA1NDgzNDE3OTAtMDEzNDUyNjNjYmEwOTRiYzkwNzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=8f5b7b51-0b58-4afb-ad20-5f410e0b2b27&ssb=15685218240&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=5e945e67-dcxq-47ff-bb26-c6fb961a3540&ssk=botmanager_support@radware.com&ssm=58950743735551287107005691894816&ssn=eb5fec9b165f90f3f6b629c31ab9ada3a008902740eb-d99a-483f-8a7a77&sso=5ac5326c-9bf85d419039593a8d88589072f4996b2fce8e6f2903f69f&ssp=94418748491798101637179814581251396&ssq=70620081918287701182919182802231781141350&ssr=NTIuMTY1LjIxMS4xODM=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDkwMjc0MGViLWQ5OWEtNDgzZi04MjZjLTliZjg1ZDQxOTAzOTEtMTc5ODExOTE4MjA5MjAtMDA1NWM1MGU2MGZkOGVjMzI0ZjEwIiwidXpteCI6IjdmYzAwMGYwOWE3MDkwLTE0MDAtNGYwYS1iMGYwLTk2ZTVjY2IwNTZiNTEtMTc5ODExOTE4MjA5MjAtMDEzNDM1MThlZDRhM2EyOTBjYjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8679,6 +8730,9 @@
         "come-leggere-busta-paga.html",
         "come-leggere-busta-paga.html",
         "come-leggere-busta-paga.html",
+        "congedo-parentale-computo-indennita-inps.html",
+        "congedo-parentale-computo-indennita-inps.html",
+        "congedo-parentale-computo-indennita-inps.html",
         "contributi-colf-badanti-pagamenti-2026.html",
         "contributi-colf-badanti-pagamenti-2026.html",
         "contributi-colf-badanti-pagamenti-2026.html",
@@ -8866,6 +8920,9 @@
         "inps-contatti-telefono-richieste-appuntamenti.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
+        "inps-debiti-contributivi-dilazione-sanzioni.html",
+        "inps-debiti-contributivi-dilazione-sanzioni.html",
+        "inps-debiti-contributivi-dilazione-sanzioni.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-malattia-pagamento-diretto-sr212.html",
@@ -8878,6 +8935,12 @@
         "inps-send-indebiti-notifiche-2027.html",
         "inps-send-indebiti-notifiche-2027.html",
         "inps-send-indebiti-notifiche-2027.html",
+        "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html",
+        "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html",
+        "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html",
+        "inps-welforyou-prestazioni-welfare.html",
+        "inps-welforyou-prestazioni-welfare.html",
+        "inps-welforyou-prestazioni-welfare.html",
         "instagram.html",
         "instagram.html",
         "italia-turchia-previdenza-distacco-contributi.html",
@@ -10196,6 +10259,24 @@
       ]
     },
     {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16448/Allegati/18121_Circolare-numero-130-del-23-12-2026.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16448/Allegati/18121_Circolare-numero-130-del-23-12-2026.pdf",
+      "pages": [
+        "congedo-parentale-computo-indennita-inps.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/comunicati-stampa/2026/12/22/Comunicato_53166/Allegati/62536_cs-campagna-red-rev2.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/comunicati-stampa/2026/12/22/Comunicato_53166/Allegati/62536_cs-campagna-red-rev2.pdf",
+      "pages": [
+        "redditi-red-comunicazioni-obbligatorie-inps.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/sentenze/2025/08/corte-di-cassazione-8-agosto-2025-n-22941/cassazione-n-22941-25.pdf",
       "status": "raggiungibile",
       "http": 200,
@@ -10276,6 +10357,16 @@
       "final_url": "https://www.inps.it/it/it/amministrazione-trasparente/attivit--e-procedimenti/tipologie-di-procedimento.html",
       "pages": [
         "riesame-ricorso-inps-termini.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/it/it/avvisi-bandi-e-fatturazione/welfare-assistenza-e-mutualita.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/avvisi-bandi-e-fatturazione/welfare-assistenza-e-mutualita.html",
+      "pages": [
+        "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html",
+        "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html"
       ]
     },
     {
@@ -10556,6 +10647,15 @@
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50302.ape-sociale---anticipo-pensionistico---domanda.html",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50583.indennit-di-congedo-parentale-per-lavoratrici-e-lavoratori-dipendenti.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50583.indennit-di-congedo-parentale-per-lavoratrici-e-lavoratori-dipendenti.html",
+      "pages": [
+        "congedo-parentale-computo-indennita-inps.html"
       ]
     },
     {
@@ -11022,6 +11122,16 @@
       ]
     },
     {
+      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.ricerca-bandi-welfare-welforyou.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.ricerca-bandi-welfare-welforyou.html",
+      "pages": [
+        "inps-welforyou-prestazioni-welfare.html",
+        "inps-welforyou-prestazioni-welfare.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.richiedere-la-rettifica-del-proprio-estratto-conto-contributivo-segnalazione-contributiva--50582.richiedere-la-rettifica-del-proprio-estratto-conto-contributivo-segnalazione-contributiva-.html",
       "status": "raggiungibile",
       "http": 200,
@@ -11111,6 +11221,15 @@
       ]
     },
     {
+      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.sussidio-scolastico-a-orfani-di-iscritti-ex-ipost-50051.sussidio-scolastico-a-orfani-di-iscritti-ex-ipost.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.sussidio-scolastico-a-orfani-di-iscritti-ex-ipost-50051.sussidio-scolastico-a-orfani-di-iscritti-ex-ipost.html",
+      "pages": [
+        "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.trattamento-integrativo---rinuncia.html",
       "status": "raggiungibile",
       "http": 200,
@@ -11184,6 +11303,15 @@
       ]
     },
     {
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3568-del-03-11-2026_16406.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3568-del-03-11-2026_16406.html",
+      "pages": [
+        "redditi-red-comunicazioni-obbligatorie-inps.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3801-del-19-11-2026_16422.html",
       "status": "raggiungibile",
       "http": 200,
@@ -11226,6 +11354,24 @@
       "final_url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-126-del-18-12-2026_16445.html",
       "pages": [
         "cedolino-pensione-obism-arretrati-verificare-importi.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-127-del-21-12-2026_16446.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-127-del-21-12-2026_16446.html",
+      "pages": [
+        "inps-debiti-contributivi-dilazione-sanzioni.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-130-del-23-12-2026_16448.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-130-del-23-12-2026_16448.html",
+      "pages": [
+        "congedo-parentale-computo-indennita-inps.html"
       ]
     },
     {
@@ -11492,6 +11638,15 @@
       "pages": [
         "agevolazioni-guida-08-assegno-unico-aiuti-famiglie-2026.html",
         "agevolazioni-guida-08-assegno-unico-aiuti-famiglie-2026.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.congedo-parentale-limite-esteso-ai-14-anni-del-figlio.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.congedo-parentale-limite-esteso-ai-14-anni-del-figlio.html",
+      "pages": [
+        "congedo-parentale-computo-indennita-inps.html"
       ]
     },
     {
@@ -11800,6 +11955,15 @@
       ]
     },
     {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gestione-postelegrafonici-online-bando-sussidi-scolastici-2025-2026.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gestione-postelegrafonici-online-bando-sussidi-scolastici-2025-2026.html",
+      "pages": [
+        "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.libretto-famiglia-e-prestazioni-occasionali-indicazioni-operative.html",
       "status": "raggiungibile",
       "http": 200,
@@ -11809,12 +11973,30 @@
       ]
     },
     {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.nuove-informazioni-disponibili-per-lo-skillbot-welforyou.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.nuove-informazioni-disponibili-per-lo-skillbot-welforyou.html",
+      "pages": [
+        "inps-welforyou-prestazioni-welfare.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensionati-il-cedolino-di-pensione-di-gennaio-2027.html",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensionati-il-cedolino-di-pensione-di-gennaio-2027.html",
       "pages": [
         "cedolino-pensione-obism-arretrati-verificare-importi.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.versamento-contributi-previdenziali-modifiche-dal-23-dicembre.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.versamento-contributi-previdenziali-modifiche-dal-23-dicembre.html",
+      "pages": [
+        "inps-debiti-contributivi-dilazione-sanzioni.html"
       ]
     },
     {
@@ -11851,6 +12033,16 @@
       "final_url": "https://www.inps.it/it/it/moduli.html",
       "pages": [
         "inps-malattia-pagamento-diretto-sr212.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/it/it/moduli/dettaglio-moduli.moduli.gp04_ass.IT.it_gp04_ass.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/moduli/dettaglio-moduli.moduli.gp04_ass.IT.it_gp04_ass.html",
+      "pages": [
+        "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html",
+        "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html"
       ]
     },
     {
@@ -11981,6 +12173,7 @@
         "chi-siamo.html",
         "coltivaitalia-terreni-incolti.html",
         "come-leggere-busta-paga.html",
+        "congedo-parentale-computo-indennita-inps.html",
         "contributi-colf-badanti-pagamenti-2026.html",
         "contributi-inps-estratto-conto-pensione-vicina.html",
         "controllare-cedolino-cassa-integrazione-solidarieta.html",
@@ -12064,10 +12257,13 @@
         "ho-ricevuto-una-lettera.html",
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
+        "inps-debiti-contributivi-dilazione-sanzioni.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "inps-send-indebiti-notifiche-2027.html",
+        "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html",
+        "inps-welforyou-prestazioni-welfare.html",
         "instagram.html",
         "italia-turchia-previdenza-distacco-contributi.html",
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html",
@@ -12519,9 +12715,8 @@
     },
     {
       "url": "https://www.lavoro.gov.it/documenti-e-norme/normativa/DI-del-24062025",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/documenti-e-norme/normativa/DI-del-24062025",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html",
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html"
@@ -12529,27 +12724,24 @@
     },
     {
       "url": "https://www.lavoro.gov.it/documenti-e-norme/normative/pagine/decreto-interdipartimentale-n-3-del-2032026",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/documenti-e-norme/normative/pagine/decreto-interdipartimentale-n-3-del-2032026",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-01-isee-corrente.html"
       ]
     },
     {
       "url": "https://www.lavoro.gov.it/notizie/pagine/il-registro-unico-nazionale-del-terzo-settore-runts-e-consultabile-dai-cittadini",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/notizie/pagine/il-registro-unico-nazionale-del-terzo-settore-runts-e-consultabile-dai-cittadini",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "truffe-falsa-beneficenza.html"
       ]
     },
     {
       "url": "https://www.lavoro.gov.it/notizie/pagine/linee-guida-per-la-definizione-dei-modelli-organizzativi-omogenei-degli-ambiti-Territoriali-Sociali-per-l-attuazione-dei-LEPS",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/notizie/pagine/linee-guida-per-la-definizione-dei-modelli-organizzativi-omogenei-degli-ambiti-Territoriali-Sociali-per-l-attuazione-dei-LEPS",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html",
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html"
@@ -12557,9 +12749,8 @@
     },
     {
       "url": "https://www.lavoro.gov.it/notizie/pagine/nuovo-isee-specifiche-prestazioni-familiari-e-linclusione",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/notizie/pagine/nuovo-isee-specifiche-prestazioni-familiari-e-linclusione",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-diritti.html",
         "agevolazioni-guida-01-isee-corrente.html"
@@ -12567,63 +12758,56 @@
     },
     {
       "url": "https://www.lavoro.gov.it/sites/default/files/documenti-e-norme/normativa/Decreto-Dip-3-del-02032026-ISEE.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/sites/default/files/documenti-e-norme/normativa/Decreto-Dip-3-del-02032026-ISEE.pdf",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-01-isee-corrente.html"
       ]
     },
     {
       "url": "https://www.lavoro.gov.it/sites/default/files/documenti-e-norme/normative/Documents/2015/Decreto_legislativo_14_settembre_2015_n.148.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/sites/default/files/documenti-e-norme/normative/Documents/2015/Decreto_legislativo_14_settembre_2015_n.148.pdf",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "soldi-lavoro.html"
       ]
     },
     {
       "url": "https://www.lavoro.gov.it/sportello-unico-digitale/ricerca-di-occupazione/modalita-di-candidatura-un-posto-di-lavoro",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/sportello-unico-digitale/ricerca-di-occupazione/modalita-di-candidatura-un-posto-di-lavoro",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "lavoro-guida-13-cercare-lavoro-dopo-50-anni.html"
       ]
     },
     {
       "url": "https://www.lavoro.gov.it/sportello-unico-digitale/termini-e-condizioni-di-impiego/condizioni-e-diritti-caso-di-licenziamento",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/sportello-unico-digitale/termini-e-condizioni-di-impiego/condizioni-e-diritti-caso-di-licenziamento",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "lavoro-guida-10-fine-rapporto-documenti-tutele.html"
       ]
     },
     {
       "url": "https://www.lavoro.gov.it/sportello-unico-digitale/termini-e-condizioni-di-impiego/dimissioni",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/sportello-unico-digitale/termini-e-condizioni-di-impiego/dimissioni",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "lavoro-guida-10-fine-rapporto-documenti-tutele.html"
       ]
     },
     {
       "url": "https://www.lavoro.gov.it/sportello-unico-digitale/termini-e-condizioni-di-impiego/ferie-annuali",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/sportello-unico-digitale/termini-e-condizioni-di-impiego/ferie-annuali",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "ore-ferie-permessi-malattia-straordinari.html"
       ]
     },
     {
       "url": "https://www.lavoro.gov.it/strumenti-e-servizi/isee-istruzioni-2026",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/strumenti-e-servizi/isee-istruzioni-2026",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-diritti.html",
         "agevolazioni-guida-01-isee-corrente.html",
@@ -12632,36 +12816,32 @@
     },
     {
       "url": "https://www.lavoro.gov.it/strumenti-e-servizi/pagine/albo-nazionale-delle-agenzie-il-lavoro",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/strumenti-e-servizi/pagine/albo-nazionale-delle-agenzie-il-lavoro",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "lavoro-guida-13-cercare-lavoro-dopo-50-anni.html"
       ]
     },
     {
       "url": "https://www.lavoro.gov.it/strumenti-e-servizi/pagine/piano-interventi-e-servizi-sociali",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/strumenti-e-servizi/pagine/piano-interventi-e-servizi-sociali",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html"
       ]
     },
     {
       "url": "https://www.lavoro.gov.it/temi-e-priorita/disabilita-e-non-autosufficienza/focus-on/fondo-per-non-autosufficienza/pagine/default",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/temi-e-priorita/disabilita-e-non-autosufficienza/focus-on/fondo-per-non-autosufficienza/pagine/default",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html"
       ]
     },
     {
       "url": "https://www.lavoro.gov.it/temi-e-priorita/previdenza/focus-on/vigilanza-istituti-patronato/pagine/istituti-di-patronato",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/temi-e-priorita/previdenza/focus-on/vigilanza-istituti-patronato/pagine/istituti-di-patronato",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "debiti-guida-09-a-chi-rivolgersi.html",
         "debiti-guida-09-a-chi-rivolgersi.html"
@@ -12669,18 +12849,16 @@
     },
     {
       "url": "https://www.lavoro.gov.it/temi-e-priorita/rapporti-di-lavoro-e-relazioni-industriali/focus-on/disciplina-rapporto-lavoro/pagine/lavoro-a-tempo-parziale",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/temi-e-priorita/rapporti-di-lavoro-e-relazioni-industriali/focus-on/disciplina-rapporto-lavoro/pagine/lavoro-a-tempo-parziale",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "ore-ferie-permessi-malattia-straordinari.html"
       ]
     },
     {
       "url": "https://www.lavoro.gov.it/temi-e-priorita/rapporti-di-lavoro-e-relazioni-industriali/focus-on/norme-contratti-collettivi/pagine/default",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/temi-e-priorita/rapporti-di-lavoro-e-relazioni-industriali/focus-on/norme-contratti-collettivi/pagine/default",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "ccnl-inquadramento-livello-superminimo.html"
       ]
@@ -12873,27 +13051,24 @@
     },
     {
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=7a3be093-93e5-4ac8-abc0-ee4064df4463",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=68fe9c82-8f51-49de-bc51-b9b159643fa6",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=f034b009-c620-424b-aae3-e58d9cc71911",
+      "status": "errore_http",
+      "http": 503,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14022,11 +14197,27 @@
       ]
     },
     {
+      "url": "https://www.pexels.com/photo/a-mother-and-father-looking-at-their-baby-11369361/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "congedo-parentale-computo-indennita-inps.html"
+      ]
+    },
+    {
       "url": "https://www.pexels.com/photo/a-person-giving-an-elderly-man-an-eye-examination-7179233/",
       "status": "bloccato_o_riservato",
       "http": 403,
       "pages": [
         "diabete-guida-10-cataratta-glaucoma-occhio-secco.html"
+      ]
+    },
+    {
+      "url": "https://www.pexels.com/photo/a-person-using-a-calculator-9052475/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "inps-debiti-contributivi-dilazione-sanzioni.html"
       ]
     },
     {
@@ -14203,6 +14394,14 @@
       ]
     },
     {
+      "url": "https://www.pexels.com/photo/elderly-woman-using-her-laptop-7260646/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "inps-welforyou-prestazioni-welfare.html"
+      ]
+    },
+    {
       "url": "https://www.pexels.com/photo/hand-holding-medicine-over-paper-on-desk-11370618/",
       "status": "bloccato_o_riservato",
       "http": 403,
@@ -14291,6 +14490,14 @@
       "pages": [
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html",
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html"
+      ]
+    },
+    {
+      "url": "https://www.pexels.com/photo/school-bench-with-copybooks-and-stationery-5905434/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html"
       ]
     },
     {
@@ -14401,8 +14608,9 @@
     },
     {
       "url": "https://www.pra.gov.ph/srrvisa/",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.pra.gov.ph/srrvisa/",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -15343,9 +15551,8 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html"
@@ -15353,18 +15560,16 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
     },
     {
       "url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html",
@@ -15474,8 +15679,9 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
@@ -15732,6 +15938,7 @@
         "chi-siamo.html",
         "coltivaitalia-terreni-incolti.html",
         "come-leggere-busta-paga.html",
+        "congedo-parentale-computo-indennita-inps.html",
         "contributi-colf-badanti-pagamenti-2026.html",
         "contributi-inps-estratto-conto-pensione-vicina.html",
         "controllare-cedolino-cassa-integrazione-solidarieta.html",
@@ -15815,10 +16022,13 @@
         "ho-ricevuto-una-lettera.html",
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
+        "inps-debiti-contributivi-dilazione-sanzioni.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "inps-send-indebiti-notifiche-2027.html",
+        "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html",
+        "inps-welforyou-prestazioni-welfare.html",
         "instagram.html",
         "italia-turchia-previdenza-distacco-contributi.html",
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html",
