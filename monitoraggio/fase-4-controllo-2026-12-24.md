@@ -55,3 +55,32 @@ Google ha [recuperato robots.txt](https://search.google.com/search-console/setti
 ### Accessibilità
 
 Nel [collaudo del 23 dicembre](ultimo-collaudo-browser.json) i 217 esiti da verificare si distribuiscono su 215 delle 237 voci. Sono 215 controlli sul contrasto e due sui sottotitoli della home, registrata come home e index.html. Nessuna violazione automatica riportata. Restano da verificare il contrasto effettivo, i sottotitoli e il comportamento con tecnologie assistive reali.
+
+## Intervento del 24 dicembre sulle quattro guide escluse
+
+Dopo la pubblicazione delle quattro nuove guide INPS, la sitemap è passata da 237 a **241 indirizzi**. I 17 indirizzi ispezionati nel confronto precedente sono un campione.
+
+La [modifica 124](https://github.com/cpcpcp106-coder/Per-Me/pull/124) è stata integrata con [8e3fb0c](https://github.com/cpcpcp106-coder/Per-Me/commit/8e3fb0cd7428a40aaee5fd7a87e35e122c73f10a) il 24 dicembre alle 14.47, ora italiana. Sono stati mantenuti gli URL e gli indirizzi canonici. La [pubblicazione riuscita](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/51597970603) comprende anche i registri automatici successivi. La verifica del contenuto dei nove file della modifica ha confermato che il loro contenuto è rimasto invariato tra integrazione e rilascio.
+
+| Guida | Novità online | Ultima scansione vista nel controllo URL | Stato visto dopo il rilascio |
+|---|---|---|---|
+| [Aiutami ad aiutarti](https://cpcpcp106-coder.github.io/Per-Me/aiutami-ad-aiutarti.html) | Esempi per chiedere aiuto con una lettera e per offrire la spesa | 7 dicembre | Scansionata, esclusa |
+| [Menù 14–20 dicembre](https://cpcpcp106-coder.github.io/Per-Me/menu-mediterraneo-14-20-dicembre-2026.html#borlotti) | Calcolo delle quantità da acquistare con tre ricette per una persona e rinvio al menù successivo | 21 dicembre | Scansionata, esclusa |
+| [Pagamento INPS](https://cpcpcp106-coder.github.io/Per-Me/inps-prestazione-sospesa-respinta-cosa-fare.html) | Percorsi distinti per l’accredito mancante e la lettera di diniego, con collegamenti alla guida sul riesame | 23 dicembre | Scansionata, esclusa |
+| [Assistenza familiare](https://cpcpcp106-coder.github.io/Per-Me/caregiver-familiari-anziani-disabilita-legge-104.html#domicilio) | Esempio di cambio di turno per la spesa, scheda di aiuto e lettura del verbale | 23 dicembre | Scansionata, esclusa |
+
+Le quattro date di scansione precedono il rilascio. Nessuna richiesta individuale aggiuntiva completata. Aggiornati i collegamenti da [Spendere meno](https://cpcpcp106-coder.github.io/Per-Me/spendere-meno-vivere-meglio.html) e [INPS Mobile](https://cpcpcp106-coder.github.io/Per-Me/inps-mobile-5-novita.html) e le date delle sei pagine interessate. Nessuna modifica alle ricette, ai valori nutrizionali o alle regole sulle prestazioni.
+
+### Verifiche sulla versione modificata
+
+- Tutte le 25 verifiche della proposta superate. Il [controllo tecnico successivo](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/51597889904/job/159479068790) ha rilevato 241 pagine pubbliche, tutte raggiungibili dalla home entro tre passaggi, zero problemi e una pagina da valutare per il numero di collegamenti in ingresso.
+- Prove in Chromium a 390 px e 320 px con ingrandimento del testo al 200% nella seconda configurazione. Corretti lo scorrimento orizzontale su menù e guida INPS e il ritaglio della didascalia del menù. Verificati modulo di aiuto senza invio, ricette e lista della spesa. Si tratta di test simulati. Controllati online testi aggiornati, sei foto, collegamenti Facebook e destinazioni dei nuovi link. [Collaudo del browser](https://github.com/cpcpcp106-coder/Per-Me/actions/runs/51597889722).
+- Negli esempi di Search Console del dominio, nessuna sitemap tra le [113 risposte 200](https://search.google.com/search-console/settings/crawl-stats/drilldown?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2F&response=1) né tra i [16 esempi con altro tipo di agente](https://search.google.com/search-console/settings/crawl-stats/drilldown?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2F&googlebot_type=6). Le viste possono sovrapporsi e sono campioni, non registri completi.
+
+### Sitemap e aggiornamenti
+
+La [sitemap completa](https://cpcpcp106-coder.github.io/Per-Me/sitemap.xml) resta la fonte degli indirizzi. Il [nuovo feed RSS](https://cpcpcp106-coder.github.io/Per-Me/aggiornamenti.xml) è generato da GitHub Pages a ogni pubblicazione usando le date della sitemap e le voci con titolo di gradimento-articoli.json. Sul sito sono state verificate 30 voci distinte, comprese le sei pagine aggiornate. Il primo accesso al feed dal browser ha restituito un errore temporaneo 503 di connessione. Al caricamento successivo è stato possibile leggere il file. Non c’è prova che Google abbia ricevuto lo stesso errore.
+
+Il [rapporto Google](https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2FPer-Me%2F) mostra ancora «Impossibile recuperare» per la sitemap XML del 23 dicembre. **Nessun reinvio dell’XML**. Google ha confermato il solo primo invio del feed il 24 dicembre. Il [dettaglio del feed](https://search.google.com/search-console/sitemaps/info-drilldown?resource_id=https%3A%2F%2Fcpcpcp106-coder.github.io%2FPer-Me%2F&sitemap=https%3A%2F%2Fcpcpcp106-coder.github.io%2FPer-Me%2Faggiornamenti.xml) indica «Impossibile leggere la Sitemap» e zero pagine rilevate. La causa resta aperta. Il [formato RSS è supportato da Google](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap?hl=it), senza garanzia di inclusione nell’indice.
+
+Il controllo quotidiano già attivo alle 8 italiane segue separatamente le due letture e le quattro ispezioni. Attendere dati successivi al rilascio. Chiudere il problema della sitemap solo con lettura riuscita e conteggio coerente per il file completo. Per ogni guida occorre l’indicizzazione confermata dal controllo URL. Niente ulteriori richieste duplicate.
