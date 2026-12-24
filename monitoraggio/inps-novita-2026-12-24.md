@@ -11,3 +11,5 @@ Verifica editoriale delle fonti primarie e inventario del sito esistente. Quattr
 Limite: bando integrale sussidi scolastici 2025/26 non reperito; nessun numero/importo non confermato inserito. La circolare 127 è consultata anche attraverso una copia PDF ENASC; notizia INPS primaria disponibile. Indici, scadenze, sitemap, catalogo di gradimento e registro diritti immagini aggiornati. Stato canali social da verificare a parte.
 
 Primo ciclo CI: sette verifiche di coerenza hanno segnalato il conteggio della rubrica Agevolazioni (15 precedenti, 17 effettive dopo le due nuove schede). Adeguato il numero visibile in home e gli assert quantitativi a 14 nazionali + 3 regionali, conservando tutti gli altri test. Nuovo ciclo CI da verificare prima del merge.
+
+Il collaudo Chromium (235 pagine HTML) ha confermato il reflow mobile a 320/390 px ma axe-core ha individuato un contrasto insufficiente sul pulsante `.fb-guida` di ciascuna delle quattro nuove guide. Corretto il selettore specifico, compresi stati visitato, hover e focus, mantenendo bianco su fondo verde scuro. Nuovo ciclo prima del merge.
