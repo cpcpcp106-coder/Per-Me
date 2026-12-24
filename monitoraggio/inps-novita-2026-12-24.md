@@ -13,3 +13,23 @@ Limite: bando integrale sussidi scolastici 2025/26 non reperito; nessun numero/i
 Primo ciclo CI: sette verifiche di coerenza hanno segnalato il conteggio della rubrica Agevolazioni (15 precedenti, 17 effettive dopo le due nuove schede). Adeguato il numero visibile in home e gli assert quantitativi a 14 nazionali + 3 regionali, conservando tutti gli altri test. Nuovo ciclo CI da verificare prima del merge.
 
 Il collaudo Chromium (235 pagine HTML) ha confermato il reflow mobile a 320/390 px ma axe-core ha individuato un contrasto insufficiente sul pulsante `.fb-guida` di ciascuna delle quattro nuove guide. Corretto il selettore specifico, compresi stati visitato, hover e focus, mantenendo bianco su fondo verde scuro. Nuovo ciclo prima del merge.
+
+
+## Controllo tecnico delle fotografie — 24 dicembre 2026
+
+Dopo la pubblicazione, tutte e cinque le guide (comprese RED e le quattro nuove) hanno risposto HTTP 200 da GitHub Pages; anche i sei indici di provenienza verificati rispondono 200 e contengono i collegamenti alle guide pertinenti. Test diretto degli URL immagine con `curl`: tutte le quattro versioni Pexels ridimensionate rispondono HTTP 200, `image/jpeg`, e Pillow rileva dimensioni 960 × 640 pixel. Restano invariati ID Pexels, autori, fonti, licenza, testi alternativi e didascalie. La foto RED locale, già ottimizzata, risponde HTTP 200, `image/webp`, 440 × 293 px e 7.462 byte: non modificata.
+
+| Guida | Pexels ID | Prima (byte) | Dopo (byte) | Riduzione |
+|---|---:|---:|---:|---:|
+| Congedo parentale | 11369361 | 3.859.252 | 75.713 | 98,04% |
+| Debiti contributivi | 9052475 | 3.443.903 | 89.233 | 97,41% |
+| Sussidi scolastici | 5905434 | 2.466.901 | 64.298 | 97,39% |
+| WelForYou | 7260646 | 2.897.598 | 51.538 | 98,22% |
+
+Solo le query dei tre riferimenti a ciascuna immagine (figura HTML, Open Graph e JSON-LD) sono sostituite con `?auto=compress&cs=tinysrgb&w=960`: il percorso base del registro diritti immagini resta corretto e invariato. Verifica statica di sostituzione reversibile, tre occorrenze per ciascuna guida, senza variazioni di testo. Questa verifica live riguarda le pagine già pubblicate e le risorse ridimensionate direttamente disponibili sul server Pexels; la nuova versione delle pagine resta da verificare live dopo il merge della correzione.
+
+## Visibilità Google e diffusione — fotografia al 24 dicembre 2026
+
+Search Console, verifica tramite browser: tutte e cinque le guide risultano «URL sconosciuto a Google». Per il congedo parentale la richiesta di indicizzazione è stata confermata (in coda prioritaria, non ancora indicizzata); le altre quattro richieste non sono state inviate in attesa di autorizzazione. Il rapporto generale Search Console riporta 11 pagine indicizzate e 6 non indicizzate: questi numeri non descrivono la totalità del sito. La sitemap principale in Search Console, ultima lettura 23 dicembre, mostra 0 URL rilevate e «impossibile leggere» benché una richiesta GET pubblica abbia risposto HTTP 200 con XML contenente 241 URL. L'invio della richiesta e la risposta della sitemap non certificano la successiva indicizzazione.
+
+Nei registri social consultati non risultano pubblicazioni verificate per queste cinque novità; l'accesso alla Redazione privata non è disponibile. Esiti fotografati alla data della verifica e da aggiornare a seguito di cambiamenti verificati.
