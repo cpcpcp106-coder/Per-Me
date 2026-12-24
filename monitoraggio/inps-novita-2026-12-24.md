@@ -9,3 +9,5 @@ Verifica editoriale delle fonti primarie e inventario del sito esistente. Quattr
 - [RED: sollecito 2024](../redditi-red-comunicazioni-obbligatorie-inps.html#sollecito-redditi-2024): aggiornata la guida già presente, distinguendo le due annualità; [comunicato 22 dicembre](https://www.inps.it/content/dam/inps-site/it/scorporati/comunicati-stampa/2026/12/22/Comunicato_53166/Allegati/62536_cs-campagna-red-rev2.pdf).
 
 Limite: bando integrale sussidi scolastici 2025/26 non reperito; nessun numero/importo non confermato inserito. La circolare 127 è consultata anche attraverso una copia PDF ENASC; notizia INPS primaria disponibile. Indici, scadenze, sitemap, catalogo di gradimento e registro diritti immagini aggiornati. Stato canali social da verificare a parte.
+
+Primo ciclo CI: sette verifiche di coerenza hanno segnalato il conteggio della rubrica Agevolazioni (15 precedenti, 17 effettive dopo le due nuove schede). Adeguato il numero visibile in home e gli assert quantitativi a 14 nazionali + 3 regionali, conservando tutti gli altri test. Nuovo ciclo CI da verificare prima del merge.
