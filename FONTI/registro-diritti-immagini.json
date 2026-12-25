@@ -1,6 +1,6 @@
 {
   "scope": "Per Me",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "rule": "Per Me usa immagini create o elaborate con ChatGPT per il progetto (origini dichiarate dall'autore) e fotografie stock Pexels/Unsplash con licenza gratuita. Nessun abbonamento o acquisto immagini. Le nuove immagini devono avere fonte documentata prima della pubblicazione.",
   "stock": [
     {
@@ -2308,6 +2308,16 @@
       "used_in": "nonni-per-la-prima-volta.html, index.html",
       "licensing": "PROVENIENZA_DOCUMENTATA",
       "license_or_ownership": "Creazione per Per Me, pubblicazione su sito e social richiesta dal curatore. Persone di fantasia.",
+      "source_history_verified": true
+    },
+    {
+      "file": "assets/inps-screening-2027.jpg",
+      "git_blob_sha": "c9c7c57cbc02f9b5eb2dd84bbbfe31d14411aef1",
+      "origin": "Scena ambulatoriale immaginaria generata con ChatGPT per Per Me il 25 dicembre 2026.",
+      "provenance_evidence": "Generata da testo senza immagini di riferimento; JPEG 960 × 640, SHA-256 c80e7e7af3faab2feaa63f79fcb1b35062bc69ce7bc6f52c4b248008fcc5fd5d.",
+      "used_in": "inps-screening-2027.html, index.html",
+      "licensing": "PROVENIENZA_DOCUMENTATA",
+      "license_or_ownership": "Creazione per Per Me; utilizzo editoriale richiesto dal curatore. Persone immaginarie, nessun marchio.",
       "source_history_verified": true
     }
   ],
