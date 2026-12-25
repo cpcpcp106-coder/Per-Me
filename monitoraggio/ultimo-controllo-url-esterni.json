@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-25T08:54:58.724562+00:00",
+  "date_utc": "2026-12-25T09:07:21.177583+00:00",
   "scope": {
-    "pages": 245,
-    "unique_external_urls": 1507,
-    "occurrences": 4429
+    "pages": 246,
+    "unique_external_urls": 1511,
+    "occurrences": 4441
   },
   "counts": {
-    "raggiungibile": 1249,
-    "bloccato_o_riservato": 196,
-    "non_verificato_trasporto": 51,
-    "errore_http": 11
+    "raggiungibile": 1255,
+    "bloccato_o_riservato": 195,
+    "non_verificato_trasporto": 52,
+    "errore_http": 9
   },
   "results": [
     {
@@ -720,9 +720,8 @@
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/domenicalmuseo",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -2914,6 +2913,7 @@
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
+        "inps-screening-2027.html",
         "inps-send-indebiti-notifiche-2027.html",
         "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html",
         "inps-welforyou-prestazioni-welfare.html",
@@ -3303,7 +3303,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S690533566:1798188818637878",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1427944001:1798189552843407",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3475,9 +3475,8 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/trigger-finger/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.orthoinfo.org/bodypart/hand-wrist/trigger-finger/",
+      "status": "errore_http",
+      "http": 520,
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -5018,6 +5017,7 @@
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
+        "inps-screening-2027.html",
         "inps-send-indebiti-notifiche-2027.html",
         "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html",
         "inps-welforyou-prestazioni-welfare.html",
@@ -7996,7 +7996,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=c48ee14c-26ae-4059-b049-dfbc9ac7c699&ssb=25466274760&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=2bf8a537-ch6v-49f1-a50e-88bcee70aa97&ssk=botmanager_support@radware.com&ssm=05470869499899709100466422668317&ssn=a9b8eb1f8eb61ef7801ce4208e3d462aafd88c46452f-e03c-4a7d-bea44f&sso=ea2bc974-2f9249f6eba8c5060e367dd8b52a6fdfbcbe79677eb5403e&ssp=29858856811798191693179817701775709&ssq=34289668888276465860688882325666484707592&ssr=NTIuMTc2LjEzOC4w&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNTZiYWYyYTUtZGNkMi00ZGJmLWFiYzctZGVlZTVjYjAzZjFmMS0xNzk4MTg4ODgyMDkwMC0wMTM4Nzc2ZWZkN2Y5ZjhmYWFiMTAiLCJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDhjNDY0NTJmLWUwM2MtNGE3ZC1iOTc0LTJmOTI0OWY2ZWJhODEtMTc5ODE4ODg4MjA5MDAtMDA2NGY3OGY1ZmM2Yzk1NjkwNTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=ae9afed7-20f1-48ab-921e-ad089f9b6c5c&ssb=58684211623&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=eae72040-ch6v-408b-b723-32300bcab2a7&ssk=botmanager_support@radware.com&ssm=71648370950838478109107049771029&ssn=cda459d4facf25ee03ba401e366d20ba609432d1b906-f2d4-49b0-9d6d2f&sso=606a3cd7-8974f6f1f949c877f2f887db1a0901d7098207ffdcd89815&ssp=99492913561798135280179810289092745&ssq=25266688962265231906889622211816637540833&ssr=MjAuNjQuMTc1LjEyOQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzMmQxYjkwNi1mMmQ0LTQ5YjAtOWNkNy04OTc0ZjZmMWY5NDkxLTE3OTgxODk2MjI3OTkwLTAwNjYzZDY5Njk4M2NmMmJjYjYxMCIsInV6bXgiOiI3ZmMwMDBhNjk4MmMxNS1iZDQzLTQwMjgtYjc1My03MDYxOGJmYWRhYTgxLTE3OTgxODk2MjI3OTkwLTAxM2EwZDBkYjlmYjZhMWRmYzgxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8630,7 +8630,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=4c9ac59f-f9ba-4afc-bedf-e8454db22ea9&ssb=20071295020&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=57b4dfcf-dcxq-4e87-8d56-2dbbc879b5b0&ssk=botmanager_support@radware.com&ssm=77444824696392994104980778853052&ssn=c99319679d6d20310240031769d2eed219627c8d7b06-36df-44de-8e9c35&sso=2b2085f6-1a67f85b4c92805a848a6fdab276bc12bacf10c20af116ac&ssp=57702511811798193217179813497363404&ssq=05725788884765173404188847777387133592201&ssr=NTIuMTc2LjEzOC4w&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDBkOThiZTAxZC1jNTViLTQ2NWEtODU4MC0zZmNmMzZkOWMyMTkxLTE3OTgxODg4NDc3ODIwLTAxMzc5Njk1YTljMzlmODMyZDIxMCIsIl9fdXptZiI6IjdmOTAwMDdjOGQ3YjA2LTM2ZGYtNDRkZS04NWY2LTFhNjdmODViNGM5MjEtMTc5ODE4ODg0Nzc4MjAtMDA1ZTI5YzE3NDRjYzA4ODFmNTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=c4b69738-08ad-4b90-98a6-b5567c8b6b5b&ssb=64774234811&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=ef9d627a-dcxq-4624-a8c2-a0b26ad5a559&ssk=botmanager_support@radware.com&ssm=86229233707729402103137091540593&ssn=23f64097c57c4f1327f8bc43b4b973c5e784ebb823f1-5f31-4aae-8017c4&sso=89d14d13-1351a768ff5356f2d66a9fc17631a507719e99bab9f2a535&ssp=95814904531798179785179816837738617&ssq=58796358958648176420689586391796935724540&ssr=MjAuNjQuMTc1LjEyOQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDBlOGFkNDgwMC00YTUwLTQ1NWUtOTc2ZS1lN2Y4MGZhYzFiZjYxLTE3OTgxODk1ODY3MjAwLTAxMzFmNzQyN2VlNWRhYmJhMGYxMCIsIl9fdXptZiI6IjdmOTAwMGViYjgyM2YxLTVmMzEtNGFhZS04ZDEzLTEzNTFhNzY4ZmY1MzEtMTc5ODE4OTU4NjcyMDAtMDA1Yzg4ZTZjOTEzYjM0YjAzMTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8975,6 +8975,9 @@
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
+        "inps-screening-2027.html",
+        "inps-screening-2027.html",
+        "inps-screening-2027.html",
         "inps-send-indebiti-notifiche-2027.html",
         "inps-send-indebiti-notifiche-2027.html",
         "inps-send-indebiti-notifiche-2027.html",
@@ -10338,6 +10341,24 @@
       ]
     },
     {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/welfare-bandi/2025/11/Bando_145/Allegati/943_Bando-Screening-Oncologico-e-Cardiovascolare_anno-2025-2026.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/welfare-bandi/2025/11/Bando_145/Allegati/943_Bando-Screening-Oncologico-e-Cardiovascolare_anno-2025-2026.pdf",
+      "pages": [
+        "inps-screening-2027.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/welfare-bandi/2026/12/Bando_180/Allegati/1191_bando-screening-oncologico-e-cardiovascolare-anno-2026-2027.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/welfare-bandi/2026/12/Bando_180/Allegati/1191_bando-screening-oncologico-e-cardiovascolare-anno-2026-2027.pdf",
+      "pages": [
+        "inps-screening-2027.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/content/dam/inps-site/pdf/allegati/105KEY-446tunisia_convenzione.pdf",
       "status": "raggiungibile",
       "http": 200,
@@ -10419,6 +10440,15 @@
       "final_url": "https://www.inps.it/it/it/avvisi-bandi-e-fatturazione/welfare-assistenza-e-mutualita/welfare-bandi/cerca-bandi/dettaglio.welfare-bandi.2025.03.bando-di-concorso-progetto-home-care-premium-assis_121.html",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/it/it/avvisi-bandi-e-fatturazione/welfare-assistenza-e-mutualita/welfare-bandi/cerca-bandi/dettaglio.welfare-bandi.2026.12.bando-screening-per-la-prevenzione-e-diagnosi-prec_180.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/avvisi-bandi-e-fatturazione/welfare-assistenza-e-mutualita/welfare-bandi/cerca-bandi/dettaglio.welfare-bandi.2026.12.bando-screening-per-la-prevenzione-e-diagnosi-prec_180.html",
+      "pages": [
+        "inps-screening-2027.html"
       ]
     },
     {
@@ -10611,6 +10641,16 @@
       "pages": [
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-aree-tematiche.portale-prestazioni-welfare.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-aree-tematiche.portale-prestazioni-welfare.html",
+      "pages": [
+        "inps-screening-2027.html",
+        "inps-screening-2027.html"
       ]
     },
     {
@@ -12180,8 +12220,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -12304,6 +12345,7 @@
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
+        "inps-screening-2027.html",
         "inps-send-indebiti-notifiche-2027.html",
         "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html",
         "inps-welforyou-prestazioni-welfare.html",
@@ -15594,8 +15636,9 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
-      "status": "errore_http",
-      "http": 500,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html"
@@ -15603,16 +15646,18 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
-      "status": "errore_http",
-      "http": 500,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
     },
     {
       "url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
-      "status": "errore_http",
-      "http": 500,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html",
@@ -16069,6 +16114,7 @@
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
+        "inps-screening-2027.html",
         "inps-send-indebiti-notifiche-2027.html",
         "inps-sussidi-scolastici-orfani-poste-ipost-2025-2026.html",
         "inps-welforyou-prestazioni-welfare.html",
