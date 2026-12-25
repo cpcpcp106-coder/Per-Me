@@ -3,15 +3,25 @@ const fs=require('node:fs'),path=require('node:path'),{spawn}=require('node:chil
 const assert=require('node:assert/strict');
 const {chromium}=require('playwright');
 const axe=require('axe-core');
+const {collectEvidence,summarizeEvidence}=require('../scripts/collaudo-contrasto-assistivo.cjs');
+const {collectPseudoEvidence}=require('../scripts/collaudo-pseudo-assistivo.cjs');
 const URL='http://127.0.0.1:8765/';
 const out=path.join('monitoraggio','ultimo-collaudo-browser.json');
-const report={checked_at_utc:new Date().toISOString(),engine:'Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android',status:'STARTED',tests:[],axe:[],page_errors:[],limitations:['Non certifica installazione di icona PWA su telefono Samsung','Non certifica WCAG 2.2 AA con lettore schermo e tastiera fisica','Non verifica semanticamente ogni fonte normativa']};
+const report={checked_at_utc:new Date().toISOString(),engine:'Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android',status:'STARTED',tests:[],axe:[],assistiveEvidence:[],pseudoEvidence:[],page_errors:[],limitations:['Non certifica installazione di icona PWA su telefono Samsung','Non certifica WCAG 2.2 AA con lettore schermo e tastiera fisica','Non verifica semanticamente ogni fonte normativa']};
 const record=(name,ok,details)=>report.tests.push({name,result:ok?'PASS':'FAIL',details});
-function save(){fs.mkdirSync('monitoraggio',{recursive:true});fs.writeFileSync(out,JSON.stringify(report,null,2)+'\n')}
+function save(){report.assistiveSummary=summarizeEvidence(report.assistiveEvidence);report.pseudoEvidenceSummary=report.pseudoEvidence.flatMap(p=>p.nodes||[]).reduce((out,n)=>(out[n.status]=(out[n.status]||0)+1,out),{});fs.mkdirSync('monitoraggio',{recursive:true});fs.writeFileSync(out,JSON.stringify(report,null,2)+'\n')}
 let server,browserInstance;
 async function axeTest(page,label){
 try{await page.addScriptTag({content:axe.source});let r=await page.evaluate(async()=>window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));
-report.axe.push({page:label,violations:r.violations.map(x=>({id:x.id,impact:x.impact,description:x.description,help:x.help,affected:x.nodes.map(n=>n.target).slice(0,10),total:x.nodes.length})),passes:r.passes.length,incomplete:r.incomplete.length,incompleteDetails:r.incomplete.map(x=>({id:x.id,impact:x.impact,description:x.description,help:x.help,helpUrl:x.helpUrl,nodes:x.nodes.map(n=>({target:n.target,failureSummary:n.failureSummary,any:n.any.map(c=>({id:c.id,message:c.message})),all:n.all.map(c=>({id:c.id,message:c.message})),none:n.none.map(c=>({id:c.id,message:c.message}))}))}))});}
+report.axe.push({page:label,violations:r.violations.map(x=>({id:x.id,impact:x.impact,description:x.description,help:x.help,affected:x.nodes.map(n=>n.target).slice(0,10),total:x.nodes.length})),passes:r.passes.length,incomplete:r.incomplete.length,incompleteDetails:r.incomplete.map(x=>({id:x.id,impact:x.impact,description:x.description,help:x.help,helpUrl:x.helpUrl,nodes:x.nodes.map(n=>({target:n.target,failureSummary:n.failureSummary,any:n.any.map(c=>({id:c.id,message:c.message})),all:n.all.map(c=>({id:c.id,message:c.message})),none:n.none.map(c=>({id:c.id,message:c.message}))}))}))});
+const evidence=await collectEvidence(page,r,label);
+// Conserva le misure e le incertezze senza modificare il risultato axe originale.
+for(const check of evidence.checks||[])for(const node of check.nodes||[]){
+ if(node.matches)node.matches=node.matches.map(m=>({matchesTextElements:m.matchesTextElements,measurements:m.measurements.map(({layers,...v})=>v)}));
+}
+report.assistiveEvidence.push(evidence);
+report.pseudoEvidence.push(await collectPseudoEvidence(page,r,label));}
+
 catch(e){report.axe.push({page:label,error:String(e).slice(0,300)})}}
 async function ratingAccessibleNumbersTest(browser){
  const ctx=await browser.newContext({viewport:{width:320,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'});
