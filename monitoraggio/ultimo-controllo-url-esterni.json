@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-27T13:09:22.401428+00:00",
+  "date_utc": "2026-12-27T13:14:46.737649+00:00",
   "scope": {
     "pages": 248,
     "unique_external_urls": 1516,
     "occurrences": 4458
   },
   "counts": {
-    "raggiungibile": 1237,
-    "bloccato_o_riservato": 206,
-    "non_verificato_trasporto": 62,
-    "errore_http": 11
+    "raggiungibile": 1253,
+    "bloccato_o_riservato": 201,
+    "non_verificato_trasporto": 53,
+    "errore_http": 9
   },
   "results": [
     {
@@ -474,8 +474,9 @@
     },
     {
       "url": "https://bv.prefectura.mai.gov.ro/wp-content/uploads/sites/27/2019/01/SPD.pdf#page=2",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://bv.prefectura.mai.gov.ro/wp-content/uploads/sites/27/2019/01/SPD.pdf#page=2",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -1566,8 +1567,9 @@
     },
     {
       "url": "https://enasc.it/wp-content/uploads/2026/12/18117_Circolare-numero-127-del-21-12-2026.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://enasc.it/wp-content/uploads/2026/12/18117_Circolare-numero-127-del-21-12-2026.pdf",
       "pages": [
         "inps-debiti-contributivi-dilazione-sanzioni.html"
       ]
@@ -1903,18 +1905,16 @@
     },
     {
       "url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
       "url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -2166,16 +2166,18 @@
     },
     {
       "url": "https://igi.mai.gov.ro/en/residence-registration/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://igi.mai.gov.ro/en/residence-registration/",
       "pages": [
         "pensionati-estero-mete.html"
       ]
     },
     {
       "url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -3089,8 +3091,9 @@
     },
     {
       "url": "https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2025.2022",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2025.2022",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3312,7 +3315,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-2045824846:1798376877845580",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S604984406:1798377213843840",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3494,9 +3497,8 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/treatment/cortisone-shot-steroid-injection/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.orthoinfo.org/treatment/nonsurgical-treatments/cortisone-shot-steroid-injection/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -4262,8 +4264,9 @@
     },
     {
       "url": "https://servizi2.inps.it/servizi/ISEEPrecompilato/WfInfoModulistica.aspx/Home.aspx",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://servizi2.inps.it/servizi/ISEEPrecompilato/WfInfoModulistica.aspx/Home.aspx",
       "pages": [
         "agevolazioni-guida-01-isee-corrente.html",
         "agevolazioni-guida-01-isee-corrente.html"
@@ -4757,16 +4760,18 @@
     },
     {
       "url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
       "pages": [
         "dal-lordo-al-netto.html"
       ]
     },
     {
       "url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://temi.camera.it/leg19/temi/riconoscimento-e-tutela-delle-persone-che-assistono-e-si-prendono-cura-dei-prpri-cari.html",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -4823,8 +4828,9 @@
     },
     {
       "url": "https://trec.trentinosalute.net/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://trec.trentinosalute.net/",
       "pages": [
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html"
       ]
@@ -7403,8 +7409,9 @@
     },
     {
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-27501",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-27501",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -7705,7 +7712,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -7982,7 +7989,7 @@
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=b0d72680-b841-46d3-be6b-cb9bc46f9993&ssb=29388256030&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=3b84bc8f-ch6v-4dea-8714-f7a87bb60019&ssk=botmanager_support@radware.com&ssm=02433435312925469100806521791986&ssn=8d066ac25586e63c6a62374bd68a03e221d6eb243328-cfdf-45a3-b09398&sso=c346ed78-9caa9207a92ea510c31ee76a01220f9fe406dc608a8e0db0&ssp=42651328101798385307179838372870305&ssq=87196377694450789636376944451380635346860&ssr=My40MS4yMTAuMTIy&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsInV6bXgiOiI3ZmMwMDA2N2ViYzdiOS0wMDM3LTQwODYtODcxYS1mYWVjN2JhYmY3NDcxLTE3OTgzNzY5NDQzNjIwLTAxM2EyNjJjNGFhNGNlMzAyMzkxMCIsIl9fdXptZiI6IjdmOTAwMGViMjQzMzI4LWNmZGYtNDVhMy1iZDc4LTljYWE5MjA3YTkyZTEtMTc5ODM3Njk0NDM2MjAtMDA2N2JhMDIwNDRkMWExMWQxMTEwIn0=",
+      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -8001,7 +8008,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=9d091bd1-ffc0-4a34-9772-cb9db9ab2408&ssb=35171235009&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=bd405a61-ch6v-466a-bbe5-4d4930e7d504&ssk=botmanager_support@radware.com&ssm=23078938755577495108910995501071&ssn=31b49d86147fc9b0ff9450fd7452fe318c8c88647ef8-5443-4b21-9af5f3&sso=0f0ea693-e585402c9c663ae1775a1b11e91962df89802a88479b664c&ssp=67019089741798301179179835654237908&ssq=48579677694558473847076945494927541602895&ssr=My40MS4yMTAuMTIy&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA4ODY0N2VmOC01NDQzLTRiMjEtOTY5My1lNTg1NDAyYzljNjYxLTE3OTgzNzY5NDU3ODYwLTAwNjliZTE5MjVlNTE2NjBjZWQxMCIsInV6bXgiOiI3ZmMwMDBjZmU0NWFhYS0xZDRhLTRjOWItYTcxMS04NzM4NGY3NDM3NGQxLTE3OTgzNzY5NDU3ODYwLTAxM2M5ZTYwMjhmMDZjNzM5NzExMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=b1f1f017-31c1-4c1f-b188-225a186b8f01&ssb=09168295994&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=a8ef01d4-ch6v-4779-ab71-e2bd7b64a8ff&ssk=botmanager_support@radware.com&ssm=65297062703697352107487867945450&ssn=3dffac2301e43259aa2995a066b9bf9db38c7fca1bc4-200f-4648-bcdd92&sso=1978f387-b8f764085e927826550a145ac6853a9d3bc43f10591de7df&ssp=25758396721798398115179830119455752&ssq=42418647726998055386977269086705415201663&ssr=MTcyLjE5MC4xMDkuMzQ=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA3ZmNhMWJjNC0yMDBmLTQ2NDgtYjM4Ny1iOGY3NjQwODVlOTIxLTE3OTgzNzcyNjk3ODcwLTAwNjkyOWVjM2VjNGQ4ZTFlNTAxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMDA0YmUxODZlLWNmYTktNDVmMy04N2Y5LTIzOTZmMGQ1ZGU5OTEtMTc5ODM3NzI2OTc4NzAtMDEzOWU3MjA4NzZmYzdiYWE2NzEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8635,15 +8642,16 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=b73fa615-8854-4165-a87e-b1523257ebdd&ssb=00083248189&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=8a4cc1a9-dcxq-4a14-9ff8-eaf638432067&ssk=botmanager_support@radware.com&ssm=75158249073923881100425217442545&ssn=6950c70e263edeafdb6b0e305a5fc00af1eb3a1c22df-359e-4fe2-bebbf9&sso=bc0f2815-24878d343b84470212b5405e7e37db4da6c12616dfc9a8db&ssp=69342696921798359371179833396678608&ssq=34534637690839995708776908295592990991043&ssr=My40MS4yMTAuMTIy&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzYTFjMjJkZi0zNTllLTRmZTItYjgxNS0yNDg3OGQzNDNiODQxLTE3OTgzNzY5MDg2NTcwLTAwNWM3ZGI5NzBkZjE2NzVhOGExMCIsInV6bXgiOiI3ZmMwMDAyY2EyZDUxYi00MjM0LTQ2MjgtYWQ3My1hMzJlZGU2MTQ3MmMxLTE3OTgzNzY5MDg2NTcwLTAxMzM3ZTAyMDgzYTg5ZGUxMzkxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=db2e2630-dddc-41a5-9adb-a9ee94935b9a&ssb=25841232197&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=8eb19555-dcxq-40ae-84eb-ee7a9be0f195&ssk=botmanager_support@radware.com&ssm=22743988301861866105765190031875&ssn=ef96fbfe5d5f43761583d27f9af6389f3955af428213-00df-4525-a62ce3&sso=27a47c16-071cba830807028f0fa62a0e3f6ac9c65539848ca5b69487&ssp=41461948621798308159179831720405743&ssq=95232937723752259886977237357035275452169&ssr=MTcyLjE5MC4xMDkuMzQ=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBhZjQyODIxMy0wMGRmLTQ1MjUtYWMxNi0wNzFjYmE4MzA4MDcxLTE3OTgzNzcyMzc4ODgwLTAwNTEwNTdjNTk2NmQyZGFhYWYxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDkxMTYwOWNlLTdkZjAtNDM4OC1iZDM2LWQ1ZjQ0M2NmZjE5NzEtMTc5ODM3NzIzNzg4ODAtMDEzZjYwNGU4MTMwZGE0N2EwNTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
     },
     {
       "url": "https://www.esur.org/esur-guidelines-2025/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.esur.org/esur-guidelines-2025/",
       "pages": [
         "salute-guida-04-esami-cardiologici-ecg-eco-holter.html",
         "salute-guida-04-esami-cardiologici-ecg-eco-holter.html"
@@ -8652,7 +8660,7 @@
     {
       "url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/762355/EPRS_ATA%282024%29762355_IT.pdf",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/762355/EPRS_ATA%282024%29762355_IT.pdf",
       "pages": [
         "legge-di-brandolini.html"
@@ -8662,7 +8670,7 @@
       "url": "https://www.facebook.com/PerMeGuide",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide",
+      "final_url": "https://www.facebook.com/PerMeGuide",
       "pages": [
         "dieta-guida-01-modello-mediterraneo-diabete-evidenze.html",
         "dieta-guida-02-prevenzione-cardiovascolare-studi.html",
@@ -8688,7 +8696,7 @@
       "url": "https://www.facebook.com/PerMeGuide/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide%2F",
+      "final_url": "https://www.facebook.com/PerMeGuide/",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-contratti.html",
@@ -9921,16 +9929,18 @@
     },
     {
       "url": "https://www.gulabigang.in/about-us.php",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gulabigang.in/about-us.php",
       "pages": [
         "donne-che-fanno-rete.html"
       ]
     },
     {
       "url": "https://www.gulabigang.in/history.php",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gulabigang.in/history.php",
       "pages": [
         "donne-che-fanno-rete.html"
       ]
@@ -10068,8 +10078,9 @@
     },
     {
       "url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -12234,9 +12245,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/permeguide/",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -13127,7 +13137,7 @@
     {
       "url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
       "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "error": "The read operation timed out",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -15744,8 +15754,9 @@
     },
     {
       "url": "https://www.trenitalia.com/it/informazioni/assistenza-alle-personecondisabilitaomobilitaridotta.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.trenitalia.com/it/informazioni/assistenza-alle-personecondisabilitaomobilitaridotta.html",
       "pages": [
         "agevolazioni-guida-03-trasporti-italia.html",
         "agevolazioni-guida-03-trasporti-italia.html"
@@ -15753,8 +15764,9 @@
     },
     {
       "url": "https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/altre-riduzioni-e-carte-sconto-a-tua-disposizione.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/altre-riduzioni-e-carte-sconto-a-tua-disposizione.html",
       "pages": [
         "agevolazioni-guida-03-trasporti-fvg.html",
         "agevolazioni-guida-03-trasporti-fvg.html",
@@ -15764,8 +15776,9 @@
     },
     {
       "url": "https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/offerte-commerciali.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/offerte-commerciali.html",
       "pages": [
         "agevolazioni-guida-03-trasporti-italia.html",
         "agevolazioni-guida-03-trasporti-italia.html"
@@ -15773,8 +15786,9 @@
     },
     {
       "url": "https://www.trenitalia.com/it/offerte/frecciasenior.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.trenitalia.com/it/offerte/frecciasenior.html",
       "pages": [
         "agevolazioni-guida-03-trasporti-italia.html",
         "agevolazioni-guida-03-trasporti-italia.html"
@@ -15782,8 +15796,9 @@
     },
     {
       "url": "https://www.trentinosalute.net/Argomenti/INNOVAZIONE-E-SANITA-DIGITALE/Ecosistema-sanita-digitale-TreC/Servizi-e-funzioni-di-TreC/TreC-guida-agli-utenti-edizione-2026-2",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.trentinosalute.net/Argomenti/INNOVAZIONE-E-SANITA-DIGITALE/Ecosistema-sanita-digitale-TreC/Servizi-e-funzioni-di-TreC/TreC-guida-agli-utenti-edizione-2026-2",
       "pages": [
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html",
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html"
@@ -15819,8 +15834,9 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
       "pages": [
         "tutor-ai.html"
       ]
