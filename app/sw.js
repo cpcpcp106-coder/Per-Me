@@ -1,5 +1,5 @@
-const CACHE='perme-reader-v54-20261214-attivita';
-const SHELL=['./','./index.html','./app.css?v=15','./catalogo-guide.js?v=13','./main.js?v=26','../analytics.js?v=d1-20261213-v1','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
+const CACHE='perme-reader-v55-20261227-castello';
+const SHELL=['./','./index.html','./app.css?v=15','./catalogo-guide.js?v=14','./main.js?v=26','../analytics.js?v=d1-20261213-v1','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
 const MENU='./menu-mediterraneo.html';
 const MENU_ASSETS=['./menu-mediterraneo.css?v=1','./menu-mediterraneo.js?v=1','./ricette-mediterranee.js?v=1','../assets/logo-per-me.png','../assets/dieta-menu-spesa-originale.webp'];
 const GUIDE_ASSETS=['../gradimento.js?v=d1-20261213-v2','../gradimento.css?v=5-20261210-canale','../lettura-guide.js?v=2','../instagram.js?v=1-20261212'];

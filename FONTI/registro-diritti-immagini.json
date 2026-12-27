@@ -1,6 +1,6 @@
 {
   "scope": "Per Me",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-27",
   "rule": "Per Me usa immagini create o elaborate con ChatGPT per il progetto (origini dichiarate dall'autore) e fotografie stock Pexels/Unsplash con licenza gratuita. Nessun abbonamento o acquisto immagini. Le nuove immagini devono avere fonte documentata prima della pubblicazione.",
   "stock": [
     {
@@ -2318,6 +2318,16 @@
       "used_in": "inps-screening-2027.html, index.html",
       "licensing": "PROVENIENZA_DOCUMENTATA",
       "license_or_ownership": "Creazione per Per Me; utilizzo editoriale richiesto dal curatore. Persone immaginarie, nessun marchio.",
+      "source_history_verified": true
+    },
+    {
+      "file": "assets/castello-interiore-01.jpg",
+      "git_blob_sha": "c325063daaabc27cc9f2c51e2058606386938dcf",
+      "origin": "Portone sullo schermo di un telefono, generato con ChatGPT per Per Me il 27 dicembre 2026.",
+      "provenance_evidence": "Generazione da testo senza immagini di riferimento. JPEG 960 × 640, SHA-256 10f034c4b040be1139cb1b461f4cbdd76a17534fa0238ce6735f58d3c40eb361. Commit 0fe140bdbdefbebbd2658631a220420ac88a8955.",
+      "used_in": "castello-interiore-01-il-mendicante-e-il-palazzo.html, castello-interiore.html, index.html",
+      "licensing": "PROVENIENZA_DOCUMENTATA",
+      "license_or_ownership": "Creazione originale per Per Me su richiesta del curatore. Immagine illustrativa generata con IA senza marchi.",
       "source_history_verified": true
     }
   ],
