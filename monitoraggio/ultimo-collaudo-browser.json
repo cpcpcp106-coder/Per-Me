@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-26T07:15:49.827Z",
+  "checked_at_utc": "2026-12-27T13:04:41.679Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -79,7 +79,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 236,
+        "count": 238,
         "failures": []
       }
     },
@@ -220,7 +220,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 236,
+        "checked": 238,
         "violations": []
       }
     },
@@ -240,7 +240,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 236,
+        "checked": 238,
         "failed": [],
         "errors": []
       }
@@ -279,11 +279,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "222 pagine salvate per la lettura offline · controllo online 26 dic, 07:17.",
+        "status": "224 pagine salvate per la lettura offline · controllo online 27 dic, 13:06.",
         "stored": {
-          "guides": 222,
-          "updated": "2026-12-26T07:17:11.715Z",
-          "bytes": 4090670,
+          "guides": 224,
+          "updated": "2026-12-27T13:06:06.058Z",
+          "bytes": 4096723,
           "includesNew09": true
         }
       }
@@ -297,7 +297,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 222
+        "count": 224
       }
     },
     {
@@ -687,7 +687,7 @@
       "name": "donne_rete_not_saved_automatically_in_app",
       "result": "PASS",
       "details": {
-        "catalogPages": 222,
+        "catalogPages": 224,
         "sensitivePageIncluded": false,
         "appChanged": false
       }
@@ -1903,6 +1903,20 @@
           ]
         }
       ]
+    },
+    {
+      "page": "castello-interiore-01-il-mendicante-e-il-palazzo.html",
+      "violations": [],
+      "passes": 24,
+      "incomplete": 0,
+      "incompleteDetails": []
+    },
+    {
+      "page": "castello-interiore.html",
+      "violations": [],
+      "passes": 24,
+      "incomplete": 0,
+      "incompleteDetails": []
     },
     {
       "page": "ccnl-inquadramento-livello-superminimo.html",
@@ -14432,6 +14446,14 @@
           ]
         }
       ]
+    },
+    {
+      "page": "castello-interiore-01-il-mendicante-e-il-palazzo.html",
+      "checks": []
+    },
+    {
+      "page": "castello-interiore.html",
+      "checks": []
     },
     {
       "page": "ccnl-inquadramento-livello-superminimo.html",
@@ -35660,6 +35682,14 @@
     },
     {
       "page": "casa-perdita-acqua-rubinetti.html",
+      "nodes": []
+    },
+    {
+      "page": "castello-interiore-01-il-mendicante-e-il-palazzo.html",
+      "nodes": []
+    },
+    {
+      "page": "castello-interiore.html",
       "nodes": []
     },
     {
