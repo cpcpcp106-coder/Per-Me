@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-27T13:10:03.178Z",
+  "checked_at_utc": "2026-12-28T07:40:35.386Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -79,7 +79,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 238,
+        "count": 239,
         "failures": []
       }
     },
@@ -220,7 +220,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 238,
+        "checked": 239,
         "violations": []
       }
     },
@@ -240,7 +240,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 238,
+        "checked": 239,
         "failed": [],
         "errors": []
       }
@@ -279,11 +279,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "224 pagine salvate per la lettura offline · controllo online 27 dic, 13:11.",
+        "status": "225 pagine salvate per la lettura offline · controllo online 28 dic, 07:42.",
         "stored": {
-          "guides": 224,
-          "updated": "2026-12-27T13:11:41.021Z",
-          "bytes": 4096723,
+          "guides": 225,
+          "updated": "2026-12-28T07:42:01.928Z",
+          "bytes": 4141147,
           "includesNew09": true
         }
       }
@@ -297,7 +297,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 224
+        "count": 225
       }
     },
     {
@@ -687,7 +687,7 @@
       "name": "donne_rete_not_saved_automatically_in_app",
       "result": "PASS",
       "details": {
-        "catalogPages": 224,
+        "catalogPages": 225,
         "sensitivePageIncluded": false,
         "appChanged": false
       }
@@ -8190,6 +8190,13 @@
       "page": "menu-capodanno-2027.html",
       "violations": [],
       "passes": 31,
+      "incomplete": 0,
+      "incompleteDetails": []
+    },
+    {
+      "page": "menu-epifania-2027.html",
+      "violations": [],
+      "passes": 30,
       "incomplete": 0,
       "incompleteDetails": []
     },
@@ -26683,6 +26690,10 @@
       "checks": []
     },
     {
+      "page": "menu-epifania-2027.html",
+      "checks": []
+    },
+    {
       "page": "menu-lista-spesa-calcolatore-stampa.html",
       "viewport": {
         "width": 390,
@@ -36607,6 +36618,10 @@
     },
     {
       "page": "menu-capodanno-2027.html",
+      "nodes": []
+    },
+    {
+      "page": "menu-epifania-2027.html",
       "nodes": []
     },
     {
