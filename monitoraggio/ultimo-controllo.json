@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21T16:52:41+00:00",
+  "checked_at_utc": "2026-12-28T17:48:25+00:00",
   "note": "Le variazioni sono segnali da verificare manualmente; non aggiornare automaticamente gli articoli.",
   "fonti": [
     {
@@ -29,10 +29,9 @@
     {
       "id": "lavoro",
       "rubrica": "Soldi e lavoro",
-      "status": "variata",
-      "http": 200,
+      "status": "non_raggiungibile",
       "url": "https://www.lavoro.gov.it/",
-      "final_url": "https://www.lavoro.gov.it/"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "pensioni",
@@ -45,7 +44,7 @@
     {
       "id": "cartelle",
       "rubrica": "Debiti e cartelle",
-      "status": "variata",
+      "status": "invariata",
       "http": 200,
       "url": "https://www.agenziaentrateriscossione.gov.it/",
       "final_url": "https://www.agenziaentrateriscossione.gov.it/"
@@ -122,7 +121,7 @@
       "final_url": "https://www.samsung.com/it/support/mobile-devices/how-to-find-and-manage-files-on-your-samsung-galaxy-device/"
     }
   ],
-  "pagine_controllate": 230,
+  "pagine_controllate": 241,
   "collegamenti_locali_problematici": [],
   "collegamenti_esterni": [
     {
@@ -206,8 +205,9 @@
     },
     {
       "url": "https://apptel.agenziaentrate.gov.it/RliWeb/",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://apptel.agenziaentrate.gov.it/RliWeb/"
     },
     {
       "url": "https://arcs.sanita.fvg.it/it/reti-cliniche/reti-cliniche-di-patologia/diabete",
@@ -403,8 +403,9 @@
     },
     {
       "url": "https://bv.prefectura.mai.gov.ro/wp-content/uploads/sites/27/2019/01/SPD.pdf#page=2",
-      "status": "da_verificare",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://bv.prefectura.mai.gov.ro/wp-content/uploads/sites/27/2019/01/SPD.pdf#page=2"
     },
     {
       "url": "https://ca-venezia.giustizia.it/it/patrocinio_civile.page",
@@ -423,6 +424,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://cert-agid.gov.it/news/falso-avviso-di-consegna-una-nuova-campagna-di-smishing-colpisce-gli-utenti-di-poste-italiane/"
+    },
+    {
+      "url": "https://cert-agid.gov.it/news/falso-rimborso-inps-un-operatore-guida-la-vittima-in-tempo-reale/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cert-agid.gov.it/news/falso-rimborso-inps-un-operatore-guida-la-vittima-in-tempo-reale/"
     },
     {
       "url": "https://cert-agid.gov.it/news/falso-rimborso-tari-sfruttato-nelle-nuove-campagne-di-phishing-ai-danni-di-pagopa/",
@@ -455,6 +462,18 @@
       "final_url": "https://cert-agid.gov.it/news/si-diffonde-la-truffa-whatsapp-prestami-dei-soldi-attenti-anche-alle-sessioni-attive/"
     },
     {
+      "url": "https://cert-agid.gov.it/news/sintesi-riepilogativa-delle-campagne-malevole-nella-settimana-del-12-18-dicembre/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cert-agid.gov.it/news/sintesi-riepilogativa-delle-campagne-malevole-nella-settimana-del-12-18-dicembre/"
+    },
+    {
+      "url": "https://cert-agid.gov.it/news/sintesi-riepilogativa-delle-campagne-malevole-nella-settimana-del-19-24-dicembre/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cert-agid.gov.it/news/sintesi-riepilogativa-delle-campagne-malevole-nella-settimana-del-19-24-dicembre/"
+    },
+    {
       "url": "https://cert-agid.gov.it/news/smishing-a-tema-inps-come-comportarsi-in-caso-di-furto-dei-dati/",
       "status": "raggiungibile",
       "http": 200,
@@ -479,6 +498,11 @@
       "final_url": "https://cert-agid.gov.it/news/torna-la-truffa-della-ballerina-falsi-concorsi-su-whatsapp-per-sottrarre-gli-account/"
     },
     {
+      "url": "https://cervantesvirtual.com/obra/el-castillo-interior-o-las-moradas--0/",
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "url": "https://chatgpt.com/",
       "status": "raggiungibile",
       "http": 200,
@@ -492,9 +516,8 @@
     },
     {
       "url": "https://cliclavoro.gov.it/focus-on/tipologie-di-rapporti-di-lavoro/prestazioni-occasionali",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cliclavoro.gov.it/focus-on/tipologie-di-rapporti-di-lavoro/prestazioni-occasionali"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://conciliaweb.agcom.it/conciliaweb/cliente/index.htm?lang=it",
@@ -504,11 +527,18 @@
     },
     {
       "url": "https://consfrancoforte.esteri.it/it/news/dal_consolato/2026/10/pagamento-delle-pensioni-inps-allestero-campagna-di-accertamento-dellesistenza-in-vita/",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://consfrancoforte.esteri.it/it/news/dal_consolato/2026/10/pagamento-delle-pensioni-inps-allestero-campagna-di-accertamento-dellesistenza-in-vita/"
     },
     {
       "url": "https://consfrancoforte.esteri.it/wp-content/uploads/2026/10/INPS2026_Messaggio-n.2825_Accertamento.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://consfrancoforte.esteri.it/wp-content/uploads/2026/10/INPS2026_Messaggio-n.2825_Accertamento.pdf"
+    },
+    {
+      "url": "https://consultori.fondazioneangelocustode.it/eventi/eventi/diventare-nonni-centro-famiglia-sebino-villongo.html",
       "status": "da_verificare",
       "error": "<urlopen error timed out>"
     },
@@ -851,20 +881,30 @@
     },
     {
       "url": "https://e-justice.europa.eu/topics/taking-legal-action/legal-aid/it_it?ITALY=&member=1",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://e-justice.europa.eu/topics/taking-legal-action/legal-aid/it_it?ITALY=&member=1"
+    },
+    {
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/145512.pdf#page=4",
       "status": "da_verificare",
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/2376.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/2376.pdf"
+      "status": "da_verificare",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/50524.pdf?v=7589952890783019",
+      "status": "da_verificare",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261217-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/50524.pdf?v=7589952890783019"
+      "final_url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261217-3"
     },
     {
       "url": "https://economiapertutti.bancaditalia.it/aree-tematiche/diritti-e-tutele/arbitro-bancario-finanziario/",
@@ -957,9 +997,16 @@
       "final_url": "https://en.mitos.gov.gr/index.php/%CE%94%CE%94%3ACertificate_of_registration_for_Union_citizens_residing_in_Greece_as_financially_inactive_persons"
     },
     {
+      "url": "https://enasc.it/wp-content/uploads/2026/12/18117_Circolare-numero-127-del-21-12-2026.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://enasc.it/wp-content/uploads/2026/12/18117_Circolare-numero-127-del-21-12-2026.pdf"
+    },
+    {
       "url": "https://enfidhahammametairport.com/en-EN/to-from-the-airport/how-to-reach-the-airport/page/to-from-enfidha-airport",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://enfidhahammametairport.com/en-EN/to-from-the-airport/how-to-reach-the-airport/page/to-from-enfidha-airport"
     },
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
@@ -1095,13 +1142,15 @@
     },
     {
       "url": "https://extension.usu.edu/news_sections/home_family_and_food/gearing-up-for-holiday-baking",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://extension.usu.edu/news_sections/home_family_and_food/gearing-up-for-holiday-baking"
     },
     {
       "url": "https://famiglia.governo.it/it/politiche-e-attivita/natalita-e-conciliazione/conciliazione-famiglia-lavoro/altri-strumenti/permessi-lavorativi-ex-legge-104-del-1992/",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://famiglia.governo.it/it/politiche-e-attivita/natalita-e-conciliazione/conciliazione-famiglia-lavoro/altri-strumenti/permessi-lavorativi-ex-legge-104-del-1992/"
     },
     {
       "url": "https://familyviolencelaw.gov.au/using-this-website-safely/",
@@ -1159,15 +1208,13 @@
     },
     {
       "url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://food.ec.europa.eu/food-safety/labelling-and-nutrition/food-information-consumers-legislation/nutrition-labelling_en",
@@ -1327,13 +1374,15 @@
     },
     {
       "url": "https://igi.mai.gov.ro/en/residence-registration/",
-      "status": "da_verificare",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://igi.mai.gov.ro/en/residence-registration/"
     },
     {
       "url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/",
-      "status": "da_verificare",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/"
     },
     {
       "url": "https://images.pexels.com/photos/1059905/pexels-photo-1059905.jpeg?auto=compress&cs=tinysrgb&w=1400",
@@ -1352,6 +1401,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://images.pexels.com/photos/11058247/pexels-photo-11058247.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "url": "https://images.pexels.com/photos/11369361/pexels-photo-11369361.jpeg?auto=compress&cs=tinysrgb&w=960",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://images.pexels.com/photos/11369361/pexels-photo-11369361.jpeg?auto=compress&cs=tinysrgb&w=960"
     },
     {
       "url": "https://images.pexels.com/photos/11391942/pexels-photo-11391942.jpeg?auto=compress&cs=tinysrgb&w=1400",
@@ -1426,6 +1481,12 @@
       "final_url": "https://images.pexels.com/photos/5622033/pexels-photo-5622033.jpeg?auto=compress&cs=tinysrgb&w=1400"
     },
     {
+      "url": "https://images.pexels.com/photos/5905434/pexels-photo-5905434.jpeg?auto=compress&cs=tinysrgb&w=960",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://images.pexels.com/photos/5905434/pexels-photo-5905434.jpeg?auto=compress&cs=tinysrgb&w=960"
+    },
+    {
       "url": "https://images.pexels.com/photos/6285389/pexels-photo-6285389.jpeg?auto=compress&cs=tinysrgb&w=1400",
       "status": "raggiungibile",
       "http": 200,
@@ -1490,6 +1551,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://images.pexels.com/photos/7179233/pexels-photo-7179233.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "url": "https://images.pexels.com/photos/7260646/pexels-photo-7260646.jpeg?auto=compress&cs=tinysrgb&w=960",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://images.pexels.com/photos/7260646/pexels-photo-7260646.jpeg?auto=compress&cs=tinysrgb&w=960"
     },
     {
       "url": "https://images.pexels.com/photos/7446660/pexels-photo-7446660.jpeg?auto=compress&cs=tinysrgb&w=1400",
@@ -1592,6 +1659,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://images.pexels.com/photos/8962383/pexels-photo-8962383.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "url": "https://images.pexels.com/photos/9052475/pexels-photo-9052475.jpeg?auto=compress&cs=tinysrgb&w=960",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://images.pexels.com/photos/9052475/pexels-photo-9052475.jpeg?auto=compress&cs=tinysrgb&w=960"
     },
     {
       "url": "https://images.pexels.com/photos/9870140/pexels-photo-9870140.jpeg?auto=compress&cs=tinysrgb&w=1400",
@@ -1749,9 +1822,8 @@
     },
     {
       "url": "https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2025.2022",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2025.2022"
+      "status": "da_verificare",
+      "error": "The read operation timed out"
     },
     {
       "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0272416",
@@ -1808,15 +1880,13 @@
     },
     {
       "url": "https://lavoro.gov.it/strumenti-e-servizi/pagine/piano-interventi-e-servizi-sociali",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://lavoro.gov.it/strumenti-e-servizi/pagine/piano-interventi-e-servizi-sociali"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://lavoro.gov.it/strumenti-e-servizi/smart-working/Pagine/default",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://lavoro.gov.it/strumenti-e-servizi/smart-working/Pagine/default"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://learn.chatgpt.com/docs/working-with-agents",
@@ -1853,15 +1923,13 @@
     },
     {
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=a4a01d8a-9929-498a-86e8-536097a12737"
+      "status": "da_verificare",
+      "error": "HTTP Error 503: Backend is unhealthy"
     },
     {
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=bd7fd526-ffa4-4514-8890-9cd46eba0294"
+      "status": "da_verificare",
+      "error": "HTTP Error 503: Backend is unhealthy"
     },
     {
       "url": "https://louisvillewaterhelp.zendesk.com/hc/en-us/articles/10319989459860-How-do-I-turn-off-the-water-in-my-home-if-I-have-a-major-leak",
@@ -1896,7 +1964,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S876286727:1797872078461986"
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-434784188:1798480210803456"
     },
     {
       "url": "https://news.samsung.com/it/samsung-gallery-semplifica-laccesso-a-foto-e-video-sui-dispositivi-galaxy",
@@ -2007,6 +2075,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.orthoinfo.org/treatment/nonsurgical-treatments/cortisone-shot-steroid-injection/"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?hl=it&id=it.insiel.benzapp.cittadino",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://play.google.com/store/apps/details?hl=it&id=it.insiel.benzapp.cittadino"
     },
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/",
@@ -2259,6 +2333,21 @@
       "final_url": "https://pubmed.ncbi.nlm.nih.gov/42566081/"
     },
     {
+      "url": "https://qrcarburanti.regione.fvg.it/",
+      "status": "da_verificare",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://qrcarburanti.regione.fvg.it/content/doc/Modulo%20nuova%20domanda%20LR142010_con%20delega.pdf",
+      "status": "da_verificare",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://qrcarburanti.regione.fvg.it/content/guides/Guida_attivazione_tessera_digitale.pdf",
+      "status": "da_verificare",
+      "error": "<urlopen error timed out>"
+    },
+    {
       "url": "https://questure.poliziadistato.it/Biella/articolo/33386aeb29a3e82d5906615320",
       "status": "raggiungibile",
       "http": 200,
@@ -2365,9 +2454,8 @@
     },
     {
       "url": "https://servizi.lavoro.gov.it/cerca-sportello",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://servizi.lavoro.gov.it/cerca-sportello"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://servizi.regione.fvg.it/portale/",
@@ -2460,8 +2548,9 @@
     },
     {
       "url": "https://serviziconsolari.esteri.it/home",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://serviziconsolari.esteri.it/home"
     },
     {
       "url": "https://serviziweb2.inps.it/PortalePagamenti/caricaPagina.do?idMenuVoce=20",
@@ -2752,23 +2841,27 @@
     },
     {
       "url": "https://telematici.agenziaentrate.gov.it/Main/Adesione.jsp",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://telematici.agenziaentrate.gov.it/Main/Adesione.jsp"
     },
     {
       "url": "https://telematici.agenziaentrate.gov.it/Main/Avviso?id=20261112135937",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://telematici.agenziaentrate.gov.it/Main/Avviso?id=20261112135937"
     },
     {
       "url": "https://telematici.agenziaentrate.gov.it/Main/Cassetto.jsp",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://telematici.agenziaentrate.gov.it/Main/Cassetto.jsp"
     },
     {
       "url": "https://telematici.agenziaentrate.gov.it/Main/F24web.jsp",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://telematici.agenziaentrate.gov.it/Main/F24web.jsp"
     },
     {
       "url": "https://temi.camera.it/leg19/temi/19_tl18_irpef",
@@ -2938,9 +3031,8 @@
     },
     {
       "url": "https://www.acf.consob.it/-/attenzione-a-false-telefonate-e-e-mail-a-nome-acf-",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.acf.consob.it/-/attenzione-a-false-telefonate-e-e-mail-a-nome-acf-"
+      "status": "da_verificare",
+      "error": "HTTP Error 404: 404"
     },
     {
       "url": "https://www.acque.net/come-fare-per/faq-page/",
@@ -3348,13 +3440,13 @@
       "url": "https://www.agid.gov.it/it/notizie/corso-una-nuova-campagna-di-phishing-tema-spid",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.agid.gov.it/it/notizie/corso-una-nuova-campagna-di-phishing-tema-spid"
+      "final_url": "https://www.agid.gov.it/news/agid-hub/corso-una-nuova-campagna-di-phishing-tema-spid"
     },
     {
       "url": "https://www.agid.gov.it/it/notizie/identita-digitale-attenzione-alle-truffe",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.agid.gov.it/it/notizie/identita-digitale-attenzione-alle-truffe"
+      "final_url": "https://www.agid.gov.it/news/agid-hub/identita-digitale-attenzione-alle-truffe"
     },
     {
       "url": "https://www.agid.gov.it/sites/agid/files/2024-07/Guida_dei_diritti_di_cittadinanza_digitale.pdf#page=18",
@@ -3397,6 +3489,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.aifa.gov.it/documents/20142/1810048/2023.10.25_NII_Creon-Creonipe_IT.pdf"
+    },
+    {
+      "url": "https://www.aifa.gov.it/documents/20142/2317348/Comunicato_AIFA_9-2024.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.aifa.gov.it/documents/20142/2317348/Comunicato_AIFA_9-2024.pdf"
     },
     {
       "url": "https://www.aifa.gov.it/documents/20142/2694929/Comunicato_AIFA_4-2025.pdf",
@@ -3555,6 +3653,12 @@
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004205"
     },
     {
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004210",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004210"
+    },
+    {
       "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004505",
       "status": "raggiungibile",
       "http": 200,
@@ -3571,6 +3675,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004730"
+    },
+    {
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005080",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005080"
     },
     {
       "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/005110",
@@ -3703,6 +3813,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/007510"
+    },
+    {
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/007570",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/007570"
     },
     {
       "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/008000",
@@ -3957,6 +4073,12 @@
       "final_url": "https://www.arera.it/fileadmin/allegati/docs/16/218-16timsi.pdf#page=17"
     },
     {
+      "url": "https://www.asst-cremona.it/news/nonni-e-nipoti-la-gioia-dell-incontro",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.asst-cremona.it/news/nonni-e-nipoti-la-gioia-dell-incontro"
+    },
+    {
       "url": "https://www.asst-rhodense.it/v2/ambiti-territoriali/scelta-revoca.html",
       "status": "raggiungibile",
       "http": 200,
@@ -4147,28 +4269,39 @@
     },
     {
       "url": "https://www.cartaidentita.interno.gov.it/assistenza/",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cartaidentita.interno.gov.it/assistenza/"
     },
     {
       "url": "https://www.cartaidentita.interno.gov.it/info-utili/codici-di-sicurezza-pin-e-puk/",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cartaidentita.interno.gov.it/info-utili/codici-di-sicurezza-pin-e-puk/"
     },
     {
       "url": "https://www.cartaidentita.interno.gov.it/info-utili/entra-con-cie-3/",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cartaidentita.interno.gov.it/info-utili/entra-con-cie-3/"
     },
     {
       "url": "https://www.cartaidentita.interno.gov.it/info-utili/entra-con-cie-livelli-1-e-2/",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cartaidentita.interno.gov.it/info-utili/entra-con-cie-livelli-1-e-2/"
     },
     {
       "url": "https://www.cartaidentita.interno.gov.it/info-utili/recupero-puk/",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cartaidentita.interno.gov.it/info-utili/recupero-puk/"
+    },
+    {
+      "url": "https://www.cdc.gov/diabetes/about/tips-for-traveling-with-diabetes.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cdc.gov/diabetes/about/tips-for-traveling-with-diabetes.html"
     },
     {
       "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-hearing-loss.html",
@@ -4270,7 +4403,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html"
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html"
     },
     {
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/8488-ceci-messicani-conserviera-gr500.html",
@@ -4424,8 +4557,9 @@
     },
     {
       "url": "https://www.conferenzastatocitta.gov.it/home/approfondimenti/tematiche-di-interesse/il-piano-casa/il-piano-casa-dl-662026-convertito-con-modificazioni-dalla-legge-1162026/",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.conferenzastatocitta.gov.it/home/approfondimenti/tematiche-di-interesse/il-piano-casa/il-piano-casa-dl-662026-convertito-con-modificazioni-dalla-legge-1162026/"
     },
     {
       "url": "https://www.consap.it/fondo-di-sospensione-mutui-per-l-acquisto-della-prima-casa/",
@@ -4455,13 +4589,13 @@
       "url": "https://www.consob.it/documents/1912911/1924797/SIM_112_IT.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=45bd554c-14e4-4f68-8b92-7699608b6aad&ssb=39819211952&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F1912911%2F1924797%2FSIM_112_IT.html&ssi=d630000e-ch6v-4b6d-bda1-2593342e1e73&ssk=botmanager_support@radware.com&ssm=03255277006544772103311921750119&ssn=32424de16d29ad276afc016e563f076566c442043f1a-af27-4011-9eb3f3&sso=e1bebef6-738caa8e75c581077dc9fc7ada130aa422db0727f943b6cd&ssp=62980802291797882289179787253038642&ssq=91280597215947537545972159887191814976955&ssr=My40Mi4xNTcuMTcx&sst=PerMe-Monitor/1.0%20(progetto%20informativo%20non%20commerciale)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYzM0MTNjNGMtMzE2Yy00M2NhLThmMzAtMjg5MDkyMWE1MzZjMS0xNzk3ODcyMTU5MTkxMC0wMTMzNTExNzkzOTA0NmU3N2E3MTAiLCJfX3V6bWYiOiI3ZjkwMDA0MjA0M2YxYS1hZjI3LTQwMTEtOWVmNi03MzhjYWE4ZTc1YzUxLTE3OTc4NzIxNTkxOTEwLTAwNmE2NDNkOTYyNDlmNTA1OGQxMCIsInJkIjoiY29uc29iLml0In0="
+      "final_url": "https://validate.perfdrive.com/?ssa=4c6ad2be-f9ce-4788-b43a-0405d585da1c&ssb=11394275457&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F1912911%2F1924797%2FSIM_112_IT.html&ssi=182ca26f-ch6v-42d8-9b2e-af82fa885fe1&ssk=botmanager_support@radware.com&ssm=43549006184649316100481983176004&ssn=2a53c539188aacfc5e7b2fd6b91f992b5d61baca7f62-1924-45fa-b1db80&sso=c508de16-863491a6a4019e220e3b1209c005b77e5482a4a004f18d61&ssp=72376431721798460146179849959627869&ssq=33574128028476214819280284673113425681925&ssr=MjAuOTguMTQxLjE2OQ==&sst=PerMe-Monitor/1.0%20(progetto%20informativo%20non%20commerciale)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBiYWNhN2Y2Mi0xOTI0LTQ1ZmEtYmUxNi04NjM0OTFhNmE0MDExLTE3OTg0ODAyODQzNzgwLTAwNmM3NjE4NTkxZDRiNDRhNDgxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMDdkNDhjNDg5LWFmZTUtNGRjNC04ZjgyLTYzODExMTU0Y2I5NTEtMTc5ODQ4MDI4NDM3ODAtMDE0YTJhYTE4ODA1MzM4OTRmYTEwIn0="
     },
     {
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=44f72003-76f8-41aa-b910-9edcd71534be&ssb=39819211952&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=f094dacf-ch6v-4242-a819-90cbeaab25aa&ssk=botmanager_support@radware.com&ssm=03255277006544772103311921750119&ssn=32424de1154ef08a538a82dd960f076566c455774e87-3f8f-4d9c-9eb3f3&sso=e1beb144-1d018dcb707481077dc9f4da7d9c0f79372ecd81f943b6cd&ssp=62980802291797882289179787253038642&ssq=91280597215947537545972159887191814976955&ssr=My40Mi4xNTcuMTcx&sst=PerMe-Monitor/1.0%20(progetto%20informativo%20non%20commerciale)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMjgyNWI0M2QtODIyYy00ZDNlLWFhNjEtZjBmNWFkOWVkMGZlMS0xNzk3ODcyMTU5OTkyMC0wMTMxMTU2YjI3YjkwZjZjOGUzMTAiLCJfX3V6bWYiOiI3ZjkwMDA1NTc3NGU4Ny0zZjhmLTRkOWMtOTE0NC0xZDAxOGRjYjcwNzQxLTE3OTc4NzIxNTk5OTIwLTAwNmIzNDQzM2EwNGEzNGIwZTExMCIsInJkIjoiY29uc29iLml0In0="
+      "final_url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21"
     },
     {
       "url": "https://www.cortedicassazione.it/resources/cms/documents/Rassegna_mensile_GENNAIO_2023.pdf#page=104",
@@ -4548,6 +4682,31 @@
       "final_url": "https://www.diabetes.org.uk/living-with-diabetes/eating/carbohydrates-and-diabetes/glycaemic-index-and-diabetes"
     },
     {
+      "url": "https://www.direcontrolaviolenza.it/chi-siamo/",
+      "status": "da_verificare",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://www.direcontrolaviolenza.it/conoscere-la-violenza-per-trasformare-le-politiche-il-rapporto-dati-d-i-re-2025/",
+      "status": "da_verificare",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://www.direcontrolaviolenza.it/gruppo-avvocate/",
+      "status": "da_verificare",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://www.direcontrolaviolenza.it/i-centri-antiviolenza/",
+      "status": "da_verificare",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://www.direcontrolaviolenza.it/wp-content/uploads/2026/11/Report-D.i.Re-2025_impaginato.pdf",
+      "status": "da_verificare",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
       "url": "https://www.efficienzaenergetica.enea.it/vi-segnaliamo/energia-riscaldamenti-da-enea-quattro-linee-guida-per-linverno.html",
       "status": "raggiungibile",
       "http": 200,
@@ -4555,8 +4714,9 @@
     },
     {
       "url": "https://www.efsa.europa.eu/it/safe2eat/proper-food-handling",
-      "status": "da_verificare",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.efsa.europa.eu/it/safe2eat/proper-food-handling"
     },
     {
       "url": "https://www.ema.europa.eu/en/documents/medicine-qa/questions-answers-outcome-assessment-use-mounjaro-treatment-obstructive-sleep-apnoea_en.pdf",
@@ -4566,31 +4726,30 @@
     },
     {
       "url": "https://www.ema.europa.eu/en/documents/prac-recommendation/prac-recommendations-signals-adopted-26-29-november-2018-prac-meeting_en.pdf",
-      "status": "da_verificare",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ema.europa.eu/en/documents/prac-recommendation/prac-recommendations-signals-adopted-26-29-november-2018-prac-meeting_en.pdf"
     },
     {
       "url": "https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf"
-    },
-    {
-      "url": "https://www.ema.europa.eu/en/documents/referral/metformin-article-31-referral-changes-product-information_en.pdf",
       "status": "da_verificare",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "url": "https://www.ema.europa.eu/en/documents/referral/zoloft-article-30-referral-annex-i-ii-iii-iv_en.pdf",
+      "url": "https://www.ema.europa.eu/en/documents/referral/metformin-article-31-referral-changes-product-information_en.pdf",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.ema.europa.eu/en/documents/referral/zoloft-article-30-referral-annex-i-ii-iii-iv_en.pdf"
+      "final_url": "https://www.ema.europa.eu/en/documents/referral/metformin-article-31-referral-changes-product-information_en.pdf"
+    },
+    {
+      "url": "https://www.ema.europa.eu/en/documents/referral/zoloft-article-30-referral-annex-i-ii-iii-iv_en.pdf",
+      "status": "da_verificare",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/baqsimi",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/baqsimi"
+      "status": "da_verificare",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/betmiga",
@@ -4600,9 +4759,8 @@
     },
     {
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evenity",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evenity"
+      "status": "da_verificare",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/januvia",
@@ -4653,25 +4811,25 @@
     },
     {
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xiapex",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xiapex"
+      "status": "da_verificare",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://www.ema.europa.eu/en/medicines/human/referrals/domperidone-containing-medicines",
-      "status": "da_verificare",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ema.europa.eu/en/medicines/human/referrals/domperidone-containing-medicines"
     },
     {
       "url": "https://www.ema.europa.eu/en/medicines/human/referrals/metoclopramide-containing-medicines",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.ema.europa.eu/en/medicines/human/referrals/metoclopramide-containing-medicines"
+      "status": "da_verificare",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://www.ema.europa.eu/en/medicines/human/referrals/sglt2-inhibitors",
-      "status": "da_verificare",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.ema.europa.eu/en/medicines/human/referrals/sglt2-inhibitors"
     },
     {
       "url": "https://www.ema.europa.eu/en/news/european-medicines-agency-recommends-new-contra-indications-warnings-pioglitazone-reduce-small-increased-risk-bladder-cancer",
@@ -4789,7 +4947,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/"
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=6192fff0-9fe6-40a4-a610-587e476fb074&ssb=15619253074&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=35d26241-dcxq-483c-a5e5-a043554fe0ed&ssk=botmanager_support@radware.com&ssm=98563505263151759100657148730934&ssn=d14d681db624d3b3e18f59abe459615037e82a385c71-e27e-4af9-8589a1&sso=e962505c-ced03294d32b80a606c054718c1afa63732e02752ded9b23&ssp=82816983041798401149179843091211825&ssq=63641778029708208311580297876418920756360&ssr=MjAuOTguMTQxLjE2OQ==&sst=PerMe-Monitor/1.0%20(progetto%20informativo%20non%20commerciale)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDBiMjQ3MWRhNC02NzE1LTRkNzEtYmViMS1mYThjN2Y4MzRiYWIxLTE3OTg0ODAyOTcwNzYwLTAxNDQ3NjY1MDFjY2JjNDM4NzcxMCIsIl9fdXptZiI6IjdmOTAwMDJhMzg1YzcxLWUyN2UtNGFmOS04MDVjLWNlZDAzMjk0ZDMyYjEtMTc5ODQ4MDI5NzA3NjAtMDA1ZjYwNjhjYTRjNzQzOTViZTEwIn0="
     },
     {
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
@@ -4812,13 +4970,19 @@
       "url": "https://www.facebook.com/PerMeGuide",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide"
+      "final_url": "https://www.facebook.com/PerMeGuide"
     },
     {
       "url": "https://www.facebook.com/PerMeGuide/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide%2F"
+      "final_url": "https://www.facebook.com/PerMeGuide/"
+    },
+    {
+      "url": "https://www.facebook.com/reel/1010283728786841",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.facebook.com/reel/1010283728786841"
     },
     {
       "url": "https://www.fao.org/4/Y2774E/y2774e04.htm",
@@ -4837,6 +5001,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts"
+    },
+    {
+      "url": "https://www.fda.gov/medical-devices/infusion-pumps/insulin-pumps-tips-using-your-insulin-pump-home",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.fda.gov/medical-devices/infusion-pumps/insulin-pumps-tips-using-your-insulin-pump-home"
     },
     {
       "url": "https://www.ferrovieudinecividale.it/tariffe-2020-udine-cividale-del-friuli/#toggle-id-2",
@@ -5216,13 +5386,15 @@
     },
     {
       "url": "https://www.gulabigang.in/about-us.php",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gulabigang.in/about-us.php"
     },
     {
       "url": "https://www.gulabigang.in/history.php",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gulabigang.in/history.php"
     },
     {
       "url": "https://www.hachettebookgroup.com/titles/pamela-pavliscak/all-the-feels/9781643753966/?lens=algonquin-books",
@@ -5307,23 +5479,27 @@
     },
     {
       "url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
-      "status": "da_verificare",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv"
     },
     {
       "url": "https://www.inail.it/portale/assicurazione/it/Soggetti_tutelati/Lavoratore-Dipendente-Industria-Artigianato-Terziario-Altre-Attivita/infortunio-sul-lavoro/riconoscimento-dell-infortunio-lavoratore-dipendente.html",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inail.it/portale/assicurazione/it/Soggetti_tutelati/Lavoratore-Dipendente-Industria-Artigianato-Terziario-Altre-Attivita/infortunio-sul-lavoro/riconoscimento-dell-infortunio-lavoratore-dipendente.html"
     },
     {
       "url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/assicurazione/moduli-prestazioni/denuncia-infortunio.html",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/assicurazione/moduli-prestazioni/denuncia-infortunio.html"
     },
     {
       "url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/prevenzione/comunicazione-di-infortunio.html",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/prevenzione/comunicazione-di-infortunio.html"
     },
     {
       "url": "https://www.indicepa.gov.it/ipa-portale/consultazione/indirizzo-sede/ricerca-ente",
@@ -5452,6 +5628,18 @@
       "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16444/Allegati/18113_Messaggio-numero-4258-del-18-12-2026_Allegato-n-1.pdf"
     },
     {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16448/Allegati/18121_Circolare-numero-130-del-23-12-2026.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16448/Allegati/18121_Circolare-numero-130-del-23-12-2026.pdf"
+    },
+    {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/comunicati-stampa/2026/12/22/Comunicato_53166/Allegati/62536_cs-campagna-red-rev2.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/comunicati-stampa/2026/12/22/Comunicato_53166/Allegati/62536_cs-campagna-red-rev2.pdf"
+    },
+    {
       "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/sentenze/2025/08/corte-di-cassazione-8-agosto-2025-n-22941/cassazione-n-22941-25.pdf",
       "status": "raggiungibile",
       "http": 200,
@@ -5462,6 +5650,18 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/welfare-bandi/2025/03/Bando_121/integrazione_403/Allegati/1185_bando-hcp-2025-2028-avviso-mod-articolo-11-comma-2.pdf"
+    },
+    {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/welfare-bandi/2025/11/Bando_145/Allegati/943_Bando-Screening-Oncologico-e-Cardiovascolare_anno-2025-2026.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/welfare-bandi/2025/11/Bando_145/Allegati/943_Bando-Screening-Oncologico-e-Cardiovascolare_anno-2025-2026.pdf"
+    },
+    {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/welfare-bandi/2026/12/Bando_180/Allegati/1191_bando-screening-oncologico-e-cardiovascolare-anno-2026-2027.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/welfare-bandi/2026/12/Bando_180/Allegati/1191_bando-screening-oncologico-e-cardiovascolare-anno-2026-2027.pdf"
     },
     {
       "url": "https://www.inps.it/content/dam/inps-site/pdf/allegati/105KEY-446tunisia_convenzione.pdf",
@@ -5506,10 +5706,22 @@
       "final_url": "https://www.inps.it/it/it/amministrazione-trasparente/attivit--e-procedimenti/tipologie-di-procedimento.html"
     },
     {
+      "url": "https://www.inps.it/it/it/avvisi-bandi-e-fatturazione/welfare-assistenza-e-mutualita.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/avvisi-bandi-e-fatturazione/welfare-assistenza-e-mutualita.html"
+    },
+    {
       "url": "https://www.inps.it/it/it/avvisi-bandi-e-fatturazione/welfare-assistenza-e-mutualita/welfare-bandi/cerca-bandi/dettaglio.welfare-bandi.2025.03.bando-di-concorso-progetto-home-care-premium-assis_121.html",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.inps.it/it/it/avvisi-bandi-e-fatturazione/welfare-assistenza-e-mutualita/welfare-bandi/cerca-bandi/dettaglio.welfare-bandi.2025.03.bando-di-concorso-progetto-home-care-premium-assis_121.html"
+    },
+    {
+      "url": "https://www.inps.it/it/it/avvisi-bandi-e-fatturazione/welfare-assistenza-e-mutualita/welfare-bandi/cerca-bandi/dettaglio.welfare-bandi.2026.12.bando-screening-per-la-prevenzione-e-diagnosi-prec_180.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/avvisi-bandi-e-fatturazione/welfare-assistenza-e-mutualita/welfare-bandi/cerca-bandi/dettaglio.welfare-bandi.2026.12.bando-screening-per-la-prevenzione-e-diagnosi-prec_180.html"
     },
     {
       "url": "https://www.inps.it/it/it/dettaglio-app-mobile.app-mobile.inps-mobile.html",
@@ -5620,6 +5832,12 @@
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-aree-tematiche.portale-della-disabilit-.html"
     },
     {
+      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-aree-tematiche.portale-prestazioni-welfare.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-aree-tematiche.portale-prestazioni-welfare.html"
+    },
+    {
       "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-aree-tematiche.prestazioni-di-lavoro-occasionale-libretto-famiglia-51098.prestazioni-di-lavoro-occasionale-libretto-famiglia.html",
       "status": "raggiungibile",
       "http": 200,
@@ -5666,6 +5884,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50302.ape-sociale---anticipo-pensionistico---domanda.html"
+    },
+    {
+      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50583.indennit-di-congedo-parentale-per-lavoratrici-e-lavoratori-dipendenti.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50583.indennit-di-congedo-parentale-per-lavoratrici-e-lavoratori-dipendenti.html"
     },
     {
       "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50593.naspi-indennit-mensile-di-disoccupazione.html",
@@ -5920,6 +6144,12 @@
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.pensione-di-vecchiaia.html"
     },
     {
+      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.ricerca-bandi-welfare-welforyou.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.ricerca-bandi-welfare-welforyou.html"
+    },
+    {
       "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.richiedere-la-rettifica-del-proprio-estratto-conto-contributivo-segnalazione-contributiva--50582.richiedere-la-rettifica-del-proprio-estratto-conto-contributivo-segnalazione-contributiva-.html",
       "status": "raggiungibile",
       "http": 200,
@@ -5966,6 +6196,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.supporto-per-la-formazione-e-il-lavoro-sfl-.html"
+    },
+    {
+      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.sussidio-scolastico-a-orfani-di-iscritti-ex-ipost-50051.sussidio-scolastico-a-orfani-di-iscritti-ex-ipost.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.sussidio-scolastico-a-orfani-di-iscritti-ex-ipost-50051.sussidio-scolastico-a-orfani-di-iscritti-ex-ipost.html"
     },
     {
       "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.trattamento-integrativo---rinuncia.html",
@@ -6016,6 +6252,12 @@
       "final_url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.10.messaggio-numero-3343-del-20-10-2026_16395.html"
     },
     {
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3568-del-03-11-2026_16406.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3568-del-03-11-2026_16406.html"
+    },
+    {
       "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3801-del-19-11-2026_16422.html",
       "status": "raggiungibile",
       "http": 200,
@@ -6044,6 +6286,18 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-126-del-18-12-2026_16445.html"
+    },
+    {
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-127-del-21-12-2026_16446.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-127-del-21-12-2026_16446.html"
+    },
+    {
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-130-del-23-12-2026_16448.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-130-del-23-12-2026_16448.html"
     },
     {
       "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4258-del-18-12-2026_16444.html",
@@ -6212,6 +6466,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.bonus-asilo-nido-2026-attivo-il-servizio-per-la-domanda.html"
+    },
+    {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.congedo-parentale-limite-esteso-ai-14-anni-del-figlio.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.congedo-parentale-limite-esteso-ai-14-anni-del-figlio.html"
     },
     {
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.contributi-lavoro-domestico-nuova-campagna-di-informazione-telefonica.html",
@@ -6406,16 +6666,34 @@
       "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html"
     },
     {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gestione-postelegrafonici-online-bando-sussidi-scolastici-2025-2026.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gestione-postelegrafonici-online-bando-sussidi-scolastici-2025-2026.html"
+    },
+    {
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.libretto-famiglia-e-prestazioni-occasionali-indicazioni-operative.html",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.libretto-famiglia-e-prestazioni-occasionali-indicazioni-operative.html"
     },
     {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.nuove-informazioni-disponibili-per-lo-skillbot-welforyou.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.nuove-informazioni-disponibili-per-lo-skillbot-welforyou.html"
+    },
+    {
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensionati-il-cedolino-di-pensione-di-gennaio-2027.html",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensionati-il-cedolino-di-pensione-di-gennaio-2027.html"
+    },
+    {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.versamento-contributi-previdenziali-modifiche-dal-23-dicembre.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.versamento-contributi-previdenziali-modifiche-dal-23-dicembre.html"
     },
     {
       "url": "https://www.inps.it/it/it/inps-comunica/video-personalizzati-e-guide-interattive/video-personalizzati-e-interattivi/Video-audio-guida-per-destinatari-di-verbale-sanitario-di-invalidita-sordita-o-cecita.html",
@@ -6440,6 +6718,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.inps.it/it/it/moduli.html"
+    },
+    {
+      "url": "https://www.inps.it/it/it/moduli/dettaglio-moduli.moduli.gp04_ass.IT.it_gp04_ass.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/moduli/dettaglio-moduli.moduli.gp04_ass.IT.it_gp04_ass.html"
     },
     {
       "url": "https://www.inps.it/it/it/patto-con-l-utenza/carta-dei-servizi/strumenti-di-tutela.html",
@@ -6497,8 +6781,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "da_verificare",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle"
     },
     {
       "url": "https://www.interno.gov.it/it/numeri-utili",
@@ -6718,111 +7003,93 @@
     },
     {
       "url": "https://www.lavoro.gov.it/documenti-e-norme/normativa/DI-del-24062025",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/documenti-e-norme/normativa/DI-del-24062025"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/documenti-e-norme/normative/pagine/decreto-interdipartimentale-n-3-del-2032026",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/documenti-e-norme/normative/pagine/decreto-interdipartimentale-n-3-del-2032026"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/notizie/pagine/il-registro-unico-nazionale-del-terzo-settore-runts-e-consultabile-dai-cittadini",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/notizie/pagine/il-registro-unico-nazionale-del-terzo-settore-runts-e-consultabile-dai-cittadini"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/notizie/pagine/linee-guida-per-la-definizione-dei-modelli-organizzativi-omogenei-degli-ambiti-Territoriali-Sociali-per-l-attuazione-dei-LEPS",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/notizie/pagine/linee-guida-per-la-definizione-dei-modelli-organizzativi-omogenei-degli-ambiti-Territoriali-Sociali-per-l-attuazione-dei-LEPS"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/notizie/pagine/nuovo-isee-specifiche-prestazioni-familiari-e-linclusione",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/notizie/pagine/nuovo-isee-specifiche-prestazioni-familiari-e-linclusione"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/sites/default/files/documenti-e-norme/normativa/Decreto-Dip-3-del-02032026-ISEE.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/sites/default/files/documenti-e-norme/normativa/Decreto-Dip-3-del-02032026-ISEE.pdf"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/sites/default/files/documenti-e-norme/normative/Documents/2015/Decreto_legislativo_14_settembre_2015_n.148.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/sites/default/files/documenti-e-norme/normative/Documents/2015/Decreto_legislativo_14_settembre_2015_n.148.pdf"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/sportello-unico-digitale/ricerca-di-occupazione/modalita-di-candidatura-un-posto-di-lavoro",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/sportello-unico-digitale/ricerca-di-occupazione/modalita-di-candidatura-un-posto-di-lavoro"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/sportello-unico-digitale/termini-e-condizioni-di-impiego/condizioni-e-diritti-caso-di-licenziamento",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/sportello-unico-digitale/termini-e-condizioni-di-impiego/condizioni-e-diritti-caso-di-licenziamento"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/sportello-unico-digitale/termini-e-condizioni-di-impiego/dimissioni",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/sportello-unico-digitale/termini-e-condizioni-di-impiego/dimissioni"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/sportello-unico-digitale/termini-e-condizioni-di-impiego/ferie-annuali",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/sportello-unico-digitale/termini-e-condizioni-di-impiego/ferie-annuali"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/strumenti-e-servizi/isee-istruzioni-2026",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/strumenti-e-servizi/isee-istruzioni-2026"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/strumenti-e-servizi/pagine/albo-nazionale-delle-agenzie-il-lavoro",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/strumenti-e-servizi/pagine/albo-nazionale-delle-agenzie-il-lavoro"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/strumenti-e-servizi/pagine/piano-interventi-e-servizi-sociali",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/strumenti-e-servizi/pagine/piano-interventi-e-servizi-sociali"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/temi-e-priorita/disabilita-e-non-autosufficienza/focus-on/fondo-per-non-autosufficienza/pagine/default",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/temi-e-priorita/disabilita-e-non-autosufficienza/focus-on/fondo-per-non-autosufficienza/pagine/default"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/temi-e-priorita/previdenza/focus-on/vigilanza-istituti-patronato/pagine/istituti-di-patronato",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/temi-e-priorita/previdenza/focus-on/vigilanza-istituti-patronato/pagine/istituti-di-patronato"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/temi-e-priorita/rapporti-di-lavoro-e-relazioni-industriali/focus-on/disciplina-rapporto-lavoro/pagine/lavoro-a-tempo-parziale",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/temi-e-priorita/rapporti-di-lavoro-e-relazioni-industriali/focus-on/disciplina-rapporto-lavoro/pagine/lavoro-a-tempo-parziale"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.lavoro.gov.it/temi-e-priorita/rapporti-di-lavoro-e-relazioni-industriali/focus-on/norme-contratti-collettivi/pagine/default",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.lavoro.gov.it/temi-e-priorita/rapporti-di-lavoro-e-relazioni-industriali/focus-on/norme-contratti-collettivi/pagine/default"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.malattierare.gov.it/malattie/dettaglio/9868",
@@ -6856,18 +7123,21 @@
     },
     {
       "url": "https://www.mimit.gov.it/it/assistenza/domande-frequenti/le-garanzie-post-vendita-domande-frequenti-faq",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mimit.gov.it/it/assistenza/domande-frequenti/le-garanzie-post-vendita-domande-frequenti-faq"
     },
     {
       "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/codice-del-consumo",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/codice-del-consumo"
     },
     {
       "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/diritti-del-consumatore/diritto-di-recesso",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mimit.gov.it/it/mercato-e-consumatori/tutela-del-consumatore/diritti-del-consumatore/diritto-di-recesso"
     },
     {
       "url": "https://www.mit.gov.it/comunicazione/news/casa-genitori-separati-online-la-piattaforma-per-il-contributo-affitto",
@@ -6925,8 +7195,9 @@
     },
     {
       "url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/"
     },
     {
       "url": "https://www.museiitaliani.it/",
@@ -6942,21 +7213,18 @@
     },
     {
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=155143aa-be75-4a09-82ba-e4e741c2bb02"
+      "status": "da_verificare",
+      "error": "HTTP Error 503: Backend is unhealthy"
     },
     {
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=a798b142-9025-4751-8351-de67e0759f83"
+      "status": "da_verificare",
+      "error": "HTTP Error 503: Backend is unhealthy"
     },
     {
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=d7cb4c6e-cee2-4c95-9207-c7378c4f50af"
+      "status": "da_verificare",
+      "error": "HTTP Error 503: Backend is unhealthy"
     },
     {
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK481900/",
@@ -7060,6 +7328,12 @@
       "final_url": "https://www.nhs.uk/conditions/cellulitis/"
     },
     {
+      "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/"
+    },
+    {
       "url": "https://www.nhs.uk/conditions/necrotising-fasciitis/",
       "status": "raggiungibile",
       "http": 200,
@@ -7082,6 +7356,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.nhs.uk/live-well/pain/how-to-get-nhs-help-for-your-pain/"
+    },
+    {
+      "url": "https://www.nhs.uk/medicines/insulin/short-acting-insulin/storing-and-travelling-with-short-acting-insulin/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.nhs.uk/medicines/insulin/"
     },
     {
       "url": "https://www.nhs.uk/symptoms/chest-pain/",
@@ -7571,8 +7851,9 @@
     },
     {
       "url": "https://www.pariopportunita.gov.it/it/numeri-utili/1522-numero-antiviolenza-e-antistalking/",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.pariopportunita.gov.it/it/numeri-utili/1522-numero-antiviolenza-e-antistalking/"
     },
     {
       "url": "https://www.parlamento.it/parlam/leggi/00328l.htm",
@@ -7629,7 +7910,17 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "url": "https://www.pexels.com/photo/a-mother-and-father-looking-at-their-baby-11369361/",
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "url": "https://www.pexels.com/photo/a-person-giving-an-elderly-man-an-eye-examination-7179233/",
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.pexels.com/photo/a-person-using-a-calculator-9052475/",
       "status": "da_verificare",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -7739,6 +8030,11 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "url": "https://www.pexels.com/photo/elderly-woman-using-her-laptop-7260646/",
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "url": "https://www.pexels.com/photo/hand-holding-medicine-over-paper-on-desk-11370618/",
       "status": "da_verificare",
       "error": "HTTP Error 403: Forbidden"
@@ -7794,6 +8090,11 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "url": "https://www.pexels.com/photo/school-bench-with-copybooks-and-stationery-5905434/",
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "url": "https://www.pexels.com/photo/vegetable-salad-on-plate-1059905/",
       "status": "da_verificare",
       "error": "HTTP Error 403: Forbidden"
@@ -7837,27 +8138,23 @@
     },
     {
       "url": "https://www.poste.it/assistenza/faq-poste-id",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.poste.it/assistenza/faq-poste-id"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.poste.it/assistenza/faq-spedizioni-e-consegne",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.poste.it/assistenza/faq-spedizioni-e-consegne"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.poste.it/posta-raccomandata/raccomandata/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.poste.it/posta-raccomandata/raccomandata/"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.poste.it/sicurezza-online/guide-per-operare-in-sicurezza/come-difendersi-dalle-truffe",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.poste.it/sicurezza-online/guide-per-operare-in-sicurezza/come-difendersi-dalle-truffe"
+      "status": "da_verificare",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.pra.gov.ph/srrvisa/",
@@ -7876,6 +8173,16 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.regione.emilia-romagna.it/caregiver/faq-caregiver/quale-tipo-di-supporto-posso-ricevere-dai-comuni-e-dai-servizi-della-aziende-sanitarie"
+    },
+    {
+      "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/ambiente-territorio/energia/carburanti/FOGLIA1/",
+      "status": "da_verificare",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/ambiente-territorio/energia/carburanti/FOGLIA1/faq/faq.html",
+      "status": "da_verificare",
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/economia-imprese/turismo/FOGLIA81/FOGLIA1/",
@@ -7963,9 +8270,8 @@
     },
     {
       "url": "https://www.riomare.it/prodotti/filetti-di-sgombro/filetti-di-sgombro-al-naturale/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.riomare.it/prodotti/filetti-di-sgombro/filetti-di-sgombro-al-naturale/"
+      "status": "da_verificare",
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://www.rnib.org.uk/living-with-sight-loss/independent-living/cooking/",
@@ -8104,6 +8410,12 @@
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.salute.gov.it/new/it/tema/112-118-e-pronto-soccorso/il-numero-118-e-il-numero-di-emergenza-unico-europeo-112/"
+    },
+    {
+      "url": "https://www.salute.gov.it/new/it/tema/112-118-e-pronto-soccorso/numero-unico-europeo-le-emergenze-nue-112/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.salute.gov.it/new/it/tema/112-118-e-pronto-soccorso/numero-unico-europeo-le-emergenze-nue-112/"
     },
     {
       "url": "https://www.salute.gov.it/new/it/tema/alimenti-fini-medici-speciali-ed-integratori/etichettatura/",
@@ -8340,6 +8652,22 @@
       "final_url": "https://www.san.gva.es/es/web/portal-del-paciente/buscador-recursos"
     },
     {
+      "url": "https://www.sanpietroapostolo.org/download/Suggeriamo/Santa_Teresa_Avila_Castello_interiore.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.sanpietroapostolo.org/download/Suggeriamo/Santa_Teresa_Avila_Castello_interiore.pdf"
+    },
+    {
+      "url": "https://www.sanpietroapostolo.org/download/Suggeriamo/Santa_Teresa_Avila_Castello_interiore.pdf#page=1",
+      "status": "da_verificare",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "url": "https://www.sanpietroapostolo.org/download/Suggeriamo/Santa_Teresa_Avila_Castello_interiore.pdf#page=2",
+      "status": "da_verificare",
+      "error": "The read operation timed out"
+    },
+    {
       "url": "https://www.science.org/doi/10.1126/sciadv.abe5641",
       "status": "da_verificare",
       "error": "HTTP Error 403: Forbidden"
@@ -8408,13 +8736,15 @@
     },
     {
       "url": "https://www.statoregioni.it/it/conferenza-stato-regioni/sedute-2020/seduta-del-27072020/atti/repertorio-atto-n-119csr/",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.statoregioni.it/it/conferenza-stato-regioni/sedute-2020/seduta-del-27072020/atti/repertorio-atto-n-119csr/"
     },
     {
       "url": "https://www.statoregioni.it/it/conferenza-unificata/sedute-2022/seduta-del-14092022/atti/repertorio-atto-n-146cu/",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.statoregioni.it/it/conferenza-unificata/sedute-2022/seduta-del-14092022/atti/repertorio-atto-n-146cu/"
     },
     {
       "url": "https://www.stroke.org/en/about-stroke/stroke-symptoms",
@@ -8465,9 +8795,8 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274"
+      "status": "da_verificare",
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://www.uffizi.it/avvisi/informazioni-accessibilita-musei",
@@ -8477,8 +8806,9 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "da_verificare",
-      "error": "Remote end closed connection without response"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students"
     },
     {
       "url": "https://www.uslsudest.toscana.it/come-fare-per/assistenza-sanitaria-estero-cittadini-italiani/assistenza-sanitaria-a-italiani-residenti-all-estero-in-occasione-di-temporanei-rientri-in-italia",
@@ -8604,28 +8934,33 @@
     },
     {
       "url": "https://www1.agenziaentrate.gov.it/servizi/scadenzario/main.php?entroil=30-09-2026&mesesel=09-2026&op=3&tipologia=b1&vista=0",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www1.agenziaentrate.gov.it/servizi/scadenzario/main.php?entroil=30-09-2026&mesesel=09-2026&op=3&tipologia=b1&vista=0"
     },
     {
       "url": "https://www1.agenziaentrate.gov.it/web_app_entrate/accesso_servizi_online.html",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www1.agenziaentrate.gov.it/web_app_entrate/accesso_servizi_online.html"
     },
     {
       "url": "https://www1.agenziaentrate.gov.it/web_app_entrate/agevolazioni_disabilita.html",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www1.agenziaentrate.gov.it/web_app_entrate/agevolazioni_disabilita.html"
     },
     {
       "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/dati/download.htm?anno=2026",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/dati/download.htm?anno=2026"
     },
     {
       "url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/sceltaregione.htm",
-      "status": "da_verificare",
-      "error": "<urlopen error timed out>"
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/sceltaregione.htm"
     },
     {
       "url": "https://youthrex.com/wp-content/uploads/2026/04/Is-a-random-human-peer-better-than-a-highly-supportive-chatbot-in-reducing-loneliness-over-time.pdf",
