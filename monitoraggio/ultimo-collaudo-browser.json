@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-28T07:40:35.386Z",
+  "checked_at_utc": "2026-12-28T08:48:55.344Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -79,7 +79,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 239,
+        "count": 240,
         "failures": []
       }
     },
@@ -220,7 +220,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 239,
+        "checked": 240,
         "violations": []
       }
     },
@@ -240,7 +240,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 239,
+        "checked": 240,
         "failed": [],
         "errors": []
       }
@@ -279,11 +279,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "225 pagine salvate per la lettura offline · controllo online 28 dic, 07:42.",
+        "status": "226 pagine salvate per la lettura offline · controllo online 28 dic, 08:50.",
         "stored": {
-          "guides": 225,
-          "updated": "2026-12-28T07:42:01.928Z",
-          "bytes": 4141147,
+          "guides": 226,
+          "updated": "2026-12-28T08:50:52.343Z",
+          "bytes": 4148891,
           "includesNew09": true
         }
       }
@@ -297,7 +297,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 225
+        "count": 226
       }
     },
     {
@@ -687,7 +687,7 @@
       "name": "donne_rete_not_saved_automatically_in_app",
       "result": "PASS",
       "details": {
-        "catalogPages": 225,
+        "catalogPages": 226,
         "sensitivePageIncluded": false,
         "appChanged": false
       }
@@ -2557,6 +2557,51 @@
                 {
                   "id": "color-contrast",
                   "message": "Element's background color could not be determined due to a background gradient"
+                }
+              ],
+              "all": [],
+              "none": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": "diabete-fuori-casa.html",
+      "violations": [],
+      "passes": 24,
+      "incomplete": 1,
+      "incompleteDetails": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "text[y=\"42\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                "text[y=\"113\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined because element contains an image node"
                 }
               ],
               "all": [],
@@ -15433,6 +15478,83 @@
                 }
               ],
               "note": "Limite inferiore prudenziale dei colori CSS; non prova visiva o WCAG completa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": "diabete-fuori-casa.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "rule": "color-contrast",
+          "status": "REVIEW",
+          "nodes": [
+            {
+              "target": [
+                "text[y=\"42\"]"
+              ],
+              "reason": "Element's background color could not be determined because element contains an image node",
+              "status": "REVIEW",
+              "matchedTargets": 1,
+              "matches": [
+                {
+                  "matchesTextElements": 1,
+                  "measurements": [
+                    {
+                      "element": "text",
+                      "status": "CSS_CONTRAST_CONFIRMED",
+                      "threshold": 4.5,
+                      "lowerBound": 14.061,
+                      "upperBound": 14.061,
+                      "fontSizePx": 18,
+                      "fontWeight": 700,
+                      "foreground": "20,47,56",
+                      "backgroundRgbBounds": [
+                        "255,255,255",
+                        "255,255,255"
+                      ],
+                      "gradients": []
+                    }
+                  ]
+                }
+              ],
+              "note": "La causa axe richiede verifica ulteriore; nessun PASS inferito dai soli colori CSS"
+            },
+            {
+              "target": [
+                "text[y=\"113\"]"
+              ],
+              "reason": "Element's background color could not be determined because element contains an image node",
+              "status": "REVIEW",
+              "matchedTargets": 1,
+              "matches": [
+                {
+                  "matchesTextElements": 1,
+                  "measurements": [
+                    {
+                      "element": "text",
+                      "status": "CSS_CONTRAST_CONFIRMED",
+                      "threshold": 4.5,
+                      "lowerBound": 14.061,
+                      "upperBound": 14.061,
+                      "fontSizePx": 18,
+                      "fontWeight": 700,
+                      "foreground": "20,47,56",
+                      "backgroundRgbBounds": [
+                        "255,255,255",
+                        "255,255,255"
+                      ],
+                      "gradients": []
+                    }
+                  ]
+                }
+              ],
+              "note": "La causa axe richiede verifica ulteriore; nessun PASS inferito dai soli colori CSS"
             }
           ]
         }
@@ -35800,6 +35922,10 @@
       "nodes": []
     },
     {
+      "page": "diabete-fuori-casa.html",
+      "nodes": []
+    },
+    {
       "page": "diabete-guida-01-cause-sintomi-diagnosi.html",
       "nodes": []
     },
@@ -38390,15 +38516,15 @@
     "Non verifica semanticamente ogni fonte normativa"
   ],
   "assistiveSummary": {
-    "pages": 220,
-    "pairs": 222,
-    "nodes": 574,
+    "pages": 221,
+    "pairs": 223,
+    "nodes": 576,
     "pairsByStatus": {
-      "REVIEW": 42,
+      "REVIEW": 43,
       "CSS_CONTRAST_CONFIRMED": 180
     },
     "nodesByStatus": {
-      "REVIEW": 342,
+      "REVIEW": 344,
       "CSS_CONTRAST_CONFIRMED": 232
     },
     "errors": 0
