@@ -7,6 +7,7 @@
     .trim().toLowerCase();
   const medium = allowedMedia.has(incomingMedium) ? incomingMedium : 'profile';
   const destinations = Object.freeze({
+    epifania: 'menu-epifania-2027.html',
     carburanti_fvg: 'sconto-carburanti-fvg.html',
     brandolini: 'legge-di-brandolini.html',
     capodanno: 'menu-capodanno-2027.html',
@@ -25,6 +26,7 @@
     tutte_le_guide: './'
   });
   const campaigns = Object.freeze({
+    epifania: 'epifania2027',
     carburanti_fvg: 'carburanti_fvg',
     brandolini: 'brandolini',
     capodanno: 'capodanno2027',
