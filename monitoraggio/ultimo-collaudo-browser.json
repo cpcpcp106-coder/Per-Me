@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-29T08:10:28.641Z",
+  "checked_at_utc": "2026-12-29T08:22:41.625Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -79,7 +79,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 240,
+        "count": 241,
         "failures": []
       }
     },
@@ -220,7 +220,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 240,
+        "checked": 241,
         "violations": []
       }
     },
@@ -240,7 +240,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 240,
+        "checked": 241,
         "failed": [],
         "errors": []
       }
@@ -279,10 +279,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "226 pagine salvate per la lettura offline · controllo online 29 dic, 08:12.",
+        "status": "226 pagine salvate per la lettura offline · controllo online 29 dic, 08:24.",
         "stored": {
           "guides": 226,
-          "updated": "2026-12-29T08:12:26.045Z",
+          "updated": "2026-12-29T08:24:16.014Z",
           "bytes": 4152120,
           "includesNew09": true
         }
@@ -2155,6 +2155,13 @@
           ]
         }
       ]
+    },
+    {
+      "page": "cuba-enrico.html",
+      "violations": [],
+      "passes": 11,
+      "incomplete": 0,
+      "incompleteDetails": []
     },
     {
       "page": "cultura-biblioteca-prestito-gruppi.html",
@@ -14854,6 +14861,10 @@
           ]
         }
       ]
+    },
+    {
+      "page": "cuba-enrico.html",
+      "checks": []
     },
     {
       "page": "cultura-biblioteca-prestito-gruppi.html",
@@ -35863,6 +35874,10 @@
     },
     {
       "page": "controllare-cedolino-cassa-integrazione-solidarieta.html",
+      "nodes": []
+    },
+    {
+      "page": "cuba-enrico.html",
       "nodes": []
     },
     {
