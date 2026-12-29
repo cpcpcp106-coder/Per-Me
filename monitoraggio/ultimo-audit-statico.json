@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-29T08:09:31+00:00",
+  "date_utc": "2026-12-29T08:22:29+00:00",
   "method": "HTMLParser su sorgente main + risoluzione locale; verifica solamente statica",
   "scope": {
-    "html_total": 250,
-    "editorial_pages": 246,
+    "html_total": 251,
+    "editorial_pages": 247,
     "technical_pages": 4,
     "guide_pages": 34
   },
   "links": {
-    "local_occurrences": 9123,
+    "local_occurrences": 9127,
     "external_occurrences": 4508,
     "external_unique": 1526,
     "actions": 37,
@@ -58,6 +58,7 @@
       "contributi-colf-badanti-pagamenti-2026.html",
       "contributi-inps-estratto-conto-pensione-vicina.html",
       "controllare-cedolino-cassa-integrazione-solidarieta.html",
+      "cuba-enrico.html",
       "cultura-biblioteca-prestito-gruppi.html",
       "cultura-museo-gratis-accessibilita.html",
       "da-dove-cominciare.html",
@@ -512,7 +513,9 @@
       "viaggi-treno-coincidenze-assistenza.html",
       "vivere-soli-dopo-60-anni.html"
     ],
-    "missing_from_sitemap": [],
+    "missing_from_sitemap": [
+      "cuba-enrico.html"
+    ],
     "sitemap_not_indexable": []
   },
   "pwa_static": {
@@ -1203,6 +1206,21 @@
       "description": true,
       "skip_link": true,
       "candidate_numeric_legal_mentions": 2
+    },
+    {
+      "file": "cuba-enrico.html",
+      "title": "Cuba, prima o poi | Enrico",
+      "h1": 1,
+      "images": 0,
+      "images_without_alt": 0,
+      "links_local": 3,
+      "links_external": 0,
+      "missing_local": 0,
+      "noindex": false,
+      "canonical": false,
+      "description": true,
+      "skip_link": false,
+      "candidate_numeric_legal_mentions": 0
     },
     {
       "file": "cultura-biblioteca-prestito-gruppi.html",
@@ -2410,7 +2428,7 @@
       "h1": 1,
       "images": 44,
       "images_without_alt": 0,
-      "links_local": 202,
+      "links_local": 203,
       "links_external": 11,
       "missing_local": 0,
       "noindex": false,
