@@ -189,7 +189,7 @@ async function d1Counts(metrics){
   // Una nuova navigazione è un'apertura. I ritorni dalla cache di navigazione riprendono il timer.
   function observeGuide(){
     const page=location.pathname.slice(ROOT.length);
-    if(standalone||!/^([a-z0-9-]+\/)?[a-z0-9-]+\.html$/.test(page)||!navigator.onLine||excluded())return;
+    if(!document.addEventListener||!window.addEventListener||standalone||!/^([a-z0-9-]+\/)?[a-z0-9-]+\.html$/.test(page)||!navigator.onLine||excluded())return;
     let start, since=null, elapsed=0, sent=0, initial=true, ready=false, away=false, timer;
     const visible=()=>!away&&!document.prerendering&&document.visibilityState==='visible'&&navigator.onLine&&!excluded();
     function send(data){
