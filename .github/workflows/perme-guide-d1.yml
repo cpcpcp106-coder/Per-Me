@@ -20,6 +20,15 @@ jobs:
         with:
           node-version: '22'
       - run: node --test _counter_backend/worker.test.mjs
+      - name: Copertura delle pagine
+        run: |
+          node <<'JS'
+          const fs=require('node:fs');
+          const pages=[...fs.readFileSync('sitemap.xml','utf8').matchAll(/Per-Me\/([^<]+\.html)</g)].map(m=>m[1]);
+          const missing=pages.filter(path=>!fs.readFileSync(path,'utf8').includes('analytics.js'));
+          console.log('Pagine HTML con script',pages.length-missing.length,'su',pages.length);
+          for(const page of missing)console.log('Script assente',page);
+          JS
       - name: Controlla autorizzazione di rilascio
         id: auth
         env:
