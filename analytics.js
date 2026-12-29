@@ -190,17 +190,25 @@ async function d1Counts(metrics){
   function observeGuide(){
     const page=location.pathname.slice(ROOT.length);
     if(!document.addEventListener||!window.addEventListener||standalone||!/^([a-z0-9-]+\/)?[a-z0-9-]+\.html$/.test(page)||!navigator.onLine||excluded())return;
-    let start, since=null, elapsed=0, sent=0, initial=true, ready=false, away=false, timer;
+    if(!globalThis.crypto?.randomUUID)return;
+    let start, since=null, elapsed=0, sent=-1, ready=false, away=false, timer;
+    let first=null,date,id;
     const visible=()=>!away&&!document.prerendering&&document.visibilityState==='visible'&&navigator.onLine&&!excluded();
-    function send(data){
-      try{d1Send({id:d1Id(),page,start,...data}).catch(()=>{});}catch{}
+    // L'identificativo vive soltanto in memoria per questa apertura.
+    function send(seconds){
+      if(excluded()||!navigator.onLine)return;
+      const body=JSON.stringify({page,date,id,first,seconds});
+      try{
+        fetch('https://per-me-letture-guide.cpcpcp106.chatgpt.site/evento',{method:'POST',mode:'cors',credentials:'omit',
+          referrerPolicy:'no-referrer',keepalive:true,cache:'no-store',
+          headers:{'Content-Type':'text/plain'},body}).catch(()=>{});
+      }catch{}
     }
     function flush(){
       if(!ready||excluded()||!navigator.onLine)return;
       const total=Math.min(1800,Math.floor(elapsed/1000));
-      if(!initial&&total<=sent)return;
-      send({type:'guide-time',initial,seconds:total-sent});
-      initial=false;sent=total;
+      if(total<=sent)return;
+      send(total);sent=total;
     }
     function update(checkpoint=false){
       clearTimeout(timer);
@@ -217,29 +225,23 @@ async function d1Counts(metrics){
       if(start||!visible())return;
       start=Date.now();
       update();
-      // Nessun evento se il server precedente non riconosce le nuove misure.
-      d1Fetch('/v1/counts?metric=visite&guide=probe',{method:'GET'})
-        .then(r=>r.ok?r.json():null).then(info=>{
-          if(info?.guideVersion!=='guide-v1'||!Array.isArray(info.pages)||!info.pages.includes(page)||excluded())return;
-          withLock('perme-guide-day-v1',()=>{
-            if(excluded()||!navigator.onLine)return;
-            let first=null;
-            try{
-              const key='perme-guide-day-v1';
-              const date=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'}).format(start);
-              const saved=JSON.parse(localStorage.getItem(key)||'null');
-              const seen=saved?.date===date&&Array.isArray(saved.seen)?saved.seen:[];
-              // Codice locale stabile anche se il catalogo cambia ordine.
-              let code=0;
-              for(const char of page)code=(Math.imul(code,31)+char.charCodeAt(0))>>>0;
-              const fresh=!seen.includes(code);
-              if(fresh)localStorage.setItem(key,JSON.stringify({date,seen:[...seen,code]}));
-              first=fresh;
-            }catch{}
-            send({type:'guide-open',first});
-            ready=true;update(elapsed>=15000);
-          });
-        }).catch(()=>{});
+      id=crypto.randomUUID();
+      date=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'}).format(start);
+      withLock('perme-guide-day-v2',()=>{
+        if(excluded())return;
+        try{
+          const key='perme-guide-day-v2';
+          const saved=JSON.parse(localStorage.getItem(key)||'null');
+          const seen=saved?.date===date&&Array.isArray(saved.seen)?saved.seen:[];
+          let code=0;
+          for(const char of page)code=(Math.imul(code,31)+char.charCodeAt(0))>>>0;
+          const fresh=!seen.includes(code);
+          if(fresh)localStorage.setItem(key,JSON.stringify({date,seen:[...seen,code]}));
+          first=fresh;
+        }catch{}
+        send(null);
+        ready=true;update(elapsed>=15000);
+      });
     }
     function change(){if(!start)begin();else update();}
     document.addEventListener('visibilitychange',change);
@@ -250,7 +252,7 @@ async function d1Counts(metrics){
     window.addEventListener('online',change);
     begin();
   }
-  observeGuide();
+  try{observeGuide();}catch{}
 
   // Cloudflare Web Analytics: manual snippet from the site's owner.
   // Not loaded on owner/excluded browser sessions.
