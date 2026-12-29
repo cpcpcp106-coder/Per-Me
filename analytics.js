@@ -186,6 +186,72 @@ async function d1Counts(metrics){
   window.PerMeAnalytics = Object.freeze({ trackInteraction });
   if (excluded()) return;
 
+  // Una nuova navigazione è un'apertura. I ritorni dalla cache di navigazione riprendono il timer.
+  function observeGuide(){
+    const page=location.pathname.slice(ROOT.length);
+    if(standalone||!/^([a-z0-9-]+\/)?[a-z0-9-]+\.html$/.test(page)||!navigator.onLine||excluded())return;
+    let start, since=null, elapsed=0, sent=0, initial=true, ready=false, away=false, timer;
+    const visible=()=>!away&&!document.prerendering&&document.visibilityState==='visible'&&navigator.onLine&&!excluded();
+    function send(data){
+      try{d1Send({id:d1Id(),page,start,...data}).catch(()=>{});}catch{}
+    }
+    function flush(){
+      if(!ready||excluded()||!navigator.onLine)return;
+      const total=Math.min(1800,Math.floor(elapsed/1000));
+      if(!initial&&total<=sent)return;
+      send({type:'guide-time',initial,seconds:total-sent});
+      initial=false;sent=total;
+    }
+    function update(checkpoint=false){
+      clearTimeout(timer);
+      const now=performance.now();
+      if(since!==null)elapsed+=Math.max(0,now-since);
+      since=null;
+      if(checkpoint||!visible())flush();
+      if(!visible()||elapsed>=1800000)return;
+      since=now;
+      const next=[15000,60000,180000,300000,600000,900000,1200000,1500000,1800000].find(n=>n>elapsed);
+      timer=setTimeout(()=>update(true),Math.ceil(next-elapsed));
+    }
+    function begin(){
+      if(start||!visible())return;
+      start=Date.now();
+      update();
+      // Nessun evento se il server precedente non riconosce le nuove misure.
+      d1Fetch('/v1/counts?metric=visite&guide=probe',{method:'GET'})
+        .then(r=>r.ok?r.json():null).then(info=>{
+          if(info?.guideVersion!=='guide-v1'||!Array.isArray(info.pages)||!info.pages.includes(page)||excluded())return;
+          withLock('perme-guide-day-v1',()=>{
+            if(excluded()||!navigator.onLine)return;
+            let first=null;
+            try{
+              const key='perme-guide-day-v1';
+              const date=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'}).format(start);
+              const saved=JSON.parse(localStorage.getItem(key)||'null');
+              const seen=saved?.date===date&&Array.isArray(saved.seen)?saved.seen:[];
+              // Codice locale stabile anche se il catalogo cambia ordine.
+              let code=0;
+              for(const char of page)code=(Math.imul(code,31)+char.charCodeAt(0))>>>0;
+              const fresh=!seen.includes(code);
+              if(fresh)localStorage.setItem(key,JSON.stringify({date,seen:[...seen,code]}));
+              first=fresh;
+            }catch{}
+            send({type:'guide-open',first});
+            ready=true;update(elapsed>=15000);
+          });
+        }).catch(()=>{});
+    }
+    function change(){if(!start)begin();else update();}
+    document.addEventListener('visibilitychange',change);
+    document.addEventListener('prerenderingchange',change);
+    window.addEventListener('pagehide',()=>{away=true;change();});
+    window.addEventListener('pageshow',()=>{away=false;change();});
+    window.addEventListener('offline',change);
+    window.addEventListener('online',change);
+    begin();
+  }
+  observeGuide();
+
   // Cloudflare Web Analytics: manual snippet from the site's owner.
   // Not loaded on owner/excluded browser sessions.
   const beacon = document.createElement('script');

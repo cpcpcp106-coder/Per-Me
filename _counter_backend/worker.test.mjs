@@ -143,3 +143,29 @@ test('Automazioni riconoscibili rifiutate anche sul server senza creare ricevute
  const human=await t.call('/v1/events',{id:id(),type:'active-visit',source:'facebook'},{headers:{'User-Agent':'Mozilla/5.0 Chrome/131'}});
  assert.equal((await human.json()).accepted,true);
 });
+test('Guide, provenienza, attività e voti restano separati. Ripetizioni e tempi parziali',async()=>{
+ const {send,call,counts,sqlite,env}=setup();
+ const probe=await (await call('/v1/counts?guide=probe')).json();
+ assert.equal(probe.guideVersion,'guide-v1');
+ const page=probe.pages[0],start=Date.now()-120000;
+ assert.ok(probe.pages.includes('turesta-fvg.html'));
+ const open={id:id(),page,start,type:'guide-open',first:true};
+ const before=await counts();
+ for(const event of [open,open,{...open,id:id(),first:false},{...open,id:id(),first:null},
+     {id:id(),page,start,type:'guide-time',initial:true,seconds:15},
+     {id:id(),page,start,type:'guide-time',initial:false,seconds:47},
+     {id:id(),page,start,type:'guide-time',initial:true,seconds:0}])
+  assert.equal((await send(event)).status,200);
+ const date=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome'}).format(start);
+ const report=await (await call('/v1/counts?guide=day&date='+date)).json();
+ assert.deepEqual(report.rows[page],{opens:3,first:1,unknown:1,timed:2,seconds:62});
+ assert.deepEqual(await counts(),before);
+ assert.equal((await call('/v1/counts?guide=day',{},{method:'POST'})).status,405);
+ for(const change of [{page:'abc?test=1'},{first:1},{start:0},{other:0},{type:'guide-time',seconds:1801}])
+  assert.equal((await send({...open,...change,id:id()})).status,400);
+ assert.equal((await call('/v1/counts?guide=day&date=2026-02-31')).status,400);
+ sqlite.exec("INSERT INTO counters VALUES('g1:2000-01-01:old:opens',3)");
+ await worker.scheduled({},env);
+ assert.equal(sqlite.prepare("SELECT count(*) n FROM counters WHERE metric LIKE 'g1:2000%'").get().n,0);
+ assert.deepEqual(await counts(),before);
+});

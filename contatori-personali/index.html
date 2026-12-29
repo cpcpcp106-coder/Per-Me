@@ -55,6 +55,14 @@ main,.stats,.metric,.origins,.origin-row output{min-width:0;overflow-wrap:anywhe
 .active-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid #cbbdab;padding:12px 0}
 .active-row span{flex:1 1 11rem}.active-row output{font-size:28px;font-weight:800;max-width:100%;overflow-wrap:anywhere}
 #owner-status{border-left:4px solid #254236;padding-left:12px}
+#perpage{font-size:20px;line-height:1.55;overflow-wrap:anywhere;margin:24px 0}
+#perpage label{display:block;font-weight:bold;margin:16px 0 4px}
+#perpage input,#perpage button{font:inherit;width:100%;min-height:54px;padding:10px;border:2px solid #254236;border-radius:10px;box-sizing:border-box;background:white;color:#193e31}
+#perpage button{background:#254236;color:white;margin-top:8px}
+#perpage article{padding:16px;margin:12px 0;background:white;color:#18392e;border:2px solid #254236;border-radius:14px}
+#perpage h3,#perpage p{margin:8px 0}
+#perpage summary{padding:14px 0;font-weight:bold;cursor:pointer}
+#glist{max-height:62vh;overflow:auto}
 </style>
 <script defer src="./attivita.js"></script>
 </head>
@@ -64,6 +72,22 @@ main,.stats,.metric,.origins,.origin-row output{min-width:0;overflow-wrap:anywhe
 <h1>I miei contatori</h1>
 <p class="subtitle">Conteggi cumulativi dal 18 ottobre 2026. Le aperture non dimostrano quante persone esterne abbiano visitato Per Me.</p>
 <p id="status" role="status" aria-live="polite" aria-atomic="true">Caricamento in corso…</p>
+<section id="perpage" aria-labelledby="guidetitle">
+<h2 id="guidetitle">Visite e tempo per guida</h2>
+<p>Ogni giorno italiano conta separatamente. Una persona può usare più browser, più persone possono condividerne uno.</p>
+<label for="gdate">Giornata</label>
+<input id="gdate" type="date">
+<button type="button" id="gtoday">Oggi</button>
+<label for="gfind">Cerca una guida</label>
+<input id="gfind" type="search" placeholder="Es. pensione">
+<p id="gstate" role="status">Controllo della disponibilità in corso…</p>
+<div id="glist"></div>
+<details><summary>Come leggere i dati</summary>
+<p>Le aperture includono i ritorni. La stima conta ogni browser una volta per guida al giorno, se consente il salvataggio locale. Non sommare i browser tra guide o giornate.</p>
+<p>La media divide i secondi visibili online per le aperture con tempo ricevuto. Il timer si ferma a scheda nascosta e dopo 30 minuti. Una pagina visibile non dimostra lettura. Uscite improvvise, rete e blocchi possono ridurre il dato. Le aperture dopo mezzanotte iniziano una nuova giornata.</p>
+<p>Ultime 28 giornate disponibili dall’attivazione. Sono esclusi il browser del curatore, le automazioni riconosciute e l’app autonoma. I dati aggregati sono accessibili senza password.</p>
+</details>
+</section>
 <section id="active-section" aria-labelledby="active-title">
 <h2 id="active-title">Visite con attività rilevata</h2>
 <output id="active-total" aria-live="off" aria-labelledby="active-title" aria-describedby="active-rule">N/D</output>
@@ -211,6 +235,66 @@ if($('install')){
 refresh();
 })();
 
+})();
+</script>
+<script>
+(()=>{
+ const by=id=>document.getElementById(id);
+ const date=by('gdate'),search=by('gfind'),state=by('gstate'),list=by('glist');
+ const endpoint='https://perme-contatori-produzione.cpcpcp106.workers.dev/v1/counts?guide=day';
+ const titles=new Map();
+ let rows=null,seq=0,follow=true;
+ const fmt=n=>Math.floor(n/60)+' min '+n%60+' s';
+ function line(node,tag,value){
+  const child=document.createElement(tag);child.textContent=value;node.append(child);
+ }
+ function show(){
+  list.replaceChildren();if(!rows)return;
+  const query=search.value.toLowerCase().trim();
+  const items=Object.entries(rows).sort((a,b)=>b[1].opens-a[1].opens);
+  for(const [key,r] of items){
+   const title=titles.get(key)||key.replace(/\.html$/,'').replace(/[-/]/g,' ');
+   if(!(title+' '+key).toLowerCase().includes(query))continue;
+   const box=document.createElement('article');
+   line(box,'h3',title);
+   line(box,'p','Aperture registrate · '+r.opens);
+   line(box,'p','Browser diversi stimati · '+(r.first||'N/D'));
+   if(r.unknown)line(box,'p','Aperture senza stima · '+r.unknown);
+   const usable=r.timed>0&&r.timed<=r.opens&&r.seconds<=1800*r.timed;
+   line(box,'strong','Tempo medio visibile · '+(usable?fmt(Math.round(r.seconds/r.timed)):'N/D'));
+   line(box,'p','Tempi ricevuti · '+r.timed+' su '+r.opens);
+   list.append(box);
+  }
+  state.textContent=!items.length?'Nessuna registrazione disponibile per la giornata.':list.childElementCount?('Pagine con dati · '+list.childElementCount):'Nessuna pagina corrispondente con dati.';
+ }
+ async function load(){
+  const current=++seq;rows=null;list.replaceChildren();
+  state.textContent='Aggiornamento in corso…';
+  try{
+   if(!navigator.onLine)throw Error();
+   const res=await fetch(endpoint+(follow?'':'&date='+encodeURIComponent(date.value)),{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(10000)});
+   if(current!==seq)return;
+   if(!res.ok)throw Error();
+   const data=await res.json();if(current!==seq)return;
+   if(data.version!=='guide-v1'){state.textContent='Il servizio per singola guida non è ancora attivo.';return;}
+   if(!data.rows||!Object.values(data.rows).every(r=>['first','opens','timed','seconds','unknown'].every(k=>Number.isSafeInteger(r[k])&&r[k]>=0)))throw Error();
+   date.value=data.date;date.max=data.today;
+   date.min=new Date(Date.parse(data.today)-27*86400000).toISOString().slice(0,10);
+   rows=data.rows;show();
+  }catch{if(current===seq)state.textContent='Dati non disponibili. Verifica la connessione o scegli Oggi.';}
+ }
+ date.onchange=()=>{follow=!date.value;load();};
+ by('gtoday').onclick=()=>{follow=true;load();};
+ by('refresh').addEventListener('click',load);
+ search.oninput=show;
+ window.addEventListener('online',load);
+ window.addEventListener('offline',load);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)load();});
+ fetch('../gradimento-articoli.json',{credentials:'omit'}).then(r=>r.json()).then(data=>{
+  for(const row of data)titles.set(row.path,row.title);
+  if(rows)show();
+ }).catch(()=>{});
+ load();
 })();
 </script>
 </body>
