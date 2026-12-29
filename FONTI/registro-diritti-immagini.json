@@ -1,6 +1,6 @@
 {
   "scope": "Per Me",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "rule": "Per Me usa immagini create o elaborate con ChatGPT per il progetto (origini dichiarate dall'autore) e fotografie stock Pexels/Unsplash con licenza gratuita. Nessun abbonamento o acquisto immagini. Le nuove immagini devono avere fonte documentata prima della pubblicazione.",
   "stock": [
     {
@@ -2339,6 +2339,16 @@
       "licensing": "PROVENIENZA_DOCUMENTATA",
       "license_or_ownership": "Creazione illustrativa per Per Me. Pubblicazione sul sito e sui social autorizzata dal curatore il 28 dicembre 2026. Nessun marchio o persona raffigurata. Nessuna attestazione di esclusività.",
       "source_history_verified": true
+    },
+    {
+      "file": "assets/diabete-fuori-casa.jpg",
+      "git_blob_sha": "fe5fb4645aa0a0848f19bf68171a346a0222308b",
+      "origin": "Fotografia illustrativa generata da testo con ChatGPT per Per Me il 29 dicembre 2026: custodia, glucometro, penna con cappuccio e oggetti preparati per uscire.",
+      "licensing": "PROVENIENZA_DOCUMENTATA",
+      "provenance_evidence": "Generazione da testo senza immagini di riferimento; PNG originale SHA-256 d90bd697ae8d766731e8235c642028fb13b5b7d6198318af8f93946335f119e8. JPEG 960 × 640 SHA-256 a198822f55051e8a2b605bae77ab3c33f68681c329417b4a51ba3234ef072cfb. Sostituisce il precedente file privo di prova individuale, conservato nella cronologia Git.",
+      "license_or_ownership": "Creazione originale illustrativa per Per Me su richiesta del curatore. Nessun marchio, persona o immagine di riferimento; nessuna attestazione di esclusività.",
+      "source_history_verified": true,
+      "used_in": "diabete-fuori-casa.html, index.html, diabete-tipo-2.html"
     }
   ],
   "notes": [
