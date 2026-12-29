@@ -34,3 +34,12 @@ jobs:
           console.log('Pagine HTML con script',pages.length-missing.length,'su',pages.length);
           for(const page of missing)console.log('Script assente',page);
           JS
+          echo 'Controllo del catalogo per guida'
+          node <<'JS'
+          const fs=require('node:fs');
+          const pages=[...fs.readFileSync('sitemap.xml','utf8').matchAll(/Per-Me\/([^<]+\.html)</g)].map(m=>m[1]);
+          const catalog=new Set(JSON.parse(fs.readFileSync('analytics.js','utf8').match(/const guidePages=new Set\((\[.*\])\)/)[1]));
+          const absent=pages.filter(path=>fs.readFileSync(path,'utf8').includes('analytics.js')&&!catalog.has(path));
+          if(absent.length)throw Error('Controllare i cataloghi client e server: '+absent.join(', '));
+          console.log('Pagine nel catalogo',catalog.size);
+          JS

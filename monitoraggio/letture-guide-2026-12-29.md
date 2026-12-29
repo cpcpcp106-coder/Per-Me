@@ -6,6 +6,6 @@ Il [pannello delle guide](https://per-me-letture-guide.cpcpcp106.chatgpt.site/) 
 
 La chiave casuale dura una sola apertura. Si conserva il massimo cumulativo dei secondi ricevuti per evitare doppioni e aggiornamenti fuori ordine. L’assenza di una misura di tempo rimane distinta da zero. Le schede nascoste sono escluse e la durata è limitata a 30 minuti. Le stime dei browser valgono per guida e giorno italiano. Dati prima dell’avvio non recuperabili.
 
-Collaudo locale con SQLite e browser 390 × 844. Due aperture, browser riconosciuto una volta, 40 secondi in background esclusi, timer 21 secondi visibili. Controllo online del servizio e della schermata anonima senza inserire dati di prova. Il registro iniziale comprende 239 pagine HTML. Restano esclusi cinque strumenti privi del contatore. Per le nuove guide aggiornare anche il catalogo autorizzato nel Worker di Sites e verificare la ricezione.
+Collaudo locale con SQLite e browser 390 × 844. Due aperture, browser riconosciuto una volta, 40 secondi in background esclusi, timer 21 secondi visibili. Controllo online del servizio e della schermata anonima senza inserire dati di prova. Il registro iniziale comprende 239 pagine HTML. Restano esclusi cinque strumenti privi del contatore. Per le nuove guide aggiornare il catalogo in analytics.js e nel Worker di Sites e verificare la ricezione.
 
 Il codice della raccolta è nel progetto Sites Per Me · Letture delle guide. Non pubblicare credenziali né dati per guida nel repository. L'accesso a una pagina non attesta una lettura completa.
