@@ -1,0 +1,64 @@
+name: Per Me - Attiva statistiche guide D1
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/perme-guide-d1.yml']
+permissions:
+  contents: read
+concurrency: perme-guide-d1
+jobs:
+  verifica:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test _counter_backend/worker.test.mjs
+      - name: Copertura delle pagine
+        run: |
+          node <<'JS'
+          const fs=require('node:fs');
+          const pages=[...fs.readFileSync('sitemap.xml','utf8').matchAll(/Per-Me\/([^<]+\.html)</g)].map(m=>m[1]);
+          const missing=pages.filter(path=>!fs.readFileSync(path,'utf8').includes('analytics.js'));
+          console.log('Pagine HTML con script',pages.length-missing.length,'su',pages.length);
+          for(const page of missing)console.log('Script assente',page);
+          JS
+      - name: Controlla autorizzazione di rilascio
+        id: auth
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -n "$TOKEN" ] && [ -n "$ACCOUNT" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Rilascio saltato. Autorizzazione Cloudflare assente, verificare lo stato pubblico."
+          fi
+      - name: Aggiorna solo il Worker esistente
+        if: steps.auth.outputs.ready == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          set -eu
+          curl -fsS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/scripts/perme-contatori-produzione/settings" | jq -e '.success and any(.result.bindings[]; .name=="DB" and .id=="4ee48f84-ce70-4901-9863-6ec2411c3858")' >/dev/null
+          npx --yes wrangler@4.177.0 deploy --keep-vars --config _counter_backend/wrangler.production.jsonc
+      - name: Controlla in sola lettura
+        run: |
+          for i in 1 2 3; do
+            if curl -fsS -H 'Origin: https://cpcpcp106-coder.github.io' 'https://perme-contatori-produzione.cpcpcp106.workers.dev/v1/counts?guide=day' | jq -e '.version=="guide-v1" and (.rows|type=="object")' >/dev/null; then
+              echo 'Lettura per guida verificata' >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo 'Statistiche per guida non attive' >> "$GITHUB_STEP_SUMMARY"
+          echo "::warning::Statistiche per guida non attive"
+          if [ "${{ steps.auth.outputs.ready }}" = true ]; then exit 1; fi
