@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-29T08:07:30.121Z",
+  "checked_at_utc": "2026-12-29T08:10:28.641Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -279,10 +279,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "226 pagine salvate per la lettura offline · controllo online 29 dic, 08:09.",
+        "status": "226 pagine salvate per la lettura offline · controllo online 29 dic, 08:12.",
         "stored": {
           "guides": 226,
-          "updated": "2026-12-29T08:09:25.556Z",
+          "updated": "2026-12-29T08:12:26.045Z",
           "bytes": 4152120,
           "includesNew09": true
         }
@@ -584,13 +584,103 @@
       }
     },
     {
-      "name": "donne_rete_browser",
-      "result": "FAIL",
+      "name": "donne_rete_privacy_and_sources",
+      "result": "PASS",
       "details": {
-        "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n1 !== 0\n\n    at donneReteTest (/home/runner/work/Per-Me/Per-Me/scripts/collaudo-donne-rete.cjs:31:12)\n    at async start (/home/runner/work/Per-Me/Per-Me/monitoraggio/collaudo_browser.cjs:489:1)\n    at async /home/runner/work/Per-Me/Per-Me/monitoraggio/collaudo_browser.cjs:520:16",
-        "requests": [],
-        "errors": [],
-        "visual": []
+        "status": 200,
+        "externalRequests": [],
+        "storage": [],
+        "images": [
+          {
+            "src": "assets/logo-per-me.png",
+            "loaded": true,
+            "alt": ""
+          },
+          {
+            "src": "assets/donne-che-fanno-rete.jpg",
+            "loaded": true,
+            "alt": "Tre donne adulte sedute a un tavolo si ascoltano durante una conversazione."
+          },
+          {
+            "src": "assets/dire-23-dicembre.jpg",
+            "loaded": true,
+            "alt": "Quattro donne di età diverse discutono insieme attorno a un tavolo con fogli e una matita."
+          }
+        ],
+        "activeScripts": 0
+      }
+    },
+    {
+      "name": "donne_rete_reflow_320_390_768_text200",
+      "result": "PASS",
+      "details": [
+        {
+          "width": 320,
+          "textZoomPercent": 100,
+          "horizontalOverflow": 0,
+          "screenshot": "monitoraggio/agenti-ai-schermate/donne-rete-320-100.png"
+        },
+        {
+          "width": 320,
+          "textZoomPercent": 200,
+          "horizontalOverflow": 0,
+          "screenshot": "monitoraggio/agenti-ai-schermate/donne-rete-320-200.png"
+        },
+        {
+          "width": 390,
+          "textZoomPercent": 100,
+          "horizontalOverflow": 0,
+          "screenshot": "monitoraggio/agenti-ai-schermate/donne-rete-390-100.png"
+        },
+        {
+          "width": 390,
+          "textZoomPercent": 200,
+          "horizontalOverflow": 0,
+          "screenshot": "monitoraggio/agenti-ai-schermate/donne-rete-390-200.png"
+        },
+        {
+          "width": 768,
+          "textZoomPercent": 100,
+          "horizontalOverflow": 0,
+          "screenshot": null
+        },
+        {
+          "width": 768,
+          "textZoomPercent": 200,
+          "horizontalOverflow": 0,
+          "screenshot": null
+        }
+      ]
+    },
+    {
+      "name": "donne_rete_seconda_puntata_ancora_foto",
+      "result": "PASS",
+      "details": {
+        "directAnchor": true,
+        "imageLoaded": true,
+        "imageDimensions": [
+          1536,
+          1024
+        ],
+        "alternativeText": true
+      }
+    },
+    {
+      "name": "donne_rete_keyboard_and_sections",
+      "result": "PASS",
+      "details": {
+        "skipLink": true,
+        "firstStory": true,
+        "helpSection": true
+      }
+    },
+    {
+      "name": "donne_rete_home_instagram_paths",
+      "result": "PASS",
+      "details": {
+        "home": true,
+        "instagram": true,
+        "queryParameters": false
       }
     },
     {
@@ -12722,6 +12812,37 @@
                 {
                   "id": "color-contrast",
                   "message": "Element's background color could not be determined due to a background image"
+                }
+              ],
+              "all": [],
+              "none": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": "donne_che_fanno_rete_390",
+      "violations": [],
+      "passes": 20,
+      "incomplete": 1,
+      "incompleteDetails": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "#dire-fonte-5 > a[rel=\"noreferrer\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
                 }
               ],
               "all": [],
@@ -34805,6 +34926,52 @@
           ]
         }
       ]
+    },
+    {
+      "page": "donne_che_fanno_rete_390",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "rule": "color-contrast",
+          "status": "REVIEW",
+          "nodes": [
+            {
+              "target": [
+                "#dire-fonte-5 > a[rel=\"noreferrer\"]"
+              ],
+              "reason": "Element's background color could not be determined because it is overlapped by another element",
+              "status": "REVIEW",
+              "matchedTargets": 1,
+              "matches": [
+                {
+                  "matchesTextElements": 1,
+                  "measurements": [
+                    {
+                      "element": "a",
+                      "status": "CSS_CONTRAST_CONFIRMED",
+                      "threshold": 4.5,
+                      "lowerBound": 8.489,
+                      "upperBound": 8.489,
+                      "fontSizePx": 19.8,
+                      "fontWeight": 400,
+                      "foreground": "6,79,128",
+                      "backgroundRgbBounds": [
+                        "255,253,251",
+                        "255,253,251"
+                      ],
+                      "gradients": []
+                    }
+                  ]
+                }
+              ],
+              "note": "La causa axe richiede verifica ulteriore; nessun PASS inferito dai soli colori CSS"
+            }
+          ]
+        }
+      ]
     }
   ],
   "pseudoEvidence": [
@@ -38336,6 +38503,10 @@
     {
       "page": "calcolatore-pensione-390",
       "nodes": []
+    },
+    {
+      "page": "donne_che_fanno_rete_390",
+      "nodes": []
     }
   ],
   "page_errors": [],
@@ -38345,15 +38516,15 @@
     "Non verifica semanticamente ogni fonte normativa"
   ],
   "assistiveSummary": {
-    "pages": 220,
-    "pairs": 222,
-    "nodes": 575,
+    "pages": 221,
+    "pairs": 223,
+    "nodes": 576,
     "pairsByStatus": {
-      "REVIEW": 42,
+      "REVIEW": 43,
       "CSS_CONTRAST_CONFIRMED": 180
     },
     "nodesByStatus": {
-      "REVIEW": 343,
+      "REVIEW": 344,
       "CSS_CONTRAST_CONFIRMED": 232
     },
     "errors": 0

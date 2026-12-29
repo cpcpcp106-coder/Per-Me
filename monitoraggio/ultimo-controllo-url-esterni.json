@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-28T08:54:17.832893+00:00",
+  "date_utc": "2026-12-29T08:15:47.741035+00:00",
   "scope": {
     "pages": 250,
-    "unique_external_urls": 1525,
-    "occurrences": 4501
+    "unique_external_urls": 1526,
+    "occurrences": 4508
   },
   "counts": {
-    "raggiungibile": 1260,
-    "bloccato_o_riservato": 201,
+    "raggiungibile": 1265,
+    "bloccato_o_riservato": 200,
     "non_verificato_trasporto": 52,
-    "errore_http": 12
+    "errore_http": 9
   },
   "results": [
     {
@@ -2856,6 +2856,7 @@
         "debiti-guida-07-banche-bollette.html",
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-09-a-chi-rivolgersi.html",
+        "diabete-fuori-casa.html",
         "diabete-guida-01-cause-sintomi-diagnosi.html",
         "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
@@ -3319,7 +3320,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S285660358:1798447977607871",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1272968583:1798532068510184",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3507,6 +3508,15 @@
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
+      ]
+    },
+    {
+      "url": "https://per-me-letture-guide.cpcpcp106.chatgpt.site/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://per-me-letture-guide.cpcpcp106.chatgpt.site/",
+      "pages": [
+        "contatori-personali/index.html"
       ]
     },
     {
@@ -4964,6 +4974,7 @@
         "debiti-guida-07-banche-bollette.html",
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-09-a-chi-rivolgersi.html",
+        "diabete-fuori-casa.html",
         "diabete-guida-01-cause-sintomi-diagnosi.html",
         "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
@@ -5966,7 +5977,7 @@
       "url": "https://www.agid.gov.it/it/notizie/corso-una-nuova-campagna-di-phishing-tema-spid",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.agid.gov.it/it/notizie/corso-una-nuova-campagna-di-phishing-tema-spid",
+      "final_url": "https://www.agid.gov.it/news/agid-hub/corso-una-nuova-campagna-di-phishing-tema-spid",
       "pages": [
         "truffe-falso-canone-spid.html"
       ]
@@ -5975,7 +5986,7 @@
       "url": "https://www.agid.gov.it/it/notizie/identita-digitale-attenzione-alle-truffe",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.agid.gov.it/it/notizie/identita-digitale-attenzione-alle-truffe",
+      "final_url": "https://www.agid.gov.it/news/agid-hub/identita-digitale-attenzione-alle-truffe",
       "pages": [
         "truffe-inps-documenti-prestazione.html"
       ]
@@ -8083,7 +8094,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=6b38cccc-58cc-44ae-ada1-58a18071699d&ssb=04374275190&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=8e0c2329-ch6v-4600-9dc1-fa605c38a693&ssk=botmanager_support@radware.com&ssm=68068457369361223100498654768589&ssn=93e6b5797d5af3a0019a732e8446b1ad70775bdf091a-b3de-4dd0-9318cd&sso=17ad52e4-380ee10afbafe31012ab941e4d906eabd06485b1151debfe&ssp=74635524591798415646179845386300336&ssq=02991104804052351748548040472551035344180&ssr=MjAuNTUuMjIzLjEwMw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNjUwNTFiZGItYjQ0Ni00NzRkLWIzNGYtNzhiZmQxNGRhZDc4MS0xNzk4NDQ4MDQwODYzMC0wMTQ1ZDU4NmE3ZGJkZTM4ZjYwMTAiLCJfX3V6bWYiOiI3ZjkwMDA1YmRmMDkxYS1iM2RlLTRkZDAtOTJlNC0zODBlZTEwYWZiYWYxLTE3OTg0NDgwNDA4NjMwLTAwNmE3MTc2MzQ5NmU4NDYzYjkxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=76940bef-ea20-4152-a731-219f1d69993b&ssb=34759221248&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=ac4339d5-ch6v-41e8-bf62-2fc94f7ff7e1&ssk=botmanager_support@radware.com&ssm=62563333324951035105491958942752&ssn=c517f96d5a1a7d6e4dd0417c2e3530fd29f1f8add053-63bb-4141-906eb3&sso=6c1a1a9a-52fc5ad575cd635870e8ee01647a9cd2e21cfd8ffa81e1e8&ssp=50301625461798516680179859525420497&ssq=50191613213032785613732130673222240871517&ssr=NTcuMTYyLjI1LjU4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBmOGFkZDA1My02M2JiLTQxNDEtOWE5YS01MmZjNWFkNTc1Y2QxLTE3OTg1MzIxMzAzNTkwLTAwNjhjMjM3Yzk5OWYyMTI2ZjkxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMDFkNDcyYjU1LWFjM2UtNGU3MC04ZmQ0LTk5MmEyYTcxYzFhYTEtMTc5ODUzMjEzMDM1OTAtMDE0YjljZTdlYTJjZDkxZWFjMjEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8718,7 +8729,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=a6f03dda-9cc8-4cb7-b33b-87d479435e5c&ssb=92802228838&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=37509b5c-dcxq-4da5-acd2-7ef637855e6b&ssk=botmanager_support@radware.com&ssm=75305135700933813104767897903487&ssn=787f952ddec7fc91beacc61989424ac53cf5ee60b6c1-9b33-4fe4-ba317c&sso=98987eca-57cd47b4b90ca49079b1b2b9dcce7985344569b19b113c43&ssp=68772251601798467256179844775722851&ssq=73319214800818933571348008588318393752022&ssr=MjAuNTUuMjIzLjEwMw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwODZmM2NjOGMtYzQ2YS00OGQzLThmZTQtNGExOGNlNmE0NzI4MS0xNzk4NDQ4MDA4NDU4MC0wMTQ3ZmYxMDllY2MxMmMyZjJhMTAiLCJfX3V6bWYiOiI3ZjkwMDBlZTYwYjZjMS05YjMzLTRmZTQtYmVjYS01N2NkNDdiNGI5MGMxLTE3OTg0NDgwMDg0NTgwLTAwNTIyNzY1NzUzMjU0YzRmZTcxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=97e31e5f-18f8-4d61-9cdc-9c26512a615f&ssb=59789206791&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=a62e0681-dcxq-4eb7-b7a9-3de486ae9b00&ssk=botmanager_support@radware.com&ssm=90515612459878711109222020030353&ssn=dab75de88af42b56a74cf2c7c5ebac9d5b877cb3ad46-0594-45d7-9fc27b&sso=41c66a75-1c58f81b1b573f9f00617e949f53166bc44ee00c103aa19b&ssp=84849674161798525197179852636802755&ssq=94203803209710836045332097955435837863297&ssr=NTcuMTYyLjI1LjU4&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMGQwNGVkNmItNzFlNy00YWI2LWE1MzItYzZlNjg5M2Q5MjU0MS0xNzk4NTMyMDk3NjY4MC0wMTQ0OGExZTY4ZmViM2ZiNjlhMTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDdjYjNhZDQ2LTA1OTQtNDVkNy05YTc1LTFjNThmODFiMWI1NzEtMTc5ODUzMjA5NzY2ODAtMDA1MjkyNTk4NGE4YzgzMjY5MzEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8907,6 +8918,8 @@
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-09-a-chi-rivolgersi.html",
         "debiti-guida-09-a-chi-rivolgersi.html",
+        "diabete-fuori-casa.html",
+        "diabete-fuori-casa.html",
         "diabete-guida-01-cause-sintomi-diagnosi.html",
         "diabete-guida-01-cause-sintomi-diagnosi.html",
         "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
@@ -9915,8 +9928,9 @@
     },
     {
       "url": "https://www.giustizia.it/giustizia/it/mg_1_40_0.page?contentId=IGC408413",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.giustizia.it/giustizia/it/mg_1_40_0.page?contentId=IGC408413",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html"
@@ -9924,8 +9938,9 @@
     },
     {
       "url": "https://www.giustizia.it/giustizia/it/mg_3_14_1.wp",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.giustizia.it/giustizia/it/mg_3_14_1.wp",
       "pages": [
         "debiti-cartelle.html",
         "debiti-guida-07-banche-bollette.html"
@@ -9933,8 +9948,9 @@
     },
     {
       "url": "https://www.giustizia.it/giustizia/it/mg_3_7_2.page?tab=w",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.giustizia.it/giustizia/it/mg_3_7_2.page?tab=w",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
@@ -9944,16 +9960,18 @@
     },
     {
       "url": "https://www.giustizia.it/giustizia/it/mg_3_7_7.page",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.giustizia.it/giustizia/it/mg_3_7_7.page",
       "pages": [
         "agevolazioni-guida-07-patrocinio-spese-stato.html"
       ]
     },
     {
       "url": "https://www.giustizia.it/giustizia/page/it/organismi_composizione_crisi_da_sovraindebitamento",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.giustizia.it/giustizia/page/it/organismi_composizione_crisi_da_sovraindebitamento",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html",
@@ -9964,8 +9982,9 @@
     },
     {
       "url": "https://www.giustizia.it/giustizia/page/it/patrocinio_a_spese_dello_stato_nei_giudizi_civili_e_amministrativi",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.giustizia.it/giustizia/page/it/patrocinio_a_spese_dello_stato_nei_giudizi_civili_e_amministrativi",
       "pages": [
         "debiti-guida-09-a-chi-rivolgersi.html",
         "debiti-guida-09-a-chi-rivolgersi.html"
@@ -10169,27 +10188,24 @@
     },
     {
       "url": "https://www.inail.it/portale/assicurazione/it/Soggetti_tutelati/Lavoratore-Dipendente-Industria-Artigianato-Terziario-Altre-Attivita/infortunio-sul-lavoro/riconoscimento-dell-infortunio-lavoratore-dipendente.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.inail.it/portale/assicurazione/it/Soggetti_tutelati/Lavoratore-Dipendente-Industria-Artigianato-Terziario-Altre-Attivita/infortunio-sul-lavoro/riconoscimento-dell-infortunio-lavoratore-dipendente.html",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
       "url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/assicurazione/moduli-prestazioni/denuncia-infortunio.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/assicurazione/moduli-prestazioni/denuncia-infortunio.html",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
       "url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/prevenzione/comunicazione-di-infortunio.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/prevenzione/comunicazione-di-infortunio.html",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
@@ -12327,8 +12343,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -12383,6 +12400,7 @@
         "debiti-guida-07-banche-bollette.html",
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-09-a-chi-rivolgersi.html",
+        "diabete-fuori-casa.html",
         "diabete-guida-01-cause-sintomi-diagnosi.html",
         "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
@@ -14977,7 +14995,7 @@
     {
       "url": "https://www.regione.umbria.it/link",
       "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "error": "<urlopen error timed out>",
       "pages": [
         "dove-chiedere-aiuto.html"
       ]
@@ -16206,6 +16224,7 @@
         "debiti-guida-07-banche-bollette.html",
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-09-a-chi-rivolgersi.html",
+        "diabete-fuori-casa.html",
         "diabete-guida-01-cause-sintomi-diagnosi.html",
         "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
         "diabete-guida-03-farmaci-insulina-sicurezza.html",
