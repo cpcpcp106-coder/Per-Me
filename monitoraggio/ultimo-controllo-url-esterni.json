@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-29T08:28:11.611051+00:00",
+  "date_utc": "2026-12-29T08:34:05.650753+00:00",
   "scope": {
     "pages": 251,
-    "unique_external_urls": 1526,
-    "occurrences": 4508
+    "unique_external_urls": 1527,
+    "occurrences": 4509
   },
   "counts": {
-    "raggiungibile": 1261,
-    "bloccato_o_riservato": 200,
-    "non_verificato_trasporto": 55,
-    "errore_http": 10
+    "raggiungibile": 1267,
+    "bloccato_o_riservato": 201,
+    "non_verificato_trasporto": 50,
+    "errore_http": 9
   },
   "results": [
     {
@@ -1570,8 +1570,9 @@
     },
     {
       "url": "https://enasc.it/wp-content/uploads/2026/12/18117_Circolare-numero-127-del-21-12-2026.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://enasc.it/wp-content/uploads/2026/12/18117_Circolare-numero-127-del-21-12-2026.pdf",
       "pages": [
         "inps-debiti-contributivi-dilazione-sanzioni.html"
       ]
@@ -1807,8 +1808,9 @@
     },
     {
       "url": "https://extension.usu.edu/news_sections/home_family_and_food/gearing-up-for-holiday-baking",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://extension.usu.edu/news_sections/home_family_and_food/gearing-up-for-holiday-baking",
       "pages": [
         "farine-quale-scegliere.html"
       ]
@@ -3094,8 +3096,9 @@
     },
     {
       "url": "https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2025.2022",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2025.2022",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3317,7 +3320,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1409790723:1798532795426988",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1038679113:1798533172206443",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -8091,7 +8094,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=71120585-d77a-4a77-9494-b6c132c11367&ssb=81914265007&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=404fd2a7-ch6v-4217-9817-dd33dea492e9&ssk=botmanager_support@radware.com&ssm=28576065849094088108058208108730&ssn=cca5479902417e41f441ebd19d1866b9f6219f9d5dfb-1e09-4a5b-93693d&sso=66194220-d051164619ebe665628f5a696f97aac854f9629b3b29fa39&ssp=66786820871798566823179859698706148&ssq=61784863287399325648832873640800465195312&ssr=NC4xNTQuMTAyLjEz&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNWJmNmE3NGYtMzZjOS00NDQ1LWI4OTgtMDZlNTVkNDE2NmU0MS0xNzk4NTMyODczNTQ1MC0wMTRkMjA2ZmEzZjdjYzhhM2Y4MTAiLCJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDlmOWQ1ZGZiLTFlMDktNGE1Yi05MjIwLWQwNTExNjQ2MTllYjEtMTc5ODUzMjg3MzU0NTAtMDA2N2Y0MzAzODJiZWYwZDBiNTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=0c7446a5-9b41-4194-91fd-c5a161a46b25&ssb=48404263948&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=3d7cf291-ch6v-4fe2-aa83-0cc21fa82f76&ssk=botmanager_support@radware.com&ssm=38731323897512758108087177040480&ssn=8cde74ac5d89c5f3bddd4b610dfd1ae741e5cbc9c1b8-284d-4963-9a6ca8&sso=5a4f506f-68f749979ee1bc0abf64c5c4249d75f4a8807a8d3cb6cf8b&ssp=26561364091798555951179853374786636&ssq=57690093322821058682933228363781197041022&ssr=MTM0LjEzOC40Ny4xMDA=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMGNiYzljMWI4LTI4NGQtNDk2My05MDZmLTY4Zjc0OTk3OWVlMTEtMTc5ODUzMzIyODgxMzAtMDA2NjBjYmJkYTE2NDIyMjZjYjEwIiwidXpteCI6IjdmYzAwMDg0Y2IyYzc4LTkzMjYtNDFhZi04YTIxLTA0MzNlOTM3ZjY2NTEtMTc5ODUzMzIyODgxMzAtMDE0Y2VjYTVhYjRhY2Q0NmZiMjEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8726,7 +8729,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=11953051-d2f3-41d5-a616-9069e2e65f05&ssb=09512209793&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=8763b9e6-dcxq-4b24-8564-0c5a34e3daf3&ssk=botmanager_support@radware.com&ssm=70930577798968413108773661119759&ssn=462f39abc44009e12687917a3493257317bcce3589f7-2550-4f52-894b0b&sso=7eef6fa4-d978eab27f194b160c2e887013387ed4390312c2e3ffa383&ssp=75711901111798578669179856750705687&ssq=50603143283856390794632838524737761683172&ssr=NC4xNTQuMTAyLjEz&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDA3MTk3YmMzMy1iNjJmLTRmOTItYTFjNy05NmRjMTBkMTBlMjUxLTE3OTg1MzI4Mzg1OTMwLTAxNGE4MTY5OWNiOThhYTI2MWIxMCIsIl9fdXptZiI6IjdmOTAwMGNlMzU4OWY3LTI1NTAtNGY1Mi04ZmE0LWQ5NzhlYWIyN2YxOTEtMTc5ODUzMjgzODU5MzAtMDA1ZGM1MDJkMGVjOGQ1ZTY2NjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=ac1ca500-ff70-40c1-ba98-e26776ed4748&ssb=81246246237&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=21521504-dcxq-4e67-ad70-fae835d16765&ssk=botmanager_support@radware.com&ssm=43952512390746481104830999197113&ssn=af31629dce31ebd98f87584090e34a9f746b9a4feaff-1a83-47da-80e211&sso=6f1c7490-c3c2a8524859bdd0917b45e4baa2523c3a040663885e8c31&ssp=35374971781798591564179855873562640&ssq=62368293319704374280433197403113149159849&ssr=MTM0LjEzOC40Ny4xMDA=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwM2E3NjRjYWUtNDU4NC00NzAzLThmM2UtMGQ2MjIzNDBiMzcwMS0xNzk4NTMzMTk3NTU2MC0wMTQyMjM3MjU5MDlkNzkwNTc2MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDlhNGZlYWZmLTFhODMtNDdkYS04NDkwLWMzYzJhODUyNDg1OTEtMTc5ODUzMzE5NzU1NjAtMDA1ZTcxNGM1OTBjYjVmNTNmNzEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -10193,16 +10196,18 @@
     },
     {
       "url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/assicurazione/moduli-prestazioni/denuncia-infortunio.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/assicurazione/moduli-prestazioni/denuncia-infortunio.html",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
       "url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/prevenzione/comunicazione-di-infortunio.html",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inail.it/portale/it/atti-e-documenti/moduli-e-modelli/prevenzione/comunicazione-di-infortunio.html",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
@@ -11587,6 +11592,15 @@
       ]
     },
     {
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4341-del-28-12-2026_16454.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4341-del-28-12-2026_16454.html",
+      "pages": [
+        "assegno-ordinario-invalidita-requisiti-conferma.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/it/it/inps-comunica/diritti-e-obblighi-in-materia-di-sicurezza-sociale-nell-unione-e/aliquote-contributive.html",
       "status": "raggiungibile",
       "http": 200,
@@ -12340,9 +12354,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -13494,8 +13507,9 @@
     },
     {
       "url": "https://www.nhs.uk/medicines/insulin/short-acting-insulin/storing-and-travelling-with-short-acting-insulin/",
-      "status": "errore_http",
-      "http": 404,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.nhs.uk/medicines/insulin/",
       "pages": [
         "diabete-fuori-casa.html"
       ]
