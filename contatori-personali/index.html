@@ -74,19 +74,9 @@ main,.stats,.metric,.origins,.origin-row output{min-width:0;overflow-wrap:anywhe
 <p id="status" role="status" aria-live="polite" aria-atomic="true">Caricamento in corso…</p>
 <section id="perpage" aria-labelledby="guidetitle">
 <h2 id="guidetitle">Visite e tempo per guida</h2>
-<p>Ogni giorno italiano conta separatamente. Una persona può usare più browser, più persone possono condividerne uno.</p>
-<label for="gdate">Giornata</label>
-<input id="gdate" type="date">
-<button type="button" id="gtoday">Oggi</button>
-<label for="gfind">Cerca una guida</label>
-<input id="gfind" type="search" placeholder="Es. pensione">
-<p id="gstate" role="status">Controllo della disponibilità in corso…</p>
-<div id="glist"></div>
-<details><summary>Come leggere i dati</summary>
-<p>Le aperture includono i ritorni. La stima conta ogni browser una volta per guida al giorno, se consente il salvataggio locale. Non sommare i browser tra guide o giornate.</p>
-<p>La media divide i secondi visibili online per le aperture con tempo ricevuto. Il timer si ferma a scheda nascosta e dopo 30 minuti. Una pagina visibile non dimostra lettura. Uscite improvvise, rete e blocchi possono ridurre il dato. Le aperture dopo mezzanotte iniziano una nuova giornata.</p>
-<p>Ultime 28 giornate disponibili dall’attivazione. Sono esclusi il browser del curatore, le automazioni riconosciute e l’app autonoma. I dati aggregati sono accessibili senza password.</p>
-</details>
+<p>Dal 29 dicembre 2026 le statistiche delle singole guide sono consultabili nel nuovo pannello riservato. Accedi con il tuo account ChatGPT.</p>
+<p><a href="https://per-me-letture-guide.cpcpcp106.chatgpt.site/" style="display:block;padding:16px;border:2px solid #254236;border-radius:12px;font-weight:bold">Apri letture e tempo per guida</a></p>
+<p>Le aperture e il tempo visibile sono stime, non persone uniche né prove di lettura. I contatori generali qui sotto continuano a funzionare separatamente.</p>
 </section>
 <section id="active-section" aria-labelledby="active-title">
 <h2 id="active-title">Visite con attività rilevata</h2>
@@ -237,6 +227,6 @@ refresh();
 
 })();
 </script>
-<script defer src="./guide.js"></script>
+
 </body>
 </html>
