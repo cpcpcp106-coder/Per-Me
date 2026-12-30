@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-30T09:47:11.260Z",
+  "checked_at_utc": "2026-12-30T10:23:48.176Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -279,11 +279,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "226 pagine salvate per la lettura offline · controllo online 30 dic, 09:48.",
+        "status": "226 pagine salvate per la lettura offline · controllo online 30 dic, 10:25.",
         "stored": {
           "guides": 226,
-          "updated": "2026-12-30T09:48:26.285Z",
-          "bytes": 4153912,
+          "updated": "2026-12-30T10:25:20.332Z",
+          "bytes": 4156101,
           "includesNew09": true
         }
       }
@@ -7543,6 +7543,34 @@
             {
               "target": [
                 ".lead"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined due to a background gradient"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                ".lead > strong:nth-child(1)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined due to a background gradient"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                ".lead > strong:nth-child(2)"
               ],
               "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
               "any": [
@@ -25612,7 +25640,7 @@
               "matchedTargets": 1,
               "matches": [
                 {
-                  "matchesTextElements": 1,
+                  "matchesTextElements": 3,
                   "measurements": [
                     {
                       "element": "p",
@@ -25622,6 +25650,106 @@
                       "upperBound": 8.34,
                       "fontSizePx": 20.91,
                       "fontWeight": 400,
+                      "foreground": "89,74,64",
+                      "backgroundRgbBounds": [
+                        "245,232,220",
+                        "255,253,249"
+                      ],
+                      "gradients": [
+                        "linear-gradient(90deg, rgb(245, 232, 220), rgba(0, 0, 0, 0))"
+                      ]
+                    },
+                    {
+                      "element": "strong",
+                      "status": "CSS_CONTRAST_CONFIRMED",
+                      "threshold": 3,
+                      "lowerBound": 7.045,
+                      "upperBound": 8.34,
+                      "fontSizePx": 20.91,
+                      "fontWeight": 700,
+                      "foreground": "89,74,64",
+                      "backgroundRgbBounds": [
+                        "245,232,220",
+                        "255,253,249"
+                      ],
+                      "gradients": [
+                        "linear-gradient(90deg, rgb(245, 232, 220), rgba(0, 0, 0, 0))"
+                      ]
+                    },
+                    {
+                      "element": "strong",
+                      "status": "CSS_CONTRAST_CONFIRMED",
+                      "threshold": 3,
+                      "lowerBound": 7.045,
+                      "upperBound": 8.34,
+                      "fontSizePx": 20.91,
+                      "fontWeight": 700,
+                      "foreground": "89,74,64",
+                      "backgroundRgbBounds": [
+                        "245,232,220",
+                        "255,253,249"
+                      ],
+                      "gradients": [
+                        "linear-gradient(90deg, rgb(245, 232, 220), rgba(0, 0, 0, 0))"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "note": "Limite inferiore prudenziale dei colori CSS; non prova visiva o WCAG completa"
+            },
+            {
+              "target": [
+                ".lead > strong:nth-child(1)"
+              ],
+              "reason": "Element's background color could not be determined due to a background gradient",
+              "status": "CSS_CONTRAST_CONFIRMED",
+              "matchedTargets": 1,
+              "matches": [
+                {
+                  "matchesTextElements": 1,
+                  "measurements": [
+                    {
+                      "element": "strong",
+                      "status": "CSS_CONTRAST_CONFIRMED",
+                      "threshold": 3,
+                      "lowerBound": 7.045,
+                      "upperBound": 8.34,
+                      "fontSizePx": 20.91,
+                      "fontWeight": 700,
+                      "foreground": "89,74,64",
+                      "backgroundRgbBounds": [
+                        "245,232,220",
+                        "255,253,249"
+                      ],
+                      "gradients": [
+                        "linear-gradient(90deg, rgb(245, 232, 220), rgba(0, 0, 0, 0))"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "note": "Limite inferiore prudenziale dei colori CSS; non prova visiva o WCAG completa"
+            },
+            {
+              "target": [
+                ".lead > strong:nth-child(2)"
+              ],
+              "reason": "Element's background color could not be determined due to a background gradient",
+              "status": "CSS_CONTRAST_CONFIRMED",
+              "matchedTargets": 1,
+              "matches": [
+                {
+                  "matchesTextElements": 1,
+                  "measurements": [
+                    {
+                      "element": "strong",
+                      "status": "CSS_CONTRAST_CONFIRMED",
+                      "threshold": 3,
+                      "lowerBound": 7.045,
+                      "upperBound": 8.34,
+                      "fontSizePx": 20.91,
+                      "fontWeight": 700,
                       "foreground": "89,74,64",
                       "backgroundRgbBounds": [
                         "245,232,220",
@@ -38553,14 +38681,14 @@
   "assistiveSummary": {
     "pages": 221,
     "pairs": 223,
-    "nodes": 576,
+    "nodes": 578,
     "pairsByStatus": {
       "REVIEW": 43,
       "CSS_CONTRAST_CONFIRMED": 180
     },
     "nodesByStatus": {
       "REVIEW": 344,
-      "CSS_CONTRAST_CONFIRMED": 232
+      "CSS_CONTRAST_CONFIRMED": 234
     },
     "errors": 0
   },
