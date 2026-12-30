@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-30T10:44:49.457Z",
+  "checked_at_utc": "2026-12-30T13:41:05.032Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -79,7 +79,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 242,
+        "count": 243,
         "failures": []
       }
     },
@@ -220,7 +220,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 242,
+        "checked": 243,
         "violations": []
       }
     },
@@ -240,7 +240,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 242,
+        "checked": 243,
         "failed": [],
         "errors": []
       }
@@ -279,11 +279,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "226 pagine salvate per la lettura offline · controllo online 30 dic, 10:46.",
+        "status": "227 pagine salvate per la lettura offline · controllo online 30 dic, 13:42.",
         "stored": {
-          "guides": 226,
-          "updated": "2026-12-30T10:46:18.497Z",
-          "bytes": 4156101,
+          "guides": 227,
+          "updated": "2026-12-30T13:42:36.639Z",
+          "bytes": 4168902,
           "includesNew09": true
         }
       }
@@ -297,7 +297,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 226
+        "count": 227
       }
     },
     {
@@ -692,7 +692,7 @@
       "name": "donne_rete_not_saved_automatically_in_app",
       "result": "PASS",
       "details": {
-        "catalogPages": 226,
+        "catalogPages": 227,
         "sensitivePageIncluded": false,
         "appChanged": false
       }
@@ -10033,6 +10033,13 @@
           ]
         }
       ]
+    },
+    {
+      "page": "ricetta-ribollita-toscana.html",
+      "violations": [],
+      "passes": 18,
+      "incomplete": 0,
+      "incompleteDetails": []
     },
     {
       "page": "ricetta-riso-integrale-pollo-radicchio-noci.html",
@@ -30186,6 +30193,10 @@
       ]
     },
     {
+      "page": "ricetta-ribollita-toscana.html",
+      "checks": []
+    },
+    {
       "page": "ricetta-riso-integrale-pollo-radicchio-noci.html",
       "viewport": {
         "width": 390,
@@ -38322,6 +38333,10 @@
     },
     {
       "page": "ricetta-pasta-integrale-ceci-cavolfiore.html",
+      "nodes": []
+    },
+    {
+      "page": "ricetta-ribollita-toscana.html",
       "nodes": []
     },
     {

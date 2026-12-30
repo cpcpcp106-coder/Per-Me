@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-30T10:50:05.546407+00:00",
+  "date_utc": "2026-12-30T13:46:50.720878+00:00",
   "scope": {
-    "pages": 252,
-    "unique_external_urls": 1543,
-    "occurrences": 4542
+    "pages": 253,
+    "unique_external_urls": 1548,
+    "occurrences": 4550
   },
   "counts": {
-    "raggiungibile": 1181,
-    "bloccato_o_riservato": 292,
+    "raggiungibile": 1273,
+    "bloccato_o_riservato": 206,
     "non_verificato_trasporto": 65,
-    "errore_http": 5
+    "errore_http": 4
   },
   "results": [
     {
@@ -718,6 +718,15 @@
       ]
     },
     {
+      "url": "https://cucinaregionaleitaliana.it/portfolio-items/ribollita/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cucinaregionaleitaliana.it/portfolio-items/ribollita/",
+      "pages": [
+        "ricetta-ribollita-toscana.html"
+      ]
+    },
+    {
       "url": "https://cultura.gov.it/agevolazioni/",
       "status": "raggiungibile",
       "http": 200,
@@ -737,9 +746,8 @@
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/domenicalmuseo",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -1574,8 +1582,9 @@
     },
     {
       "url": "https://enasc.it/wp-content/uploads/2026/12/18117_Circolare-numero-127-del-21-12-2026.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://enasc.it/wp-content/uploads/2026/12/18117_Circolare-numero-127-del-21-12-2026.pdf",
       "pages": [
         "inps-debiti-contributivi-dilazione-sanzioni.html"
       ]
@@ -1911,18 +1920,16 @@
     },
     {
       "url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
       "url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -2651,8 +2658,9 @@
     },
     {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/accedi-precompilata",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/accedi-precompilata",
       "pages": [
         "fisco-730-precompilato-controlli.html",
         "fisco-730-precompilato-controlli.html",
@@ -2661,16 +2669,18 @@
     },
     {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/come-tutore-o-genitore",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/come-tutore-o-genitore",
       "pages": [
         "fisco-730-precompilato-controlli.html"
       ]
     },
     {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/dati-sostituto",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/dati-sostituto",
       "pages": [
         "fisco-730-precompilato-controlli.html",
         "fisco-730-precompilato-controlli.html"
@@ -2678,16 +2688,18 @@
     },
     {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/documents/d/guest/pf2_istruzioni_2026.pdf#page=56",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/documents/d/guest/pf2_istruzioni_2026.pdf#page=56",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
     },
     {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/invio-della-dichiarazione1",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/invio-della-dichiarazione1",
       "pages": [
         "fisco-730-precompilato-controlli.html",
         "fisco-730-precompilato-controlli.html"
@@ -2695,8 +2707,9 @@
     },
     {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/quadro-c-lavoro-dipendente",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/quadro-c-lavoro-dipendente",
       "pages": [
         "come-leggere-busta-paga.html",
         "dal-lordo-al-netto.html",
@@ -2706,16 +2719,18 @@
     },
     {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/quadro-e-oneri-e-spese",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/quadro-e-oneri-e-spese",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
       ]
     },
     {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/ricevute",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/ricevute",
       "pages": [
         "fisco-730-precompilato-controlli.html",
         "fisco-f24-verifica-pagamento.html"
@@ -2723,48 +2738,54 @@
     },
     {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/scadenze",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/scadenze",
       "pages": [
         "fisco-730-precompilato-controlli.html"
       ]
     },
     {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/scegli-il-modello",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/scegli-il-modello",
       "pages": [
         "fisco-730-precompilato-controlli.html"
       ]
     },
     {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/semplificata-mod-lavoro-dipendente-e-pensioni",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/semplificata-mod-lavoro-dipendente-e-pensioni",
       "pages": [
         "dal-lordo-al-netto.html"
       ]
     },
     {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/visualizzare-la-dichiarazione",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/visualizzare-la-dichiarazione",
       "pages": [
         "fisco-730-precompilato-controlli.html"
       ]
     },
     {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/w/faq-posso-fare-accedere-il-caf-il-sostituto-o-un-professionista-abilitato-al-mio-730-precompilato-",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/w/faq-posso-fare-accedere-il-caf-il-sostituto-o-un-professionista-abilitato-al-mio-730-precompilato-",
       "pages": [
         "fisco-730-precompilato-controlli.html"
       ]
     },
     {
       "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/web/guest/stampa-e-invia",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://infoprecompilata.agenziaentrate.gov.it/portale/web/guest/stampa-e-invia",
       "pages": [
         "fisco-730-precompilato-controlli.html",
         "fisco-730-precompilato-controlli.html"
@@ -3261,7 +3282,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=27a6f331-2d4f-4251-a160-38945bbf7859",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=362c6d6c-ff0f-4423-86e9-5e8046720098",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3270,7 +3291,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=737bda76-03d6-4439-8014-0bdf75ce3867",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=75b4a0d5-5c78-43fa-aa20-6b1fdaa13559",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3324,15 +3345,16 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1494508758:1798627706423793",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1125246854:1798638302340750",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
     },
     {
       "url": "https://news.samsung.com/it/samsung-gallery-semplifica-laccesso-a-foto-e-video-sui-dispositivi-galaxy",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://news.samsung.com/it/samsung-gallery-semplifica-laccesso-a-foto-e-video-sui-dispositivi-galaxy",
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
@@ -4330,8 +4352,9 @@
     },
     {
       "url": "https://sistemats1.sanita.finanze.it/portale/esenzione-da-reddito",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://sistemats1.sanita.finanze.it/portale/esenzione-da-reddito",
       "pages": [
         "diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html",
         "diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html"
@@ -5423,8 +5446,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/export/.files/it/comunicati/Comunicato-stampa-Agenzia-delle-entrate-Riscossione_26112026.pdf#page=2",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/export/.files/it/comunicati/Comunicato-stampa-Agenzia-delle-entrate-Riscossione_26112026.pdf#page=2",
       "pages": [
         "debiti-guida-05-rottamazione.html",
         "scadenze-del-mese.html"
@@ -5432,16 +5456,18 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/Contatti/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Contatti/index.html",
       "pages": [
         "dove-chiedere-aiuto.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/La-nuova-situazione-debitoria-guida-alla-navigazione/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/La-nuova-situazione-debitoria-guida-alla-navigazione/index.html",
       "pages": [
         "debiti-guida-02-controllare-debiti.html",
         "debiti-guida-02-controllare-debiti.html"
@@ -5449,8 +5475,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/definizione-agevolata-rottamazione-quinquies-enti-territoriali/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/definizione-agevolata-rottamazione-quinquies-enti-territoriali/",
       "pages": [
         "debiti-guida-05-rottamazione.html",
         "debiti-guida-05-rottamazione.html",
@@ -5459,24 +5486,27 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/definizione-agevolata-rottamazione-quinquies-enti-territoriali/ambito-applicativo/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/definizione-agevolata-rottamazione-quinquies-enti-territoriali/ambito-applicativo/",
       "pages": [
         "debiti-guida-05-rottamazione.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/definizione-agevolata-rottamazione-quinquies/ambito-applicativo/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/definizione-agevolata-rottamazione-quinquies/ambito-applicativo/index.html",
       "pages": [
         "debiti-guida-05-rottamazione.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/definizione-agevolata-rottamazione-quinquies/come-pagare/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/definizione-agevolata-rottamazione-quinquies/come-pagare/",
       "pages": [
         "debiti-guida-05-rottamazione.html",
         "debiti-guida-05-rottamazione.html"
@@ -5484,32 +5514,36 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/definizione-agevolata-rottamazione-quinquies/comunicazione-delle-somme-dovute/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/definizione-agevolata-rottamazione-quinquies/comunicazione-delle-somme-dovute/index.html",
       "pages": [
         "debiti-guida-05-rottamazione.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/documenti-della-riscossione/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/documenti-della-riscossione/",
       "pages": [
         "debiti-guida-01-leggere-cartella.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/le-procedure/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/le-procedure/",
       "pages": [
         "debiti-cartelle.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/le-procedure/notifica/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/le-procedure/notifica/",
       "pages": [
         "debiti-guida-01-leggere-cartella.html",
         "debiti-guida-01-leggere-cartella.html",
@@ -5518,8 +5552,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/le-procedure/procedure-esecutive/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/le-procedure/procedure-esecutive/",
       "pages": [
         "debiti-guida-01-leggere-cartella.html",
         "debiti-guida-01-leggere-cartella.html",
@@ -5530,16 +5565,18 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/le-procedure/procedure-esecutive/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/le-procedure/procedure-esecutive/index.html",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/le-procedure/procedurecautelari/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/le-procedure/procedurecautelari/",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html",
         "debiti-guida-06-fermo-pignoramento.html",
@@ -5548,16 +5585,18 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/le-procedure/procedurecautelari/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/le-procedure/procedurecautelari/index.html",
       "pages": [
         "debiti-guida-01-leggere-cartella.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/ultimi-provvedimenti-normativi-riscossione/legge-di-bilancio-2026/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/ultimi-provvedimenti-normativi-riscossione/legge-di-bilancio-2026/",
       "pages": [
         "debiti-guida-05-rottamazione.html",
         "debiti-guida-05-rottamazione.html"
@@ -5565,8 +5604,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/ultimi-provvedimenti-normativi-riscossione/legge-n.-88-2026/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/Per-saperne-di-piu/ultimi-provvedimenti-normativi-riscossione/legge-n.-88-2026/index.html",
       "pages": [
         "debiti-guida-05-rottamazione.html",
         "debiti-guida-05-rottamazione.html",
@@ -5577,8 +5617,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Pagamenti/pagamenti-a-rate",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Pagamenti/pagamenti-a-rate",
       "pages": [
         "debiti-guida-02-controllare-debiti.html",
         "debiti-guida-02-controllare-debiti.html"
@@ -5586,16 +5627,18 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Pagamenti/pagamenti-a-rate/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Pagamenti/pagamenti-a-rate/index.html",
       "pages": [
         "debiti-guida-04-rateizzazione.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/Enti-Rateizzazione/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/Enti-Rateizzazione/",
       "pages": [
         "debiti-guida-04-rateizzazione.html",
         "debiti-guida-04-rateizzazione.html"
@@ -5603,8 +5646,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/EntiCheNonHannoAutorizzatoRateizzazioneETributiNonRateizzabili/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/EntiCheNonHannoAutorizzatoRateizzazioneETributiNonRateizzabili/",
       "pages": [
         "debiti-guida-04-rateizzazione.html",
         "debiti-guida-04-rateizzazione.html"
@@ -5612,8 +5656,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/Proroga/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/Proroga/",
       "pages": [
         "debiti-guida-04-rateizzazione.html",
         "debiti-guida-04-rateizzazione.html"
@@ -5621,32 +5666,36 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/index.html",
       "pages": [
         "debiti-guida-04-rateizzazione.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/istanze-a-semplice-richiesta/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/istanze-a-semplice-richiesta/index.html",
       "pages": [
         "debiti-guida-04-rateizzazione.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/istanze-documentate-indicatori/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/istanze-documentate-indicatori/",
       "pages": [
         "debiti-guida-04-rateizzazione.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/istanze-documentate-simula-il-numero-delle-rate/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/istanze-documentate-simula-il-numero-delle-rate/",
       "pages": [
         "debiti-guida-04-rateizzazione.html",
         "debiti-guida-04-rateizzazione.html"
@@ -5654,8 +5703,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/istanze-documentate/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/istanze-documentate/index.html",
       "pages": [
         "debiti-guida-04-rateizzazione.html",
         "debiti-guida-04-rateizzazione.html"
@@ -5663,16 +5713,18 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/la-rateizzazione/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/la-rateizzazione/",
       "pages": [
         "debiti-guida-04-rateizzazione.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/la-rateizzazione/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Rateizzazione/la-rateizzazione/index.html",
       "pages": [
         "debiti-guida-04-rateizzazione.html",
         "debiti-guida-04-rateizzazione.html"
@@ -5680,8 +5732,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Sospensione/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/Sospensione/index.html",
       "pages": [
         "debiti-guida-02-controllare-debiti.html",
         "debiti-guida-03-cartella-errata.html",
@@ -5694,8 +5747,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/delega-un-intermediario/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/delega-un-intermediario/index.html",
       "pages": [
         "debiti-guida-02-controllare-debiti.html",
         "debiti-guida-02-controllare-debiti.html"
@@ -5703,16 +5757,18 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/notifica-a-mezzo-pec/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/notifica-a-mezzo-pec/",
       "pages": [
         "debiti-guida-01-leggere-cartella.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/opera-come-persona-di-fiducia-o-rappresentante/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/cittadini/opera-come-persona-di-fiducia-o-rappresentante/",
       "pages": [
         "debiti-guida-02-controllare-debiti.html",
         "debiti-guida-02-controllare-debiti.html",
@@ -5721,8 +5777,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/i-servizi-di-ader-a-portata-di-click/parte-prima-come-richiedere-i-servizi-di-ader/il-contact-center/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/i-servizi-di-ader-a-portata-di-click/parte-prima-come-richiedere-i-servizi-di-ader/il-contact-center/index.html",
       "pages": [
         "debiti-guida-09-a-chi-rivolgersi.html",
         "debiti-guida-09-a-chi-rivolgersi.html"
@@ -5730,8 +5787,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/i-servizi-di-ader-a-portata-di-click/parte-seconda-quali-sono-i-servizi-di-ader/pagare-cartelle-e-avvisi/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/i-servizi-di-ader-a-portata-di-click/parte-seconda-quali-sono-i-servizi-di-ader/pagare-cartelle-e-avvisi/",
       "pages": [
         "debiti-guida-02-controllare-debiti.html",
         "debiti-guida-02-controllare-debiti.html"
@@ -5739,8 +5797,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/i-servizi-di-ader-a-portata-di-click/parte-seconda-quali-sono-i-servizi-di-ader/richiedere-documenti-o-informazioni-su-pagamenti-e-procedure/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/i-servizi-di-ader-a-portata-di-click/parte-seconda-quali-sono-i-servizi-di-ader/richiedere-documenti-o-informazioni-su-pagamenti-e-procedure/index.html",
       "pages": [
         "debiti-guida-02-controllare-debiti.html",
         "debiti-guida-02-controllare-debiti.html"
@@ -5748,8 +5807,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/i-servizi-di-ader-a-portata-di-click/parte-seconda-quali-sono-i-servizi-di-ader/richiedere-la-sospensione-della-riscossione/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/i-servizi-di-ader-a-portata-di-click/parte-seconda-quali-sono-i-servizi-di-ader/richiedere-la-sospensione-della-riscossione/",
       "pages": [
         "debiti-guida-03-cartella-errata.html",
         "debiti-guida-03-cartella-errata.html"
@@ -5757,8 +5817,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/i-servizi-di-ader-a-portata-di-click/parte-seconda-quali-sono-i-servizi-di-ader/richiedere-lannullamento-del-preavviso-o-la-cancellazione-del-fermo-casi-particolari/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/i-servizi-di-ader-a-portata-di-click/parte-seconda-quali-sono-i-servizi-di-ader/richiedere-lannullamento-del-preavviso-o-la-cancellazione-del-fermo-casi-particolari/index.html",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html",
         "debiti-guida-06-fermo-pignoramento.html"
@@ -5766,8 +5827,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/il-gruppo/lagenzia-comunica/novita/Legge-n.-113-2026-piu-tempo-per-la-Rottamazione-degli-enti-territoriali/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/il-gruppo/lagenzia-comunica/novita/Legge-n.-113-2026-piu-tempo-per-la-Rottamazione-degli-enti-territoriali/",
       "pages": [
         "debiti-guida-05-rottamazione.html",
         "debiti-guida-05-rottamazione.html",
@@ -5777,8 +5839,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/il-gruppo/lagenzia-comunica/novita/Online-lelenco-delle-regioni-e-degli-enti-locali-che-hanno-adottato-il-provvedimento-di-Rottamazione-quinquies-per-le-loro-entrate/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/il-gruppo/lagenzia-comunica/novita/Online-lelenco-delle-regioni-e-degli-enti-locali-che-hanno-adottato-il-provvedimento-di-Rottamazione-quinquies-per-le-loro-entrate/",
       "pages": [
         "debiti-guida-05-rottamazione.html",
         "debiti-guida-05-rottamazione.html"
@@ -5786,40 +5849,45 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/imprese/Rateizzazione/Cosa-succede-con-la-presentazione-della-richiesta-di-rateizzazione/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/imprese/Rateizzazione/Cosa-succede-con-la-presentazione-della-richiesta-di-rateizzazione/",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/la-guida-alla-cartella-di-pagamento/la-cartella-di-pagamento/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/la-guida-alla-cartella-di-pagamento/la-cartella-di-pagamento/",
       "pages": [
         "debiti-guida-01-leggere-cartella.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/la-guida-alla-cartella-di-pagamento/la-cartella-di-pagamento/come-leggere-la-cartella/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/la-guida-alla-cartella-di-pagamento/la-cartella-di-pagamento/come-leggere-la-cartella/index.html",
       "pages": [
         "debiti-guida-01-leggere-cartella.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/la-guida-alla-cartella-di-pagamento/la-cartella-di-pagamento/cosa-succede-dopo-la-notifica/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/la-guida-alla-cartella-di-pagamento/la-cartella-di-pagamento/cosa-succede-dopo-la-notifica/index.html",
       "pages": [
         "debiti-guida-01-leggere-cartella.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/la-guida-alla-cartella-di-pagamento/la-cartella-di-pagamento/le-informazioni-di-ader-prima-pagina/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/la-guida-alla-cartella-di-pagamento/la-cartella-di-pagamento/le-informazioni-di-ader-prima-pagina/",
       "pages": [
         "debiti-guida-01-leggere-cartella.html",
         "debiti-guida-01-leggere-cartella.html"
@@ -5827,8 +5895,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/la-guida-alla-cartella-di-pagamento/la-cartella-di-pagamento/le-informazioni-di-ader-terza-e-quarta-pagina/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/la-guida-alla-cartella-di-pagamento/la-cartella-di-pagamento/le-informazioni-di-ader-terza-e-quarta-pagina/",
       "pages": [
         "debiti-guida-01-leggere-cartella.html",
         "debiti-guida-01-leggere-cartella.html",
@@ -5838,16 +5907,18 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/modulistica/Fermo-amministrativo/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/modulistica/Fermo-amministrativo/",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/modulistica/Sospensione-00002/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/modulistica/Sospensione-00002/",
       "pages": [
         "debiti-guida-03-cartella-errata.html",
         "debiti-guida-03-cartella-errata.html"
@@ -5855,24 +5926,27 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/prossime-scadenze/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/prossime-scadenze/",
       "pages": [
         "scadenze-del-mese.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/rateizzazione-delle-cartelle-di-pagamento/come-chiedere-la-rateizzazione/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/rateizzazione-delle-cartelle-di-pagamento/come-chiedere-la-rateizzazione/index.html",
       "pages": [
         "debiti-guida-04-rateizzazione.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/rateizzazione-delle-cartelle-di-pagamento/cosa-succede-dopo-aver-richiesto-la-rateizzazione/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/rateizzazione-delle-cartelle-di-pagamento/cosa-succede-dopo-aver-richiesto-la-rateizzazione/",
       "pages": [
         "debiti-guida-04-rateizzazione.html",
         "debiti-guida-04-rateizzazione.html"
@@ -5880,8 +5954,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/rateizzazione-delle-cartelle-di-pagamento/decadenza/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/rateizzazione-delle-cartelle-di-pagamento/decadenza/",
       "pages": [
         "debiti-guida-04-rateizzazione.html",
         "debiti-guida-04-rateizzazione.html"
@@ -5889,8 +5964,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/rateizzazione-delle-cartelle-di-pagamento/il-pagamento/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/rateizzazione-delle-cartelle-di-pagamento/il-pagamento/index.html",
       "pages": [
         "debiti-guida-04-rateizzazione.html",
         "debiti-guida-06-fermo-pignoramento.html",
@@ -5899,8 +5975,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/servizi/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/servizi/index.html",
       "pages": [
         "debiti-cartelle.html",
         "debiti-guida-01-leggere-cartella.html",
@@ -5912,8 +5989,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/servizi/prenota-un-appuntamento/index.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/servizi/prenota-un-appuntamento/index.html",
       "pages": [
         "debiti-guida-02-controllare-debiti.html",
         "debiti-guida-02-controllare-debiti.html",
@@ -5923,8 +6001,9 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/servizi/prenota-un-appuntamento/prenota-un-appuntamento-allo-sportello-territoriale/?idServizio=S1",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/servizi/prenota-un-appuntamento/prenota-un-appuntamento-allo-sportello-territoriale/?idServizio=S1",
       "pages": [
         "debiti-guida-01-leggere-cartella.html",
         "debiti-guida-09-a-chi-rivolgersi.html",
@@ -5933,16 +6012,18 @@
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/link-esterni/ComunicazioneSommeDovuteDefinizioneAgevolata.link",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.entrateriscossione.it/RDC/richiestaCOMDAG22.action",
       "pages": [
         "debiti-guida-05-rottamazione.html"
       ]
     },
     {
       "url": "https://www.agenziaentrateriscossione.gov.it/link-esterni/Online-la-nuova-versione-del-servizio-Situazione-debitoria-e-la-guida",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/il-gruppo/lagenzia-comunica/novita/Online-la-nuova-versione-del-servizio-Situazione-debitoria-e-la-guida/",
       "pages": [
         "debiti-guida-02-controllare-debiti.html",
         "debiti-guida-02-controllare-debiti.html"
@@ -6242,6 +6323,15 @@
       ]
     },
     {
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000530",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000530",
+      "pages": [
+        "ricetta-ribollita-toscana.html"
+      ]
+    },
+    {
       "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/000550",
       "status": "raggiungibile",
       "http": 200,
@@ -6369,6 +6459,15 @@
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "ricetta-insalata-borlotti-riso-integrale-pomodori.html"
+      ]
+    },
+    {
+      "url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004200",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004200",
+      "pages": [
+        "ricetta-ribollita-toscana.html"
       ]
     },
     {
@@ -6616,7 +6715,8 @@
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
-        "ricetta-merluzzo-patate-finocchio-limone.html"
+        "ricetta-merluzzo-patate-finocchio-limone.html",
+        "ricetta-ribollita-toscana.html"
       ]
     },
     {
@@ -7460,9 +7560,8 @@
     },
     {
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-27501",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-27501",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -7773,7 +7872,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -7984,9 +8083,8 @@
     },
     {
       "url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html"
       ]
@@ -8050,7 +8148,7 @@
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=f53fe163-d2d0-4998-842a-a5f6f14496a8&ssb=56996274708&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=46a431ba-ch6v-458d-a401-187c834ff0b9&ssk=botmanager_support@radware.com&ssm=70688854438806082107778417020075&ssn=f088ad3940ce5d5074968449d44d0ba53b8e0fcf4cbf-59e7-4789-a31b9b&sso=1aac1a5f-a45ed0ccc7823c6e61388801bd5a2eecae8ec0a06cfd48f6&ssp=83322180341798637970179861824293949&ssq=30523572777118851690027771619485613523462&ssr=My40Mi4xNTcuMTY1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsInV6bXgiOiI3ZmMwMDBjMDdiM2FiYy1hZTM2LTQ5YjMtYmM2Yy05YTliNDcwMWExMWQxLTE3OTg2Mjc3NzE2NjEwLTAxNGY5YWM3Nzc5OTNmZDBlYTkxMCIsIl9fdXptZiI6IjdmOTAwMDBmY2Y0Y2JmLTU5ZTctNDc4OS1hYTVmLWE0NWVkMGNjYzc4MjEtMTc5ODYyNzc3MTY2MTAtMDA2NWVlNjVlNzYxZTM2M2FkMjEwIn0=",
+      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -8069,7 +8167,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=7198f5c1-9860-409f-8d4b-cde989b67177&ssb=76266272571&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=e92523a6-ch6v-42b4-a9ca-4c8c0caebee9&ssk=botmanager_support@radware.com&ssm=73395207731312399102265342715052&ssn=156f6791a62e79b990422cf523f296e281776069b931-2d41-4a77-986638&sso=5b1340e2-4f0e27b70a20b80cdd40242a6c7b3eb2267715ed099b52f5&ssp=12318279931798649779179860983509479&ssq=47756922777394028497527773740161551005143&ssr=My40Mi4xNTcuMTY1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsInV6bXgiOiI3ZmMwMDBmOTg2MWQ1NS0zMDQ1LTRhNTAtYjY1Zi02YWJlM2EyYWJjY2ExLTE3OTg2Mjc3NzM4NDMwLTAxNDE3NGE4YTY4YjNiMDA1MzExMCIsIl9fdXptZiI6IjdmOTAwMDYwNjliOTMxLTJkNDEtNGE3Ny05MGUyLTRmMGUyN2I3MGEyMDEtMTc5ODYyNzc3Mzg0MzAtMDA2MDhhYWM5ODU3NDk2Y2FlODEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=99541423-818a-4fd8-8353-2d404aa34552&ssb=76276210780&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=df805ddd-ch6v-4032-b091-c1cc37bddbe9&ssk=botmanager_support@radware.com&ssm=60885140027198931109506523808916&ssn=aac10184e3263dab119d0f0155bb06078b3f82dada66-2efe-4d6f-80e8c4&sso=6f3cff8e-ee56feb7ad8d62ceb3e1cda2e9d7be1845d8a4e8f79d9a01&ssp=15631879161798632593179869013038630&ssq=13628503837812667273338378598427749595261&ssr=NTIuMjUyLjI0NC40NQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMzM1M2ZkOGMtZTdjYy00NGU1LWEzNzctZDZlNDFkZDkyMWZmMS0xNzk4NjM4Mzc4ODc5MC0wMTRiMGJmNzBjMWUzOTRlYzJhMTAiLCJfX3V6bWYiOiI3ZjkwMDA4MmRhZGE2Ni0yZWZlLTRkNmYtOGY4ZS1lZTU2ZmViN2FkOGQxLTE3OTg2MzgzNzg4NzkwLTAwNjA4MTUzMDhlYTgwNWRiZDAxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8279,6 +8377,15 @@
       ]
     },
     {
+      "url": "https://www.efsa.europa.eu/it/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.efsa.europa.eu/it/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa",
+      "pages": [
+        "ricetta-ribollita-toscana.html"
+      ]
+    },
+    {
       "url": "https://www.efsa.europa.eu/it/safe2eat/proper-food-handling",
       "status": "raggiungibile",
       "http": 200,
@@ -8289,7 +8396,8 @@
         "menu-mediterraneo-21-27-dicembre-2026.html",
         "menu-mediterraneo-30-novembre-6-dicembre-2026.html",
         "menu-mediterraneo-7-13-dicembre-2026.html",
-        "ricetta-insalata-borlotti-riso-integrale-pomodori.html"
+        "ricetta-insalata-borlotti-riso-integrale-pomodori.html",
+        "ricetta-ribollita-toscana.html"
       ]
     },
     {
@@ -8631,8 +8739,9 @@
     },
     {
       "url": "https://www.esafety.gov.au/key-topics/domestic-family-violence/how-to-help-someone-deal-with-tech-based-abuse",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.esafety.gov.au/key-topics/domestic-family-violence/how-to-help-someone-deal-with-tech-based-abuse",
       "pages": [
         "donne-che-fanno-rete.html",
         "donne-che-fanno-rete.html"
@@ -8695,7 +8804,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=2ee84045-d017-4c23-9cd5-fbd9dd0faf9f&ssb=11814209379&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=5a87748e-dcxq-4b3e-b1a6-e1cc71244181&ssk=botmanager_support@radware.com&ssm=09205452369221524109983161092122&ssn=0d052ed996c43d84562cdf0528abb877ea63638c8d31-1f89-4223-a5569e&sso=11a59633-b4be550e315b3f62e72188ef88859fc26ca1aa180aa817d4&ssp=93097242541798644332179861957200729&ssq=13273422773800821610527738247661242836363&ssr=My40Mi4xNTcuMTY1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA2MzhjOGQzMS0xZjg5LTQyMjMtYTYzMy1iNGJlNTUwZTMxNWIxLTE3OTg2Mjc3Mzg1MDEwLTAwNWU4NjE1YTQ0ODkwNmMwYWExMCIsInV6bXgiOiI3ZmMwMDBkMmM3NGNlOC01MWY3LTRjNDUtYWNhMy1iYmVlMWE5YzU1ZWExLTE3OTg2Mjc3Mzg1MDEwLTAxNDNmNDk2OTc1OWUzZDI5YTgxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=4c3dd7f5-9619-40a2-b416-b7aad18ecef5&ssb=07666275639&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=d9e4ec7b-dcxq-4f9b-a72d-aa6ebdca44cf&ssk=botmanager_support@radware.com&ssm=68485275473670785104084717436168&ssn=970baa5a31531a422f5aa51a70df8dbeb1319d697cf2-2ab1-4ddc-86adad&sso=9f549382-259744390645e18d2b6888d04063e5c76c24bb0a4b6365a8&ssp=58466189021798603342179866895810863&ssq=69146543833659465071838336367612851886971&ssr=NTIuMjUyLjI0NC40NQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDlkNjk3Y2YyLTJhYjEtNGRkYy04MzgyLTI1OTc0NDM5MDY0NTEtMTc5ODYzODMzNjY1NDAtMDA1ZTg1NTA2NDI2OGZlMDk4YTEwIiwidXpteCI6IjdmYzAwMDAyNjJkNmZiLTU4NGUtNDA1MS1iN2NiLTQ0MTEzODk3NWJhYTEtMTc5ODYzODMzNjY1NDAtMDE0YmE3ZGJkYzg2ZjM3NGY5ZjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8722,7 +8831,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=88f3d722-2776-43c5-b49e-fb4da8866819&ssb=15065289444&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=7aaf72d6-dcxq-4f6b-a81c-d808369cac9e&ssk=botmanager_support@radware.com&ssm=17805757923934488108505771612170&ssn=dc789d473f02315df148573a98128c12399535af750a-34ca-4a81-a88549&sso=27d55ac8-818addc1dc8bd73bdfa58db48e8f8c41488451b15f1ce84f&ssp=02971834481798672928179868696326066&ssq=93966482774086342306527740209644355534885&ssr=My40Mi4xNTcuMTY1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzNWFmNzUwYS0zNGNhLTRhODEtYWFjOC04MThhZGRjMWRjOGIxLTE3OTg2Mjc3NDA4MzkwLTAwNTkzZjFmNjBhY2UxYjNmY2QxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDU3MWRmODk3LWQ0ZGEtNDc0OC1hMTVmLTdlNTU2OWNmOWY0MDEtMTc5ODYyNzc0MDgzOTAtMDE0ZmY3ODIyMTg5MDJlNTEzZDEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=88deea4e-e91a-4770-9e26-e837578290ea&ssb=27132215858&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=dad0d0c4-dcxq-44ca-8c0c-bd575de5f96e&ssk=botmanager_support@radware.com&ssm=46555648432989425102396701727307&ssn=3e7e094c9a22cd876c7f9541418b3c026b2b43083409-4808-42b6-a4c851&sso=085dc5c5-de9742bb765d90220532f149260c5baec60237a624b18f18&ssp=51317655431798659567179869675971553&ssq=65654273833988090043438339008767212892333&ssr=NTIuMjUyLjI0NC40NQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA0MzA4MzQwOS00ODA4LTQyYjYtYTVjNS1kZTk3NDJiYjc2NWQxLTE3OTg2MzgzMzk4MTQwLTAwNTQwZGNjNDNiM2JlMjlmMTAxMCIsInV6bXgiOiI3ZmMwMDA2NjM3NGVmYi1iOGQ1LTQ1MjUtYmZhMC1hY2FmMzFjZjA0YTExLTE3OTg2MzgzMzk4MTQwLTAxNGVmZmNmY2E5MjljNmMzOWYxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8740,7 +8849,7 @@
     {
       "url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/762355/EPRS_ATA%282024%29762355_IT.pdf",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/762355/EPRS_ATA%282024%29762355_IT.pdf",
       "pages": [
         "legge-di-brandolini.html"
@@ -8750,7 +8859,7 @@
       "url": "https://www.facebook.com/PerMeGuide",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide",
+      "final_url": "https://www.facebook.com/PerMeGuide",
       "pages": [
         "dieta-guida-01-modello-mediterraneo-diabete-evidenze.html",
         "dieta-guida-02-prevenzione-cardiovascolare-studi.html",
@@ -8776,7 +8885,7 @@
       "url": "https://www.facebook.com/PerMeGuide/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide%2F",
+      "final_url": "https://www.facebook.com/PerMeGuide/",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-contratti.html",
@@ -9220,6 +9329,7 @@
         "ricetta-pasta-integrale-ceci-cavolfiore.html",
         "ricetta-pasta-integrale-ceci-cavolfiore.html",
         "ricetta-pasta-integrale-ceci-cavolfiore.html",
+        "ricetta-ribollita-toscana.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html",
@@ -9400,16 +9510,18 @@
     },
     {
       "url": "https://www.fascicolosanitario.gov.it/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.fascicolosanitario.gov.it/portale/home",
       "pages": [
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html"
       ]
     },
     {
       "url": "https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts",
-      "status": "bloccato_o_riservato",
-      "http": 401,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts",
       "pages": [
         "farine-quale-scegliere.html",
         "tangzhong-autolisi-biga-poolish.html"
@@ -9417,8 +9529,9 @@
     },
     {
       "url": "https://www.fda.gov/medical-devices/infusion-pumps/insulin-pumps-tips-using-your-insulin-pump-home",
-      "status": "bloccato_o_riservato",
-      "http": 401,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.fda.gov/medical-devices/infusion-pumps/insulin-pumps-tips-using-your-insulin-pump-home",
       "pages": [
         "diabete-fuori-casa.html"
       ]
@@ -10173,8 +10286,9 @@
     },
     {
       "url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -12384,8 +12498,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -12632,16 +12747,18 @@
     },
     {
       "url": "https://www.interno.gov.it/it/numeri-utili",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.interno.gov.it/it/numeri-utili",
       "pages": [
         "vivere-soli-dopo-60-anni.html"
       ]
     },
     {
       "url": "https://www.interno.gov.it/sites/default/files/2022-12/vademecum_truffe_prefettura_varese_e_forze_ordine.pdf",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.interno.gov.it/sites/default/files/2022-12/vademecum_truffe_prefettura_varese_e_forze_ordine.pdf",
       "pages": [
         "truffe-specchietto-falso-incidente.html"
       ]
@@ -13250,18 +13367,16 @@
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "farine-quale-scegliere.html"
       ]
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -13307,7 +13422,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=2b52ecc6-6fad-4ba8-bea0-0c0acd534923",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=132be192-7290-47e0-b8af-2b9a9665deae",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13316,7 +13431,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=481d58fc-80e3-4823-a09d-35f25502bedd",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=b1c1ae62-dc34-4171-ae8c-bbc67b81e36b",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13325,7 +13440,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=4e3e9cb7-c8b1-4508-a655-4be6258d7497",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=f7bf749e-92d2-4ef3-b8d3-12a28dc34535",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13540,8 +13655,9 @@
     },
     {
       "url": "https://www.nhs.uk/medicines/insulin/short-acting-insulin/storing-and-travelling-with-short-acting-insulin/",
-      "status": "errore_http",
-      "http": 404,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.nhs.uk/medicines/insulin/",
       "pages": [
         "diabete-fuori-casa.html"
       ]
@@ -15722,40 +15838,45 @@
     },
     {
       "url": "https://www.samsung.com/it/support/apps-services/funzione-cestino-aggiornata-in-archivio-sui-dispositivi-galaxy-dotati-di-one-ui-6/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.samsung.com/it/support/apps-services/funzione-cestino-aggiornata-in-archivio-sui-dispositivi-galaxy-dotati-di-one-ui-6/",
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://www.samsung.com/it/support/mobile-devices/fixing-galaxy-device-display-issues/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.samsung.com/it/support/mobile-devices/fixing-galaxy-device-display-issues/",
       "pages": [
         "digitale-telefono-leggibile.html"
       ]
     },
     {
       "url": "https://www.samsung.com/it/support/mobile-devices/how-to-find-and-manage-files-on-your-samsung-galaxy-device/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.samsung.com/it/support/mobile-devices/how-to-find-and-manage-files-on-your-samsung-galaxy-device/",
       "pages": [
         "digitale-documenti-telefono-pdf-allegati.html"
       ]
     },
     {
       "url": "https://www.samsung.com/it/support/mobile-devices/what-has-changed-with-sync-with-onedrive-in-the-gallery-app/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.samsung.com/it/support/mobile-devices/what-has-changed-with-sync-with-onedrive-in-the-gallery-app/",
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://www.samsung.com/it/support/mobile-devices/why-is-my-phone-slowing-down-and-how-can-i-speed-it-up/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.samsung.com/it/support/mobile-devices/why-is-my-phone-slowing-down-and-how-can-i-speed-it-up/",
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
@@ -15946,8 +16067,9 @@
     },
     {
       "url": "https://www.trenitalia.com/it/informazioni/assistenza-alle-personecondisabilitaomobilitaridotta.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.trenitalia.com/it/informazioni/assistenza-alle-personecondisabilitaomobilitaridotta.html",
       "pages": [
         "agevolazioni-guida-03-trasporti-italia.html",
         "agevolazioni-guida-03-trasporti-italia.html"
@@ -15955,8 +16077,9 @@
     },
     {
       "url": "https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/altre-riduzioni-e-carte-sconto-a-tua-disposizione.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/altre-riduzioni-e-carte-sconto-a-tua-disposizione.html",
       "pages": [
         "agevolazioni-guida-03-trasporti-fvg.html",
         "agevolazioni-guida-03-trasporti-fvg.html",
@@ -15966,8 +16089,9 @@
     },
     {
       "url": "https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/offerte-commerciali.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/offerte-commerciali.html",
       "pages": [
         "agevolazioni-guida-03-trasporti-italia.html",
         "agevolazioni-guida-03-trasporti-italia.html"
@@ -15975,8 +16099,9 @@
     },
     {
       "url": "https://www.trenitalia.com/it/offerte/frecciasenior.html",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.trenitalia.com/it/offerte/frecciasenior.html",
       "pages": [
         "agevolazioni-guida-03-trasporti-italia.html",
         "agevolazioni-guida-03-trasporti-italia.html"
@@ -16032,8 +16157,9 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
       "pages": [
         "tutor-ai.html"
       ]
@@ -16097,6 +16223,15 @@
       "error": "<urlopen error timed out>",
       "pages": [
         "truffe-falso-tecnico-casa.html"
+      ]
+    },
+    {
+      "url": "https://www.visittuscany.com/it/ricette/ribollita-di-juls-kitchen/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.visittuscany.com/it/ricette/ribollita-di-juls-kitchen/",
+      "pages": [
+        "ricetta-ribollita-toscana.html"
       ]
     },
     {
