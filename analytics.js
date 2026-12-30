@@ -9,8 +9,8 @@
   const ROOT = '/Per-Me/';
   if (location.hostname !== 'cpcpcp106-coder.github.io' ||
       !location.pathname.startsWith(ROOT)) return;
-  // Rubrica sensibile: mai contatori, anche se una vecchia copia HTML carica lo script.
-  if (location.pathname === ROOT + 'donne-che-fanno-rete.html') return;
+  // Rubrica sensibile e opinioni politiche personali: nessun contatore, anche se una vecchia copia HTML carica lo script.
+  if (['donne-che-fanno-rete.html','cuba-enrico.html','cuba-nostro-di-chi.html'].some(path => location.pathname === ROOT + path)) return;
   // Evita doppie inizializzazioni (anche beacon e listener) se lo script viene incluso due volte.
   if (window.PerMeAnalytics) return;
 
