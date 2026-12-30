@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-30T13:46:50.720878+00:00",
+  "date_utc": "2026-12-30T23:37:34.992529+00:00",
   "scope": {
     "pages": 253,
-    "unique_external_urls": 1548,
-    "occurrences": 4550
+    "unique_external_urls": 1557,
+    "occurrences": 4568
   },
   "counts": {
-    "raggiungibile": 1273,
-    "bloccato_o_riservato": 206,
-    "non_verificato_trasporto": 65,
+    "raggiungibile": 1248,
+    "bloccato_o_riservato": 231,
+    "non_verificato_trasporto": 74,
     "errore_http": 4
   },
   "results": [
@@ -105,9 +105,8 @@
     },
     {
       "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -728,18 +727,16 @@
     },
     {
       "url": "https://cultura.gov.it/agevolazioni/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/agevolazioni/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
     },
     {
       "url": "https://cultura.gov.it/comunicato/26541",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/comunicato/26541",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
@@ -747,7 +744,7 @@
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
       "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "error": "<urlopen error timed out>",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -890,6 +887,7 @@
       "http": 200,
       "final_url": "https://digital-strategy.ec.europa.eu/it/policies/112",
       "pages": [
+        "donne-che-fanno-rete.html",
         "salute-guida-06-dimissione-ospedale-ritorno-casa.html",
         "salute-guida-07-cup-prenotazioni-liste-attesa.html"
       ]
@@ -1482,12 +1480,28 @@
       ]
     },
     {
+      "url": "https://economiapertutti.bancaditalia.it/aree-tematiche/prestiti/sovraindebitamento/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
+        "debiti-cartelle.html"
+      ]
+    },
+    {
       "url": "https://economiapertutti.bancaditalia.it/aree-tematiche/prestiti/sovraindebitamento/index.html",
       "status": "non_verificato_trasporto",
       "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-07-banche-bollette.html",
         "debiti-guida-07-banche-bollette.html"
+      ]
+    },
+    {
+      "url": "https://economiapertutti.bancaditalia.it/media-eventi/audio-video-gallery/video/occhio-alle-truffe/video-1715790218148/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
+        "occhio-alle-truffe.html"
       ]
     },
     {
@@ -1563,6 +1577,14 @@
       ]
     },
     {
+      "url": "https://economiapertutti.bancaditalia.it/strumenti/calcolatori/calcolatore-del-budget/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
+        "spendere-meno-vivere-meglio.html"
+      ]
+    },
+    {
       "url": "https://en-gb.facebook.com/business/learn/lessons/create-facebook-ads-from-facebook-page",
       "status": "raggiungibile",
       "http": 200,
@@ -1602,7 +1624,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
@@ -1611,7 +1633,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1620,7 +1642,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
@@ -1630,7 +1652,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "pages": [
         "dieta-mediterranea-scientifica.html"
@@ -1639,7 +1661,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1648,7 +1670,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -1657,7 +1679,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "pages": [
         "pizza-napoletana-con-licoli.html",
@@ -1667,7 +1689,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "pages": [
         "pizza-napoletana-con-licoli.html"
@@ -1712,6 +1734,15 @@
       ]
     },
     {
+      "url": "https://europa.eu/youreurope/citizens/consumers/shopping/shipping-delivery/index_it.htm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://europa.eu/youreurope/citizens/consumers/shopping/shipping-delivery/index_it.htm",
+      "pages": [
+        "acquisti-contratti.html"
+      ]
+    },
+    {
       "url": "https://europa.eu/youreurope/citizens/consumers/shopping/shopping-consumer-rights/index_it.htm",
       "status": "raggiungibile",
       "http": 200,
@@ -1745,6 +1776,15 @@
       "final_url": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_it.htm",
       "pages": [
         "pensionati-estero-trasferimento.html"
+      ]
+    },
+    {
+      "url": "https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/faq/index_it.htm",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/faq/index_it.htm",
+      "pages": [
+        "pensionati-estero.html"
       ]
     },
     {
@@ -2148,6 +2188,7 @@
         "tutor-ai-quando-chiedere-aiuto.html",
         "tutor-ai-riassumere-confrontare.html",
         "tutor-ai-verifica-fonti-date.html",
+        "tutor-ai.html",
         "tutor-ai.html"
       ]
     },
@@ -3282,7 +3323,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=362c6d6c-ff0f-4423-86e9-5e8046720098",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=d34f91c9-fc14-44b3-95e0-bd26e63ed790",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3291,7 +3332,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=75b4a0d5-5c78-43fa-aa20-6b1fdaa13559",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=2a750606-9657-441a-bcd3-145303d7ac84",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3315,9 +3356,8 @@
     },
     {
       "url": "https://musei.cultura.gov.it/faq",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://musei.cultura.gov.it/faq",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html"
@@ -3325,9 +3365,8 @@
     },
     {
       "url": "https://musei.cultura.gov.it/progetti/piano-strategico-per-leliminazione-delle-barriere-architettoniche",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://musei.cultura.gov.it/progetti/piano-strategico-per-leliminazione-delle-barriere-architettoniche",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
@@ -3345,7 +3384,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1125246854:1798638302340750",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S689339917:1798673750501850",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -4132,6 +4171,15 @@
       ]
     },
     {
+      "url": "https://salute.regione.emilia-romagna.it/farmaci/sicurezza-della-terapia-farmacologica/sicurezza-terapia-farmacologica",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://salute.regione.emilia-romagna.it/farmaci/sicurezza-della-terapia-farmacologica/sicurezza-terapia-farmacologica",
+      "pages": [
+        "salute-autonomia.html"
+      ]
+    },
+    {
       "url": "https://sapermangiare.an.crea.gov.it/483/linee-guida.html",
       "status": "raggiungibile",
       "http": 200,
@@ -4542,9 +4590,8 @@
     },
     {
       "url": "https://support.google.com/accessibility/android/answer/11183305?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/accessibility/android/answer/11183305?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-telefono-leggibile.html",
         "tutor-ai-android-primi-passi.html"
@@ -4552,45 +4599,40 @@
     },
     {
       "url": "https://support.google.com/accessibility/android/answer/13532420?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/accessibility/android/answer/13532420?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-telefono-leggibile.html"
       ]
     },
     {
       "url": "https://support.google.com/accessibility/android/answer/6006949?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/accessibility/android/answer/6006949?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-telefono-leggibile.html"
       ]
     },
     {
       "url": "https://support.google.com/accounts/answer/185839?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/accounts/answer/185839?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
     },
     {
       "url": "https://support.google.com/accounts/answer/32040?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/accounts/answer/32040?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
     },
     {
       "url": "https://support.google.com/accounts/answer/6294825?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/accounts/answer/6294825?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html",
         "truffe-marketplace-falso-pagamento-sicuro.html"
@@ -4598,18 +4640,16 @@
     },
     {
       "url": "https://support.google.com/accounts/answer/9924802?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/accounts/answer/9924802?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "truffe-falso-aggiornamento-io.html"
       ]
     },
     {
       "url": "https://support.google.com/analytics/answer/10917952?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/analytics/answer/10917952?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "agenti-ai-incarichi-risultati.html",
         "agenti-ai-incarichi-risultati.html"
@@ -4617,171 +4657,152 @@
     },
     {
       "url": "https://support.google.com/android/answer/15728899?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/android/answer/15728899?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://support.google.com/android/answer/9064445?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/android/answer/9064445?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://support.google.com/android/answer/9110661?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/android/answer/9110661?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-documenti-telefono-pdf-allegati.html"
       ]
     },
     {
       "url": "https://support.google.com/chrome/answer/1069693?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/chrome/answer/1069693?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "tutorial-smartphone.html"
       ]
     },
     {
       "url": "https://support.google.com/chrome/answer/95617?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/chrome/answer/95617?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
     },
     {
       "url": "https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "per-me-app-installare-salvare-guide.html"
       ]
     },
     {
       "url": "https://support.google.com/docs/answer/161768?co=GENIE.Platform%3DAndroid",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/docs/answer/161768?co=GENIE.Platform%3DAndroid",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "tutor-ai-android-primi-passi.html"
       ]
     },
     {
       "url": "https://support.google.com/drive/answer/3145835?co=GENIE.Platform%3DAndroid&hl=it-IT",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/drive/answer/3145835?co=GENIE.Platform%3DAndroid&hl=it-IT",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-documenti-telefono-pdf-allegati.html"
       ]
     },
     {
       "url": "https://support.google.com/googleplay/answer/113412?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/googleplay/answer/113412?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "inps-mobile-5-novita.html"
       ]
     },
     {
       "url": "https://support.google.com/googleplay/answer/2812853?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/googleplay/answer/2812853?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "truffe-falso-aggiornamento-io.html"
       ]
     },
     {
       "url": "https://support.google.com/mail/answer/30719?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/mail/answer/30719?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-documenti-telefono-pdf-allegati.html"
       ]
     },
     {
       "url": "https://support.google.com/mail/answer/6584?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/mail/answer/6584?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-documenti-telefono-pdf-allegati.html"
       ]
     },
     {
       "url": "https://support.google.com/photos/answer/10694388?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/photos/answer/10694388?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://support.google.com/photos/answer/6128843?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/photos/answer/6128843?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://support.google.com/photos/answer/6128858?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/photos/answer/6128858?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://support.google.com/photos/answer/6193313?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/photos/answer/6193313?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://support.google.com/photos/answer/9284827?co=GENIE.Platform%3DAndroid&hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/photos/answer/9284827?co=GENIE.Platform%3DAndroid&hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "digitale-memoria-telefono-foto.html"
       ]
     },
     {
       "url": "https://support.google.com/webmasters/answer/7042828?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/webmasters/answer/7042828?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "agenti-ai-incarichi-risultati.html"
       ]
     },
     {
       "url": "https://support.google.com/webmasters/answer/9012289?hl=it",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://support.google.com/webmasters/answer/9012289?hl=it",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "agenti-ai-incarichi-risultati.html",
         "agenti-ai-incarichi-risultati.html"
@@ -4812,6 +4833,7 @@
       "final_url": "https://telematici.agenziaentrate.gov.it/Main/Cassetto.jsp",
       "pages": [
         "fisco-f24-verifica-pagamento.html",
+        "fisco-semplice.html",
         "fisco-semplice.html"
       ]
     },
@@ -6455,6 +6477,7 @@
       "http": 200,
       "final_url": "https://www.alimentinutrizione.it/tabelle-nutrizionali/004130",
       "pages": [
+        "dieta-mediterranea-scientifica.html",
         "menu-capodanno-2027.html",
         "menu-mediterraneo-14-20-dicembre-2026.html",
         "menu-mediterraneo-21-27-dicembre-2026.html",
@@ -7271,6 +7294,7 @@
       "http": 200,
       "final_url": "https://www.arera.it/consumatori/bonus-sociale/bonus-sociale-per-disagio-economico/quali-sono-i-requisiti",
       "pages": [
+        "agevolazioni-diritti.html",
         "agevolazioni-guida-02-bonus-sociali.html",
         "agevolazioni-guida-02-bonus-sociali.html",
         "agevolazioni-guida-02-bonus-sociali.html",
@@ -7560,8 +7584,9 @@
     },
     {
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-27501",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-27501",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -7738,6 +7763,15 @@
       "pages": [
         "diabete-guida-19-infezioni-vaccini-giorni-malattia.html",
         "diabete-guida-19-infezioni-vaccini-giorni-malattia.html",
+        "diabete-tipo-2.html"
+      ]
+    },
+    {
+      "url": "https://www.cdc.gov/diabetes/diabetes-testing/monitoring-blood-sugar.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cdc.gov/diabetes/diabetes-testing/monitoring-blood-sugar.html",
+      "pages": [
         "diabete-tipo-2.html"
       ]
     },
@@ -8083,8 +8117,9 @@
     },
     {
       "url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html"
       ]
@@ -8167,7 +8202,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=99541423-818a-4fd8-8353-2d404aa34552&ssb=76276210780&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=df805ddd-ch6v-4032-b091-c1cc37bddbe9&ssk=botmanager_support@radware.com&ssm=60885140027198931109506523808916&ssn=aac10184e3263dab119d0f0155bb06078b3f82dada66-2efe-4d6f-80e8c4&sso=6f3cff8e-ee56feb7ad8d62ceb3e1cda2e9d7be1845d8a4e8f79d9a01&ssp=15631879161798632593179869013038630&ssq=13628503837812667273338378598427749595261&ssr=NTIuMjUyLjI0NC40NQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMzM1M2ZkOGMtZTdjYy00NGU1LWEzNzctZDZlNDFkZDkyMWZmMS0xNzk4NjM4Mzc4ODc5MC0wMTRiMGJmNzBjMWUzOTRlYzJhMTAiLCJfX3V6bWYiOiI3ZjkwMDA4MmRhZGE2Ni0yZWZlLTRkNmYtOGY4ZS1lZTU2ZmViN2FkOGQxLTE3OTg2MzgzNzg4NzkwLTAwNjA4MTUzMDhlYTgwNWRiZDAxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=ec47ef6b-b14b-4c27-b73d-9a10b37ca66d&ssb=26011266451&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=05c4f9b7-ch6v-47bb-b851-ec599b9d44a6&ssk=botmanager_support@radware.com&ssm=84430683418679336102530093523111&ssn=67658e4ad2de4c43bfcdd4e3d1002300f70887bb3fa7-014f-4d41-807425&sso=f6649213-26554b52a0806ed7a8b0ede2994c49abb9a3677dbe792d50&ssp=50547471801798680727179864061222559&ssq=32610537382306391894773823326429689993112&ssr=MTcyLjIwNi4yOS4xOTg=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMjkwNDZkOTktNjE3OC00ZTVjLTgwNjQtZDFkMjNjYjZkNjE2MS0xNzk4NjczODIzMDU0MC0wMTQ0MTA4M2RkNTVhZWYxOGZkMTAiLCJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDg3YmIzZmE3LTAxNGYtNGQ0MS04MjEzLTI2NTU0YjUyYTA4MDEtMTc5ODY3MzgyMzA1NDAtMDA2OTk0ZGQ2NTBhY2Y5YWYxMDEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8506,9 +8541,8 @@
     },
     {
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html",
         "diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html",
@@ -8744,6 +8778,7 @@
       "final_url": "https://www.esafety.gov.au/key-topics/domestic-family-violence/how-to-help-someone-deal-with-tech-based-abuse",
       "pages": [
         "donne-che-fanno-rete.html",
+        "donne-che-fanno-rete.html",
         "donne-che-fanno-rete.html"
       ]
     },
@@ -8804,7 +8839,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=4c3dd7f5-9619-40a2-b416-b7aad18ecef5&ssb=07666275639&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=d9e4ec7b-dcxq-4f9b-a72d-aa6ebdca44cf&ssk=botmanager_support@radware.com&ssm=68485275473670785104084717436168&ssn=970baa5a31531a422f5aa51a70df8dbeb1319d697cf2-2ab1-4ddc-86adad&sso=9f549382-259744390645e18d2b6888d04063e5c76c24bb0a4b6365a8&ssp=58466189021798603342179866895810863&ssq=69146543833659465071838336367612851886971&ssr=NTIuMjUyLjI0NC40NQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDlkNjk3Y2YyLTJhYjEtNGRkYy04MzgyLTI1OTc0NDM5MDY0NTEtMTc5ODYzODMzNjY1NDAtMDA1ZTg1NTA2NDI2OGZlMDk4YTEwIiwidXpteCI6IjdmYzAwMDAyNjJkNmZiLTU4NGUtNDA1MS1iN2NiLTQ0MTEzODk3NWJhYTEtMTc5ODYzODMzNjY1NDAtMDE0YmE3ZGJkYzg2ZjM3NGY5ZjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=e91ea5a7-8156-4802-be51-efdd25b3b910&ssb=21214267910&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=d2057b31-dcxq-40b6-b8fb-d47f54631150&ssk=botmanager_support@radware.com&ssm=61339660959975009103543638251467&ssn=9f5adee2dad847fbd6af6bf8ea66b15e52687910ecfc-977b-4402-987807&sso=20556e02-b1d768ce98ada27644bd5d53201b41eec5e300dd9d217a61&ssp=97679973001798654858179861566711196&ssq=00979727378275060734073782988025007743217&ssr=MTcyLjIwNi4yOS4xOTg=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwOGI1NWZmOTgtYmFlMC00MTQ5LWI3NzQtNDEwOTUzMjZhNzkyMS0xNzk4NjczNzgyNjU0MC0wMTQxM2M5MTA1MGJhODE0Zjg4MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDc5MTBlY2ZjLTk3N2ItNDQwMi05ZTAyLWIxZDc2OGNlOThhZDEtMTc5ODY3Mzc4MjY1NDAtMDA1Mzg2N2U5NzE4MzYwMzkzYjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8831,7 +8866,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=88deea4e-e91a-4770-9e26-e837578290ea&ssb=27132215858&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=dad0d0c4-dcxq-44ca-8c0c-bd575de5f96e&ssk=botmanager_support@radware.com&ssm=46555648432989425102396701727307&ssn=3e7e094c9a22cd876c7f9541418b3c026b2b43083409-4808-42b6-a4c851&sso=085dc5c5-de9742bb765d90220532f149260c5baec60237a624b18f18&ssp=51317655431798659567179869675971553&ssq=65654273833988090043438339008767212892333&ssr=NTIuMjUyLjI0NC40NQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA0MzA4MzQwOS00ODA4LTQyYjYtYTVjNS1kZTk3NDJiYjc2NWQxLTE3OTg2MzgzMzk4MTQwLTAwNTQwZGNjNDNiM2JlMjlmMTAxMCIsInV6bXgiOiI3ZmMwMDA2NjM3NGVmYi1iOGQ1LTQ1MjUtYmZhMC1hY2FmMzFjZjA0YTExLTE3OTg2MzgzMzk4MTQwLTAxNGVmZmNmY2E5MjljNmMzOWYxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=3c8548e1-ca15-4bcd-aff6-2c59e13f9e59&ssb=80944218587&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=dffc006e-dcxq-458d-a681-8c3fdda8db30&ssk=botmanager_support@radware.com&ssm=72972913671182083103102846893211&ssn=9cbb46d60edbdc05931f6b89180270c663139f506259-9398-4cd1-be7c6a&sso=584a00dd-52cfe02a1d4721aa76c73efef05c2274e6fea1c07413e200&ssp=75626344001798652132179867600988266&ssq=34582227378544445434273785848705710502567&ssr=MTcyLjIwNi4yOS4xOTg=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNzUwYjI2Y2YtMjUyMi00N2QyLTgzODAtMmEwNzM0Yjk2ZmE4MS0xNzk4NjczNzg1MzA4MC0wMTRkMzM2YTZmZGIzZGJkODQwMTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDlmNTA2MjU5LTkzOTgtNGNkMS1iMGRkLTUyY2ZlMDJhMWQ0NzEtMTc5ODY3Mzc4NTMwODAtMDA1Njg3NWJiOGNhNWMxYTU2ZDEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9871,6 +9906,15 @@
       "pages": [
         "salute-guida-07-cup-prenotazioni-liste-attesa.html",
         "salute-guida-07-cup-prenotazioni-liste-attesa.html"
+      ]
+    },
+    {
+      "url": "https://www.gazzettaufficiale.it/eli/id/1953/01/27/053U0004/sg",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/id/1953/01/27/053U0004/sg",
+      "pages": [
+        "soldi-lavoro.html"
       ]
     },
     {
@@ -11482,7 +11526,8 @@
       "pages": [
         "contributi-inps-estratto-conto-pensione-vicina.html",
         "contributi-inps-estratto-conto-pensione-vicina.html",
-        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
+        "lavoro-guida-07-cigo-cigs-fis-solidarieta.html",
+        "pensione-invalidita.html"
       ]
     },
     {
@@ -12498,9 +12543,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -13367,16 +13411,18 @@
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
       "pages": [
         "farine-quale-scegliere.html"
       ]
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -13422,7 +13468,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=132be192-7290-47e0-b8af-2b9a9665deae",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=e0acf28f-9b3c-45f1-9a14-3d6b2550322b",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13431,7 +13477,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=b1c1ae62-dc34-4171-ae8c-bbc67b81e36b",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=17eb30b9-628c-4ebf-9abb-2f91b8c47962",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13440,7 +13486,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=f7bf749e-92d2-4ef3-b8d3-12a28dc34535",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=9a446ce9-e0de-4a24-a872-21b9609a7e4b",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14451,6 +14497,7 @@
       "http": 200,
       "final_url": "https://www.pariopportunita.gov.it/it/numeri-utili/1522-numero-antiviolenza-e-antistalking/",
       "pages": [
+        "donne-che-fanno-rete.html",
         "donne-che-fanno-rete.html",
         "donne-che-fanno-rete.html"
       ]
@@ -15860,7 +15907,8 @@
       "http": 200,
       "final_url": "https://www.samsung.com/it/support/mobile-devices/how-to-find-and-manage-files-on-your-samsung-galaxy-device/",
       "pages": [
-        "digitale-documenti-telefono-pdf-allegati.html"
+        "digitale-documenti-telefono-pdf-allegati.html",
+        "digitale-quotidiano.html"
       ]
     },
     {
@@ -16129,9 +16177,8 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
@@ -16614,6 +16661,15 @@
         "viaggi-piccole-partenze.html",
         "viaggi-treno-coincidenze-assistenza.html",
         "vivere-soli-dopo-60-anni.html"
+      ]
+    },
+    {
+      "url": "https://www1.agenziaentrate.gov.it/servizi/codici/ricerca/SezioneEntiLocali.php?CT=3918",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www1.agenziaentrate.gov.it/servizi/codici/ricerca/SezioneEntiLocali.php?CT=3918",
+      "pages": [
+        "fisco-semplice.html"
       ]
     },
     {
