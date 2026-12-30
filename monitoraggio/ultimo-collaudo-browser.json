@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-30T07:44:57.982Z",
+  "checked_at_utc": "2026-12-30T09:06:24.370Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -79,7 +79,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 241,
+        "count": 242,
         "failures": []
       }
     },
@@ -220,7 +220,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 241,
+        "checked": 242,
         "violations": []
       }
     },
@@ -240,7 +240,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 241,
+        "checked": 242,
         "failed": [],
         "errors": []
       }
@@ -279,10 +279,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "226 pagine salvate per la lettura offline · controllo online 30 dic, 07:46.",
+        "status": "226 pagine salvate per la lettura offline · controllo online 30 dic, 09:07.",
         "stored": {
           "guides": 226,
-          "updated": "2026-12-30T07:46:53.339Z",
+          "updated": "2026-12-30T09:07:41.521Z",
           "bytes": 4153912,
           "includesNew09": true
         }
@@ -2163,6 +2163,13 @@
     },
     {
       "page": "cuba-enrico.html",
+      "violations": [],
+      "passes": 11,
+      "incomplete": 0,
+      "incompleteDetails": []
+    },
+    {
+      "page": "cuba-nostro-di-chi.html",
       "violations": [],
       "passes": 11,
       "incomplete": 0,
@@ -14869,6 +14876,10 @@
     },
     {
       "page": "cuba-enrico.html",
+      "checks": []
+    },
+    {
+      "page": "cuba-nostro-di-chi.html",
       "checks": []
     },
     {
@@ -35883,6 +35894,10 @@
     },
     {
       "page": "cuba-enrico.html",
+      "nodes": []
+    },
+    {
+      "page": "cuba-nostro-di-chi.html",
       "nodes": []
     },
     {
