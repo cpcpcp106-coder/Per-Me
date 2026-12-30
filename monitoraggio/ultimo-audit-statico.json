@@ -1,5 +1,5 @@
 {
-  "date_utc": "2026-12-30T09:06:00+00:00",
+  "date_utc": "2026-12-30T09:48:33+00:00",
   "method": "HTMLParser su sorgente main + risoluzione locale; verifica solamente statica",
   "scope": {
     "html_total": 252,
@@ -8,9 +8,9 @@
     "guide_pages": 34
   },
   "links": {
-    "local_occurrences": 9146,
-    "external_occurrences": 4522,
-    "external_unique": 1536,
+    "local_occurrences": 9169,
+    "external_occurrences": 4540,
+    "external_unique": 1541,
     "actions": 39,
     "broken_local": [],
     "broken_anchors": []
@@ -308,6 +308,7 @@
       "contributi-colf-badanti-pagamenti-2026.html",
       "contributi-inps-estratto-conto-pensione-vicina.html",
       "controllare-cedolino-cassa-integrazione-solidarieta.html",
+      "cuba-enrico.html",
       "cuba-nostro-di-chi.html",
       "cultura-biblioteca-prestito-gruppi.html",
       "cultura-museo-gratis-accessibilita.html",
@@ -515,9 +516,7 @@
       "viaggi-treno-coincidenze-assistenza.html",
       "vivere-soli-dopo-60-anni.html"
     ],
-    "missing_from_sitemap": [
-      "cuba-enrico.html"
-    ],
+    "missing_from_sitemap": [],
     "sitemap_not_indexable": []
   },
   "pwa_static": {
@@ -1213,30 +1212,30 @@
       "file": "cuba-enrico.html",
       "title": "Cuba, prima o poi | Enrico",
       "h1": 1,
-      "images": 0,
+      "images": 2,
       "images_without_alt": 0,
-      "links_local": 3,
-      "links_external": 0,
+      "links_local": 15,
+      "links_external": 12,
       "missing_local": 0,
       "noindex": false,
-      "canonical": false,
+      "canonical": true,
       "description": true,
-      "skip_link": false,
+      "skip_link": true,
       "candidate_numeric_legal_mentions": 0
     },
     {
       "file": "cuba-nostro-di-chi.html",
       "title": "Cuba. «Nostro» di chi? | Per Me",
       "h1": 1,
-      "images": 0,
+      "images": 2,
       "images_without_alt": 0,
-      "links_local": 5,
-      "links_external": 3,
+      "links_local": 16,
+      "links_external": 9,
       "missing_local": 0,
       "noindex": false,
       "canonical": true,
       "description": true,
-      "skip_link": false,
+      "skip_link": true,
       "candidate_numeric_legal_mentions": 0
     },
     {
