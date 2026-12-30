@@ -13,6 +13,12 @@
   const perPagina = 6;
   const paroleComuni = new Set('al alla alle che come con da dal dalla dei del della delle dello di ho il in la le nel non per posso si su sul un una'.split(' '));
   const collegamentiDiretti = [
+    {"href":"app/menu-mediterraneo.html","titolo":"Menù mediterraneo e lista della spesa","categoria":"Menù e spesa","parole":"menu settimanale lista della spesa","priorita":["menu settimanale"]},
+    {"href":"strumenti/orientamento-benefici.html","titolo":"Quali aiuti posso verificare?","categoria":"Agevolazioni e diritti","parole":"orientamento benefici bonus agevolazioni","priorita":["orientamento benefici"]},
+    {"href":"strumenti/costo-pasto-mediterraneo.html","titolo":"Costo di un pasto mediterraneo","categoria":"Menù e spesa","parole":"costo pasto mediterraneo prezzo porzione ricetta","priorita":["costo pasto mediterraneo"]},
+    {"href":"strumenti/costo-spesa-settimanale.html","titolo":"Quanto costa la spesa della settimana?","categoria":"Menù e spesa","parole":"costo spesa settimanale calcolatore","priorita":["costo spesa settimanale"]},
+    {"href":"da-dove-cominciare.html","titolo":"Da dove cominciare? Trova le guide per argomento","categoria":"Strumenti e assistenza","parole":"indice delle guide mappa sito percorsi","priorita":["da dove cominciare"]},
+    {"href":"donne-che-fanno-rete.html","titolo":"Donne che fanno rete e Reddito di libertà","categoria":"Agevolazioni e diritti","parole":"reddito di libertà donne rete autonomia economica","priorita":["reddito di libertà"]},
     {"href":"nonni-per-la-prima-volta.html","titolo":"È nato mio nipote! Nonni per la prima volta","categoria":"Relazioni, cultura e tempo libero","parole":"nonna nonno neononni neononna neononno neo nonni nipoti nipotino nipotina nascita neonato neogenitori prima visita","priorita":["nonni","nonno","nonna","neononni","neo nonni","nipote"]},
     {"href":"aiutami-ad-aiutarti.html","titolo":"Aiutami ad aiutarti — chiedere una mano","categoria":"Per Me — strumenti quotidiani","parole":"aiuto persona fiducia aiutare familiare figlio figlia condividere scheda solidarietà whatsapp accompagnamento digitale","priorita":["aiutami ad aiutarti","chiedere una mano","chiedi una mano","aiutare qualcuno"]},
     {"href":"un-passo-alla-volta.html","titolo":"Un passo alla volta — il mio percorso personale","categoria":"Per Me — strumenti quotidiani","parole":"piano personale percorso azioni passi accompagnamento checklist difficoltà problemi","priorita":["un passo alla volta","percorso personale","piano personale","prossimo passo"]},
