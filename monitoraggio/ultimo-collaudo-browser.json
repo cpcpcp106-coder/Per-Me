@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-29T08:29:01.843Z",
+  "checked_at_utc": "2026-12-30T07:44:57.982Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -279,10 +279,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "226 pagine salvate per la lettura offline · controllo online 29 dic, 08:30.",
+        "status": "226 pagine salvate per la lettura offline · controllo online 30 dic, 07:46.",
         "stored": {
           "guides": 226,
-          "updated": "2026-12-29T08:30:54.139Z",
+          "updated": "2026-12-30T07:46:53.339Z",
           "bytes": 4153912,
           "includesNew09": true
         }
@@ -595,6 +595,11 @@
             "src": "assets/logo-per-me.png",
             "loaded": true,
             "alt": ""
+          },
+          {
+            "src": "assets/reddito-di-liberta-30-dicembre.jpg",
+            "loaded": true,
+            "alt": "Una donna dai capelli grigi parla con un’altra donna seduta accanto a lei a un tavolo."
           },
           {
             "src": "assets/donne-che-fanno-rete.jpg",
