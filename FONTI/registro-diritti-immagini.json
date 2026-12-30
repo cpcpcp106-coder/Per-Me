@@ -1,6 +1,6 @@
 {
   "scope": "Per Me",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "rule": "Per Me usa immagini create o elaborate con ChatGPT per il progetto (origini dichiarate dall'autore) e fotografie stock Pexels/Unsplash con licenza gratuita. Nessun abbonamento o acquisto immagini. Le nuove immagini devono avere fonte documentata prima della pubblicazione.",
   "stock": [
     {
@@ -677,6 +677,18 @@
       "notes": "Fotografia illustrativa; uso editoriale gratuito, senza implicare approvazione o condizioni personali dei soggetti ritratti.",
       "last_rechecked_on": "2026-12-24",
       "last_recheck_method": "Scheda primaria Pexels, autore e licenza letti; collegamento di download verificato, restituisce image/jpeg."
+    },
+    {
+      "provider": "Pexels",
+      "photo_id": "17377237",
+      "src_path": "https://images.pexels.com/photos/17377237/pexels-photo-17377237/free-photo-of-walls-of-buildings-in-havana.jpeg",
+      "source": "https://www.pexels.com/photo/walls-of-buildings-in-havana-17377237/",
+      "author": "AXP Photography",
+      "license": "https://www.pexels.com/license/",
+      "used_in": "cuba-enrico.html",
+      "verification": "LICENZA_PIATTAFORMA_VERIFICATA",
+      "verified_on": "2026-12-30",
+      "notes": "Fotografia d’archivio del 2023, non documenta l’attacco del dicembre 2026 né implica approvazione dell’opinione. Pagina originale e licenza Pexels lette; caricamento del file sul sito da verificare in CI."
     }
   ],
   "local": [
