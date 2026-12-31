@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-31T07:44:31.717279+00:00",
+  "date_utc": "2026-12-31T08:13:58.263522+00:00",
   "scope": {
-    "pages": 253,
-    "unique_external_urls": 1557,
-    "occurrences": 4573
+    "pages": 254,
+    "unique_external_urls": 1564,
+    "occurrences": 4581
   },
   "counts": {
-    "raggiungibile": 1276,
+    "raggiungibile": 1289,
     "bloccato_o_riservato": 205,
-    "non_verificato_trasporto": 69,
-    "errore_http": 7
+    "non_verificato_trasporto": 66,
+    "errore_http": 4
   },
   "results": [
     {
@@ -105,8 +105,9 @@
     },
     {
       "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -146,6 +147,15 @@
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
         "dieta-mediterranea-scientifica.html"
+      ]
+    },
+    {
+      "url": "https://alimentinutrizione.it/tabelle-nutrizionali/000800",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://alimentinutrizione.it/tabelle-nutrizionali/000800",
+      "pages": [
+        "ricetta-spaghetti-aglio-olio-peperoncino.html"
       ]
     },
     {
@@ -663,6 +673,15 @@
       ]
     },
     {
+      "url": "https://commons.wikimedia.org/wiki/File:Spaghetti_Aglio_Olio_Peperoncino.jpg",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://commons.wikimedia.org/wiki/File:Spaghetti_Aglio_Olio_Peperoncino.jpg",
+      "pages": [
+        "ricetta-spaghetti-aglio-olio-peperoncino.html"
+      ]
+    },
+    {
       "url": "https://conciliaweb.agcom.it/conciliaweb/cliente/index.htm?lang=it",
       "status": "raggiungibile",
       "http": 200,
@@ -717,6 +736,15 @@
       ]
     },
     {
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "pages": [
+        "ricetta-spaghetti-aglio-olio-peperoncino.html"
+      ]
+    },
+    {
       "url": "https://cucinaregionaleitaliana.it/portfolio-items/ribollita/",
       "status": "raggiungibile",
       "http": 200,
@@ -745,8 +773,9 @@
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/domenicalmuseo",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -3326,7 +3355,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=8566a06d-e741-4e96-a417-00b99358395c",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=f2eefee2-cb19-485c-bbfb-a0f83b6f77e8",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3335,7 +3364,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=42b426ad-7871-4ec5-8bc5-964b710c46f5",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=ab947c3d-87b7-4bf0-b5e3-2dc5e95b0e95",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3389,7 +3418,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1777501372:1798702971806534",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1025669390:1798704719733651",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3571,8 +3600,9 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/treatment/cortisone-shot-steroid-injection/",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.orthoinfo.org/treatment/nonsurgical-treatments/cortisone-shot-steroid-injection/",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -3900,12 +3930,30 @@
       ]
     },
     {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11238815/",
+      "status": "raggiungibile",
+      "http": 203,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/11238815/",
+      "pages": [
+        "ricetta-spaghetti-aglio-olio-peperoncino.html"
+      ]
+    },
+    {
       "url": "https://pubmed.ncbi.nlm.nih.gov/16843159/",
       "status": "raggiungibile",
       "http": 203,
       "final_url": "https://pubmed.ncbi.nlm.nih.gov/16843159/",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31856971/",
+      "status": "raggiungibile",
+      "http": 203,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/31856971/",
+      "pages": [
+        "ricetta-spaghetti-aglio-olio-peperoncino.html"
       ]
     },
     {
@@ -4979,6 +5027,15 @@
       "http": 401,
       "pages": [
         "agevolazioni-guida-01-isee-corrente.html"
+      ]
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Spaghetti_Aglio_Olio_Peperoncino.jpg",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Spaghetti_Aglio_Olio_Peperoncino.jpg",
+      "pages": [
+        "ricetta-spaghetti-aglio-olio-peperoncino.html"
       ]
     },
     {
@@ -8234,7 +8291,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=79d8115f-ee59-44dc-aeef-d79bc6467e9f&ssb=98346293824&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=a6e2b3df-ch6v-47ed-b4ed-32f85da9ba3f&ssk=botmanager_support@radware.com&ssm=27987383247792611103965325662368&ssn=59d6816ff6bf4045c1e01b514cfe3eb8ee76e2bd5781-e2f9-47b0-a7b4bd&sso=31578735-d91290ee0f29bea4ede9c282d7ebf24f6fd6797dba462853&ssp=31818570081798763930179876338318727&ssq=46019800303948870773603039604214868866414&ssr=NDAuNzYuMTE3LjIyNQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBlMmJkNTc4MS1lMmY5LTQ3YjAtYTczNS1kOTEyOTBlZTBmMjkxLTE3OTg3MDMwMzk5MzEwLTAwNmZlZjgyMzA1OWYzNzYwM2ExMCIsInV6bXgiOiI3ZmMwMDAwMjU0MjFlMS00ZGMyLTRjZmEtYTgwMi1jOTc5YjBiMzU5ZTExLTE3OTg3MDMwMzk5MzEwLTAxNGRkMGE0NmQ4NDNiNDFjZTMxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=e796fc67-61cf-45e1-901b-fdddd6aee98e&ssb=27505234514&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=90ac7cee-ch6v-4dbb-9be2-5ed40e0e5610&ssk=botmanager_support@radware.com&ssm=33079856424106931104854131776062&ssn=782f3dc79510a4dec86c3bbcec254635a351e6b3f566-0ca1-402f-991917&sso=d5b6ebeb-0bd4978a574c7220895403026d0eec70b9ac5f65daecddd5&ssp=93904605361798740059179873086587060&ssq=22555220480467772743004804153182714997588&ssr=MjAuMTY5LjY4LjI0Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsInV6bXgiOiI3ZmMwMDAyODU2NWI5ZS1kMmU5LTRlYzktYTgyYy00Y2M0YTgyNTY3YzQxLTE3OTg3MDQ4MDQ3ODUwLTAxNGM5MTkxNjcwYjMyNzA1YWUxMCIsIl9fdXptZiI6IjdmOTAwMGU2YjNmNTY2LTBjYTEtNDAyZi05YmViLTBiZDQ5NzhhNTc0YzEtMTc5ODcwNDgwNDc4NTAtMDA2OGU1ZTdiZjFiYTQ4ZjBhZTEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8872,7 +8929,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=1324fd5f-f3d0-431b-9fe4-0dea82238007&ssb=65744282131&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=d892f624-dcxq-4004-b709-d22a10e4b0be&ssk=botmanager_support@radware.com&ssm=85812236051626223100908869786106&ssn=63ea1f1b6091d4acb521dee6852c54ea6e2da813daa3-7b37-4f7b-b309ec&sso=7d5cd866-9bc9e1eb0014c120cac9c45ef4df8d033bd67df30a26860b&ssp=97107149091798749870179875599811487&ssq=72289220299962687151802999995684107143528&ssr=NDAuNzYuMTE3LjIyNQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGE4MTNkYWEzLTdiMzctNGY3Yi1iODY2LTliYzllMWViMDAxNDEtMTc5ODcwMjk5OTk0MTAtMDA1Y2I3ZWQ0YTE4MzAwYmFjOTEwIiwidXpteCI6IjdmYzAwMDNhNDkxNzlhLTdmNjEtNDY5YS05MjAxLTk5YWM1NjJiMjIzZjEtMTc5ODcwMjk5OTk0MTAtMDE0M2I1MTA0MzVhNTRmMGUxYzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=3ec24965-c0d0-4968-a5ab-eb001e965f7c&ssb=02116206785&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=403d4a09-dcxq-4f2d-a49e-de6e8b4a9fb7&ssk=botmanager_support@radware.com&ssm=23298095102650562109237579007984&ssn=6050923f98e404b65e786f67c1959672d4a193883a55-5912-4499-b1b793&sso=7920e678-5b7c4caeb2125b693701b49315fea143b1f2c14f8fc3cf01&ssp=38088675011798769198179872460467588&ssq=15755420475761948550504757987275392828736&ssr=MjAuMTY5LjY4LjI0Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDA5MGM1MmUyOS1mYWM4LTRlNTgtOTU5ZS0wMzQ3ZWQyZDJlODMxLTE3OTg3MDQ3NTc5ODgwLTAxNGJjODNiYzhjNjE0N2Q0ZWYxMCIsIl9fdXptZiI6IjdmOTAwMDkzODgzYTU1LTU5MTItNDQ5OS1iNjc4LTViN2M0Y2FlYjIxMjEtMTc5ODcwNDc1Nzk4ODAtMDA1YzNiMmNjYzRlYmQ1NmU5YTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8899,7 +8956,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=653908d3-306f-4cb9-8e4c-4ff24ecfd2a8&ssb=99540284614&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=4a211d04-dcxq-4bc2-beee-c965c6e39c09&ssk=botmanager_support@radware.com&ssm=79672792681634270109572227620412&ssn=1803cd92f361401ae00e95057e10d250b1faffac6858-e6ee-421b-afdd7b&sso=41ef7248-ce2033a81b3808835253650b95dbbcbc60e524a00267f395&ssp=90755495041798783123179874360658833&ssq=48978600300306992787403003008598375944675&ssr=NDAuNzYuMTE3LjIyNQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGZmYWM2ODU4LWU2ZWUtNDIxYi1hMjQ4LWNlMjAzM2E4MWIzODEtMTc5ODcwMzAwMzE1NDAtMDA1NzFiNDcwNGExNGJhZTU3ZDEwIiwidXpteCI6IjdmYzAwMDUxYjAxYTZiLTMzNmEtNDlhOC1iOTVmLTM1MjI0NDlhODc1YjEtMTc5ODcwMzAwMzE1NDAtMDE0ZjRiNTMzM2NmNDZkOWNmNTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=8cf87fb3-b7bd-4aa8-97ee-52f22c7bc856&ssb=95464240536&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=30a01dbb-dcxq-42df-99b0-865be6a6f85c&ssk=botmanager_support@radware.com&ssm=13357087028346896105624766805006&ssn=ced742ba31cb91aa9ab1564ab6782fc4c09777abc1bc-244e-44ca-a89cdb&sso=8eb9c510-34997667cec1213a195948e06f1c0233484da9cdd89c15e5&ssp=24653258211798766903179879756996805&ssq=66779730476028323900004760918275401540530&ssr=MjAuMTY5LjY4LjI0Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMDlhMzEwYmEtOTdkMS00NGIzLThiODctNzRmNDY3ZWVlYzg5MS0xNzk4NzA0NzYwNzEyMC0wMTQzODRkYzFjOGE4NzUyNDEyMTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDc3YWJjMWJjLTI0NGUtNDRjYS1hNTEwLTM0OTk3NjY3Y2VjMTEtMTc5ODcwNDc2MDcxMjAtMDA1YjgyNzVhZWI3Y2M2OWE4NTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9402,6 +9459,7 @@
         "ricetta-riso-integrale-pollo-radicchio-noci.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html",
+        "ricetta-spaghetti-aglio-olio-peperoncino.html",
         "ricetta-zuppa-lenticchie-patate-carote.html",
         "ricetta-zuppa-lenticchie-patate-carote.html",
         "ricetta-zuppa-orzo-lenticchie-porro-carota.html",
@@ -12577,8 +12635,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -13473,9 +13532,8 @@
     },
     {
       "url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -13503,7 +13561,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=75fc0f64-8b82-4cb8-869a-e53781ae3bf5",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=0b78cae9-8b99-41af-a4c5-8bee0c146403",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13512,7 +13570,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=bd042f7c-dc5f-4e66-9fef-2a96ad13378c",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=6141bfa0-b4a1-4e33-90a6-a6188047d099",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13521,7 +13579,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=be375d23-c662-4f1d-82a5-63c109a2e7dd",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=1ae6c84b-2031-48a3-95f2-cd9f1afbec5c",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14572,6 +14630,15 @@
       "final_url": "https://www.parlamento.it/parlam/leggi/deleghe/03066dl.htm",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
+      ]
+    },
+    {
+      "url": "https://www.patpuglia.it/it/12/Spaghetti_aglio_e_olio/12_392_M",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.patpuglia.it/it/12/Spaghetti_aglio_e_olio/12_392_M",
+      "pages": [
+        "ricetta-spaghetti-aglio-olio-peperoncino.html"
       ]
     },
     {
@@ -16080,8 +16147,9 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
-      "status": "errore_http",
-      "http": 500,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html"
@@ -16089,16 +16157,18 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
-      "status": "errore_http",
-      "http": 500,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
     },
     {
       "url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
-      "status": "errore_http",
-      "http": 500,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html",
