@@ -1,16 +1,16 @@
 {
-  "date_utc": "2026-12-31T07:38:05+00:00",
+  "date_utc": "2026-12-31T08:07:38+00:00",
   "method": "HTMLParser su sorgente main + risoluzione locale; verifica solamente statica",
   "scope": {
-    "html_total": 253,
-    "editorial_pages": 249,
+    "html_total": 254,
+    "editorial_pages": 250,
     "technical_pages": 4,
     "guide_pages": 34
   },
   "links": {
-    "local_occurrences": 9543,
-    "external_occurrences": 4573,
-    "external_unique": 1557,
+    "local_occurrences": 9549,
+    "external_occurrences": 4581,
+    "external_unique": 1564,
     "actions": 41,
     "broken_local": [],
     "broken_anchors": []
@@ -196,6 +196,7 @@
       "ricetta-pasta-integrale-ceci-cavolfiore.html",
       "ricetta-ribollita-toscana.html",
       "ricetta-riso-integrale-pollo-radicchio-noci.html",
+      "ricetta-spaghetti-aglio-olio-peperoncino.html",
       "ricetta-zuppa-lenticchie-patate-carote.html",
       "ricetta-zuppa-orzo-lenticchie-porro-carota.html",
       "riesame-ricorso-inps-termini.html",
@@ -518,7 +519,9 @@
       "viaggi-treno-coincidenze-assistenza.html",
       "vivere-soli-dopo-60-anni.html"
     ],
-    "missing_from_sitemap": [],
+    "missing_from_sitemap": [
+      "ricetta-spaghetti-aglio-olio-peperoncino.html"
+    ],
     "sitemap_not_indexable": []
   },
   "pwa_static": {
@@ -3308,6 +3311,21 @@
       "canonical": true,
       "description": true,
       "skip_link": true,
+      "candidate_numeric_legal_mentions": 0
+    },
+    {
+      "file": "ricetta-spaghetti-aglio-olio-peperoncino.html",
+      "title": "Spaghetti aglio, olio e peperoncino per una persona | Per Me",
+      "h1": 1,
+      "images": 1,
+      "images_without_alt": 0,
+      "links_local": 6,
+      "links_external": 8,
+      "missing_local": 0,
+      "noindex": false,
+      "canonical": true,
+      "description": true,
+      "skip_link": false,
       "candidate_numeric_legal_mentions": 0
     },
     {
