@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-31T09:02:40.063189+00:00",
+  "date_utc": "2026-12-31T09:49:14.987773+00:00",
   "scope": {
     "pages": 254,
-    "unique_external_urls": 1566,
-    "occurrences": 4588
+    "unique_external_urls": 1567,
+    "occurrences": 4589
   },
   "counts": {
-    "raggiungibile": 1289,
-    "bloccato_o_riservato": 205,
-    "non_verificato_trasporto": 68,
+    "raggiungibile": 1284,
+    "bloccato_o_riservato": 208,
+    "non_verificato_trasporto": 71,
     "errore_http": 4
   },
   "results": [
@@ -2015,6 +2015,14 @@
       ]
     },
     {
+      "url": "https://filodiretto.regione.fvg.it/filodiretto2011/filodiretto/urp.aspx",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
+        "sconto-carburanti-fvg.html"
+      ]
+    },
+    {
       "url": "https://food.ec.europa.eu/food-safety/labelling-and-nutrition/food-information-consumers-legislation/nutrition-labelling_en",
       "status": "raggiungibile",
       "http": 200,
@@ -3202,8 +3210,9 @@
     },
     {
       "url": "https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2025.2022",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2025.2022",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3364,7 +3373,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=81021563-45e8-4253-8d46-c3d4ca70a300",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=e0c8ec5f-fa66-4e13-a96f-408921460491",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3373,7 +3382,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=b5753ca7-acc1-438c-be15-c916bcbfdbc1",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=a88dc8d5-6cfe-4518-a4c9-13acd6f40662",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3427,7 +3436,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1777501372:1798707659807531",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1593639778:1798710446086083",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -4197,8 +4206,9 @@
     },
     {
       "url": "https://revista.methaodos.org/index.php/methaodos/es/article/view/955",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://revista.methaodos.org/index.php/methaodos/es/article/view/955",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -7638,18 +7648,16 @@
     },
     {
       "url": "https://www.bibliotechecivichepadova.it/it/eventi-e-mostre/reading-letterari-gruppi-lettura",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.bibliotechecivichepadova.it/it/eventi-e-mostre/reading-letterari-gruppi-lettura",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "cultura-biblioteca-prestito-gruppi.html"
       ]
     },
     {
       "url": "https://www.bibliotechecivichepadova.it/it/servizi/iscriviti-mlol",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.bibliotechecivichepadova.it/it/servizi/iscriviti-mlol",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "cultura-biblioteca-prestito-gruppi.html"
       ]
@@ -7921,18 +7929,16 @@
     },
     {
       "url": "https://www.celiachia.it/dieta-senza-glutine/gestire-dieta-senza-glutine/i-cereali-vietati/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.celiachia.it/dieta-senza-glutine/gestire-dieta-senza-glutine/i-cereali-vietati/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "farine-quale-scegliere.html"
       ]
     },
     {
       "url": "https://www.celiachia.it/faq/sono-celiaco-posso-consumare-avena/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.celiachia.it/faq/sono-celiaco-posso-consumare-avena/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "farine-quale-scegliere.html"
       ]
@@ -8291,7 +8297,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=85b01563-8404-40ab-9711-3f69b089fdb3&ssb=49129209872&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=1b7f79d6-ch6v-453d-b99d-3073f2559022&ssk=botmanager_support@radware.com&ssm=47812906874035224105264855129991&ssn=2633562803fb362d57f8789a342d58ae06d3d32b8671-e826-4d0b-b51fd8&sso=31202d66-b5a2214291cf3006e7df30e5e1f9c1952f6818e0dc922e98&ssp=63319497191798782771179873241734536&ssq=68273700772770377228307727663120121065917&ssr=MTI4LjI0LjM0LjE3MA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBkMzJiODY3MS1lODI2LTRkMGItYmQ2Ni1iNWEyMjE0MjkxY2YxLTE3OTg3MDc3Mjc5NjQwLTAwNjZmM2MzODdkNjlmM2M5MWMxMCIsInV6bXgiOiI3ZmMwMDAyM2RlMjk0Ni0xNDQ3LTRlNGYtYTIxNy03YzAzOTIyNjk5NGExLTE3OTg3MDc3Mjc5NjQwLTAxNGM5ZmE3OTc0NzQ5NjI4NzIxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=61f8a4c2-cce1-439a-bbf4-396081e7e6fe&ssb=87952299190&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=f9ce4fe9-ch6v-4c79-964f-1b1ee34f7657&ssk=botmanager_support@radware.com&ssm=71813079276677417100412035342571&ssn=eefab373993b03154d2a6644648142dc915a6baec191-95c1-4d8e-a97521&sso=262ea917-6e694e0993f40b18c29c09a23a603c36d0c5287e35ee371a&ssp=34703849191798729949179874899745214&ssq=21951131052135599829510521380063491447294&ssr=MTcyLjE2OS4yMzguMTUx&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDZiYWVjMTkxLTk1YzEtNGQ4ZS1hOTE3LTZlNjk0ZTA5OTNmNDEtMTc5ODcxMDUyMTY2NDAtMDA2YzUyMjU1OWNlZTBkZDQ2NTEwIiwidXpteCI6IjdmYzAwMGRhNTNjMTliLTc1NjgtNDY5Ni04NmY1LWMzMzdlNjkzZDNlZjEtMTc5ODcxMDUyMTY2NDAtMDE0MjFjYjFhNDU1ODBmNjU0ZjEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8929,7 +8935,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=74727291-81c8-4e14-aad8-99fd87c94683&ssb=57413260499&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=cab45ef1-dcxq-4829-9a6b-350aef4d3210&ssk=botmanager_support@radware.com&ssm=26999559881666121104309980105935&ssn=4b6d0b2c179481c47e377d0d5001929f914d55f30fb3-71f3-458b-9603b3&sso=847f28b0-7c37ceeb83be6b88cc515b39fd03f7f2ff473f3194e9695d&ssp=09968374251798797491179878267526523&ssq=63996050769041320884107690897206693566598&ssr=MTI4LjI0LjM0LjE3MA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1NWYzMGZiMy03MWYzLTQ1OGItOThiMC03YzM3Y2VlYjgzYmUxLTE3OTg3MDc2OTA3MjgwLTAwNTZhZDEyYmY1MzdiNTU3NTUxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGFjOWQxNzgyLTkyYjUtNDUzOC1hY2ZlLTUzOTIzYjVkZjc3YzEtMTc5ODcwNzY5MDcyODAtMDE0MzY0MzNkODhkZmRlM2RlZjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=519d396c-b148-4fb5-8508-aa3f94509da7&ssb=62694299598&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=3ff4a6e1-dcxq-4967-b1af-860561ad9fe8&ssk=botmanager_support@radware.com&ssm=39987684068977300109510340935080&ssn=83dc5c1d9c2da3b0e0f312f021ed6c2cc8b91b74c6c4-96cd-4695-87b1fd&sso=64cb39ef-21e6e51b1a5d517b8dcff90b9419c7616461d9f14139218c&ssp=98409520651798782058179873607612823&ssq=12709011047925183149310479066560923076604&ssr=MTcyLjE2OS4yMzguMTUx&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYjg5MzFiYjUtNWVhMS00NWExLTkzODEtZjg3ZTg2MzI2YTg1MS0xNzk4NzEwNDc5NTgyMC0wMTQwODAwMWJlNDc5NGEzMjRlMTAiLCJfX3V6bWYiOiI3ZjkwMDAxYjc0YzZjNC05NmNkLTQ2OTUtODllZi0yMWU2ZTUxYjFhNWQxLTE3OTg3MTA0Nzk1ODIwLTAwNTEwNjliMDgwYjZkMjcxNTAxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8956,7 +8962,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=e1536694-ecec-4237-933f-75458edd4765&ssb=55891219556&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=14026f4d-dcxq-461f-af77-5679f271ffd6&ssk=botmanager_support@radware.com&ssm=06136284585835053101944319111639&ssn=1abc9e7dcaf52630630bd980f48261f207fd3fb08303-e3c9-49f0-b892e3&sso=ba19fdcc-e4197691336eae9ac61eacc5adc7270955128853e8a6faf5&ssp=48637140051798789772179878674149321&ssq=65280070769283530967607692063024957764256&ssr=MTI4LjI0LjM0LjE3MA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzZmIwODMwMy1lM2M5LTQ5ZjAtYmRjYy1lNDE5NzY5MTMzNmUxLTE3OTg3MDc2OTI5MzkwLTAwNTQxNTM3NjM3ZWNkNjVlNDYxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDIxN2RhODYwLWU2MGMtNDAyNS05NmY5LTRlMjI1NDQ0NTMzODEtMTc5ODcwNzY5MjkzOTAtMDE0NDJkYWQ0NTZiMGUzNTFlYjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=d6bf7791-5433-445b-b832-a4fedde28b73&ssb=43849224022&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=2b5a52a3-dcxq-4bfe-ae5a-9808700a2996&ssk=botmanager_support@radware.com&ssm=37684804666409309108784943493117&ssn=32aaaf94a99595101e44b0c350fa847b42e936f8c302-84fe-4b07-8b2671&sso=2b18808f-6ba8dc9182735d39d7fe5265fb869af689c95f60a6d41460&ssp=27599413931798782138179879737117124&ssq=67345791048228653082810482634575241256727&ssr=MTcyLjE2OS4yMzguMTUx&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYTM4NGZmMjEtMDdhZi00MDg4LWI3MDQtMzYwYTAxZTc2NDViMS0xNzk4NzEwNDgyMjQ1MC0wMTRmM2E4OThlZmY4N2Y4ZjliMTAiLCJfX3V6bWYiOiI3ZjkwMDAzNmY4YzMwMi04NGZlLTRiMDctODA4Zi02YmE4ZGM5MTgyNzMxLTE3OTg3MTA0ODIyNDUwLTAwNTQyZDM4ZDIyMzNlYmIxZTgxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -13524,18 +13530,16 @@
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "farine-quale-scegliere.html"
       ]
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -13581,7 +13585,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=9892d81a-95ae-425d-9365-3a426b602b50",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=50c0e5ad-f97a-4f46-9563-e89807871768",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13590,7 +13594,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=cc21086a-2c26-4132-874b-3eb5ec47a166",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=2bf8754f-4a5a-4e7a-88d4-c4d4902e1bda",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13599,7 +13603,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=22749239-e021-4be3-88ce-ee262f492fe5",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=c8cd9ad3-7c0b-447e-b144-add98efebc42",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -16298,9 +16302,8 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
