@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-30T23:45:16.046871+00:00",
+  "date_utc": "2026-12-31T07:44:31.717279+00:00",
   "scope": {
     "pages": 253,
     "unique_external_urls": 1557,
     "occurrences": 4573
   },
   "counts": {
-    "raggiungibile": 1277,
-    "bloccato_o_riservato": 203,
-    "non_verificato_trasporto": 73,
-    "errore_http": 4
+    "raggiungibile": 1276,
+    "bloccato_o_riservato": 205,
+    "non_verificato_trasporto": 69,
+    "errore_http": 7
   },
   "results": [
     {
@@ -727,16 +727,18 @@
     },
     {
       "url": "https://cultura.gov.it/agevolazioni/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/agevolazioni/",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
     },
     {
       "url": "https://cultura.gov.it/comunicato/26541",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/comunicato/26541",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
@@ -744,7 +746,7 @@
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
       "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "error": "The read operation timed out",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -3324,7 +3326,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=d3489147-e673-4200-aac0-8beef9afa733",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=8566a06d-e741-4e96-a417-00b99358395c",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3333,7 +3335,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=e3650e20-aef3-4cfe-a98f-36007e55551f",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=42b426ad-7871-4ec5-8bc5-964b710c46f5",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3357,8 +3359,9 @@
     },
     {
       "url": "https://musei.cultura.gov.it/faq",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://musei.cultura.gov.it/faq",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html"
@@ -3366,8 +3369,9 @@
     },
     {
       "url": "https://musei.cultura.gov.it/progetti/piano-strategico-per-leliminazione-delle-barriere-architettoniche",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://musei.cultura.gov.it/progetti/piano-strategico-per-leliminazione-delle-barriere-architettoniche",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
@@ -3385,7 +3389,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-2063242692:1798674189131977",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1777501372:1798702971806534",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3567,9 +3571,8 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/treatment/cortisone-shot-steroid-injection/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.orthoinfo.org/treatment/nonsurgical-treatments/cortisone-shot-steroid-injection/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -8231,7 +8234,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=4b022207-2679-46f2-b1ff-baa64e9a87dc&ssb=53611221025&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=6985d573-ch6v-4db4-99cd-d271bab03212&ssk=botmanager_support@radware.com&ssm=47417870282361390106477979375235&ssn=c6400c4bf6e246ab575d894559b38adf5674420e533a-616d-4d89-8e616e&sso=363aeebb-52291d1363b3ed4646480eaf415600c767408199fb5925ef&ssp=89723608241798601545179869743943621&ssq=65744117427907141935674279100993443814596&ssr=MTcyLjE4Mi4yMDIuMTk1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYmUyNGQ1YTgtNWY0NC00Y2EyLWJhOTMtNzA5MWUwMWVkNTNkMS0xNzk4Njc0Mjc5MTgwMC0wMTQ1NzA5NmNlNmJiZGEwNTZlMTAiLCJfX3V6bWYiOiI3ZjkwMDA0MjBlNTMzYS02MTZkLTRkODktOGViYi01MjI5MWQxMzYzYjMxLTE3OTg2NzQyNzkxODAwLTAwNjk4MTZhYjQwNjE2MDExMTMxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=79d8115f-ee59-44dc-aeef-d79bc6467e9f&ssb=98346293824&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=a6e2b3df-ch6v-47ed-b4ed-32f85da9ba3f&ssk=botmanager_support@radware.com&ssm=27987383247792611103965325662368&ssn=59d6816ff6bf4045c1e01b514cfe3eb8ee76e2bd5781-e2f9-47b0-a7b4bd&sso=31578735-d91290ee0f29bea4ede9c282d7ebf24f6fd6797dba462853&ssp=31818570081798763930179876338318727&ssq=46019800303948870773603039604214868866414&ssr=NDAuNzYuMTE3LjIyNQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBlMmJkNTc4MS1lMmY5LTQ3YjAtYTczNS1kOTEyOTBlZTBmMjkxLTE3OTg3MDMwMzk5MzEwLTAwNmZlZjgyMzA1OWYzNzYwM2ExMCIsInV6bXgiOiI3ZmMwMDAwMjU0MjFlMS00ZGMyLTRjZmEtYTgwMi1jOTc5YjBiMzU5ZTExLTE3OTg3MDMwMzk5MzEwLTAxNGRkMGE0NmQ4NDNiNDFjZTMxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8869,7 +8872,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=fd00046a-2a8a-404e-b217-2f8c84384a13&ssb=27444223610&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=8ceafa64-dcxq-418b-8e38-8450fcc5f02e&ssk=botmanager_support@radware.com&ssm=86025128025676296103834443049726&ssn=295afaa0bb5d15d9605e27e50c39f4ac5b00bba4091e-88dd-4a0b-9e02f3&sso=de4a5b46-51c71468e0b7e417ee818312a7c7d3148f328a5e766a41a0&ssp=98844197441798655014179860490550363&ssq=47806887423261344441074232271216629249640&ssr=MTcyLjE4Mi4yMDIuMTk1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDA1YjUzYzQ0ZS05NWViLTQ2YmQtOTM3My1mMzEyNWMzZWY5MGQxLTE3OTg2NzQyMzIxMjYwLTAxNGIzODk5OTQ2NGFlZDk0ZGQxMCIsIl9fdXptZiI6IjdmOTAwMGJiYTQwOTFlLTg4ZGQtNGEwYi05YjQ2LTUxYzcxNDY4ZTBiNzEtMTc5ODY3NDIzMjEyNjAtMDA1OWVkNTdkZjI1OTA3MDdiMjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=1324fd5f-f3d0-431b-9fe4-0dea82238007&ssb=65744282131&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=d892f624-dcxq-4004-b709-d22a10e4b0be&ssk=botmanager_support@radware.com&ssm=85812236051626223100908869786106&ssn=63ea1f1b6091d4acb521dee6852c54ea6e2da813daa3-7b37-4f7b-b309ec&sso=7d5cd866-9bc9e1eb0014c120cac9c45ef4df8d033bd67df30a26860b&ssp=97107149091798749870179875599811487&ssq=72289220299962687151802999995684107143528&ssr=NDAuNzYuMTE3LjIyNQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGE4MTNkYWEzLTdiMzctNGY3Yi1iODY2LTliYzllMWViMDAxNDEtMTc5ODcwMjk5OTk0MTAtMDA1Y2I3ZWQ0YTE4MzAwYmFjOTEwIiwidXpteCI6IjdmYzAwMDNhNDkxNzlhLTdmNjEtNDY5YS05MjAxLTk5YWM1NjJiMjIzZjEtMTc5ODcwMjk5OTk0MTAtMDE0M2I1MTA0MzVhNTRmMGUxYzEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8896,7 +8899,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=6c44124f-a476-40d0-9c6c-5ac9b93056b1&ssb=52655243992&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=aadbbf2c-dcxq-4d71-af57-752ec86e7bda&ssk=botmanager_support@radware.com&ssm=22345812708066262109458667897925&ssn=1acb7e92c272d3655ab0eba590a84c0704c1b673367f-f617-4d67-870843&sso=5715e6e3-9a080776ea98dba57a0adaffc0a187d9352dfc77fa0715d0&ssp=02072824891798627768179869941307534&ssq=54271967423513418939374235198930127560206&ssr=MTcyLjE4Mi4yMDIuMTk1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDA0ODdhNzY2My02NTMwLTRiMGItOWU1Zi02M2FiMDkwNWI5NmUxLTE3OTg2NzQyMzUxMzIwLTAxNGMxMWM1MDM2ZDdiNWU5YWYxMCIsIl9fdXptZiI6IjdmOTAwMGI2NzMzNjdmLWY2MTctNGQ2Ny04NmUzLTlhMDgwNzc2ZWE5ODEtMTc5ODY3NDIzNTEzMjAtMDA1NDU1Y2I5M2NmMGZkMDExODEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=653908d3-306f-4cb9-8e4c-4ff24ecfd2a8&ssb=99540284614&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=4a211d04-dcxq-4bc2-beee-c965c6e39c09&ssk=botmanager_support@radware.com&ssm=79672792681634270109572227620412&ssn=1803cd92f361401ae00e95057e10d250b1faffac6858-e6ee-421b-afdd7b&sso=41ef7248-ce2033a81b3808835253650b95dbbcbc60e524a00267f395&ssp=90755495041798783123179874360658833&ssq=48978600300306992787403003008598375944675&ssr=NDAuNzYuMTE3LjIyNQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGZmYWM2ODU4LWU2ZWUtNDIxYi1hMjQ4LWNlMjAzM2E4MWIzODEtMTc5ODcwMzAwMzE1NDAtMDA1NzFiNDcwNGExNGJhZTU3ZDEwIiwidXpteCI6IjdmYzAwMDUxYjAxYTZiLTMzNmEtNDlhOC1iOTVmLTM1MjI0NDlhODc1YjEtMTc5ODcwMzAwMzE1NDAtMDE0ZjRiNTMzM2NmNDZkOWNmNTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -12574,9 +12577,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -13501,7 +13503,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=6f0c098c-f890-40b4-b7e3-c84cbae29983",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=75fc0f64-8b82-4cb8-869a-e53781ae3bf5",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13510,7 +13512,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=7dada109-b3d2-42f5-b981-687f49f995ba",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=bd042f7c-dc5f-4e66-9fef-2a96ad13378c",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13519,7 +13521,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=8af60f94-24bc-47b8-9098-c55a58207183",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=be375d23-c662-4f1d-82a5-63c109a2e7dd",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -15233,9 +15235,8 @@
     },
     {
       "url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-04-esenzioni-ticket-italia.html"
       ]
@@ -16079,9 +16080,8 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html"
@@ -16089,18 +16089,16 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
     },
     {
       "url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html",
@@ -16210,8 +16208,9 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
