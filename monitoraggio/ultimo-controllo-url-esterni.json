@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-31T08:13:58.263522+00:00",
+  "date_utc": "2026-12-31T08:20:26.922163+00:00",
   "scope": {
     "pages": 254,
     "unique_external_urls": 1564,
-    "occurrences": 4581
+    "occurrences": 4586
   },
   "counts": {
-    "raggiungibile": 1289,
-    "bloccato_o_riservato": 205,
-    "non_verificato_trasporto": 66,
-    "errore_http": 4
+    "raggiungibile": 1282,
+    "bloccato_o_riservato": 210,
+    "non_verificato_trasporto": 67,
+    "errore_http": 5
   },
   "results": [
     {
@@ -3073,6 +3073,7 @@
         "ricetta-pasta-integrale-ceci-cavolfiore.html",
         "ricetta-ribollita-toscana.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html",
+        "ricetta-spaghetti-aglio-olio-peperoncino.html",
         "ricetta-zuppa-lenticchie-patate-carote.html",
         "ricetta-zuppa-orzo-lenticchie-porro-carota.html",
         "riesame-ricorso-inps-termini.html",
@@ -3355,7 +3356,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=f2eefee2-cb19-485c-bbfb-a0f83b6f77e8",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=03e9c7fb-5058-4f5c-9a74-ed8de73084ed",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3364,7 +3365,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=ab947c3d-87b7-4bf0-b5e3-2dc5e95b0e95",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=5fd200ec-bbbc-46fd-8e8f-25071896f8fc",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3418,7 +3419,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1025669390:1798704719733651",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1695143397:1798705114861854",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -4224,9 +4225,8 @@
     },
     {
       "url": "https://salute.regione.emilia-romagna.it/farmaci/sicurezza-della-terapia-farmacologica/sicurezza-terapia-farmacologica",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://salute.regione.emilia-romagna.it/farmaci/sicurezza-della-terapia-farmacologica/sicurezza-terapia-farmacologica",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-autonomia.html"
       ]
@@ -5030,15 +5030,6 @@
       ]
     },
     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Spaghetti_Aglio_Olio_Peperoncino.jpg",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Spaghetti_Aglio_Olio_Peperoncino.jpg",
-      "pages": [
-        "ricetta-spaghetti-aglio-olio-peperoncino.html"
-      ]
-    },
-    {
       "url": "https://uroweb.org/guidelines/neuro-urology/chapter/the-guideline",
       "status": "raggiungibile",
       "http": 200,
@@ -5261,6 +5252,7 @@
         "ricetta-pasta-integrale-ceci-cavolfiore.html",
         "ricetta-ribollita-toscana.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html",
+        "ricetta-spaghetti-aglio-olio-peperoncino.html",
         "ricetta-zuppa-lenticchie-patate-carote.html",
         "ricetta-zuppa-orzo-lenticchie-porro-carota.html",
         "riesame-ricorso-inps-termini.html",
@@ -8272,7 +8264,7 @@
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
+      "final_url": "https://validate.perfdrive.com/?ssa=0e0416e9-e9fe-4625-b4b8-5e41e9cd5ebc&ssb=85608204037&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=7ffa7a36-ch6v-489f-bf5b-508d12091631&ssk=botmanager_support@radware.com&ssm=88136796397437929108357429276409&ssn=a95ecb673c93eafde5388a07b2ffb25cc717eb8b44f9-a2f9-4da3-ace4c4&sso=cb94c769-1bab7752ff3f34e802dadbf231d9e6240e7b848032aaf3aa&ssp=17030169011798793667179874872033032&ssq=71671880519177697417405191041075497120672&ssr=MTcyLjIwMi43OC4w&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMGViOGI0NGY5LWEyZjktNGRhMy1hNzY5LTFiYWI3NzUyZmYzZjEtMTc5ODcwNTE5MTQ5NzAtMDA2ODg4NGI0MWI4NWY2OGFjODEwIiwidXpteCI6IjdmYzAwMDcyOGY0NDJmLWYzYjYtNGVkNC05NmY2LWE5Njk0ZDJiMmY4NzEtMTc5ODcwNTE5MTQ5NzAtMDE0N2FmMzI5YmJkZjBhZTAxNDEwIn0=",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -8291,7 +8283,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=e796fc67-61cf-45e1-901b-fdddd6aee98e&ssb=27505234514&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=90ac7cee-ch6v-4dbb-9be2-5ed40e0e5610&ssk=botmanager_support@radware.com&ssm=33079856424106931104854131776062&ssn=782f3dc79510a4dec86c3bbcec254635a351e6b3f566-0ca1-402f-991917&sso=d5b6ebeb-0bd4978a574c7220895403026d0eec70b9ac5f65daecddd5&ssp=93904605361798740059179873086587060&ssq=22555220480467772743004804153182714997588&ssr=MjAuMTY5LjY4LjI0Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsInV6bXgiOiI3ZmMwMDAyODU2NWI5ZS1kMmU5LTRlYzktYTgyYy00Y2M0YTgyNTY3YzQxLTE3OTg3MDQ4MDQ3ODUwLTAxNGM5MTkxNjcwYjMyNzA1YWUxMCIsIl9fdXptZiI6IjdmOTAwMGU2YjNmNTY2LTBjYTEtNDAyZi05YmViLTBiZDQ5NzhhNTc0YzEtMTc5ODcwNDgwNDc4NTAtMDA2OGU1ZTdiZjFiYTQ4ZjBhZTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=f652007d-0abf-4eff-93dc-7d9307bfc403&ssb=93654210309&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=9e963774-ch6v-4ffb-9018-3982e03ad53b&ssk=botmanager_support@radware.com&ssm=93595503742343074104520042015475&ssn=c8b1452ac649b1b55d2f4ff6aa216c427b71f628906b-2d3e-4d51-9d8cb2&sso=b87d38ba-ba74e710c328e165ac42fe275cc922220b7ebaea6cca4ae2&ssp=66839322511798779206179872862778135&ssq=34203040519555515911805195889488756710107&ssr=MTcyLjIwMi43OC4w&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMGY2Mjg5MDZiLTJkM2UtNGQ1MS05OGJhLWJhNzRlNzEwYzMyODEtMTc5ODcwNTE5NTE1MDAtMDA2YmE0ZjFmNjgzMDUzYjk2ZDEwIiwidXpteCI6IjdmYzAwMDE0OTRmMWJjLTk2YjQtNGI1OC05NjE1LWVjZmFjOGE5Y2FiNjEtMTc5ODcwNTE5NTE1MDAtMDE0ZWRjN2M0OWMwNzJiOTIzNjEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8929,7 +8921,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=3ec24965-c0d0-4968-a5ab-eb001e965f7c&ssb=02116206785&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=403d4a09-dcxq-4f2d-a49e-de6e8b4a9fb7&ssk=botmanager_support@radware.com&ssm=23298095102650562109237579007984&ssn=6050923f98e404b65e786f67c1959672d4a193883a55-5912-4499-b1b793&sso=7920e678-5b7c4caeb2125b693701b49315fea143b1f2c14f8fc3cf01&ssp=38088675011798769198179872460467588&ssq=15755420475761948550504757987275392828736&ssr=MjAuMTY5LjY4LjI0Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDA5MGM1MmUyOS1mYWM4LTRlNTgtOTU5ZS0wMzQ3ZWQyZDJlODMxLTE3OTg3MDQ3NTc5ODgwLTAxNGJjODNiYzhjNjE0N2Q0ZWYxMCIsIl9fdXptZiI6IjdmOTAwMDkzODgzYTU1LTU5MTItNDQ5OS1iNjc4LTViN2M0Y2FlYjIxMjEtMTc5ODcwNDc1Nzk4ODAtMDA1YzNiMmNjYzRlYmQ1NmU5YTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=4e7a01e4-4370-467b-92e8-498106858cbf&ssb=48872246958&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=6af5a6a6-dcxq-4786-a157-7a53937855e6&ssk=botmanager_support@radware.com&ssm=72234392251868809108050298367714&ssn=43ebb7a7aa03ab2a0b0dc2c785d13745a672236782dd-f9ab-4017-afa7ea&sso=958f26ff-bbeb8c7b84ef1626c9a53df3a51e6787fb929b633891dbcb&ssp=32988582031798753360179879672224657&ssq=26897110515086700755205150966293185722151&ssr=MTcyLjIwMi43OC4w&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyMzY3ODJkZC1mOWFiLTQwMTctYTZmZi1iYmViOGM3Yjg0ZWYxLTE3OTg3MDUxNTAyMzUwLTAwNTE4YmM5ZmJlZmQ5NWNjMjcxMCIsInV6bXgiOiI3ZmMwMDA3ZTBmNTQ4NC02NGI1LTRiNWQtYTJiZS1jYzhhYjJiZmJkZGMxLTE3OTg3MDUxNTAyMzUwLTAxNDM3Yjg5ZTU0YzY0ZTBmODgxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8956,7 +8948,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=8cf87fb3-b7bd-4aa8-97ee-52f22c7bc856&ssb=95464240536&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=30a01dbb-dcxq-42df-99b0-865be6a6f85c&ssk=botmanager_support@radware.com&ssm=13357087028346896105624766805006&ssn=ced742ba31cb91aa9ab1564ab6782fc4c09777abc1bc-244e-44ca-a89cdb&sso=8eb9c510-34997667cec1213a195948e06f1c0233484da9cdd89c15e5&ssp=24653258211798766903179879756996805&ssq=66779730476028323900004760918275401540530&ssr=MjAuMTY5LjY4LjI0Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMDlhMzEwYmEtOTdkMS00NGIzLThiODctNzRmNDY3ZWVlYzg5MS0xNzk4NzA0NzYwNzEyMC0wMTQzODRkYzFjOGE4NzUyNDEyMTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDc3YWJjMWJjLTI0NGUtNDRjYS1hNTEwLTM0OTk3NjY3Y2VjMTEtMTc5ODcwNDc2MDcxMjAtMDA1YjgyNzVhZWI3Y2M2OWE4NTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=700ec98a-337e-4b2b-9f3a-3dfe468a807b&ssb=64857296554&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=b730859d-dcxq-48cb-a883-4222ed7569d6&ssk=botmanager_support@radware.com&ssm=17618730794447689107302888929357&ssn=d68a9054b1960911c62fce80a3ae94e7a6aa00ddb758-a9b4-4e6d-baf001&sso=7fa6d01e-e2ad3ada30ab97aa565e4c30d472083095c3ea75e2e58261&ssp=95459785361798723324179876222144538&ssq=69037640515356144801605153888865885592810&ssr=MTcyLjIwMi43OC4w&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwMGRkYjc1OC1hOWI0LTRlNmQtYjAxZS1lMmFkM2FkYTMwYWIxLTE3OTg3MDUxNTMyOTEwLTAwNTQ3OTI4Zjg4MDY1NWZiNjYxMCIsInV6bXgiOiI3ZmMwMDBlMzNiYmRmZC05MTJhLTQ3ZGMtOTAwNi0yZjJjZTJiNzIxY2IxLTE3OTg3MDUxNTMyOTEwLTAxNDUwNDBmOTE1YzIxZWMyNGMxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9459,6 +9451,7 @@
         "ricetta-riso-integrale-pollo-radicchio-noci.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html",
+        "ricetta-spaghetti-aglio-olio-peperoncino.html",
         "ricetta-spaghetti-aglio-olio-peperoncino.html",
         "ricetta-zuppa-lenticchie-patate-carote.html",
         "ricetta-zuppa-lenticchie-patate-carote.html",
@@ -12635,9 +12628,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -12816,6 +12808,7 @@
         "ricetta-pasta-integrale-ceci-cavolfiore.html",
         "ricetta-ribollita-toscana.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html",
+        "ricetta-spaghetti-aglio-olio-peperoncino.html",
         "ricetta-zuppa-lenticchie-patate-carote.html",
         "ricetta-zuppa-orzo-lenticchie-porro-carota.html",
         "riesame-ricorso-inps-termini.html",
@@ -13065,6 +13058,15 @@
       "final_url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://www.k-state.edu/news/you-asked-it/articles/2018/06/the-hot-spot-of-hot-peppers.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.k-state.edu/news/you-asked-it/articles/2018/06/the-hot-spot-of-hot-peppers.html",
+      "pages": [
+        "ricetta-spaghetti-aglio-olio-peperoncino.html"
       ]
     },
     {
@@ -13532,8 +13534,9 @@
     },
     {
       "url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -13561,7 +13564,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=0b78cae9-8b99-41af-a4c5-8bee0c146403",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=d5df5b49-d8db-4d9c-bda9-7762f4901c2c",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13570,7 +13573,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=6141bfa0-b4a1-4e33-90a6-a6188047d099",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=bd232045-f59a-40e4-909e-54a64d7246d7",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13579,7 +13582,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=1ae6c84b-2031-48a3-95f2-cd9f1afbec5c",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=3c335b04-8147-4bc1-8225-01a2855cfd0f",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13794,9 +13797,8 @@
     },
     {
       "url": "https://www.nhs.uk/medicines/insulin/short-acting-insulin/storing-and-travelling-with-short-acting-insulin/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.nhs.uk/medicines/insulin/",
+      "status": "errore_http",
+      "http": 404,
       "pages": [
         "diabete-fuori-casa.html"
       ]
@@ -15302,8 +15304,9 @@
     },
     {
       "url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
       "pages": [
         "agevolazioni-guida-04-esenzioni-ticket-italia.html"
       ]
@@ -15334,9 +15337,8 @@
     },
     {
       "url": "https://www.rfi.it/it/stazioni/pagine-stazioni/accessibilita/le-informazioni-sull-assistenza-delle-sale-blu-in-un-click.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.rfi.it/it/stazioni/pagine-stazioni/accessibilita/le-informazioni-sull-assistenza-delle-sale-blu-in-un-click.html",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "viaggi-piccole-partenze.html",
         "viaggi-treno-coincidenze-assistenza.html",
@@ -15345,9 +15347,8 @@
     },
     {
       "url": "https://www.rfi.it/it/stazioni/pagine-stazioni/servizi-di-qualita/informazioni-al-pubblico/monitor-arrivi-partenze-live.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.rfi.it/it/stazioni/pagine-stazioni/servizi-di-qualita/informazioni-al-pubblico/monitor-arrivi-partenze-live.html",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "viaggi-treno-coincidenze-assistenza.html",
         "viaggi-treno-coincidenze-assistenza.html"
@@ -16216,9 +16217,8 @@
     },
     {
       "url": "https://www.trenitalia.com/it/informazioni/assistenza-alle-personecondisabilitaomobilitaridotta.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.trenitalia.com/it/informazioni/assistenza-alle-personecondisabilitaomobilitaridotta.html",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-03-trasporti-italia.html",
         "agevolazioni-guida-03-trasporti-italia.html"
@@ -16226,9 +16226,8 @@
     },
     {
       "url": "https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/altre-riduzioni-e-carte-sconto-a-tua-disposizione.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/altre-riduzioni-e-carte-sconto-a-tua-disposizione.html",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-03-trasporti-fvg.html",
         "agevolazioni-guida-03-trasporti-fvg.html",
@@ -16238,9 +16237,8 @@
     },
     {
       "url": "https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/offerte-commerciali.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/offerte-commerciali.html",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-03-trasporti-italia.html",
         "agevolazioni-guida-03-trasporti-italia.html"
@@ -16248,9 +16246,8 @@
     },
     {
       "url": "https://www.trenitalia.com/it/offerte/frecciasenior.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.trenitalia.com/it/offerte/frecciasenior.html",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-03-trasporti-italia.html",
         "agevolazioni-guida-03-trasporti-italia.html"
@@ -16699,6 +16696,7 @@
         "ricetta-pasta-integrale-ceci-cavolfiore.html",
         "ricetta-ribollita-toscana.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html",
+        "ricetta-spaghetti-aglio-olio-peperoncino.html",
         "ricetta-zuppa-lenticchie-patate-carote.html",
         "ricetta-zuppa-orzo-lenticchie-porro-carota.html",
         "riesame-ricorso-inps-termini.html",

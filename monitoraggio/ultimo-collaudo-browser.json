@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T08:08:06.125Z",
+  "checked_at_utc": "2026-12-31T08:14:44.975Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -279,11 +279,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "227 pagine salvate per la lettura offline · controllo online 31 dic, 08:09.",
+        "status": "228 pagine salvate per la lettura offline · controllo online 31 dic, 08:16.",
         "stored": {
-          "guides": 227,
-          "updated": "2026-12-31T08:09:20.951Z",
-          "bytes": 4209868,
+          "guides": 228,
+          "updated": "2026-12-31T08:16:16.002Z",
+          "bytes": 4217567,
           "includesNew09": true
         }
       }
@@ -297,7 +297,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 227
+        "count": 228
       }
     },
     {
@@ -692,7 +692,7 @@
       "name": "donne_rete_not_saved_automatically_in_app",
       "result": "PASS",
       "details": {
-        "catalogPages": 227,
+        "catalogPages": 228,
         "sensitivePageIncluded": false,
         "appChanged": false
       }
@@ -10243,9 +10243,33 @@
     {
       "page": "ricetta-spaghetti-aglio-olio-peperoncino.html",
       "violations": [],
-      "passes": 14,
-      "incomplete": 0,
-      "incompleteDetails": []
+      "passes": 26,
+      "incomplete": 1,
+      "incompleteDetails": [
+        {
+          "id": "video-caption",
+          "impact": "critical",
+          "description": "Ensure <video> elements have captions",
+          "help": "<video> elements must have captions",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/video-caption?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "video"
+              ],
+              "failureSummary": "Fix all of the following:\n  Check that captions are available for the element",
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "caption",
+                  "message": "Check that captions are available for the element"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "page": "ricetta-zuppa-lenticchie-patate-carote.html",
@@ -30625,7 +30649,26 @@
     },
     {
       "page": "ricetta-spaghetti-aglio-olio-peperoncino.html",
-      "checks": []
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "rule": "video-caption",
+          "status": "REVIEW",
+          "nodes": [
+            {
+              "target": [
+                "video"
+              ],
+              "reason": "Check that captions are available for the element",
+              "status": "REVIEW",
+              "note": "Richiede verifica specifica (es. sottotitoli) senza riprodurre o inviare media"
+            }
+          ]
+        }
+      ]
     },
     {
       "page": "ricetta-zuppa-lenticchie-patate-carote.html",
@@ -38709,15 +38752,15 @@
     "Non verifica semanticamente ogni fonte normativa"
   ],
   "assistiveSummary": {
-    "pages": 221,
-    "pairs": 223,
-    "nodes": 578,
+    "pages": 222,
+    "pairs": 224,
+    "nodes": 579,
     "pairsByStatus": {
-      "REVIEW": 43,
+      "REVIEW": 44,
       "CSS_CONTRAST_CONFIRMED": 180
     },
     "nodesByStatus": {
-      "REVIEW": 344,
+      "REVIEW": 345,
       "CSS_CONTRAST_CONFIRMED": 234
     },
     "errors": 0
