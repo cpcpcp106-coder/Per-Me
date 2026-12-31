@@ -1,0 +1,26 @@
+name: Esporta il Reel degli spaghetti
+on:
+  push:
+    branches: [per-me-aio-video]
+    paths: ['aio/**']
+permissions:
+  contents: write
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepara il video da scaricare
+        run: |
+          set -eu
+          if ! command -v ffmpeg; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; fi
+          for i in aio/*.wav; do echo "file '$i'"; done > lista.txt
+          ffmpeg -loglevel error -f concat -safe 0 -i lista.txt -c:a pcm_s16le voce.wav
+          ffmpeg -loglevel error -framerate 1/2 -i aio/%03d.png -i voce.wav -vf scale=540:960,setsar=1,fps=24 -c:v libx264 -pix_fmt yuv420p -crf 20 -c:a aac -b:a 80k -ar 48000 -movflags +faststart -t 72.375 Aio-Oio.mp4
+          ffprobe -hide_banner Aio-Oio.mp4
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Aio-Oio.mp4
+          git commit -m "Esporta il Reel per Samsung e WhatsApp"
+          git push origin HEAD:per-me-aio-video
