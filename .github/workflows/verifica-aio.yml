@@ -1,0 +1,33 @@
+name: Verifica ricetta e download pubblico
+on:
+  push:
+    branches: [per-me-aio-video]
+    paths: ['.github/workflows/verifica-aio.yml']
+permissions: {}
+jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Controlla la pagina pubblica e il file completo
+        run: |
+          set -eu
+          base=https://cpcpcp106-coder.github.io/Per-Me
+          pagina=ricetta-spaghetti-aglio-olio-peperoncino.html
+          for i in {1..36}; do
+            if curl -fsSL "$base/$pagina?verifica=$i" -o pagina.html && grep -q 'download="Aio-Oio.mp4"' pagina.html; then break; fi
+            sleep 10
+          done
+          grep -q 'download="Aio-Oio.mp4"' pagina.html
+          grep -q 'https://www.facebook.com/PerMeGuide/' pagina.html
+          for p in index.html dieta-mediterranea-ricette.html sitemap.xml; do
+            curl -fsSL "$base/$p?verifica=$i" -o "$p"
+            grep -q "$pagina" "$p"
+          done
+          curl -fsSL "$base/spaghetti-aglio-olio.png" -o foto.png
+          curl -fsSL "$base/Aio-Oio.mp4" -o video.mp4
+          file foto.png video.mp4
+          wc -c video.mp4
+          test "$(git hash-object video.mp4)" = "25c9ce08359d87a2e53349349e91c0e1ffd6d609"
+          test "$(git hash-object foto.png)" = "b565a28f8d7778df6adf8d328059e1752ff79ec1"
+          echo "Controllo pubblico completato"
