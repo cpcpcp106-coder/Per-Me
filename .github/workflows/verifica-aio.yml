@@ -15,7 +15,7 @@ jobs:
           base=https://cpcpcp106-coder.github.io/Per-Me
           pagina=ricetta-spaghetti-aglio-olio-peperoncino.html
           for i in {1..36}; do
-            if curl -fsSL "$base/$pagina?verifica=$i" -o pagina.html && grep -q 'download="Aio-Oio.mp4"' pagina.html; then break; fi
+            if curl -fsSL "$base/$pagina?verifica=$i" -o pagina.html && grep -q 'assets/spaghetti-aglio-olio.png' pagina.html; then break; fi
             sleep 10
           done
           grep -q 'download="Aio-Oio.mp4"' pagina.html
@@ -24,7 +24,7 @@ jobs:
             curl -fsSL "$base/$p?verifica=$i" -o "$p"
             grep -q "$pagina" "$p"
           done
-          curl -fsSL "$base/spaghetti-aglio-olio.png" -o foto.png
+          curl -fsSL "$base/assets/spaghetti-aglio-olio.png" -o foto.png
           curl -fsSL "$base/Aio-Oio.mp4" -o video.mp4
           file foto.png video.mp4
           wc -c video.mp4
