@@ -154,7 +154,7 @@ ${header}
 <div class="crumb"><a href="./">Inizio</a> / <a href="dieta-mediterranea-scientifica.html">Dieta mediterranea scientifica</a> / Ricette</div>
 <article class="article">
 <h1>Ricette mediterranee</h1>
-<section><h2>Ricetta in evidenza</h2><p><a class="guida-button" href="ricetta-ribollita-toscana.html">Ribollita toscana per una persona</a> · 420 kcal e 56 g di carboidrati. Dal primo ammollo alla crosticina in padella.</p></section>
+<section><h2>Ricette in evidenza</h2><p><a class="guida-button" href="ricetta-spaghetti-aglio-olio-peperoncino.html">Spaghetti aglio, olio e peperoncino per una persona</a></p><p><a class="guida-button" href="ricetta-ribollita-toscana.html">Ribollita toscana per una persona</a> · 420 kcal e 56 g di carboidrati. Dal primo ammollo alla crosticina in padella.</p></section>
 <p class="lead"><strong>${ricette.length} ricette</strong> da mettere in rotazione. Scegli tra ${ricette.length - breakfasts} pranzi e cene con verdure, cereali o patate e una fonte di proteine. Completa la settimana con ${breakfasts} idee per colazione.</p>
 <p><a class="guida-button" href="app/menu-mediterraneo.html">Componi la settimana e fai la lista della spesa</a></p>
 <p>Nel menu puoi partire da due esempi pronti o scegliere ogni pasto. La lista somma gli ingredienti in base alle porzioni e a quello che hai già in casa.</p>
