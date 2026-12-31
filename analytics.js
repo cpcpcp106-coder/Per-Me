@@ -190,6 +190,39 @@ async function d1Counts(metrics){
 
   // Letture delle singole guide: servizio separato, dati consultabili solo dal titolare.
   // Una nuova navigazione è un'apertura; i ritorni dalla cache riprendono il timer.
+  // Solo categorie chiuse. Nessun URL, parametro libero o ID pubblicitario inviato.
+  function guideOrigin(){
+    const key='perme-fb-scheda-v1', now=Date.now();
+    const qs=new URL(location.href).searchParams;
+    const tag=(qs.get('utm_source')||'').trim().toLowerCase();
+    const medium=(qs.get('utm_medium')||'').trim().toLowerCase();
+    let host='', internal=false;
+    try{
+      const from=new URL(document.referrer);
+      internal=from.origin===location.origin && from.pathname.startsWith(ROOT);
+      host=from.hostname;
+    }catch{}
+    let category='nd';
+    if(tag==='facebook'||tag==='fb'){
+      category=['page','group','reel','bio'].includes(medium)?'fb_'+medium:'fb';
+    }else if(!tag&&/(^|\.)(facebook\.com|fb\.com)$/.test(host)){
+      category='fb';
+    }else if(!tag&&qs.has('fbclid')&&!/(^|\.)instagram\.com$/.test(host)){
+      category='meta';
+    }else if(internal&&!tag&&!qs.has('gclid')){
+      try{
+        const at=Number(sessionStorage.getItem(key));
+        if(at>0&&now>=at&&now-at<1800000) return 'fb_internal';
+      }catch{}
+    }
+    try{
+      if(category.startsWith('fb'))sessionStorage.setItem(key,String(now));
+      else sessionStorage.removeItem(key);
+    }catch{}
+    return category;
+  }
+  let guideSource='nd';
+  try{if(!standalone)guideSource=guideOrigin();}catch{}
   function observeGuide(){
     const endpoint='https://per-me-letture-guide.cpcpcp106.chatgpt.site/evento';
     const page=location.pathname.slice(ROOT.length);
@@ -202,7 +235,7 @@ async function d1Counts(metrics){
     const localDate=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'}).format(Date.now());
     function send(seconds){
       if(excluded()||!navigator.onLine)return;
-      const body=JSON.stringify({page,date,id,first,seconds});
+      const body=JSON.stringify({page,date,id,first,seconds,...(guideSource==='nd'?{}:{source:guideSource})});
       // Il totale cumulativo e lo stesso UUID rendono i checkpoint idempotenti.
       try{fetch(endpoint,{method:'POST',headers:{'Content-Type':'text/plain'},body,keepalive:true,credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',mode:'cors'}).catch(()=>{});}catch{}
     }
