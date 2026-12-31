@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-31T09:56:36.351759+00:00",
+  "date_utc": "2026-12-31T10:03:18.554376+00:00",
   "scope": {
     "pages": 254,
-    "unique_external_urls": 1567,
-    "occurrences": 4589
+    "unique_external_urls": 1570,
+    "occurrences": 4592
   },
   "counts": {
-    "raggiungibile": 1284,
+    "raggiungibile": 1289,
     "bloccato_o_riservato": 208,
-    "non_verificato_trasporto": 71,
+    "non_verificato_trasporto": 69,
     "errore_http": 4
   },
   "results": [
@@ -3373,7 +3373,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=d51bb4f3-6c35-4719-abfa-dfbc64c13f8b",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=058bf7d9-d928-4a6e-9ec5-0af7c76dceda",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3382,7 +3382,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=19b92aa6-fff2-4b72-9c89-beef81f3286c",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=5d9a3028-f281-44b1-8b9a-77ca3a199fa7",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3436,7 +3436,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S68308834:1798710879355777",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1697350059:1798711285513233",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3588,8 +3588,9 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/dupuytrens-disease/",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.orthoinfo.org/bodypart/hand-wrist/dupuytrens-disease/",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -3607,8 +3608,9 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/trigger-finger/",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.orthoinfo.org/bodypart/hand-wrist/trigger-finger/",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -4240,9 +4242,8 @@
     },
     {
       "url": "https://salute.regione.emilia-romagna.it/farmaci/sicurezza-della-terapia-farmacologica/sicurezza-terapia-farmacologica",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://salute.regione.emilia-romagna.it/farmaci/sicurezza-della-terapia-farmacologica/sicurezza-terapia-farmacologica",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-autonomia.html"
       ]
@@ -7646,16 +7647,18 @@
     },
     {
       "url": "https://www.bibliotechecivichepadova.it/it/eventi-e-mostre/reading-letterari-gruppi-lettura",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bibliotechecivichepadova.it/it/eventi-e-mostre/reading-letterari-gruppi-lettura",
       "pages": [
         "cultura-biblioteca-prestito-gruppi.html"
       ]
     },
     {
       "url": "https://www.bibliotechecivichepadova.it/it/servizi/iscriviti-mlol",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bibliotechecivichepadova.it/it/servizi/iscriviti-mlol",
       "pages": [
         "cultura-biblioteca-prestito-gruppi.html"
       ]
@@ -8277,7 +8280,7 @@
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=67e092b7-a4db-4458-a2ff-a0a6bdefa7f0&ssb=85330287277&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=edde8d2e-ch6v-4ccc-ac5c-2b70a49b5444&ssk=botmanager_support@radware.com&ssm=52151556694308364103039543928165&ssn=6bf666bc513c5bd72a9d5dd140d4bdb383597e6cd504-3074-4439-9992c6&sso=9fd96f34-8650d09871b3d7c9b84ab01ca788ccbe058d6175d87ad3ad&ssp=44651742261798727878179877610202551&ssq=79619301095841228092210958808747923012541&ssr=MTcyLjE4Mi4yMDAuMTQ1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMzJlOGZhZDQtMzY1Zi00YTcxLTk2MzAtYzEwZmNkMjM5Y2MyMS0xNzk4NzEwOTU4MTU4MC0wMTRjNDljMzkxNjQ5NzdmYTgwMTAiLCJfX3V6bWYiOiI3ZjkwMDA3ZTZjZDUwNC0zMDc0LTQ0MzktOWYzNC04NjUwZDA5ODcxYjMxLTE3OTg3MTA5NTgxNTgwLTAwNmM1NmQxNjU4M2JlMDQyZGMxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -8296,7 +8299,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=e73316f5-7df6-4243-b593-c7ff0cd21dfc&ssb=05891254314&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=0e782c10-ch6v-46f2-90d9-265a66747bf1&ssk=botmanager_support@radware.com&ssm=91684507579949770102772391786620&ssn=ba7384892cd3fad835663e057257540e8e9d37063229-b125-429e-8e63cb&sso=d2b414af-b82a7940c3cb55be9a2092096ac99f70b05d1999665e7dd2&ssp=41879046231798715141179873361760256&ssq=69866471096239752315910962282034271297401&ssr=MTcyLjE4Mi4yMDAuMTQ1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzNzA2MzIyOS1iMTI1LTQyOWUtODRhZi1iODJhNzk0MGMzY2IxLTE3OTg3MTA5NjIyNjUwLTAwNmU1NjRiNTdkMTkxYjlkZWYxMCIsInV6bXgiOiI3ZmMwMDA3YjRlYjZjOS03NzA4LTRhYWEtODI4ZS03N2UwYTBmYTQ1NzUxLTE3OTg3MTA5NjIyNjUwLTAxNDQ1N2E0OTc0Zjk2MzMwZTIxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=80eb268f-04f4-44e1-8e19-35d57afa57d3&ssb=89143274937&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=c6abf93c-ch6v-491f-841f-f9c105aed205&ssk=botmanager_support@radware.com&ssm=77230289814036208109289764803571&ssn=9c27351ba85d52e3c51ba57e5302e603e9ed3d87db25-fcb5-422f-a47d8c&sso=5a3a62cf-3f6ef81c5e7318c5987576eb91618c0476e071493e477c23&ssp=77959231251798719208179878112250731&ssq=68789641136477050641011364720583817820390&ssr=NDguMjAwLjk5LjQy&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzZDg3ZGIyNS1mY2I1LTQyMmYtYTJjZi0zZjZlZjgxYzVlNzMxLTE3OTg3MTEzNjQ0NTkwLTAwNjBiYTBjNWYzZTg3OGVlMWIxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMGQyMTE5ZTI3LTE5YzMtNGZjYy04NmExLTQ0ODgzMjEyZTNjYTEtMTc5ODcxMTM2NDQ1OTAtMDE0ZDU3MzkzNTJmMWU4ZDkwMzEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8934,7 +8937,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=1e937ce3-3ff4-4ba1-a490-ee1731be2b83&ssb=64899234943&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=a3b962fd-dcxq-435b-bb81-505af2f4799a&ssk=botmanager_support@radware.com&ssm=54530122100483959109868538614607&ssn=9be1ce10d98b86d37b56b3c6fe08041a0800ad691e54-abdc-4f35-adc039&sso=93e87e83-48881563304235b59cf58b90857773e9133b0479cc988e2d&ssp=87395283011798756131179878844676089&ssq=88630371091521849298210915876661648513898&ssr=MTcyLjE4Mi4yMDAuMTQ1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDAyYTUxZDFlYS1jZGFiLTQ3OGYtOTM4Yy1kOTg5ODQzYTljMmQxLTE3OTg3MTA5MTUzMzYwLTAxNGI2MmIyMjVhMjlkMGNkYjcxMCIsIl9fdXptZiI6IjdmOTAwMGFkNjkxZTU0LWFiZGMtNGYzNS1hZTgzLTQ4ODgxNTYzMzA0MjEtMTc5ODcxMDkxNTMzNjAtMDA1NGY2M2Q0NmVjMGRmMjQ4MjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=e8298505-aab7-4cce-9fd4-0e18e8ba560a&ssb=76738219795&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=97f9011c-dcxq-4bbd-8292-4941349c97b4&ssk=botmanager_support@radware.com&ssm=57517888709226605109739990881294&ssn=a1edb577c03cf50b75cc46df6a23c8cc5bd761e7443d-9889-48d0-82e0a0&sso=29f6b396-37c8a1fad32464ed2f117599c18e8f391e92306a7cf19219&ssp=36607841491798713573179876080067026&ssq=83143971131958515696811319658092126123306&ssr=NDguMjAwLjk5LjQy&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA2MWU3NDQzZC05ODg5LTQ4ZDAtODM5Ni0zN2M4YTFmYWQzMjQxLTE3OTg3MTEzMTk5NjkwLTAwNWQzYWVlOGJiZGI5ZDc2NWUxMCIsInV6bXgiOiI3ZmMwMDA5YjE1YTE0Ny1iNjJiLTRlMTgtOTAxYi1kZmJmNmVkOGYxNmMxLTE3OTg3MTEzMTk5NjkwLTAxNDU3MzJkYzhhMzlkNDIyZWUxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8952,7 +8955,7 @@
       "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/interviste/2026/12/tajani-ora-si-tratti-per-la-transizione-a-cuba-ma-linvasione-russa-non-e-paragonabile-la-stampa/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.esteri.it/it/sala_stampa/archivionotizie/interviste/2026/12/tajani-ora-si-tratti-per-la-transizione-a-cuba-ma-linvasione-russa-non-e-paragonabile-la-stampa/",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=6a2a35f7-0e70-45c6-a3ae-307ded5b2f54&ssb=03649285734&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fsala_stampa%2Farchivionotizie%2Finterviste%2F2026%2F12%2Ftajani-ora-si-tratti-per-la-transizione-a-cuba-ma-linvasione-russa-non-e-paragonabile-la-stampa%2F&ssi=6f017119-dcxq-41d7-9ab4-f32c3087a2ad&ssk=botmanager_support@radware.com&ssm=70510097718289215101823572616316&ssn=2fd95c0b2bdd21a34ff2661bffba7b7313644760d1f4-59aa-4cb3-a6ed26&sso=6a9e71fb-1261e1837e0ef0febf022c802d5a7036d341811007295c81&ssp=35688835671798728223179872312923622&ssq=74682541123104558861111231488536891310882&ssr=NDguMjAwLjk5LjQy&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDBlMWRlNGVlOC0yODRjLTRhZmUtYmQ3ZC04NTI1MWM3ZGQ4NTYxLTE3OTg3MTEyMzExODAwLTAxNGZmYmVjZTUwNTRkY2YzMDUxMCIsIl9fdXptZiI6IjdmOTAwMDQ3NjBkMWY0LTU5YWEtNGNiMy1hMWZiLTEyNjFlMTgzN2UwZTEtMTc5ODcxMTIzMTE4MDAtMDA1NzJkYzE4NGZjZmM5OWRlOTEwIn0=",
       "pages": [
         "cuba-nostro-di-chi.html"
       ]
@@ -8961,7 +8964,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=415a65c7-5de6-4b67-9827-d8206b592f89&ssb=57386277181&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=4b442ceb-dcxq-4b5c-921c-0d4aed1945cf&ssk=botmanager_support@radware.com&ssm=64831561129437296101388274638203&ssn=83f89da34dbe2102624315bba5ee1730ce7276d05ccd-0c8b-4b1d-b33ea7&sso=72f143d5-b71c6f7bb2a6519f58c23549394362cc8a50871e9542aa8b&ssp=08519199391798725084179874798971322&ssq=05379751091813186745310918813976156932074&ssr=MTcyLjE4Mi4yMDAuMTQ1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDc2ZDA1Y2NkLTBjOGItNGIxZC1iM2Q1LWI3MWM2ZjdiYjJhNjEtMTc5ODcxMDkxODE0ODAtMDA1ODFiMjYzOGM5MmE3ZDg5YTEwIiwidXpteCI6IjdmYzAwMDlhNGY4OGIyLTRiMDktNGY0OC1hZTQwLWI1YmI2ODY3MTMyMzEtMTc5ODcxMDkxODE0ODAtMDE0MWU4ZDMzMWEzY2Q5ZTY5MDEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=1a6b2e9a-0cf5-492e-bff6-564a32b8ddf2&ssb=01130211439&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=04467aeb-dcxq-4465-ac51-5d00f8c610ef&ssk=botmanager_support@radware.com&ssm=64003007550048604100359939104073&ssn=0daf958194ccd67d4bb103161fe1867e7a4bb154aa85-b3bd-477e-bf1506&sso=ddba0ab0-21a1e2b83b97a1f1635c9abb0ce24af843bf782982f20f47&ssp=49374350251798704707179871181279279&ssq=18532881132203217994411322069053293968391&ssr=NDguMjAwLjk5LjQy&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwN2RhNmYxOWEtNTE3My00ZjUxLTk3OGMtNjEwOGViYjJjYTZhMS0xNzk4NzExMzIyNzczMC0wMTQzODliZWVhNGY0YjFhNzJiMTAiLCJfX3V6bWYiOiI3ZjkwMDBiMTU0YWE4NS1iM2JkLTQ3N2UtYmFiMC0yMWExZTJiODNiOTcxLTE3OTg3MTEzMjI3NzMwLTAwNTRhYmFiNzRkYjUwNTg4Y2QxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -10704,6 +10707,24 @@
       "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16448/Allegati/18121_Circolare-numero-130-del-23-12-2026.pdf",
       "pages": [
         "congedo-parentale-computo-indennita-inps.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18147_Circolare-numero-134-del-30-12-2026.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18147_Circolare-numero-134-del-30-12-2026.pdf",
+      "pages": [
+        "assegno-sociale-redditi-domanda-inps.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18147_Circolare-numero-134-del-30-12-2026.pdf#page=4",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18147_Circolare-numero-134-del-30-12-2026.pdf#page=4",
+      "pages": [
+        "cedolino-pensione-obism-arretrati-verificare-importi.html"
       ]
     },
     {
@@ -12504,6 +12525,15 @@
       ]
     },
     {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensioni-2027-i-nuovi-importi.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensioni-2027-i-nuovi-importi.html",
+      "pages": [
+        "cedolino-pensione-obism-arretrati-verificare-importi.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.versamento-contributi-previdenziali-modifiche-dal-23-dicembre.html",
       "status": "raggiungibile",
       "http": 200,
@@ -12650,8 +12680,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -13075,9 +13106,8 @@
     },
     {
       "url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13584,7 +13614,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=f8a84968-b366-4e26-8001-543d1ba68c98",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=8273fb00-3bcc-4ed3-88b7-9c458f12925d",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13593,7 +13623,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=28385c84-ada7-497c-b934-50858b4d4280",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=6834d528-0989-4162-8c62-aad5cec19239",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13602,7 +13632,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=da37af3e-edf4-43a9-b0d5-d1e3c07b097e",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=04a8428f-bac2-4902-bd5c-2a86a6ef5142",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -15325,9 +15355,8 @@
     },
     {
       "url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "agevolazioni-guida-04-esenzioni-ticket-italia.html"
       ]
