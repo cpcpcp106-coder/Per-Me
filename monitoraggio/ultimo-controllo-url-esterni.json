@@ -1,5 +1,5 @@
 {
-  "date_utc": "2026-12-31T09:49:14.987773+00:00",
+  "date_utc": "2026-12-31T09:56:36.351759+00:00",
   "scope": {
     "pages": 254,
     "unique_external_urls": 1567,
@@ -3373,7 +3373,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=e0c8ec5f-fa66-4e13-a96f-408921460491",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=d51bb4f3-6c35-4719-abfa-dfbc64c13f8b",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3382,7 +3382,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=a88dc8d5-6cfe-4518-a4c9-13acd6f40662",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=19b92aa6-fff2-4b72-9c89-beef81f3286c",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3436,7 +3436,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1593639778:1798710446086083",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S68308834:1798710879355777",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3588,9 +3588,8 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/dupuytrens-disease/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.orthoinfo.org/bodypart/hand-wrist/dupuytrens-disease/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -3608,9 +3607,8 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/trigger-finger/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.orthoinfo.org/bodypart/hand-wrist/trigger-finger/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -7929,16 +7927,18 @@
     },
     {
       "url": "https://www.celiachia.it/dieta-senza-glutine/gestire-dieta-senza-glutine/i-cereali-vietati/",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.celiachia.it/dieta-senza-glutine/gestire-dieta-senza-glutine/i-cereali-vietati/",
       "pages": [
         "farine-quale-scegliere.html"
       ]
     },
     {
       "url": "https://www.celiachia.it/faq/sono-celiaco-posso-consumare-avena/",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.celiachia.it/faq/sono-celiaco-posso-consumare-avena/",
       "pages": [
         "farine-quale-scegliere.html"
       ]
@@ -8212,9 +8212,8 @@
     },
     {
       "url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html"
       ]
@@ -8278,7 +8277,7 @@
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
+      "final_url": "https://validate.perfdrive.com/?ssa=67e092b7-a4db-4458-a2ff-a0a6bdefa7f0&ssb=85330287277&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=edde8d2e-ch6v-4ccc-ac5c-2b70a49b5444&ssk=botmanager_support@radware.com&ssm=52151556694308364103039543928165&ssn=6bf666bc513c5bd72a9d5dd140d4bdb383597e6cd504-3074-4439-9992c6&sso=9fd96f34-8650d09871b3d7c9b84ab01ca788ccbe058d6175d87ad3ad&ssp=44651742261798727878179877610202551&ssq=79619301095841228092210958808747923012541&ssr=MTcyLjE4Mi4yMDAuMTQ1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMzJlOGZhZDQtMzY1Zi00YTcxLTk2MzAtYzEwZmNkMjM5Y2MyMS0xNzk4NzEwOTU4MTU4MC0wMTRjNDljMzkxNjQ5NzdmYTgwMTAiLCJfX3V6bWYiOiI3ZjkwMDA3ZTZjZDUwNC0zMDc0LTQ0MzktOWYzNC04NjUwZDA5ODcxYjMxLTE3OTg3MTA5NTgxNTgwLTAwNmM1NmQxNjU4M2JlMDQyZGMxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -8297,7 +8296,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=61f8a4c2-cce1-439a-bbf4-396081e7e6fe&ssb=87952299190&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=f9ce4fe9-ch6v-4c79-964f-1b1ee34f7657&ssk=botmanager_support@radware.com&ssm=71813079276677417100412035342571&ssn=eefab373993b03154d2a6644648142dc915a6baec191-95c1-4d8e-a97521&sso=262ea917-6e694e0993f40b18c29c09a23a603c36d0c5287e35ee371a&ssp=34703849191798729949179874899745214&ssq=21951131052135599829510521380063491447294&ssr=MTcyLjE2OS4yMzguMTUx&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDZiYWVjMTkxLTk1YzEtNGQ4ZS1hOTE3LTZlNjk0ZTA5OTNmNDEtMTc5ODcxMDUyMTY2NDAtMDA2YzUyMjU1OWNlZTBkZDQ2NTEwIiwidXpteCI6IjdmYzAwMGRhNTNjMTliLTc1NjgtNDY5Ni04NmY1LWMzMzdlNjkzZDNlZjEtMTc5ODcxMDUyMTY2NDAtMDE0MjFjYjFhNDU1ODBmNjU0ZjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=e73316f5-7df6-4243-b593-c7ff0cd21dfc&ssb=05891254314&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=0e782c10-ch6v-46f2-90d9-265a66747bf1&ssk=botmanager_support@radware.com&ssm=91684507579949770102772391786620&ssn=ba7384892cd3fad835663e057257540e8e9d37063229-b125-429e-8e63cb&sso=d2b414af-b82a7940c3cb55be9a2092096ac99f70b05d1999665e7dd2&ssp=41879046231798715141179873361760256&ssq=69866471096239752315910962282034271297401&ssr=MTcyLjE4Mi4yMDAuMTQ1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzNzA2MzIyOS1iMTI1LTQyOWUtODRhZi1iODJhNzk0MGMzY2IxLTE3OTg3MTA5NjIyNjUwLTAwNmU1NjRiNTdkMTkxYjlkZWYxMCIsInV6bXgiOiI3ZmMwMDA3YjRlYjZjOS03NzA4LTRhYWEtODI4ZS03N2UwYTBmYTQ1NzUxLTE3OTg3MTA5NjIyNjUwLTAxNDQ1N2E0OTc0Zjk2MzMwZTIxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8935,7 +8934,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=519d396c-b148-4fb5-8508-aa3f94509da7&ssb=62694299598&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=3ff4a6e1-dcxq-4967-b1af-860561ad9fe8&ssk=botmanager_support@radware.com&ssm=39987684068977300109510340935080&ssn=83dc5c1d9c2da3b0e0f312f021ed6c2cc8b91b74c6c4-96cd-4695-87b1fd&sso=64cb39ef-21e6e51b1a5d517b8dcff90b9419c7616461d9f14139218c&ssp=98409520651798782058179873607612823&ssq=12709011047925183149310479066560923076604&ssr=MTcyLjE2OS4yMzguMTUx&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYjg5MzFiYjUtNWVhMS00NWExLTkzODEtZjg3ZTg2MzI2YTg1MS0xNzk4NzEwNDc5NTgyMC0wMTQwODAwMWJlNDc5NGEzMjRlMTAiLCJfX3V6bWYiOiI3ZjkwMDAxYjc0YzZjNC05NmNkLTQ2OTUtODllZi0yMWU2ZTUxYjFhNWQxLTE3OTg3MTA0Nzk1ODIwLTAwNTEwNjliMDgwYjZkMjcxNTAxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=1e937ce3-3ff4-4ba1-a490-ee1731be2b83&ssb=64899234943&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=a3b962fd-dcxq-435b-bb81-505af2f4799a&ssk=botmanager_support@radware.com&ssm=54530122100483959109868538614607&ssn=9be1ce10d98b86d37b56b3c6fe08041a0800ad691e54-abdc-4f35-adc039&sso=93e87e83-48881563304235b59cf58b90857773e9133b0479cc988e2d&ssp=87395283011798756131179878844676089&ssq=88630371091521849298210915876661648513898&ssr=MTcyLjE4Mi4yMDAuMTQ1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDAyYTUxZDFlYS1jZGFiLTQ3OGYtOTM4Yy1kOTg5ODQzYTljMmQxLTE3OTg3MTA5MTUzMzYwLTAxNGI2MmIyMjVhMjlkMGNkYjcxMCIsIl9fdXptZiI6IjdmOTAwMGFkNjkxZTU0LWFiZGMtNGYzNS1hZTgzLTQ4ODgxNTYzMzA0MjEtMTc5ODcxMDkxNTMzNjAtMDA1NGY2M2Q0NmVjMGRmMjQ4MjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8962,7 +8961,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=d6bf7791-5433-445b-b832-a4fedde28b73&ssb=43849224022&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=2b5a52a3-dcxq-4bfe-ae5a-9808700a2996&ssk=botmanager_support@radware.com&ssm=37684804666409309108784943493117&ssn=32aaaf94a99595101e44b0c350fa847b42e936f8c302-84fe-4b07-8b2671&sso=2b18808f-6ba8dc9182735d39d7fe5265fb869af689c95f60a6d41460&ssp=27599413931798782138179879737117124&ssq=67345791048228653082810482634575241256727&ssr=MTcyLjE2OS4yMzguMTUx&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYTM4NGZmMjEtMDdhZi00MDg4LWI3MDQtMzYwYTAxZTc2NDViMS0xNzk4NzEwNDgyMjQ1MC0wMTRmM2E4OThlZmY4N2Y4ZjliMTAiLCJfX3V6bWYiOiI3ZjkwMDAzNmY4YzMwMi04NGZlLTRiMDctODA4Zi02YmE4ZGM5MTgyNzMxLTE3OTg3MTA0ODIyNDUwLTAwNTQyZDM4ZDIyMzNlYmIxZTgxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=415a65c7-5de6-4b67-9827-d8206b592f89&ssb=57386277181&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=4b442ceb-dcxq-4b5c-921c-0d4aed1945cf&ssk=botmanager_support@radware.com&ssm=64831561129437296101388274638203&ssn=83f89da34dbe2102624315bba5ee1730ce7276d05ccd-0c8b-4b1d-b33ea7&sso=72f143d5-b71c6f7bb2a6519f58c23549394362cc8a50871e9542aa8b&ssp=08519199391798725084179874798971322&ssq=05379751091813186745310918813976156932074&ssr=MTcyLjE4Mi4yMDAuMTQ1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDc2ZDA1Y2NkLTBjOGItNGIxZC1iM2Q1LWI3MWM2ZjdiYjJhNjEtMTc5ODcxMDkxODE0ODAtMDA1ODFiMjYzOGM5MmE3ZDg5YTEwIiwidXpteCI6IjdmYzAwMDlhNGY4OGIyLTRiMDktNGY0OC1hZTQwLWI1YmI2ODY3MTMyMzEtMTc5ODcxMDkxODE0ODAtMDE0MWU4ZDMzMWEzY2Q5ZTY5MDEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -13585,7 +13584,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=50c0e5ad-f97a-4f46-9563-e89807871768",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=f8a84968-b366-4e26-8001-543d1ba68c98",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13594,7 +13593,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=2bf8754f-4a5a-4e7a-88d4-c4d4902e1bda",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=28385c84-ada7-497c-b934-50858b4d4280",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13603,7 +13602,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=c8cd9ad3-7c0b-447e-b144-add98efebc42",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=da37af3e-edf4-43a9-b0d5-d1e3c07b097e",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -15326,8 +15325,9 @@
     },
     {
       "url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
       "pages": [
         "agevolazioni-guida-04-esenzioni-ticket-italia.html"
       ]
