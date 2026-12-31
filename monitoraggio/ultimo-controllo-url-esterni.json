@@ -1,12 +1,12 @@
 {
-  "date_utc": "2026-12-31T08:57:00.687014+00:00",
+  "date_utc": "2026-12-31T09:02:40.063189+00:00",
   "scope": {
     "pages": 254,
-    "unique_external_urls": 1565,
-    "occurrences": 4587
+    "unique_external_urls": 1566,
+    "occurrences": 4588
   },
   "counts": {
-    "raggiungibile": 1288,
+    "raggiungibile": 1289,
     "bloccato_o_riservato": 205,
     "non_verificato_trasporto": 68,
     "errore_http": 4
@@ -830,6 +830,15 @@
         "diabete-guida-18-cute-dermopatia-necrobiosi-infezioni.html",
         "diabete-guida-18-cute-dermopatia-necrobiosi-infezioni.html",
         "diabete-tipo-2.html"
+      ]
+    },
+    {
+      "url": "https://diabetes.org/living-with-diabetes/hypoglycemia-low-blood-glucose/symptoms-treatment",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://diabetes.org/living-with-diabetes/hypoglycemia-low-blood-glucose/symptoms-treatment",
+      "pages": [
+        "diabete-fuori-casa.html"
       ]
     },
     {
@@ -3193,9 +3202,8 @@
     },
     {
       "url": "https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2025.2022",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://journal.psych.ac.cn/xlxb/CN/10.3724/SP.J.1041.2025.2022",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3356,7 +3364,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=b37ff360-4a51-4f94-839f-8d21f856de9a",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=81021563-45e8-4253-8d46-c3d4ca70a300",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3365,7 +3373,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=4631a907-7dbe-45bc-b57e-4dd3b4e0a1af",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=b5753ca7-acc1-438c-be15-c916bcbfdbc1",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3419,7 +3427,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1978825598:1798707313486103",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1777501372:1798707659807531",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -8283,7 +8291,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=117b38b5-1330-4b41-b1ab-97219998e4ac&ssb=88957288706&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=899ac793-ch6v-4e56-ad68-9733a51985d6&ssk=botmanager_support@radware.com&ssm=28398213720113195101103990386362&ssn=174bfaa8f2f331d486b1231d89706ddafcd3d92f9dd3-b6da-471f-81a945&sso=4d25aecb-961ee924452ff1c16ac381543ca144d9d69ecce4b2458be8&ssp=95212005491798700600179876858193218&ssq=56168850738805329542507388511706366612624&ssr=MTMwLjEzMS4xMTYuMTQ5&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBkOTJmOWRkMy1iNmRhLTQ3MWYtOGVjYi05NjFlZTkyNDQ1MmYxLTE3OTg3MDczODg5NzIwLTAwNjdjYWRiNDYyN2IwNWY1ZjExMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMDk0MjlhMDkxLTFiZDEtNGE2Ny1iOWVhLTllMmNhMWQ1ZjM0NTEtMTc5ODcwNzM4ODk3MjAtMDE0MjI3NmZhMWZhZjFjZDYxODEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=85b01563-8404-40ab-9711-3f69b089fdb3&ssb=49129209872&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=1b7f79d6-ch6v-453d-b99d-3073f2559022&ssk=botmanager_support@radware.com&ssm=47812906874035224105264855129991&ssn=2633562803fb362d57f8789a342d58ae06d3d32b8671-e826-4d0b-b51fd8&sso=31202d66-b5a2214291cf3006e7df30e5e1f9c1952f6818e0dc922e98&ssp=63319497191798782771179873241734536&ssq=68273700772770377228307727663120121065917&ssr=MTI4LjI0LjM0LjE3MA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBkMzJiODY3MS1lODI2LTRkMGItYmQ2Ni1iNWEyMjE0MjkxY2YxLTE3OTg3MDc3Mjc5NjQwLTAwNjZmM2MzODdkNjlmM2M5MWMxMCIsInV6bXgiOiI3ZmMwMDAyM2RlMjk0Ni0xNDQ3LTRlNGYtYTIxNy03YzAzOTIyNjk5NGExLTE3OTg3MDc3Mjc5NjQwLTAxNGM5ZmE3OTc0NzQ5NjI4NzIxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8921,7 +8929,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=1e184491-3950-4ee9-ac55-5f79c0661825&ssb=28039211834&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=bf7a9760-dcxq-4be7-b86c-1f7ba7732e18&ssk=botmanager_support@radware.com&ssm=90776606927125406104812418545368&ssn=2fa958ac6969199ab9bb4dd483f44e5b5b8ff95cc645-9d0d-4360-887a01&sso=4e305dad-162749748b61fc95a25715f8cbb0c41230ba47a75b90aafb&ssp=73174183651798733763179871851042984&ssq=95798630734657261276107346170109963631375&ssr=MTMwLjEzMS4xMTYuMTQ5&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBmOTVjYzY0NS05ZDBkLTQzNjAtOGRhZC0xNjI3NDk3NDhiNjExLTE3OTg3MDczNDY1OTcwLTAwNTY0YTIyZGFmZTg5MDBkZjUxMCIsInV6bXgiOiI3ZmMwMDA3YmMxMzRiOC1kMGVkLTQ2MTMtYWFjNy1kYzNhYzQ5NjVlNjcxLTE3OTg3MDczNDY1OTcwLTAxNDE5ZmE2ZTE2ZTAzNzcwNzQxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=74727291-81c8-4e14-aad8-99fd87c94683&ssb=57413260499&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=cab45ef1-dcxq-4829-9a6b-350aef4d3210&ssk=botmanager_support@radware.com&ssm=26999559881666121104309980105935&ssn=4b6d0b2c179481c47e377d0d5001929f914d55f30fb3-71f3-458b-9603b3&sso=847f28b0-7c37ceeb83be6b88cc515b39fd03f7f2ff473f3194e9695d&ssp=09968374251798797491179878267526523&ssq=63996050769041320884107690897206693566598&ssr=MTI4LjI0LjM0LjE3MA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1NWYzMGZiMy03MWYzLTQ1OGItOThiMC03YzM3Y2VlYjgzYmUxLTE3OTg3MDc2OTA3MjgwLTAwNTZhZDEyYmY1MzdiNTU3NTUxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGFjOWQxNzgyLTkyYjUtNDUzOC1hY2ZlLTUzOTIzYjVkZjc3YzEtMTc5ODcwNzY5MDcyODAtMDE0MzY0MzNkODhkZmRlM2RlZjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8948,7 +8956,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=6c38d189-191a-4e30-a19d-49091128adc8&ssb=35756209379&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=cc765eaa-dcxq-41ea-90c2-e9ff26027fab&ssk=botmanager_support@radware.com&ssm=62661230678285482106806821768340&ssn=8864460dd5f9146684fb376b55b1b1f8d77edc871f3f-ffc8-4321-b2baae&sso=3123470b-be91b17df288e5bd4cf0dfe0eec434ad5bbfb199cfb73cce&ssp=73094592931798705849179875216303071&ssq=34287740734977617217707349281103692258777&ssr=MTMwLjEzMS4xMTYuMTQ5&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBkYzg3MWYzZi1mZmM4LTQzMjEtYjcwYi1iZTkxYjE3ZGYyODgxLTE3OTg3MDczNDk5MTkwLTAwNWVjZjNiMzNlOWM0ZmIyMjUxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDcwMGM3ZTJhLTZmYmYtNGZmOS1hZGQ3LTM2MmY3YmVhYzBmYzEtMTc5ODcwNzM0OTkxOTAtMDE0ODRkYWYzYzkwOThjNGJmZjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=e1536694-ecec-4237-933f-75458edd4765&ssb=55891219556&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=14026f4d-dcxq-461f-af77-5679f271ffd6&ssk=botmanager_support@radware.com&ssm=06136284585835053101944319111639&ssn=1abc9e7dcaf52630630bd980f48261f207fd3fb08303-e3c9-49f0-b892e3&sso=ba19fdcc-e4197691336eae9ac61eacc5adc7270955128853e8a6faf5&ssp=48637140051798789772179878674149321&ssq=65280070769283530967607692063024957764256&ssr=MTI4LjI0LjM0LjE3MA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzZmIwODMwMy1lM2M5LTQ5ZjAtYmRjYy1lNDE5NzY5MTMzNmUxLTE3OTg3MDc2OTI5MzkwLTAwNTQxNTM3NjM3ZWNkNjVlNDYxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDIxN2RhODYwLWU2MGMtNDAyNS05NmY5LTRlMjI1NDQ0NTMzODEtMTc5ODcwNzY5MjkzOTAtMDE0NDJkYWQ0NTZiMGUzNTFlYjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -13573,7 +13581,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=90bbcc67-d07f-4433-94c0-a6c556739fea",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=9892d81a-95ae-425d-9365-3a426b602b50",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13582,7 +13590,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=77c38826-7ebb-476a-865b-61d6c8f5ec23",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=cc21086a-2c26-4132-874b-3eb5ec47a166",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13591,7 +13599,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=26c2e7dc-b87a-4600-8b80-21e9002c8bd2",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=22749239-e021-4be3-88ce-ee262f492fe5",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13805,7 +13813,7 @@
       ]
     },
     {
-      "url": "https://www.nhs.uk/medicines/insulin/short-acting-insulin/storing-and-travelling-with-short-acting-insulin/",
+      "url": "https://www.nhs.uk/medicines/insulin/",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.nhs.uk/medicines/insulin/",
@@ -16318,8 +16326,9 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
       "pages": [
         "tutor-ai.html"
       ]
