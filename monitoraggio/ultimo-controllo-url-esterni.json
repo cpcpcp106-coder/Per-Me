@@ -1,15 +1,15 @@
 {
-  "date_utc": "2027-01-01T18:00:15.084573+00:00",
+  "date_utc": "2027-01-01T17:44:39.381637+00:00",
   "scope": {
-    "pages": 260,
-    "unique_external_urls": 1633,
-    "occurrences": 4690
+    "pages": 259,
+    "unique_external_urls": 1631,
+    "occurrences": 4680
   },
   "counts": {
-    "raggiungibile": 1342,
-    "errore_http": 6,
+    "raggiungibile": 1337,
+    "errore_http": 5,
     "bloccato_o_riservato": 210,
-    "non_verificato_trasporto": 75
+    "non_verificato_trasporto": 79
   },
   "results": [
     {
@@ -727,8 +727,9 @@
     },
     {
       "url": "https://commons.wikimedia.org/wiki/File:Spaghetti_Aglio_Olio_Peperoncino.jpg",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://commons.wikimedia.org/wiki/File:Spaghetti_Aglio_Olio_Peperoncino.jpg",
       "pages": [
         "ricetta-spaghetti-aglio-olio-peperoncino.html"
       ]
@@ -1733,7 +1734,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
@@ -1742,7 +1743,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1751,7 +1752,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
@@ -1761,7 +1762,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "pages": [
         "dieta-mediterranea-scientifica.html"
@@ -1770,7 +1771,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "pages": [
         "farine-quale-scegliere.html"
@@ -3142,7 +3143,6 @@
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
         "inps-debiti-contributivi-dilazione-sanzioni.html",
-        "inps-disabilita-progetto-di-vita.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
@@ -3480,7 +3480,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=45c1f0f4-4147-4480-bef6-fbd159b95363",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=540e9131-c378-4a68-85ef-c87a3846c153",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3489,7 +3489,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=c11f1e3c-b207-49ce-9227-a330a44849cd",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=b6f7fec5-9eb6-4635-8fb5-dae480ccdbf4",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3552,7 +3552,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S2083218311:1798826296691139",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1557085770:1798825359746763",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3725,9 +3725,8 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/frozen-shoulder/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.orthoinfo.org/bodypart/shoulder/frozen-shoulder/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -5443,7 +5442,6 @@
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
         "inps-debiti-contributivi-dilazione-sanzioni.html",
-        "inps-disabilita-progetto-di-vita.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
@@ -8584,7 +8582,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=328d97aa-c126-457d-9997-0518881e3670&ssb=97974217595&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=1861a673-ch6v-4cbb-acea-581f5a25a417&ssk=botmanager_support@radware.com&ssm=95461649831483932106553427161019&ssn=8796d9be78f9f8ac0c9861110116abff2cd30632f7ee-a9b2-4dd5-9f877f&sso=2969cc7a-a79aae45be79e0924dd04d2724d302baabbafa5b203b9f1c&ssp=25553259911798881205179883298664823&ssq=83027642638250214918826382908304569131887&ssr=NC4xNTQuMTM0LjE2OQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMDA2MzJmN2VlLWE5YjItNGRkNS05YzdhLWE3OWFhZTQ1YmU3OTEtMTc5ODgyNjM4Mjg4ODAtMDA2YjZkNjA1ZGQ2ODY3ZTVkZTEwIiwidXpteCI6IjdmYzAwMGIwMTI2M2RlLWUwZjAtNGJkNS04MTViLTlhYWE1M2E4YzBiYjEtMTc5ODgyNjM4Mjg4ODAtMDE0MDAyZTcwZjU2OGNhN2UxYTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=e7f6038d-a9cd-43cd-83b5-eb08df5ef8fe&ssb=15557204622&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=e75d3164-ch6v-4786-b25e-d5212a2d9d54&ssk=botmanager_support@radware.com&ssm=24229401477613969106634298027638&ssn=5cc6a794d817d351d1bc6bc0cc62c9a0975210174191-eac8-44a2-a51814&sso=dd495798-306df3ced8f74a814b6e948cfb56ba92a86344578eb250eb&ssp=38082249811798841071179881643796551&ssq=64821172544479199100025444836895043482684&ssr=NC4xNDkuMjQ2LjE5Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwOTdhMzU2NTEtOWI1Ny00NzU5LTk4MDctZjU4ODQzNTdmOGU2MS0xNzk4ODI1NDQ0MzgyMC0wMTQ5NWY3ZjRhYjk5YTYxZjg2MTAiLCJfX3V6bWYiOiI3ZjkwMDAxMDE3NDE5MS1lYWM4LTQ0YTItYTc5OC0zMDZkZjNjZWQ4ZjcxLTE3OTg4MjU0NDQzODIwLTAwNjE2OGFlNDgzYjY2MGVlNzAxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -9249,7 +9247,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=c2180d83-4b95-40cb-af24-6d219ef411c5&ssb=53067222322&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=5546c9a7-dcxq-4259-a77e-1d680875708b&ssk=botmanager_support@radware.com&ssm=89009247588989349100251152283635&ssn=73517c9e7c1421b1dc10a9e6ac1fa0aa4ac2027854e9-0385-43d7-87c99e&sso=d36cbf31-a15000cebe0b908ce4f6b2579d7d077b8e22dd2c785b4431&ssp=48041701031798868698179886952371755&ssq=45315902633475497511526334511607064159133&ssr=NC4xNTQuMTM0LjE2OQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNzdhMTBiYWYtODZlNy00OTUwLThiNWMtMjU1N2E4NDM4N2IyMS0xNzk4ODI2MzM0OTIyMC0wMTQ3MzNjNTRmNmZiNzI1Yjg1MTAiLCJfX3V6bWYiOiI3ZjkwMDAwMjc4NTRlOS0wMzg1LTQzZDctOGYzMS1hMTUwMDBjZWJlMGIxLTE3OTg4MjYzMzQ5MjIwLTAwNTI1ZjliNTVlYTQ3NTQ5ZTIxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=27cb3d55-3172-4541-b44a-67fb95170069&ssb=28816201586&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=f78c00ee-dcxq-4ddc-850b-53908b207c3b&ssk=botmanager_support@radware.com&ssm=37922097456491110109969259404076&ssn=a250032b312b52a93f96a6d07af3b85a84149f632a8e-82df-4c26-94b841&sso=78825090-fc49cb5fdb970f11feacd467e0ea58f5888875aa4bb6564d&ssp=53832089371798885169179885530553155&ssq=36506832539759929777425397141763979106819&ssr=NC4xNDkuMjQ2LjE5Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA5ZjYzMmE4ZS04MmRmLTRjMjYtOTA5MC1mYzQ5Y2I1ZmRiOTcxLTE3OTg4MjUzOTczNTIwLTAwNTVkNWVlYzVlYmM2ZTI0ODcxMCIsInV6bXgiOiI3ZmMwMDA4NzMxM2FlMy0xNTY2LTQwNzYtYTkwNi04ZTFkNDhlNmNhMzcxLTE3OTg4MjUzOTczNTIwLTAxNGQ1OWZiOGVlNmRiMDhkMTcxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9267,7 +9265,7 @@
       "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/interviste/2026/12/tajani-ora-si-tratti-per-la-transizione-a-cuba-ma-linvasione-russa-non-e-paragonabile-la-stampa/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=dad0c355-007b-4264-aeae-2cd39fb804d5&ssb=63938226954&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fsala_stampa%2Farchivionotizie%2Finterviste%2F2026%2F12%2Ftajani-ora-si-tratti-per-la-transizione-a-cuba-ma-linvasione-russa-non-e-paragonabile-la-stampa%2F&ssi=c1aa203c-dcxq-4cb4-a219-2a17806bb2bc&ssk=botmanager_support@radware.com&ssm=14317881343532718101555472852195&ssn=62ba7ed080b53b183b48d2ce27f247dd69abc4ab9cf0-1d5d-45cf-b0aa16&sso=32e982aa-a720b8685b1f479774f9d38d6bc081e46f8bd7cfa82de67c&ssp=26523394801798865275179882816088704&ssq=93278672624188896185126241520013363977788&ssr=NC4xNTQuMTM0LjE2OQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGM0YWI5Y2YwLTFkNWQtNDVjZi1iMmFhLWE3MjBiODY4NWIxZjEtMTc5ODgyNjI0MTA5OTAtMDA1N2YwYjUwNjk3YWRkNmRlZDEwIiwidXpteCI6IjdmYzAwMDk1MWMzOGZlLWJmZjctNDg4YS1iMmFkLTRmODQ4ZWVlYTNlZDEtMTc5ODgyNjI0MTA5OTAtMDE0ODNkNmJhOWUxMWExMzI1YTEwIn0=",
+      "final_url": "https://www.esteri.it/it/sala_stampa/archivionotizie/interviste/2026/12/tajani-ora-si-tratti-per-la-transizione-a-cuba-ma-linvasione-russa-non-e-paragonabile-la-stampa/",
       "pages": [
         "cuba-nostro-di-chi.html"
       ]
@@ -9276,7 +9274,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=cba0d9de-294f-4a86-bbc0-987476ff33b4&ssb=54159294846&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=d3e91c0e-dcxq-4f04-b048-4b560124963d&ssk=botmanager_support@radware.com&ssm=74982445974893146102148114921937&ssn=cf72371ec151e75ea281c827119b0f86baac8e7e0866-a9ea-436a-bb434b&sso=8f541744-aca6b9f17875ba37a987e92ffa7cd70d884ee06a38866c58&ssp=63286577621798815019179885852958875&ssq=75902672633893465294626338688132856718709&ssr=NC4xNTQuMTM0LjE2OQ==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNzU3NmJjNjctZjgwZS00NjI3LTkxMTEtZmMyNWEwNmVjYzc2MS0xNzk4ODI2MzM4NDgxMC0wMTRmYWMyODkyYWQ4ZTIzYWU4MTAiLCJfX3V6bWYiOiI3ZjkwMDA4ZTdlMDg2Ni1hOWVhLTQzNmEtYjc0NC1hY2E2YjlmMTc4NzUxLTE3OTg4MjYzMzg0ODEwLTAwNTY3NTUwZjI0MGI4NjQxMGIxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=16ad73de-f0c8-4a02-a7e3-bfd3f4193b78&ssb=20580211319&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=ca013c01-dcxq-4990-9fd8-fd54846008b1&ssk=botmanager_support@radware.com&ssm=01614586585297627108254724301456&ssn=92a4ecdb5683f051822dea96bf42ba3a06838d00c4ba-c322-41fe-add641&sso=41b3c378-5121cd9057ae55033cf9e60396f497ea7efe553da708df94&ssp=04513329301798852336179886080985116&ssq=81216442540088301743525400386728823681036&ssr=NC4xNDkuMjQ2LjE5Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA4ZDAwYzRiYS1jMzIyLTQxZmUtYTM3OC01MTIxY2Q5MDU3YWUxLTE3OTg4MjU0MDA4MjkwLTAwNTY3MTcwZmY2OWZiOTBlYTExMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDFjNDBkNWIxLWVkY2EtNDFkZC1hM2NjLTU5YWVkZmZhYzUzMDEtMTc5ODgyNTQwMDgyOTAtMDE0ZGE2NGNkMGE4ODdkYzMwZTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9634,8 +9632,6 @@
         "inps-debiti-contributivi-dilazione-sanzioni.html",
         "inps-debiti-contributivi-dilazione-sanzioni.html",
         "inps-debiti-contributivi-dilazione-sanzioni.html",
-        "inps-disabilita-progetto-di-vita.html",
-        "inps-disabilita-progetto-di-vita.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-malattia-pagamento-diretto-sr212.html",
@@ -10925,7 +10921,6 @@
         "debiti-guida-03-cartella-errata.html",
         "debiti-guida-04-rateizzazione.html",
         "gestione-separata-rimborso-contributi-massimale.html",
-        "inps-disabilita-progetto-di-vita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "lavoro-guida-11-naspi-domanda-scadenze.html",
@@ -12335,15 +12330,6 @@
       ]
     },
     {
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4371-del-29-12-2026_16457.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4371-del-29-12-2026_16457.html",
-      "pages": [
-        "inps-disabilita-progetto-di-vita.html"
-      ]
-    },
-    {
       "url": "https://www.inps.it/it/it/inps-comunica/diritti-e-obblighi-in-materia-di-sicurezza-sociale-nell-unione-e/aliquote-contributive.html",
       "status": "raggiungibile",
       "http": 200,
@@ -12969,15 +12955,6 @@
       ]
     },
     {
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.sisda-dal-1-gennaio-2027-procedure-valide-in-tutta-italia.html",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.sisda-dal-1-gennaio-2027-procedure-valide-in-tutta-italia.html",
-      "pages": [
-        "inps-disabilita-progetto-di-vita.html"
-      ]
-    },
-    {
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.versamento-contributi-previdenziali-modifiche-dal-23-dicembre.html",
       "status": "raggiungibile",
       "http": 200,
@@ -13252,7 +13229,6 @@
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
         "inps-debiti-contributivi-dilazione-sanzioni.html",
-        "inps-disabilita-progetto-di-vita.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
@@ -13579,27 +13555,24 @@
     },
     {
       "url": "https://www.jstage.jst.go.jp/article/jhej1951/27/7/27_7_472/_article/-char/en",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.jstage.jst.go.jp/article/jhej1951/27/7/27_7_472/_article/-char/en",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "7-proporzioni-in-cucina.html"
       ]
     },
     {
       "url": "https://www.jstage.jst.go.jp/article/nskkk/58/10/58_10_506/_article/-char/en",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.jstage.jst.go.jp/article/nskkk/58/10/58_10_506/_article/-char/en",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "7-proporzioni-in-cucina.html"
       ]
     },
     {
       "url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14134,7 +14107,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=2a83dc47-0f69-4aae-9eec-bf55dc34e7e3",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=0fa2b613-03ed-429a-9408-1ab275b08351",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14143,7 +14116,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=3a3e4c15-5ee1-4f89-8419-536fb7d90732",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=5fb5bae9-6c42-4114-9404-0f77a067f8b4",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14152,7 +14125,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=e238b395-6803-4e9a-a315-52998c8d9202",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=f239b92c-cd58-4357-85b5-7df36d5bcf91",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14927,7 +14900,6 @@
       "http": 200,
       "final_url": "https://www.normattiva.it/eli/stato/DECRETO_LEGISLATIVO/2024/05/03/62/CONSOLIDATED",
       "pages": [
-        "inps-disabilita-progetto-di-vita.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html"
       ]
     },
@@ -17288,7 +17260,6 @@
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
         "inps-debiti-contributivi-dilazione-sanzioni.html",
-        "inps-disabilita-progetto-di-vita.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",

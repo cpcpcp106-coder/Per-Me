@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T17:54:10.576Z",
+  "checked_at_utc": "2027-01-01T18:00:57.652Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -238,10 +238,20 @@
     },
     {
       "name": "all_root_html_axe_wcag_auto",
-      "result": "PASS",
+      "result": "FAIL",
       "details": {
         "checked": 250,
-        "failed": [],
+        "failed": [
+          {
+            "page": "agevolazioni-guida-01-isee-corrente.html",
+            "violations": [
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          }
+        ],
         "errors": []
       }
     },
@@ -279,11 +289,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "228 pagine salvate per la lettura offline · controllo online 1 gen, 17:55.",
+        "status": "229 pagine salvate per la lettura offline · controllo online 1 gen, 18:02.",
         "stored": {
-          "guides": 228,
-          "updated": "2027-01-01T17:55:44.446Z",
-          "bytes": 4239311,
+          "guides": 229,
+          "updated": "2027-01-01T18:02:52.958Z",
+          "bytes": 4253370,
           "includesNew09": true
         }
       }
@@ -297,7 +307,7 @@
       "name": "offline_shell_and_catalogue",
       "result": "PASS",
       "details": {
-        "count": 228
+        "count": 229
       }
     },
     {
@@ -346,7 +356,7 @@
       "name": "send_indebiti_guide_readable_offline",
       "result": "PASS",
       "details": {
-        "characters": 10983,
+        "characters": 11351,
         "mode": "Testo e collegamento Facebook salvati; foto e destinazioni esterne richiedono Internet"
       }
     },
@@ -692,7 +702,7 @@
       "name": "donne_rete_not_saved_automatically_in_app",
       "result": "PASS",
       "details": {
-        "catalogPages": 228,
+        "catalogPages": 229,
         "sensitivePageIncluded": false,
         "appChanged": false
       }
@@ -1147,7 +1157,23 @@
     },
     {
       "page": "agevolazioni-guida-01-isee-corrente.html",
-      "violations": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "affected": [
+            [
+              "p:nth-child(6) > a[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(1)"
+            ],
+            [
+              "p:nth-child(6) > a[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(2)"
+            ]
+          ],
+          "total": 2
+        }
+      ],
       "passes": 26,
       "incomplete": 1,
       "incompleteDetails": [
@@ -35733,8 +35759,8 @@
                 {
                   "left": 94,
                   "right": 279.9375,
-                  "top": 13530.34375,
-                  "bottom": 13551.34375
+                  "top": 16340.109375,
+                  "bottom": 16361.109375
                 }
               ],
               "colors": [
@@ -35754,7 +35780,7 @@
               ],
               "ancestors": [
                 {
-                  "selector": "html > body:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > section:nth-of-type(7) > ol:nth-of-type(1) > li:nth-of-type(3)",
+                  "selector": "html > body:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > section:nth-of-type(8) > ol:nth-of-type(1) > li:nth-of-type(3)",
                   "pseudos": [
                     {
                       "type": "before",
@@ -35768,8 +35794,8 @@
                       "box": {
                         "left": 41,
                         "right": 78,
-                        "top": 13523.34375,
-                        "bottom": 13560.34375
+                        "top": 16333.109375,
+                        "bottom": 16370.109375
                       },
                       "minDistancePx": 16
                     }
