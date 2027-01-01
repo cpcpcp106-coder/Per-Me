@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T10:36:36.926Z",
+  "checked_at_utc": "2027-01-01T14:08:56.945Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -79,7 +79,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 246,
+        "count": 247,
         "failures": []
       }
     },
@@ -220,7 +220,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 246,
+        "checked": 247,
         "violations": []
       }
     },
@@ -240,7 +240,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 246,
+        "checked": 247,
         "failed": [],
         "errors": []
       }
@@ -279,10 +279,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "228 pagine salvate per la lettura offline · controllo online 1 gen, 10:38.",
+        "status": "228 pagine salvate per la lettura offline · controllo online 1 gen, 14:10.",
         "stored": {
           "guides": 228,
-          "updated": "2027-01-01T10:38:34.654Z",
+          "updated": "2027-01-01T14:10:12.596Z",
           "bytes": 4229335,
           "includesNew09": true
         }
@@ -12712,6 +12712,37 @@
               ],
               "all": [],
               "none": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": "umami-senza-sale-aggiunto.html",
+      "violations": [],
+      "passes": 19,
+      "incomplete": 1,
+      "incompleteDetails": [
+        {
+          "id": "video-caption",
+          "impact": "critical",
+          "description": "Ensure <video> elements have captions",
+          "help": "<video> elements must have captions",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/video-caption?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "video"
+              ],
+              "failureSummary": "Fix all of the following:\n  Check that captions are available for the element",
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "caption",
+                  "message": "Check that captions are available for the element"
+                }
+              ]
             }
           ]
         }
@@ -34969,6 +35000,29 @@
       ]
     },
     {
+      "page": "umami-senza-sale-aggiunto.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "rule": "video-caption",
+          "status": "REVIEW",
+          "nodes": [
+            {
+              "target": [
+                "video"
+              ],
+              "reason": "Check that captions are available for the element",
+              "status": "REVIEW",
+              "note": "Richiede verifica specifica (es. sottotitoli) senza riprodurre o inviare media"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "page": "un-passo-alla-volta.html",
       "viewport": {
         "width": 390,
@@ -38948,6 +39002,10 @@
       "nodes": []
     },
     {
+      "page": "umami-senza-sale-aggiunto.html",
+      "nodes": []
+    },
+    {
       "page": "un-passo-alla-volta.html",
       "nodes": []
     },
@@ -39003,15 +39061,15 @@
     "Non verifica semanticamente ogni fonte normativa"
   ],
   "assistiveSummary": {
-    "pages": 224,
-    "pairs": 226,
-    "nodes": 584,
+    "pages": 225,
+    "pairs": 227,
+    "nodes": 585,
     "pairsByStatus": {
-      "REVIEW": 46,
+      "REVIEW": 47,
       "CSS_CONTRAST_CONFIRMED": 180
     },
     "nodesByStatus": {
-      "REVIEW": 350,
+      "REVIEW": 351,
       "CSS_CONTRAST_CONFIRMED": 234
     },
     "errors": 0
