@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T10:10:52.438Z",
+  "checked_at_utc": "2027-01-01T10:36:36.926Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -79,7 +79,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 245,
+        "count": 246,
         "failures": []
       }
     },
@@ -220,7 +220,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 245,
+        "checked": 246,
         "violations": []
       }
     },
@@ -240,7 +240,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 245,
+        "checked": 246,
         "failed": [],
         "errors": []
       }
@@ -279,10 +279,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "228 pagine salvate per la lettura offline · controllo online 1 gen, 10:12.",
+        "status": "228 pagine salvate per la lettura offline · controllo online 1 gen, 10:38.",
         "stored": {
           "guides": 228,
-          "updated": "2027-01-01T10:12:53.834Z",
+          "updated": "2027-01-01T10:38:34.654Z",
           "bytes": 4229335,
           "includesNew09": true
         }
@@ -872,6 +872,37 @@
             }
           ]
         },
+        {
+          "id": "video-caption",
+          "impact": "critical",
+          "description": "Ensure <video> elements have captions",
+          "help": "<video> elements must have captions",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/video-caption?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "video"
+              ],
+              "failureSummary": "Fix all of the following:\n  Check that captions are available for the element",
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "caption",
+                  "message": "Check that captions are available for the element"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": "13-consigli-in-cucina.html",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 1,
+      "incompleteDetails": [
         {
           "id": "video-caption",
           "impact": "critical",
@@ -13056,6 +13087,29 @@
             }
           ]
         },
+        {
+          "rule": "video-caption",
+          "status": "REVIEW",
+          "nodes": [
+            {
+              "target": [
+                "video"
+              ],
+              "reason": "Check that captions are available for the element",
+              "status": "REVIEW",
+              "note": "Richiede verifica specifica (es. sottotitoli) senza riprodurre o inviare media"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": "13-consigli-in-cucina.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
         {
           "rule": "video-caption",
           "status": "REVIEW",
@@ -35389,6 +35443,10 @@
       "nodes": []
     },
     {
+      "page": "13-consigli-in-cucina.html",
+      "nodes": []
+    },
+    {
       "page": "acquisti-contratti.html",
       "nodes": []
     },
@@ -38945,15 +39003,15 @@
     "Non verifica semanticamente ogni fonte normativa"
   ],
   "assistiveSummary": {
-    "pages": 223,
-    "pairs": 225,
-    "nodes": 583,
+    "pages": 224,
+    "pairs": 226,
+    "nodes": 584,
     "pairsByStatus": {
-      "REVIEW": 45,
+      "REVIEW": 46,
       "CSS_CONTRAST_CONFIRMED": 180
     },
     "nodesByStatus": {
-      "REVIEW": 349,
+      "REVIEW": 350,
       "CSS_CONTRAST_CONFIRMED": 234
     },
     "errors": 0

@@ -1,15 +1,15 @@
 {
-  "date_utc": "2027-01-01T10:17:16.852475+00:00",
+  "date_utc": "2027-01-01T10:42:55.294348+00:00",
   "scope": {
-    "pages": 255,
-    "unique_external_urls": 1586,
-    "occurrences": 4610
+    "pages": 256,
+    "unique_external_urls": 1599,
+    "occurrences": 4638
   },
   "counts": {
-    "raggiungibile": 1298,
-    "bloccato_o_riservato": 208,
-    "non_verificato_trasporto": 73,
-    "errore_http": 7
+    "raggiungibile": 1311,
+    "errore_http": 8,
+    "bloccato_o_riservato": 209,
+    "non_verificato_trasporto": 71
   },
   "results": [
     {
@@ -471,6 +471,16 @@
       "final_url": "https://biblioteca.defensoria.gob.ec/bitstream/37000/3375/1/Reglamento%20Ley%20Org%C3%A1nica%20de%20Movilidad%20Humana.pdf",
       "pages": [
         "pensionati-estero-mete.html"
+      ]
+    },
+    {
+      "url": "https://blogs.extension.iastate.edu/answerline/2025/10/21/tender-vs-less-tender-cuts-of-meat-2/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://blogs.extension.iastate.edu/answerline/2025/10/21/tender-vs-less-tender-cuts-of-meat-2/",
+      "pages": [
+        "13-consigli-in-cucina.html",
+        "13-consigli-in-cucina.html"
       ]
     },
     {
@@ -1664,7 +1674,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
@@ -1682,7 +1692,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
@@ -1691,8 +1701,9 @@
     },
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "pages": [
         "dieta-mediterranea-scientifica.html"
       ]
@@ -1895,6 +1906,15 @@
       "pages": [
         "licoli-da-zero.html",
         "pasta-madre-solida-da-zero.html"
+      ]
+    },
+    {
+      "url": "https://extension.illinois.edu/herbs/thyme",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://extension.illinois.edu/herbs/thyme",
+      "pages": [
+        "13-consigli-in-cucina.html"
       ]
     },
     {
@@ -2274,6 +2294,16 @@
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html"
+      ]
+    },
+    {
+      "url": "https://hr.uky.edu/work-life-and-well-being/nutrition/food-preparation/knife-skills",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://hr.uky.edu/work-life-and-well-being/nutrition/food-preparation/knife-skills",
+      "pages": [
+        "13-consigli-in-cucina.html",
+        "13-consigli-in-cucina.html"
       ]
     },
     {
@@ -3381,7 +3411,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=c20e2f9a-01ed-491c-882b-072c607564d2",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=97ea11e3-a63c-4ca9-8f11-7d18bb01d2a4",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3390,7 +3420,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=85dd90fb-eec2-46af-8a80-208944cdbebb",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=5d876aac-19f5-4338-8461-a2fcf1086628",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3453,7 +3483,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1557085770:1798798524475977",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S68308834:1798800065423080",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3601,6 +3631,17 @@
       "final_url": "https://openai.com/safety/prompt-injections/",
       "pages": [
         "agenti-ai-incarichi-risultati.html"
+      ]
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/11-section-summary",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://openstax.org/books/physics/pages/11-section-summary",
+      "pages": [
+        "13-consigli-in-cucina.html",
+        "13-consigli-in-cucina.html",
+        "13-consigli-in-cucina.html"
       ]
     },
     {
@@ -3983,6 +4024,15 @@
       ]
     },
     {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19916543/",
+      "status": "raggiungibile",
+      "http": 203,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/19916543/",
+      "pages": [
+        "13-consigli-in-cucina.html"
+      ]
+    },
+    {
       "url": "https://pubmed.ncbi.nlm.nih.gov/29113045/",
       "status": "raggiungibile",
       "http": 203,
@@ -4238,6 +4288,16 @@
       "error": "<urlopen error timed out>",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://reallifegoodfood.umn.edu/vegetables/herbs",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://reallifegoodfood.umn.edu/vegetables/herbs",
+      "pages": [
+        "13-consigli-in-cucina.html",
+        "13-consigli-in-cucina.html"
       ]
     },
     {
@@ -8373,7 +8433,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=ec62b2b5-6ff7-46dc-be49-8a4635f10d82&ssb=24205226694&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=adba3d85-ch6v-4cd8-a051-26baee8fc69a&ssk=botmanager_support@radware.com&ssm=20275608573875399100761378504016&ssn=66e1ac7fdc386f36801c72d15d2fc46edc1225f65ffc-514d-4c4c-b72eeb&sso=f383a040-dcba972dd9478fddbcf0d87495b723849e4850aed14f1218&ssp=57827113111798755592179873559403811&ssq=45899199860571189761798605051468551348124&ssr=NTIuMTYwLjIwMC4yMDQ=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyNWY2NWZmYy01MTRkLTRjNGMtYjA0MC1kY2JhOTcyZGQ5NDcxLTE3OTg3OTg2MDUwMzcwLTAwNjVlOTc2MmY4ZmQyYWUzMDQxMCIsInV6bXgiOiI3ZmMwMDA2MDA3Zjk3OC1kMjU2LTQwNDUtYTYyZi00ODk1MDRmMTM5NDUxLTE3OTg3OTg2MDUwMzcwLTAxNGRlNzc1MzUyZmQ1NmNiYTIxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=ca7b7159-d90b-4e0f-820a-f2db7bc77109&ssb=10081215858&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=76df0b53-ch6v-4169-bc2b-6cb70b6682a6&ssk=botmanager_support@radware.com&ssm=72036347829007212100746382276684&ssn=bf0228c11efb04f49ca2aec19bc6ea6c9820b4469586-679c-4958-97eaa4&sso=392d5fb9-f8982af943f2492e4aaa509bd3ec080cca5d1c928b476930&ssp=21269915971798845932179882572099243&ssq=70992300014317869660500143907331067055256&ssr=NTIuMTkwLjE0MC4xMDA=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwODRlNmE4YTQtNGI1NS00NTI2LWJkNmUtNjJkMmY1YWU3YjJmMS0xNzk4ODAwMTQzODY1MC0wMTRjYTk1ZDY0YTczYjIxMTc3MTAiLCJfX3V6bWYiOiI3ZjkwMDBiNDQ2OTU4Ni02NzljLTQ5NTgtOWZiOS1mODk4MmFmOTQzZjIxLTE3OTg4MDAxNDM4NjUwLTAwNmZlMDBhZDcwNjZkMTdiOTAxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8613,6 +8673,15 @@
         "menu-mediterraneo-7-13-dicembre-2026.html",
         "ricetta-insalata-borlotti-riso-integrale-pomodori.html",
         "ricetta-ribollita-toscana.html"
+      ]
+    },
+    {
+      "url": "https://www.efsa.europa.eu/sites/default/files/2021-04/date-marking-infographic-it.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.efsa.europa.eu/sites/default/files/2021-04/date-marking-infographic-it.pdf",
+      "pages": [
+        "13-consigli-in-cucina.html"
       ]
     },
     {
@@ -9020,7 +9089,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=9b6fc78a-1d0a-47f7-9427-898814196a44&ssb=99081232871&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=79dafe4d-dcxq-4635-9dbc-c598e2cd5043&ssk=botmanager_support@radware.com&ssm=29207097069951148104968102372705&ssn=c13feb311c4979d660831cf0a8fb8d873b7920627d94-703d-4d0d-9493ac&sso=13357d77-0c274f52baea6a985ec22430b25242be0a6aa72af6278526&ssp=46253405351798738810179879263871989&ssq=99282289855984543626398559947530530851141&ssr=NTIuMTYwLjIwMC4yMDQ=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyMDYyN2Q5NC03MDNkLTRkMGQtOWQ3Ny0wYzI3NGY1MmJhZWExLTE3OTg3OTg1NTk0NzgwLTAwNTI1ZjZiNWRhZWZmMWU4MmYxMCIsInV6bXgiOiI3ZmMwMDA2MWNiNzdhMy02ZmE0LTRjZGUtODBhNS0xNTBmZGQyNmJlZmMxLTE3OTg3OTg1NTk0NzgwLTAxNGFiNWFhMGFlMTViZDcyN2IxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=fc98b491-d461-45ba-9661-04b20a8c404c&ssb=65574214895&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=726f8df4-dcxq-4f24-a84c-8f14aa470df3&ssk=botmanager_support@radware.com&ssm=34619558027350988100503344328510&ssn=6750471cab8218ca9ee1961793be6f38b33c3f835b14-6fb6-4e63-ab79b3&sso=4b05dd10-0c674e5b3ca9bad9a0417def30ba16d841db9d3a60f2f262&ssp=08163853331798850874179886801863672&ssq=51362910009942064089900099651220090685439&ssr=NTIuMTkwLjE0MC4xMDA=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNGI0OGE3ZDYtZjVhNS00NjIwLWEzMTAtMTU2OTEwNmU1Y2JjMS0xNzk4ODAwMDk5MDg2MC0wMTQyMjhlNzZmODQ4ZTJjM2IwMTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDNmODM1YjE0LTZmYjYtNGU2My1hZDEwLTBjNjc0ZTViM2NhOTEtMTc5ODgwMDA5OTA4NjAtMDA1Y2NmNDE4MzdiYzQwMjNiMDEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9047,7 +9116,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=79bd5247-973a-4ef7-80ff-efa22bd37f5b&ssb=58672205909&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=bd687ae7-dcxq-419d-8c38-b450dd8d5299&ssk=botmanager_support@radware.com&ssm=47099185475280581103078194889498&ssn=88d6eaee8802e3312674317aac8febcbb8bdab071db1-2d66-46e3-b97ce1&sso=0694b020-541950a7c36f345bc011fbaef3fdc07579f3413e88e7b3ef&ssp=26133033341798700219179877625587690&ssq=55348129856297546041298562939761126406505&ssr=NTIuMTYwLjIwMC4yMDQ=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDA1YzY2OTM0My04MjI0LTRiZjQtYjk5NC05NzVjODZhYmVlMjYxLTE3OTg3OTg1NjI2NzUwLTAxNDM1ZjI2ZWRhYTM5ODBkNzcxMCIsIl9fdXptZiI6IjdmOTAwMGFiMDcxZGIxLTJkNjYtNDZlMy1iMDIwLTU0MTk1MGE3YzM2ZjEtMTc5ODc5ODU2MjY3NTAtMDA1MzBlYTVlZTNkZDE3OGZiMjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=a6764fd6-8f7b-4622-a5ff-1b015bbd7e1b&ssb=81201230658&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=61e5d23a-dcxq-4027-9e01-5732458c446c&ssk=botmanager_support@radware.com&ssm=93042286105642596107819540858837&ssn=2ba317254e13f694a98749d49df30db6afe8bd0848e0-c18f-4048-94d025&sso=e377c121-8fdba063e3e36292db5d46c608ffffa6778b091b5a99797a&ssp=15872929061798857223179886798021210&ssq=02925200010203823749500102811592960468278&ssr=NTIuMTkwLjE0MC4xMDA=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBiZDA4NDhlMC1jMThmLTQwNDgtOTEyMS04ZmRiYTA2M2UzZTMxLTE3OTg4MDAxMDI0MDQwLTAwNTJjNzMwZjdmZjc4YTAzN2MxMCIsInV6bXgiOiI3ZmMwMDBmMTY1YTUwMi05YTM3LTRmMzUtOGFiOS0yMDQyNjk0MTk4ZDgxLTE3OTg4MDAxMDI0MDQwLTAxNGUxYTU2ZDAxNzFlZDRiZmQxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9103,6 +9172,7 @@
       "http": 200,
       "final_url": "https://www.facebook.com/PerMeGuide/",
       "pages": [
+        "13-consigli-in-cucina.html",
         "acquisti-contratti.html",
         "acquisti-contratti.html",
         "acquisti-contratti.html",
@@ -9807,16 +9877,41 @@
       ]
     },
     {
+      "url": "https://www.food.gov.uk/sites/default/files/media/document/fsa-sfbb-chinese-cuisine-cross-contamination-physical%20and%20chemical%20contamination_2.pdf",
+      "status": "errore_http",
+      "http": 404,
+      "pages": [
+        "13-consigli-in-cucina.html"
+      ]
+    },
+    {
       "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
       "pages": [
+        "13-consigli-in-cucina.html",
+        "13-consigli-in-cucina.html",
         "dieta-ricette-pesce.html",
         "dieta-ricette-uova-carne-bianca.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html",
         "ricetta-merluzzo-patate-finocchio-limone.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html"
+      ]
+    },
+    {
+      "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+      "pages": [
+        "13-consigli-in-cucina.html",
+        "13-consigli-in-cucina.html",
+        "13-consigli-in-cucina.html",
+        "13-consigli-in-cucina.html",
+        "13-consigli-in-cucina.html",
+        "13-consigli-in-cucina.html",
+        "13-consigli-in-cucina.html"
       ]
     },
     {
@@ -9940,6 +10035,15 @@
       "final_url": "https://www.garanteprivacy.it/web/guest/temi/cybersecurity/smishing",
       "pages": [
         "truffe-falso-pacco-consegna.html"
+      ]
+    },
+    {
+      "url": "https://www.garlicgrowersofontario.com/garlic-cooking-tips",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.garlicgrowersofontario.com/garlic-cooking-tips",
+      "pages": [
+        "13-consigli-in-cucina.html"
       ]
     },
     {
@@ -13020,6 +13124,15 @@
       ]
     },
     {
+      "url": "https://www.instagram.com/reel/DgXrUiFxZHr/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/reel/DgXrUiFxZHr/",
+      "pages": [
+        "13-consigli-in-cucina.html"
+      ]
+    },
+    {
       "url": "https://www.instagram.com/reel/DhkLE3eRI05/",
       "status": "raggiungibile",
       "http": 200,
@@ -13205,8 +13318,9 @@
     },
     {
       "url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
-      "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13364,6 +13478,16 @@
       "final_url": "https://www.kingarthurbaking.com/recipes/whole-wheat-sourdough-bread-recipe",
       "pages": [
         "pane-500g-friggitrice-8-litri.html"
+      ]
+    },
+    {
+      "url": "https://www.kitchenaid.com/countertop-appliances/pinch-of-help/hand-mixer-uses",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.kitchenaid.com/countertop-appliances/pinch-of-help/hand-mixer-uses",
+      "pages": [
+        "13-consigli-in-cucina.html",
+        "13-consigli-in-cucina.html"
       ]
     },
     {
@@ -13731,7 +13855,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=f35ad6cb-692d-4740-a898-5861968de582",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=200f6ce0-fba8-4566-a4b4-ceaeef3a81a8",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13740,7 +13864,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=02fd5064-2e50-4210-92c6-3dd464b626f3",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=d6c4905a-db4c-4c8f-a122-2867dbfcd9e6",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13749,7 +13873,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=2f9417bd-b601-4040-9dfb-27185a4a6bf6",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=39330e54-0568-4f96-9b42-5c6d029256ed",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -16302,6 +16426,14 @@
       "final_url": "https://www.senato.it/show-doc?id=1530074&idoggetto=0&leg=19&tipodoc=Sindisp",
       "pages": [
         "donne-che-fanno-rete-lorena-fornasir.html"
+      ]
+    },
+    {
+      "url": "https://www.seriouseats.com/how-to-clean-and-french-a-lamb-rack",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "13-consigli-in-cucina.html"
       ]
     },
     {
