@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T07:51:00.992Z",
+  "checked_at_utc": "2027-01-01T09:47:34.380Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -79,7 +79,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 244,
+        "count": 245,
         "failures": []
       }
     },
@@ -220,7 +220,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 244,
+        "checked": 245,
         "violations": []
       }
     },
@@ -240,7 +240,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 244,
+        "checked": 245,
         "failed": [],
         "errors": []
       }
@@ -279,10 +279,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "228 pagine salvate per la lettura offline · controllo online 1 gen, 07:52.",
+        "status": "228 pagine salvate per la lettura offline · controllo online 1 gen, 09:49.",
         "stored": {
           "guides": 228,
-          "updated": "2027-01-01T07:52:33.271Z",
+          "updated": "2027-01-01T09:49:05.791Z",
           "bytes": 4221699,
           "includesNew09": true
         }
@@ -7144,6 +7144,37 @@
               ],
               "all": [],
               "none": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": "donne-che-fanno-rete-lorena-fornasir.html",
+      "violations": [],
+      "passes": 18,
+      "incomplete": 1,
+      "incompleteDetails": [
+        {
+          "id": "video-caption",
+          "impact": "critical",
+          "description": "Ensure <video> elements have captions",
+          "help": "<video> elements must have captions",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/video-caption?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "video"
+              ],
+              "failureSummary": "Fix all of the following:\n  Check that captions are available for the element",
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "caption",
+                  "message": "Check that captions are available for the element"
+                }
+              ]
             }
           ]
         }
@@ -25111,6 +25142,29 @@
       ]
     },
     {
+      "page": "donne-che-fanno-rete-lorena-fornasir.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "rule": "video-caption",
+          "status": "REVIEW",
+          "nodes": [
+            {
+              "target": [
+                "video"
+              ],
+              "reason": "Check that captions are available for the element",
+              "status": "REVIEW",
+              "note": "Richiede verifica specifica (es. sottotitoli) senza riprodurre o inviare media"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "page": "donne-che-fanno-rete.html",
       "checks": []
     },
@@ -36374,6 +36428,10 @@
       "nodes": []
     },
     {
+      "page": "donne-che-fanno-rete-lorena-fornasir.html",
+      "nodes": []
+    },
+    {
       "page": "donne-che-fanno-rete.html",
       "nodes": []
     },
@@ -38752,15 +38810,15 @@
     "Non verifica semanticamente ogni fonte normativa"
   ],
   "assistiveSummary": {
-    "pages": 222,
-    "pairs": 224,
-    "nodes": 579,
+    "pages": 223,
+    "pairs": 225,
+    "nodes": 580,
     "pairsByStatus": {
-      "REVIEW": 44,
+      "REVIEW": 45,
       "CSS_CONTRAST_CONFIRMED": 180
     },
     "nodesByStatus": {
-      "REVIEW": 345,
+      "REVIEW": 346,
       "CSS_CONTRAST_CONFIRMED": 234
     },
     "errors": 0

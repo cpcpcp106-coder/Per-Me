@@ -1,15 +1,15 @@
 {
-  "date_utc": "2027-01-01T07:56:28.931785+00:00",
+  "date_utc": "2027-01-01T09:52:59.623850+00:00",
   "scope": {
-    "pages": 254,
-    "unique_external_urls": 1570,
-    "occurrences": 4592
+    "pages": 255,
+    "unique_external_urls": 1580,
+    "occurrences": 4604
   },
   "counts": {
-    "raggiungibile": 1288,
-    "bloccato_o_riservato": 204,
-    "non_verificato_trasporto": 73,
-    "errore_http": 5
+    "raggiungibile": 1295,
+    "bloccato_o_riservato": 208,
+    "non_verificato_trasporto": 71,
+    "errore_http": 6
   },
   "results": [
     {
@@ -105,8 +105,9 @@
     },
     {
       "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -763,16 +764,18 @@
     },
     {
       "url": "https://cultura.gov.it/comunicato/26541",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/comunicato/26541",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/domenicalmuseo",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -1661,7 +1664,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
@@ -1670,7 +1673,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1679,7 +1682,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
@@ -1689,7 +1692,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "pages": [
         "dieta-mediterranea-scientifica.html"
@@ -1698,7 +1701,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1707,7 +1710,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -1716,7 +1719,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "pages": [
         "pizza-napoletana-con-licoli.html",
@@ -1726,7 +1729,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "pages": [
         "pizza-napoletana-con-licoli.html"
@@ -3370,7 +3373,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=6c1ac589-a3e8-4aee-a2da-92ef3d97fcb1",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=b97cae75-4685-491e-a707-a266a66452b1",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3379,7 +3382,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=ce60c490-7042-41d4-8df3-a873bd300a09",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=bd521f87-45b7-45b9-85f6-7b09eb9ce510",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3390,6 +3393,15 @@
       "http": 403,
       "pages": [
         "casa-perdita-acqua-rubinetti.html"
+      ]
+    },
+    {
+      "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&nomeFile=202600169_06.html&nrg=202600470&schema=tar_ts&subDir=Provvedimenti",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&nomeFile=202600169_06.html&nrg=202600470&schema=tar_ts&subDir=Provvedimenti",
+      "pages": [
+        "donne-che-fanno-rete-lorena-fornasir.html"
       ]
     },
     {
@@ -3433,7 +3445,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S506875357:1798790083041616",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1076025178:1798797074002890",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3595,9 +3607,8 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/frozen-shoulder/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.orthoinfo.org/bodypart/shoulder/frozen-shoulder/",
+      "status": "errore_http",
+      "http": 520,
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -3615,8 +3626,9 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/treatment/cortisone-shot-steroid-injection/",
-      "status": "errore_http",
-      "http": 520,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.orthoinfo.org/treatment/nonsurgical-treatments/cortisone-shot-steroid-injection/",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -5340,6 +5352,7 @@
       "http": 200,
       "final_url": "https://www.1522.eu/",
       "pages": [
+        "donne-che-fanno-rete-lorena-fornasir.html",
         "donne-che-fanno-rete.html",
         "donne-che-fanno-rete.html",
         "donne-che-fanno-rete.html",
@@ -5347,6 +5360,15 @@
         "donne-che-fanno-rete.html",
         "donne-che-fanno-rete.html",
         "donne-che-fanno-rete.html"
+      ]
+    },
+    {
+      "url": "https://www.1522.eu/1522/il-servizio.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.1522.eu/1522/il-servizio.html",
+      "pages": [
+        "donne-che-fanno-rete-lorena-fornasir.html"
       ]
     },
     {
@@ -7200,6 +7222,16 @@
       ]
     },
     {
+      "url": "https://www.amnesty.it/a-trieste-continua-laccanimento-contro-la-solidarieta/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.amnesty.it/a-trieste-continua-laccanimento-contro-la-solidarieta/",
+      "pages": [
+        "donne-che-fanno-rete-lorena-fornasir.html",
+        "donne-che-fanno-rete-lorena-fornasir.html"
+      ]
+    },
+    {
       "url": "https://www.arbitrobancariofinanziario.it/",
       "status": "raggiungibile",
       "http": 200,
@@ -8212,9 +8244,8 @@
     },
     {
       "url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html"
       ]
@@ -8297,9 +8328,18 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=645be127-830c-4e14-baf8-bcc4ec3063ee&ssb=66261224616&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=6e9a4b2f-ch6v-42bc-8d60-0792883ff2c9&ssk=botmanager_support@radware.com&ssm=30617965283824707101094226566042&ssn=7b47d35353bec334b08437d4c38b36b405392e0409f3-aefd-49b2-aa5176&sso=f2ab1842-5f64885b5da9ac6e39094c76c1f9f5212863075d255ab4f7&ssp=29439050751798761945179873562555186&ssq=24500159015783067677290157214417389042707&ssr=MjAuNTcuMjMuMTAz&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyZTA0MDlmMy1hZWZkLTQ5YjItYTg0Mi01ZjY0ODg1YjVkYTkxLTE3OTg3OTAxNTczMDcwLTAwNmU2MTkxNjJiYmQ5YWVhOTgxMCIsInV6bXgiOiI3ZmMwMDA3M2MwZmE5YS04N2ZjLTQzMTgtYWRhYS04YjZhNjNhNTZiNDExLTE3OTg3OTAxNTczMDcwLTAxNDliNmRlNGZiZjFlOTBmOWYxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=9553e01a-29e3-4f74-8bf6-7bc0d6d2afe0&ssb=76877270775&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=95439b95-ch6v-4774-9dea-bef93e4f78b2&ssk=botmanager_support@radware.com&ssm=83913200055712436103181100479032&ssn=dea5a8b71b53d517dce2967d1b0fa02b23860a6c3118-fd84-49aa-bc46f0&sso=000a76ef-5580ed066fc1831615b16cc10b44708a454607483086ebdd&ssp=67634047441798754689179870871027564&ssq=44217489714806090455197148956715730478499&ssr=NTcuMTUxLjgzLjE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwYTZjMzExOC1mZDg0LTQ5YWEtYjZlZi01NTgwZWQwNjZmYzExLTE3OTg3OTcxNDgwNDkwLTAwNjRiZGI2NjEyMjI4ZjFiNGUxMCIsInV6bXgiOiI3ZmMwMDBmNjUzYWNlNC1lZjhiLTRkYjgtYTlmZC00OTg0NjhkZWVjMTIxLTE3OTg3OTcxNDgwNDkwLTAxNGQ5MjA0YWYwYWY1NzgyNzUxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
+      ]
+    },
+    {
+      "url": "https://www.cortecostituzionale.it/scheda-pronuncia/2001/252",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cortecostituzionale.it/scheda-pronuncia/2001/252",
+      "pages": [
+        "donne-che-fanno-rete-lorena-fornasir.html"
       ]
     },
     {
@@ -8935,7 +8975,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=38c68489-97ab-4960-8063-c82eae094ce0&ssb=01088241307&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=87989d01-dcxq-4bb8-b989-510f3949a40d&ssk=botmanager_support@radware.com&ssm=82020849673704228102274360330773&ssn=3b3fb65f9fecfa9ae814941634c9c4e9718af447880c-befc-4651-937d8e&sso=689e8a03-561f784686fe78dab2791dc30fbbfae743b557a9d6e70bec&ssp=36744955251798741441179871422981071&ssq=28687439011397487085090113579615150147035&ssr=MjAuNTcuMjMuMTAz&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGY0NDc4ODBjLWJlZmMtNDY1MS05YTAzLTU2MWY3ODQ2ODZmZTEtMTc5ODc5MDExMzM2NzAtMDA1MWE4MmU3MDJkYTcwYWQzNzEwIiwidXpteCI6IjdmYzAwMDE5M2NlMTczLTExODAtNGZlYy1hYjY2LWYyMjFiZTE1NjMwNjEtMTc5ODc5MDExMzM2NjAtMDE0MTVkYzM3ZGUxZWFjMGJkODEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=86555bf3-10bc-43fd-bf69-44794d1d553c&ssb=47750291309&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=5bf45ff4-dcxq-4c9d-ae56-fc82688f2689&ssk=botmanager_support@radware.com&ssm=32537813106582080102669222337769&ssn=a89f19a3340d94de699a6f4e7f174abb66338169ceeb-e122-4c99-94a824&sso=cafc6cb4-a0c655de8f8a2309506ee3fbeada8061893cf1f307e81e4d&ssp=59192584661798728325179876523185516&ssq=84533299710425439124697104210943383489118&ssr=NTcuMTUxLjgzLjE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDgxNjljZWViLWUxMjItNGM5OS05Y2I0LWEwYzY1NWRlOGY4YTEtMTc5ODc5NzEwNDk1OTAtMDA1ZjgzZjFiM2UxOWE4ZWMxNzEwIiwidXpteCI6IjdmYzAwMDgxMGRmOTQxLWU1NDMtNDdkNy05ZDRjLTE0YTkyMTNhZWY4NDEtMTc5ODc5NzEwNDk1OTAtMDE0OGI3YjdkY2IzZjkyNTExNTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8962,7 +9002,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=a03c6523-ede5-45be-ae2a-cfec372bf182&ssb=38585231560&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=9790803a-dcxq-48b2-ad31-1f44df02f108&ssk=botmanager_support@radware.com&ssm=29209863907160864106643116293881&ssn=b698db0a98bda31b69e5ae6ba40a10bf64ac1c931306-7991-4df8-85dece&sso=8555a55a-0fd287944884a80763b485f28f6af55582d0701a73945ae7&ssp=70377826681798710851179874363488847&ssq=85105859011657566493890116330894679974204&ssr=MjAuNTcuMjMuMTAz&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZDFlNzRlMjAtNDA1ZS00YTQxLTk4YWQtZWQ1OWVlZTc2ZTFkMS0xNzk4NzkwMTE2Nzk1MC0wMTQ3MmNmY2MyODUzMzI4ZTFmMTAiLCJfX3V6bWYiOiI3ZjkwMDAxYzkzMTMwNi03OTkxLTRkZjgtODU1YS0wZmQyODc5NDQ4ODQxLTE3OTg3OTAxMTY3OTUwLTAwNWJhNWJmOGNjN2E4OWM2NTUxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=187ba4f5-bcee-4809-8f95-560e03162b50&ssb=59230286415&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=08f7c1b1-dcxq-4488-80c8-ee8a6d2ccd5c&ssk=botmanager_support@radware.com&ssm=34202090647080431103500717063280&ssn=0ab87eb484fc299b9ddc3b68c834715585cc0cf96ffe-bc44-4159-ac32ed&sso=87948fe0-b8eb315bd095a58f7052ceff7e935f7f2d79336ffe3cd5f4&ssp=02973651491798727874179879519658711&ssq=27507609710774452422497107690389052849505&ssr=NTcuMTUxLjgzLjE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwY2Y5NmZmZS1iYzQ0LTQxNTktYWZlMC1iOGViMzE1YmQwOTUxLTE3OTg3OTcxMDc1NDUwLTAwNTI1YjViZTkwMzkyZmZiZDkxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGFjMTdiODI3LWJlMGItNDZmMi04NmRkLWM0YTEyNGM5M2JjZTEtMTc5ODc5NzEwNzU0NTAtMDE0M2EyZDMzZDA5Nzg4ZjdlNjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -10003,6 +10043,15 @@
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-09-locazioni-abitative.html"
+      ]
+    },
+    {
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2026/05/11/107/sg/pdf#page=61",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/gu/2026/05/11/107/sg/pdf#page=61",
+      "pages": [
+        "donne-che-fanno-rete-lorena-fornasir.html"
       ]
     },
     {
@@ -12677,9 +12726,8 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -12927,6 +12975,15 @@
       ]
     },
     {
+      "url": "https://www.instagram.com/reel/DhkLE3eRI05/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/reel/DhkLE3eRI05/",
+      "pages": [
+        "donne-che-fanno-rete-lorena-fornasir.html"
+      ]
+    },
+    {
       "url": "https://www.interno.gov.it/it/numeri-utili",
       "status": "raggiungibile",
       "http": 200,
@@ -13103,9 +13160,8 @@
     },
     {
       "url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
+      "status": "errore_http",
+      "http": 502,
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13425,6 +13481,15 @@
       ]
     },
     {
+      "url": "https://www.lineadombra.org/wp-content/uploads/2024/06/Vite-Abbandonate23-Web-Affiancate.pdf#page=11",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.lineadombra.org/wp-content/uploads/2024/06/Vite-Abbandonate23-Web-Affiancate.pdf#page=11",
+      "pages": [
+        "donne-che-fanno-rete-lorena-fornasir.html"
+      ]
+    },
+    {
       "url": "https://www.malattierare.gov.it/malattie/dettaglio/9868",
       "status": "raggiungibile",
       "http": 200,
@@ -13557,18 +13622,16 @@
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "farine-quale-scegliere.html"
       ]
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -13614,7 +13677,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=9c07525c-20cb-466b-98d1-fb296e3118a9",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=864ba1f1-7985-4c91-9b3b-1550e19fd3f5",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13623,7 +13686,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=a1d59779-73b7-4530-aa72-ea62fefd804c",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=ef689e4e-804b-45e5-9f8f-6286e493f39d",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13632,7 +13695,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=791b1b46-98f5-4387-9189-3dfb1a0a2517",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=396d9fef-bd78-436f-aed9-a8aeda82ad31",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -15312,6 +15375,14 @@
       ]
     },
     {
+      "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/salute-sociale/sistema-sociale-sanitario/FOGLIA116/?az=1",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
+      "pages": [
+        "donne-che-fanno-rete-lorena-fornasir.html"
+      ]
+    },
+    {
       "url": "https://www.regione.fvg.it/rafvg/comunicati/comunicato.act?dir=/rafvg/cms/RAFVG/notiziedallagiunta/&nm=20261120121725002",
       "status": "non_verificato_trasporto",
       "error": "<urlopen error timed out>",
@@ -16171,6 +16242,15 @@
       ]
     },
     {
+      "url": "https://www.senato.it/show-doc?id=1530074&idoggetto=0&leg=19&tipodoc=Sindisp",
+      "status": "raggiungibile",
+      "http": 202,
+      "final_url": "https://www.senato.it/show-doc?id=1530074&idoggetto=0&leg=19&tipodoc=Sindisp",
+      "pages": [
+        "donne-che-fanno-rete-lorena-fornasir.html"
+      ]
+    },
+    {
       "url": "https://www.siditalia.it/sul-diabete/consigli-in-un-clic/alimentazione",
       "status": "bloccato_o_riservato",
       "http": 307,
@@ -16336,6 +16416,15 @@
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
+      ]
+    },
+    {
+      "url": "https://www.triestecafe.it/cronaca/assistenza-ai-migranti-in-piazza-a-trieste-udienza-al-tar-slitta-al-121-2026-12-15",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.triestecafe.it/cronaca/assistenza-ai-migranti-in-piazza-a-trieste-udienza-al-tar-slitta-al-121-2026-12-15",
+      "pages": [
+        "donne-che-fanno-rete-lorena-fornasir.html"
       ]
     },
     {
