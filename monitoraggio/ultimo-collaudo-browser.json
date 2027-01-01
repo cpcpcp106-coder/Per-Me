@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T16:49:07.116Z",
+  "checked_at_utc": "2027-01-01T16:57:41.359Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -279,10 +279,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "228 pagine salvate per la lettura offline · controllo online 1 gen, 16:50.",
+        "status": "228 pagine salvate per la lettura offline · controllo online 1 gen, 16:59.",
         "stored": {
           "guides": 228,
-          "updated": "2027-01-01T16:50:37.415Z",
+          "updated": "2027-01-01T16:59:16.972Z",
           "bytes": 4229335,
           "includesNew09": true
         }
@@ -931,7 +931,7 @@
     {
       "page": "7-proporzioni-in-cucina.html",
       "violations": [],
-      "passes": 24,
+      "passes": 25,
       "incomplete": 1,
       "incompleteDetails": [
         {
