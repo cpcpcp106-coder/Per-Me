@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T14:15:21.397Z",
+  "checked_at_utc": "2027-01-01T15:03:30.514Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -79,7 +79,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 247,
+        "count": 248,
         "failures": []
       }
     },
@@ -220,7 +220,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 247,
+        "checked": 248,
         "violations": []
       }
     },
@@ -240,7 +240,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 247,
+        "checked": 248,
         "failed": [],
         "errors": []
       }
@@ -279,10 +279,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "228 pagine salvate per la lettura offline · controllo online 1 gen, 14:17.",
+        "status": "228 pagine salvate per la lettura offline · controllo online 1 gen, 15:05.",
         "stored": {
           "guides": 228,
-          "updated": "2027-01-01T14:17:19.616Z",
+          "updated": "2027-01-01T15:05:09.886Z",
           "bytes": 4229335,
           "includesNew09": true
         }
@@ -9366,6 +9366,37 @@
               ],
               "all": [],
               "none": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": "prefermenti.html",
+      "violations": [],
+      "passes": 20,
+      "incomplete": 1,
+      "incompleteDetails": [
+        {
+          "id": "video-caption",
+          "impact": "critical",
+          "description": "Ensure <video> elements have captions",
+          "help": "<video> elements must have captions",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/video-caption?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "video"
+              ],
+              "failureSummary": "Fix all of the following:\n  Check that captions are available for the element",
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "caption",
+                  "message": "Check that captions are available for the element"
+                }
+              ]
             }
           ]
         }
@@ -28935,6 +28966,29 @@
       ]
     },
     {
+      "page": "prefermenti.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "rule": "video-caption",
+          "status": "REVIEW",
+          "nodes": [
+            {
+              "target": [
+                "video"
+              ],
+              "reason": "Check that captions are available for the element",
+              "status": "REVIEW",
+              "note": "Richiede verifica specifica (es. sottotitoli) senza riprodurre o inviare media"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "page": "prova-lettori.html",
       "checks": []
     },
@@ -38667,6 +38721,10 @@
       ]
     },
     {
+      "page": "prefermenti.html",
+      "nodes": []
+    },
+    {
       "page": "prova-lettori.html",
       "nodes": []
     },
@@ -39061,15 +39119,15 @@
     "Non verifica semanticamente ogni fonte normativa"
   ],
   "assistiveSummary": {
-    "pages": 225,
-    "pairs": 227,
-    "nodes": 585,
+    "pages": 226,
+    "pairs": 228,
+    "nodes": 586,
     "pairsByStatus": {
-      "REVIEW": 47,
+      "REVIEW": 48,
       "CSS_CONTRAST_CONFIRMED": 180
     },
     "nodesByStatus": {
-      "REVIEW": 351,
+      "REVIEW": 352,
       "CSS_CONTRAST_CONFIRMED": 234
     },
     "errors": 0

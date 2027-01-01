@@ -1,15 +1,15 @@
 {
-  "date_utc": "2027-01-01T14:21:26.235729+00:00",
+  "date_utc": "2027-01-01T15:09:07.858544+00:00",
   "scope": {
-    "pages": 257,
-    "unique_external_urls": 1605,
-    "occurrences": 4645
+    "pages": 258,
+    "unique_external_urls": 1612,
+    "occurrences": 4653
   },
   "counts": {
-    "raggiungibile": 1319,
-    "errore_http": 6,
-    "bloccato_o_riservato": 209,
-    "non_verificato_trasporto": 71
+    "raggiungibile": 1321,
+    "errore_http": 5,
+    "bloccato_o_riservato": 211,
+    "non_verificato_trasporto": 75
   },
   "results": [
     {
@@ -755,6 +755,14 @@
       ]
     },
     {
+      "url": "https://cris.unibo.it/handle/11585/529139",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "prefermenti.html"
+      ]
+    },
+    {
       "url": "https://cucinaregionaleitaliana.it/portfolio-items/ribollita/",
       "status": "raggiungibile",
       "http": 200,
@@ -783,9 +791,8 @@
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/domenicalmuseo",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -2039,6 +2046,14 @@
       "error": "<urlopen error timed out>",
       "pages": [
         "sconto-carburanti-fvg.html"
+      ]
+    },
+    {
+      "url": "https://fis.leibniz-lsb.tum.de/en/publications/potent-aromatic-compounds-in-the-crumb-of-wheat-bread-french-type-3/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "prefermenti.html"
       ]
     },
     {
@@ -3411,7 +3426,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=36d87f4b-0d34-4a57-8908-50d89c75d0a3",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=2869e13a-1359-452d-9e27-cbf0b3a0eda7",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3420,7 +3435,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=87a78e28-3201-4719-bdee-ce5135f3721e",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=1f021e9a-b1e7-42bb-ab4c-663c0536b736",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3483,7 +3498,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1762010606:1798813176800205",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1628865784:1798816040707392",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3646,9 +3661,8 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/dupuytrens-disease/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.orthoinfo.org/bodypart/hand-wrist/dupuytrens-disease/",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -3836,6 +3850,15 @@
       ]
     },
     {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7686800/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7686800/",
+      "pages": [
+        "prefermenti.html"
+      ]
+    },
+    {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7891343/",
       "status": "raggiungibile",
       "http": 200,
@@ -3998,9 +4021,8 @@
     },
     {
       "url": "https://psybeh.tjnu.edu.cn/CN/10.12139/j.1672-0628.2023.03.011",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://psybeh.tjnu.edu.cn/CN/10.12139/j.1672-0628.2023.03.011",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error [Errno 101] Network is unreachable>",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -5608,6 +5630,15 @@
       "final_url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/05/09/15/00/2024-guideline-for-lower-extremity-pad",
       "pages": [
         "diabete-guida-08-arteriopatia-periferica-gambe.html"
+      ]
+    },
+    {
+      "url": "https://www.accademia-pizzaioli.it/la-preparazione-degli-impasti-e-le-fasi-della-fermentazione/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.accademia-pizzaioli.it/la-preparazione-degli-impasti-e-le-fasi-della-fermentazione/",
+      "pages": [
+        "prefermenti.html"
       ]
     },
     {
@@ -8469,7 +8500,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=49d523f9-4601-4bd9-b9e5-908b210d2fe7&ssb=87276290978&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=a144aee0-ch6v-4543-81ac-cd77e5d5d333&ssk=botmanager_support@radware.com&ssm=10911099199721622104703328504605&ssn=d9f9bc32978552b9511ca47892d207d9aa42ee2e3445-7b11-46dc-bddde2&sso=27aea1c4-fcec7c9e50a32595162514d8b0760a404160128b55efcfa6&ssp=97960698411798860854179888242123620&ssq=14812871325387005153813253534609530323286&ssr=MTcyLjIxNS4yMzkuMjE1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMGVlMmUzNDQ1LTdiMTEtNDZkYy1iMWM0LWZjZWM3YzllNTBhMzEtMTc5ODgxMzI1MzE5ODAtMDA2NmQ5Yjc1YWQxZDJjYWUwNDEwIiwidXpteCI6IjdmYzAwMDYyNjk4NzczLTUxNTktNGViNC04YmQzLWIyNzBkMWFiNWZhMTEtMTc5ODgxMzI1MzE5ODAtMDE0NmFkMWMyZGVlMGJjMDViNzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=ea99981a-a3af-4d57-b524-c680d52bebb3&ssb=13758264445&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=48b9cc2d-ch6v-4a30-8291-83e0c143e071&ssk=botmanager_support@radware.com&ssm=42239580511448172100625984754501&ssn=24315d81b28242ee6846759d9551e863ebd51abaf600-613f-44e2-9293e0&sso=534ec9c6-85aa47f8781a7e97eff096c469dfbf110e359fbebcf6a918&ssp=55194991711798807772179888467167923&ssq=08986351611556192774216115757907210970191&ssr=OS4xNjkuMTk4LjE1NA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAxYWJhZjYwMC02MTNmLTQ0ZTItOTljNi04NWFhNDdmODc4MWExLTE3OTg4MTYxMTU4NDQwLTAwNjYwYzE4NzlhYWUwNDQwZTAxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMGU1NzI5NDBhLTRlZjUtNDU0ZS05NDcyLTQ1NTViNjRiYjM3NjEtMTc5ODgxNjExNTg0NDAtMDE0Yjg0N2I3NWYzODcxODQ1NjEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -9125,7 +9156,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=7a882b95-3c3a-4b8d-b453-2a9efd05ea9a&ssb=08726204092&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=16c29717-dcxq-4383-a348-a37b2bcce7c0&ssk=botmanager_support@radware.com&ssm=91487089402201220102897726187273&ssn=def48fb266499bbc91c4ef116d4e18ca51388146c20b-a412-44e1-9e8f28&sso=d0b586cd-05a1e12a2ab9e987079449913e5c07ca82d4ce485de5ea7e&ssp=32953707121798825826179885371200238&ssq=24946831320896629510713208422757463416936&ssr=MTcyLjIxNS4yMzkuMjE1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNTEyZDQ3OWQtNjYzOS00OTE5LThmYWEtOGNlNzg2NWVkZDk4MS0xNzk4ODEzMjA4MzE4MC0wMTQ3MjJkNGMzMjlmZjllNDdhMTAiLCJfX3V6bWYiOiI3ZjkwMDA4MTQ2YzIwYi1hNDEyLTQ0ZTEtOTZjZC0wNWExZTEyYTJhYjkxLTE3OTg4MTMyMDgzMTgwLTAwNTVkZmVkMjVhYmNkNzgyOGExMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=4393c475-5220-4357-8473-332b6f271ebe&ssb=35336204294&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=70d323c8-dcxq-477e-a4f9-f3752d4ea094&ssk=botmanager_support@radware.com&ssm=87971607199884940100180396446896&ssn=e86fdaaa1c6199def72f3180fcbc6157af30cd86d38f-c8cf-47ea-827627&sso=baea213f-79e5f61f366da45b176cb05caf4503bca9165169a9659129&ssp=68047481501798824864179887775468888&ssq=42388131607239352071616072098687560975513&ssr=OS4xNjkuMTk4LjE1NA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjZDg2ZDM4Zi1jOGNmLTQ3ZWEtODEzZi03OWU1ZjYxZjM2NmQxLTE3OTg4MTYwNzIyNDAwLTAwNTNlNTliMjkzMzk5ZmQ2NjcxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGM5NmJlMDI5LTc5MGEtNDNiYy04ZDU0LWEyYWNlZDYxOWYwYjEtMTc5ODgxNjA3MjI0MDAtMDE0ODc2YmEyNDYwNzI0YWIzYTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9152,7 +9183,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=69f6c5de-d621-4492-abfa-52f05738d32e&ssb=61271213960&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=c91d427c-dcxq-4707-b081-b0e62e4763c6&ssk=botmanager_support@radware.com&ssm=59347138325330377100505270882782&ssn=624994e34f2f825b94df60540aec5f912edc330a88ef-0ad8-4bbd-9e2a2b&sso=af41d5b3-21f0ebcb510c78cfe2e9f157d27b4f181079dc160a559393&ssp=86168640961798831246179884267678863&ssq=97616831321111408179713211985630465975717&ssr=MTcyLjIxNS4yMzkuMjE1&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzMzBhODhlZi0wYWQ4LTRiYmQtOTViMy0yMWYwZWJjYjUxMGMxLTE3OTg4MTMyMTE5MzIwLTAwNTgwNDEzMzA4MWZjYWVkOWExMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGUxZjJiMDE5LWMzZmMtNGJjOC05Zjg5LTJkMTNkMDA0YjNiYzEtMTc5ODgxMzIxMTkzMjAtMDE0OTc5NTAzYmIwNTYzMjhmODEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=19b59037-79a9-42bb-acf4-24b9591bbe4a&ssb=14988201672&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=b400c1e0-dcxq-43b2-aa9b-3a3d051a0b81&ssk=botmanager_support@radware.com&ssm=39860099060018952103958676529810&ssn=43aaaefd0a04ea5938cacc4418f4d4b97ad80b9087d4-bb80-4373-9a68c5&sso=5abd7dad-e6d936fc290d0a48413a7a743ba1e7ee6ed6349f2d6455f9&ssp=59115024961798860828179883802389203&ssq=32991431607435899925616074465788738943082&ssr=OS4xNjkuMTk4LjE1NA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZmM3MzdhOTktYWIyNy00ZDJhLWFjYjYtZDM3YzI5NDlkZGQyMS0xNzk4ODE2MDc0OTU1MC0wMTQ0NTA4NzZjOGMzNWUyYzE1MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDBiOTA4N2Q0LWJiODAtNDM3My05ZGFkLWU2ZDkzNmZjMjkwZDEtMTc5ODgxNjA3NDk1NTAtMDA1NjkzMTRhMmIwZDAyYzFjMTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9174,6 +9205,15 @@
       "final_url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/762355/EPRS_ATA%282024%29762355_IT.pdf",
       "pages": [
         "legge-di-brandolini.html"
+      ]
+    },
+    {
+      "url": "https://www.fabfvg.it/proxyvfs.axd/null/r17070/manuale-ppl-pane_fvg-pdf?ext=.pdf&v=12161#page=29",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.fabfvg.it/proxyvfs.axd/null/r17070/manuale-ppl-pane_fvg-pdf?ext=.pdf&v=12161#page=29",
+      "pages": [
+        "prefermenti.html"
       ]
     },
     {
@@ -9629,6 +9669,7 @@
         "pizza-napoletana-con-licoli.html",
         "pizza-napoletana-con-licoli.html",
         "pizza-napoletana-con-licoli.html",
+        "prefermenti.html",
         "prova-lettori.html",
         "prova-lettori.html",
         "prova-lettori.html",
@@ -9860,6 +9901,15 @@
       "final_url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency",
       "pages": [
         "diabete-fuori-casa.html"
+      ]
+    },
+    {
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know",
+      "pages": [
+        "prefermenti.html"
       ]
     },
     {
@@ -13364,8 +13414,9 @@
     },
     {
       "url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
-      "status": "errore_http",
-      "http": 503,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13900,7 +13951,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=16f7c182-3d59-4d7c-a131-f6b81fb2c5dc",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=92dd38a3-ccc6-45b1-bba0-2d1ce5de1497",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13909,7 +13960,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=33aab647-102e-4996-afc0-c55a6d75e15b",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=69682ee8-5930-4a02-b6be-da70085323af",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13918,7 +13969,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=9ef215b6-1777-409f-86dc-c221f6209cdf",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=5c64947e-dfab-4516-9042-ccf3354be625",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -16570,6 +16621,15 @@
       ]
     },
     {
+      "url": "https://www.tastytabletales.it/consigli/consigli-guide-cucina/come-preparare-biga-e-poolish-guida-pratica/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.tastytabletales.it/consigli/consigli-guide-cucina/come-preparare-biga-e-poolish-guida-pratica/",
+      "pages": [
+        "prefermenti.html"
+      ]
+    },
+    {
       "url": "https://www.theperfectloaf.com/guides/how-to-autolyse/",
       "status": "raggiungibile",
       "http": 200,
@@ -16678,9 +16738,8 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "tutor-ai.html"
       ]
