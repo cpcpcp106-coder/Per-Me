@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T17:38:21.587Z",
+  "checked_at_utc": "2027-01-01T17:54:10.576Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -79,7 +79,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 249,
+        "count": 250,
         "failures": []
       }
     },
@@ -220,7 +220,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 249,
+        "checked": 250,
         "violations": []
       }
     },
@@ -240,7 +240,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 249,
+        "checked": 250,
         "failed": [],
         "errors": []
       }
@@ -279,10 +279,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "228 pagine salvate per la lettura offline · controllo online 1 gen, 17:40.",
+        "status": "228 pagine salvate per la lettura offline · controllo online 1 gen, 17:55.",
         "stored": {
           "guides": 228,
-          "updated": "2027-01-01T17:40:00.703Z",
+          "updated": "2027-01-01T17:55:44.446Z",
           "bytes": 4239311,
           "includesNew09": true
         }
@@ -720,7 +720,7 @@
       "result": "PASS",
       "details": {
         "http": 200,
-        "title": "ISEE ordinario e corrente 2026: requisiti, documenti e domanda | Per Me",
+        "title": "ISEE ordinario e corrente 2027: requisiti, documenti e domanda | Per Me",
         "url": "https://cpcpcp106-coder.github.io/Per-Me/agevolazioni-guida-01-isee-corrente.html"
       }
     },
@@ -7562,6 +7562,37 @@
       "page": "inps-debiti-contributivi-dilazione-sanzioni.html",
       "violations": [],
       "passes": 27,
+      "incomplete": 1,
+      "incompleteDetails": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                ".lead"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined due to a background gradient"
+                }
+              ],
+              "all": [],
+              "none": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": "inps-disabilita-progetto-di-vita.html",
+      "violations": [],
+      "passes": 26,
       "incomplete": 1,
       "incompleteDetails": [
         {
@@ -25877,6 +25908,54 @@
       ]
     },
     {
+      "page": "inps-disabilita-progetto-di-vita.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "rule": "color-contrast",
+          "status": "CSS_CONTRAST_CONFIRMED",
+          "nodes": [
+            {
+              "target": [
+                ".lead"
+              ],
+              "reason": "Element's background color could not be determined due to a background gradient",
+              "status": "CSS_CONTRAST_CONFIRMED",
+              "matchedTargets": 1,
+              "matches": [
+                {
+                  "matchesTextElements": 1,
+                  "measurements": [
+                    {
+                      "element": "p",
+                      "status": "CSS_CONTRAST_CONFIRMED",
+                      "threshold": 4.5,
+                      "lowerBound": 7.198,
+                      "upperBound": 8.34,
+                      "fontSizePx": 19.72,
+                      "fontWeight": 400,
+                      "foreground": "89,74,64",
+                      "backgroundRgbBounds": [
+                        "243,234,240",
+                        "255,253,249"
+                      ],
+                      "gradients": [
+                        "linear-gradient(90deg, rgb(243, 234, 240), rgba(0, 0, 0, 0))"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "note": "Limite inferiore prudenziale dei colori CSS; non prova visiva o WCAG completa"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "page": "inps-malattia-pagamento-diretto-sr212.html",
       "viewport": {
         "width": 390,
@@ -36839,6 +36918,10 @@
       "nodes": []
     },
     {
+      "page": "inps-disabilita-progetto-di-vita.html",
+      "nodes": []
+    },
+    {
       "page": "inps-malattia-pagamento-diretto-sr212.html",
       "nodes": []
     },
@@ -39177,16 +39260,16 @@
     "Non verifica semanticamente ogni fonte normativa"
   ],
   "assistiveSummary": {
-    "pages": 227,
-    "pairs": 229,
-    "nodes": 587,
+    "pages": 228,
+    "pairs": 230,
+    "nodes": 588,
     "pairsByStatus": {
       "REVIEW": 49,
-      "CSS_CONTRAST_CONFIRMED": 180
+      "CSS_CONTRAST_CONFIRMED": 181
     },
     "nodesByStatus": {
       "REVIEW": 353,
-      "CSS_CONTRAST_CONFIRMED": 234
+      "CSS_CONTRAST_CONFIRMED": 235
     },
     "errors": 0
   },
