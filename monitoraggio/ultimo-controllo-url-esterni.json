@@ -1,15 +1,15 @@
 {
-  "date_utc": "2027-01-01T15:09:07.858544+00:00",
+  "date_utc": "2027-01-01T16:56:42.847675+00:00",
   "scope": {
-    "pages": 258,
-    "unique_external_urls": 1612,
-    "occurrences": 4653
+    "pages": 259,
+    "unique_external_urls": 1625,
+    "occurrences": 4669
   },
   "counts": {
-    "raggiungibile": 1321,
-    "errore_http": 5,
-    "bloccato_o_riservato": 211,
-    "non_verificato_trasporto": 75
+    "raggiungibile": 1231,
+    "errore_http": 6,
+    "bloccato_o_riservato": 212,
+    "non_verificato_trasporto": 176
   },
   "results": [
     {
@@ -191,6 +191,22 @@
       "final_url": "https://arxiv.org/html/2503.17473v2",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://ask.fsis.usda.gov/article/How-do-you-brine-poultry",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+      "pages": [
+        "7-proporzioni-in-cucina.html"
+      ]
+    },
+    {
+      "url": "https://ask.fsis.usda.gov/article/What-are-cooking-times-for-chicken",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+      "pages": [
+        "7-proporzioni-in-cucina.html"
       ]
     },
     {
@@ -474,6 +490,15 @@
       ]
     },
     {
+      "url": "https://blog.giallozafferano.it/easilytasty/pasta-fresca-alluovo/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://blog.giallozafferano.it/easilytasty/pasta-fresca-alluovo/",
+      "pages": [
+        "7-proporzioni-in-cucina.html"
+      ]
+    },
+    {
       "url": "https://blogs.extension.iastate.edu/answerline/2025/10/21/tender-vs-less-tender-cuts-of-meat-2/",
       "status": "raggiungibile",
       "http": 200,
@@ -503,9 +528,8 @@
     },
     {
       "url": "https://bv.prefectura.mai.gov.ro/wp-content/uploads/sites/27/2019/01/SPD.pdf#page=2",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://bv.prefectura.mai.gov.ro/wp-content/uploads/sites/27/2019/01/SPD.pdf#page=2",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -702,9 +726,8 @@
     },
     {
       "url": "https://consfrancoforte.esteri.it/it/news/dal_consolato/2026/10/pagamento-delle-pensioni-inps-allestero-campagna-di-accertamento-dellesistenza-in-vita/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://consfrancoforte.esteri.it/it/news/dal_consolato/2026/10/pagamento-delle-pensioni-inps-allestero-campagna-di-accertamento-dellesistenza-in-vita/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-trasferimento.html",
         "pensionati-estero.html"
@@ -712,9 +735,8 @@
     },
     {
       "url": "https://consfrancoforte.esteri.it/wp-content/uploads/2026/10/INPS2026_Messaggio-n.2825_Accertamento.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://consfrancoforte.esteri.it/wp-content/uploads/2026/10/INPS2026_Messaggio-n.2825_Accertamento.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -791,8 +813,9 @@
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/domenicalmuseo",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -1018,6 +1041,15 @@
       "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0140673619300418",
       "pages": [
         "dieta-mediterranea-scientifica.html"
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jfoodeng.2009.01.025",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0260877409000442",
+      "pages": [
+        "7-proporzioni-in-cucina.html"
       ]
     },
     {
@@ -1661,9 +1693,8 @@
     },
     {
       "url": "https://enasc.it/wp-content/uploads/2026/12/18117_Circolare-numero-127-del-21-12-2026.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://enasc.it/wp-content/uploads/2026/12/18117_Circolare-numero-127-del-21-12-2026.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'enasc.it'. (_ssl.c:1011)>",
       "pages": [
         "inps-debiti-contributivi-dilazione-sanzioni.html"
       ]
@@ -1935,9 +1966,8 @@
     },
     {
       "url": "https://famiglia.governo.it/it/politiche-e-attivita/natalita-e-conciliazione/conciliazione-famiglia-lavoro/altri-strumenti/permessi-lavorativi-ex-legge-104-del-1992/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://famiglia.governo.it/it/politiche-e-attivita/natalita-e-conciliazione/conciliazione-famiglia-lavoro/altri-strumenti/permessi-lavorativi-ex-legge-104-del-1992/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
@@ -2026,16 +2056,18 @@
     },
     {
       "url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
       "url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -2323,18 +2355,16 @@
     },
     {
       "url": "https://igi.mai.gov.ro/en/residence-registration/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://igi.mai.gov.ro/en/residence-registration/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "pensionati-estero-mete.html"
       ]
     },
     {
       "url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://igi.mai.gov.ro/fr/immigration-bureau-du-comte-brasov/",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -3426,7 +3456,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=2869e13a-1359-452d-9e27-cbf0b3a0eda7",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=5e9f3508-33f5-47e5-8ade-080abff49213",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3435,7 +3465,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=1f021e9a-b1e7-42bb-ab4c-663c0536b736",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=50a7f9fb-1332-46f6-b8c6-03dd02f7cc22",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3498,7 +3528,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1628865784:1798816040707392",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S924528313:1798822429582903",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3602,9 +3632,8 @@
     },
     {
       "url": "https://opac.sbn.it/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://opac.sbn.it/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "cultura-biblioteca-prestito-gruppi.html",
         "cultura-biblioteca-prestito-gruppi.html"
@@ -3612,9 +3641,8 @@
     },
     {
       "url": "https://opac.sbn.it/biblioteche",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://opac.sbn.it/biblioteche",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "cultura-biblioteca-prestito-gruppi.html",
         "cultura-biblioteca-prestito-gruppi.html",
@@ -3623,9 +3651,8 @@
     },
     {
       "url": "https://opac.sbn.it/it-IT/opac-del-sevizio-bibliotecario-nazionale",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://opac.sbn.it/it-IT/opac-del-sevizio-bibliotecario-nazionale",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "cultura-biblioteca-prestito-gruppi.html"
       ]
@@ -3661,8 +3688,9 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/dupuytrens-disease/",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.orthoinfo.org/bodypart/hand-wrist/dupuytrens-disease/",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -3670,9 +3698,8 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/frozen-shoulder/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.orthoinfo.org/bodypart/shoulder/frozen-shoulder/",
+      "status": "errore_http",
+      "http": 520,
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -3787,6 +3814,15 @@
       "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834938/",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12345736/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12345736/",
+      "pages": [
+        "7-proporzioni-in-cucina.html"
       ]
     },
     {
@@ -4358,6 +4394,15 @@
       ]
     },
     {
+      "url": "https://resources.escoffier.edu/textbooks/gisslen/professional_cooking_09.pdf#page=4",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://resources.escoffier.edu/textbooks/gisslen/professional_cooking_09.pdf#page=4",
+      "pages": [
+        "7-proporzioni-in-cucina.html"
+      ]
+    },
+    {
       "url": "https://revista.methaodos.org/index.php/methaodos/es/article/view/955",
       "status": "raggiungibile",
       "http": 200,
@@ -4585,9 +4630,8 @@
     },
     {
       "url": "https://serviziconsolari.esteri.it/home",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://serviziconsolari.esteri.it/home",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-trasferimento.html",
         "pensionati-estero-trasferimento.html"
@@ -5167,9 +5211,8 @@
     },
     {
       "url": "https://trec.trentinosalute.net/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://trec.trentinosalute.net/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html"
       ]
@@ -7865,9 +7908,8 @@
     },
     {
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-27501",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-27501",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -8157,6 +8199,15 @@
       ]
     },
     {
+      "url": "https://www.cetjournal.it/index.php/cet/article/view/CET1975020",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.cetjournal.it/index.php/cet/article/view/CET1975020",
+      "pages": [
+        "7-proporzioni-in-cucina.html"
+      ]
+    },
+    {
       "url": "https://www.cicalia.com/it/cereali-muesli/14121-fiorentini-fiocchi-avena-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
@@ -8205,7 +8256,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -8442,9 +8493,8 @@
     },
     {
       "url": "https://www.conferenzastatocitta.gov.it/home/approfondimenti/tematiche-di-interesse/il-piano-casa/il-piano-casa-dl-662026-convertito-con-modificazioni-dalla-legge-1162026/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.conferenzastatocitta.gov.it/home/approfondimenti/tematiche-di-interesse/il-piano-casa/il-piano-casa-dl-662026-convertito-con-modificazioni-dalla-legge-1162026/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
       ]
@@ -8481,7 +8531,7 @@
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
+      "final_url": "https://validate.perfdrive.com/?ssa=84004f37-926c-411f-9bdc-28d78ed47d05&ssb=34921202023&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=c829eed3-ch6v-4f39-8eb5-f77a1ee65be0&ssk=botmanager_support@radware.com&ssm=90080984517477267101473909497116&ssn=02e562bf0ac47f9f2c4dde62dc3445c1d9ffb40e9c40-03bf-44d5-abb1c8&sso=ffad97cb-8cde16a352b67cee183252fa8d5f4a181415865452b9b470&ssp=48373384061798819931179882156275087&ssq=05712482255951956862222559075226762241944&ssr=My40MS4yMTAuMTMz&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsInV6bXgiOiI3ZmMwMDAxYmE1YmI2OS1iOTdjLTRiNTMtOTViOC0zYTgxZTc1MGIzMTQxLTE3OTg4MjI1NTkzMzQwLTAxNDNlYmI5ZDJiOWY0YThiNGQxMCIsIl9fdXptZiI6IjdmOTAwMGI0MGU5YzQwLTAzYmYtNDRkNS1hN2NiLThjZGUxNmEzNTJiNjEtMTc5ODgyMjU1OTMzNDAtMDA2ZmIyZjI1ZjA5NjFhMTE3YjEwIn0=",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -8500,7 +8550,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=ea99981a-a3af-4d57-b524-c680d52bebb3&ssb=13758264445&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=48b9cc2d-ch6v-4a30-8291-83e0c143e071&ssk=botmanager_support@radware.com&ssm=42239580511448172100625984754501&ssn=24315d81b28242ee6846759d9551e863ebd51abaf600-613f-44e2-9293e0&sso=534ec9c6-85aa47f8781a7e97eff096c469dfbf110e359fbebcf6a918&ssp=55194991711798807772179888467167923&ssq=08986351611556192774216115757907210970191&ssr=OS4xNjkuMTk4LjE1NA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAxYWJhZjYwMC02MTNmLTQ0ZTItOTljNi04NWFhNDdmODc4MWExLTE3OTg4MTYxMTU4NDQwLTAwNjYwYzE4NzlhYWUwNDQwZTAxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMGU1NzI5NDBhLTRlZjUtNDU0ZS05NDcyLTQ1NTViNjRiYjM3NjEtMTc5ODgxNjExNTg0NDAtMDE0Yjg0N2I3NWYzODcxODQ1NjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=67830a56-98d1-44ba-8fe6-02ce840d6893&ssb=40455247851&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=ebaea48a-ch6v-4899-8cab-490459e538a7&ssk=botmanager_support@radware.com&ssm=72614735435633863100467950861410&ssn=db41b1021d81cd3921a43a67a169abc034aad0d4c478-69b5-4033-baa56b&sso=3935930c-c6faf4284d90959c94e363d3f56f43af92ebbb5bea6b47bc&ssp=76660171461798803622179888054683089&ssq=22156692256210676217722562317416941784623&ssr=My40MS4yMTAuMTMz&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNvbnNvYi5pdCIsIl9fdXptZiI6IjdmOTAwMGQwZDRjNDc4LTY5YjUtNDAzMy1iMzBjLWM2ZmFmNDI4NGQ5MDEtMTc5ODgyMjU2Mjk2NjAtMDA2MzRhYjRmMTg5Mzc2NzI0NzEwIiwidXpteCI6IjdmYzAwMDdjMDM3YWNmLTk5OWQtNDkwYi1iZGUyLTZhYzJhZmMzMDE3ZTEtMTc5ODgyMjU2Mjk2NjAtMDE0MTQwNWI3M2JmMzJjMGQ5ZjEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -9153,10 +9203,19 @@
       ]
     },
     {
+      "url": "https://www.escoffier.edu/blog/value-of-culinary-education/french-culinary-education-french-cooking-techniques-chefs-need-to-know/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.escoffier.edu/blog/value-of-culinary-education/french-culinary-education-french-cooking-techniques-chefs-need-to-know/",
+      "pages": [
+        "7-proporzioni-in-cucina.html"
+      ]
+    },
+    {
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=4393c475-5220-4357-8473-332b6f271ebe&ssb=35336204294&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=70d323c8-dcxq-477e-a4f9-f3752d4ea094&ssk=botmanager_support@radware.com&ssm=87971607199884940100180396446896&ssn=e86fdaaa1c6199def72f3180fcbc6157af30cd86d38f-c8cf-47ea-827627&sso=baea213f-79e5f61f366da45b176cb05caf4503bca9165169a9659129&ssp=68047481501798824864179887775468888&ssq=42388131607239352071616072098687560975513&ssr=OS4xNjkuMTk4LjE1NA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjZDg2ZDM4Zi1jOGNmLTQ3ZWEtODEzZi03OWU1ZjYxZjM2NmQxLTE3OTg4MTYwNzIyNDAwLTAwNTNlNTliMjkzMzk5ZmQ2NjcxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGM5NmJlMDI5LTc5MGEtNDNiYy04ZDU0LWEyYWNlZDYxOWYwYjEtMTc5ODgxNjA3MjI0MDAtMDE0ODc2YmEyNDYwNzI0YWIzYTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=5016c5d7-73fd-4e8b-bb7d-15c5a7dcfc88&ssb=48692251142&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=21729a01-dcxq-42d4-ae59-ab8631f7f691&ssk=botmanager_support@radware.com&ssm=41324770611189798109035609282873&ssn=35eba1783a8c3e15212952bc6aee4a0615c5b77a47fe-040d-467c-99d652&sso=84e1febe-a6b2a6060907cbece7aafb1b9a8f19e2a11f9ba08edcb204&ssp=15265465171798869134179881138173145&ssq=33806362248933462530422489148316665606041&ssr=My40MS4yMTAuMTMz&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNzdlNTUxNjctYWI4OS00M2I5LWFmNmQtMjdkNjUxMDc2ODRmMS0xNzk4ODIyNDg5NzI2MC0wMTRkOGVmZmE0NDAxMDk1Yjg5MTAiLCJfX3V6bWYiOiI3ZjkwMDBiNzdhNDdmZS0wNDBkLTQ2N2MtOWViZS1hNmIyYTYwNjA5MDcxLTE3OTg4MjI0ODk3MjYwLTAwNWM2YTY3MTQ3NTY3YmU2N2UxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9183,16 +9242,15 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=19b59037-79a9-42bb-acf4-24b9591bbe4a&ssb=14988201672&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=b400c1e0-dcxq-43b2-aa9b-3a3d051a0b81&ssk=botmanager_support@radware.com&ssm=39860099060018952103958676529810&ssn=43aaaefd0a04ea5938cacc4418f4d4b97ad80b9087d4-bb80-4373-9a68c5&sso=5abd7dad-e6d936fc290d0a48413a7a743ba1e7ee6ed6349f2d6455f9&ssp=59115024961798860828179883802389203&ssq=32991431607435899925616074465788738943082&ssr=OS4xNjkuMTk4LjE1NA==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZmM3MzdhOTktYWIyNy00ZDJhLWFjYjYtZDM3YzI5NDlkZGQyMS0xNzk4ODE2MDc0OTU1MC0wMTQ0NTA4NzZjOGMzNWUyYzE1MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDBiOTA4N2Q0LWJiODAtNDM3My05ZGFkLWU2ZDkzNmZjMjkwZDEtMTc5ODgxNjA3NDk1NTAtMDA1NjkzMTRhMmIwZDAyYzFjMTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=de713efa-dc08-4bd0-948c-60fbf019ea3c&ssb=56923249658&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=86dfb9d5-dcxq-4308-af4b-0d7486812147&ssk=botmanager_support@radware.com&ssm=29181689723570791103421686437821&ssn=9306aa90b4d2d143e15399e452d1d8a0a6d7208b3fb1-ddba-489b-ba55b6&sso=7dab05bb-364699ddde7c79f98d8ff5973e19206625450f53b10a6acb&ssp=28825806331798831842179884098719566&ssq=30157692250169548636522501436178242157420&ssr=My40MS4yMTAuMTMz&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDIwOGIzZmIxLWRkYmEtNDg5Yi1iNWJiLTM2NDY5OWRkZGU3YzEtMTc5ODgyMjUwMTQxMTAtMDA1N2RiOGVhYTJmMmVhYTc5ODEwIiwidXpteCI6IjdmYzAwMGUwNTU2NjRmLTEzZDQtNGE2Ny04OTY1LWExNjJmMmU4NmU2ZDEtMTc5ODgyMjUwMTQxMTAtMDE0MjQwYWM1YTM1NWJkMjQyNzEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
     },
     {
       "url": "https://www.esur.org/esur-guidelines-2025/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.esur.org/esur-guidelines-2025/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-guida-04-esami-cardiologici-ecg-eco-holter.html",
         "salute-guida-04-esami-cardiologici-ecg-eco-holter.html"
@@ -9201,7 +9259,7 @@
     {
       "url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/762355/EPRS_ATA%282024%29762355_IT.pdf",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/762355/EPRS_ATA%282024%29762355_IT.pdf",
       "pages": [
         "legge-di-brandolini.html"
@@ -9220,7 +9278,7 @@
       "url": "https://www.facebook.com/PerMeGuide",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/PerMeGuide",
+      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide",
       "pages": [
         "dieta-guida-01-modello-mediterraneo-diabete-evidenze.html",
         "dieta-guida-02-prevenzione-cardiovascolare-studi.html",
@@ -9246,9 +9304,10 @@
       "url": "https://www.facebook.com/PerMeGuide/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.facebook.com/PerMeGuide/",
+      "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FPerMeGuide%2F",
       "pages": [
         "13-consigli-in-cucina.html",
+        "7-proporzioni-in-cucina.html",
         "acquisti-contratti.html",
         "acquisti-contratti.html",
         "acquisti-contratti.html",
@@ -9988,6 +10047,7 @@
       "pages": [
         "13-consigli-in-cucina.html",
         "13-consigli-in-cucina.html",
+        "7-proporzioni-in-cucina.html",
         "dieta-ricette-pesce.html",
         "dieta-ricette-uova-carne-bianca.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html",
@@ -10144,99 +10204,88 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.codiceRedazionale=009C0646&atto.dataPubblicazioneGazzetta=2009-10-28",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.codiceRedazionale=009C0646&atto.dataPubblicazioneGazzetta=2009-10-28",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=17G00092&art.dataPubblicazioneGazzetta=2017-06-09&art.flagTipoArticolo=1&art.idArticolo=18&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=17G00092&art.dataPubblicazioneGazzetta=2017-06-09&art.flagTipoArticolo=1&art.idArticolo=18&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-mete.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=17G00092&art.dataPubblicazioneGazzetta=2017-06-09&art.flagTipoArticolo=1&art.idArticolo=19&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=17G00092&art.dataPubblicazioneGazzetta=2017-06-09&art.flagTipoArticolo=1&art.idArticolo=19&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-mete.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=19G00165&art.dataPubblicazioneGazzetta=2019-12-30&art.flagTipoArticolo=0&art.idArticolo=1&art.idGruppo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=8&art.versione=1",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=19G00165&art.dataPubblicazioneGazzetta=2019-12-30&art.flagTipoArticolo=0&art.idArticolo=1&art.idGruppo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=8&art.versione=1",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "fisco-semplice.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26A06291&art.dataPubblicazioneGazzetta=2026-11-27&art.flagTipoArticolo=0&art.idArticolo=2&art.idGruppo=0&art.idSottoArticolo=5&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26A06291&art.dataPubblicazioneGazzetta=2026-11-27&art.flagTipoArticolo=0&art.idArticolo=2&art.idGruppo=0&art.idSottoArticolo=5&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00127&art.dataPubblicazioneGazzetta=2026-06-27&art.flagTipoArticolo=0&art.idArticolo=2&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00127&art.dataPubblicazioneGazzetta=2026-06-27&art.flagTipoArticolo=0&art.idArticolo=2&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00246&art.dataPubblicazioneGazzetta=2026-12-09&art.flagTipoArticolo=0&art.idArticolo=11&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00246&art.dataPubblicazioneGazzetta=2026-12-09&art.flagTipoArticolo=0&art.idArticolo=11&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "coltivaitalia-terreni-incolti.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=26G00191&art.idArticolo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-10-07&art.progressivo=0",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=0&art.codiceRedazionale=26G00191&art.idArticolo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2026-10-07&art.progressivo=0",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "acquisti-garanzia-prodotto-difettoso.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=0&art.codiceRedazionale=17A02015&art.idArticolo=22&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2017-03-18&art.progressivo=0",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=4&art.flagTipoArticolo=0&art.codiceRedazionale=17A02015&art.idArticolo=22&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2017-03-18&art.progressivo=0",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-guida-06-dimissione-ospedale-ritorno-casa.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.codiceRedazionale=25G00212&atto.dataPubblicazioneGazzetta=2025-12-30&atto.tipoProvvedimento=LEGGE",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.codiceRedazionale=25G00212&atto.dataPubblicazioneGazzetta=2025-12-30&atto.tipoProvvedimento=LEGGE",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "scadenze-del-mese.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.codiceRedazionale=26A06133&atto.dataPubblicazioneGazzetta=2026-11-24&atto.tipoProvvedimento=DECRETO",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.codiceRedazionale=26A06133&atto.dataPubblicazioneGazzetta=2026-11-24&atto.tipoProvvedimento=DECRETO",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-diritti.html",
         "diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html"
@@ -10244,18 +10293,16 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=24A00074&atto.dataPubblicazioneGazzetta=2024-01-12",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=24A00074&atto.dataPubblicazioneGazzetta=2024-01-12",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=26A03507&atto.dataPubblicazioneGazzetta=2026-07-16&elenco30giorni=false",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=26A03507&atto.dataPubblicazioneGazzetta=2026-07-16&elenco30giorni=false",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html",
         "diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html"
@@ -10263,9 +10310,8 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=25A03904&atto.dataPubblicazioneGazzetta=2025-07-11&tipoSerie=serie_generale&tipoVigenza=originario",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=25A03904&atto.dataPubblicazioneGazzetta=2025-07-11&tipoSerie=serie_generale&tipoVigenza=originario",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-07-patrocinio-spese-stato.html",
         "agevolazioni-guida-07-patrocinio-spese-stato.html"
@@ -10273,18 +10319,16 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/dettaglio/codici/codiceCivile",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/dettaglio/codici/codiceCivile",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-09-locazioni-abitative.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/gu/1978/07/29/211/sg/pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/gu/1978/07/29/211/sg/pdf",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-09-locazioni-abitative.html"
@@ -10292,18 +10336,16 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/gu/2026/05/11/107/sg/pdf#page=61",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/gu/2026/05/11/107/sg/pdf#page=61",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "donne-che-fanno-rete-lorena-fornasir.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/gu/2026/08/24/195/so/32/sg/pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/gu/2026/08/24/195/so/32/sg/pdf",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-guida-07-cup-prenotazioni-liste-attesa.html",
         "salute-guida-07-cup-prenotazioni-liste-attesa.html"
@@ -10311,45 +10353,40 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/1953/01/27/053U0004/sg",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/id/1953/01/27/053U0004/sg",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "soldi-lavoro.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/1981/07/24/081U0388/sg",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/id/1981/07/24/081U0388/sg",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-mete.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/1998/02/18/098A1210/sg",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/id/1998/02/18/098A1210/sg",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "casa-luce-contrasti.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2001/05/22/001G0242/sg",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/id/2001/05/22/001G0242/sg",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "farine-quale-scegliere.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2016/01/13/16A00299/sg",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/id/2016/01/13/16A00299/sg",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html",
         "diabete-guida-24-udito-apnee-sonno-alterazioni-sensoriali.html"
@@ -10357,27 +10394,24 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2017/03/15/17A01858/sg",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/id/2017/03/15/17A01858/sg",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-09-locazioni-abitative.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2024/07/31/24A04088/sg",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/id/2024/07/31/24A04088/sg",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-guida-07-cup-prenotazioni-liste-attesa.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2024/09/27/24G00154/sg",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/id/2024/09/27/24G00154/sg",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html"
@@ -10385,9 +10419,8 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2025/02/20/25A01110/SG",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/id/2025/02/20/25A01110/SG",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html",
         "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html",
@@ -10396,9 +10429,8 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2025/07/11/25A03904/SG",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/id/2025/07/11/25A03904/SG",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-09-a-chi-rivolgersi.html",
         "debiti-guida-09-a-chi-rivolgersi.html"
@@ -10406,9 +10438,8 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2025/12/22/25A06759/SG",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/id/2025/12/22/25A06759/SG",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html",
         "diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html"
@@ -10416,18 +10447,16 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2026/01/08/26G00002/sg",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/id/2026/01/08/26G00002/sg",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "acquisti-recesso-resi-rimborsi.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2026/06/27/26G00127/sg",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/id/2026/06/27/26G00127/sg",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-mete.html",
         "pensionati-estero-trasferimento.html"
@@ -10435,18 +10464,16 @@
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2026/07/01/26G00130/sg",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/id/2026/07/01/26G00130/sg",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-07-patrocinio-spese-stato.html"
       ]
     },
     {
       "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "coltivaitalia-terreni-incolti.html"
       ]
@@ -10582,18 +10609,16 @@
     },
     {
       "url": "https://www.gulabigang.in/about-us.php",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gulabigang.in/about-us.php",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "donne-che-fanno-rete.html"
       ]
     },
     {
       "url": "https://www.gulabigang.in/history.php",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.gulabigang.in/history.php",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "donne-che-fanno-rete.html"
       ]
@@ -10731,9 +10756,8 @@
     },
     {
       "url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -12971,8 +12995,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -13229,6 +13254,15 @@
       ]
     },
     {
+      "url": "https://www.instagram.com/reel/Dhk7DiSs-bM/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/reel/Dhk7DiSs-bM/",
+      "pages": [
+        "7-proporzioni-in-cucina.html"
+      ]
+    },
+    {
       "url": "https://www.instagram.com/reel/DhkLE3eRI05/",
       "status": "raggiungibile",
       "http": 200,
@@ -13410,6 +13444,24 @@
       "http": 403,
       "pages": [
         "diabete-guida-20-fegato-masld-mash-fibrosi-cirrosi.html"
+      ]
+    },
+    {
+      "url": "https://www.jstage.jst.go.jp/article/jhej1951/27/7/27_7_472/_article/-char/en",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.jstage.jst.go.jp/article/jhej1951/27/7/27_7_472/_article/-char/en",
+      "pages": [
+        "7-proporzioni-in-cucina.html"
+      ]
+    },
+    {
+      "url": "https://www.jstage.jst.go.jp/article/nskkk/58/10/58_10_506/_article/-char/en",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.jstage.jst.go.jp/article/nskkk/58/10/58_10_506/_article/-char/en",
+      "pages": [
+        "7-proporzioni-in-cucina.html"
       ]
     },
     {
@@ -13765,9 +13817,8 @@
     },
     {
       "url": "https://www.malattierare.gov.it/malattie/dettaglio/9868",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.malattierare.gov.it/malattie/dettaglio/9868",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html",
         "diabete-guida-30-anziani-fragilita-pensioni-basse-cure-tutele.html"
@@ -13921,9 +13972,8 @@
     },
     {
       "url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.mulinopadano.it/blog/ricette/ricetta-baguette-metodo-poolish/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -13951,7 +14001,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=92dd38a3-ccc6-45b1-bba0-2d1ce5de1497",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=55dc1651-bbb2-4cd7-961b-487629625556",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13960,7 +14010,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=69682ee8-5930-4a02-b6be-da70085323af",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=99315f95-cdc2-4b51-80c9-6f25888f1bb3",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13969,7 +14019,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=5c64947e-dfab-4516-9042-ccf3354be625",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=ebead8fc-1aff-41c5-bb17-8539c0243ad8",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14486,63 +14536,56 @@
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=1&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=11A01923&atto.dataPubblicazioneGazzetta=2011-02-14",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=1&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=11A01923&atto.dataPubblicazioneGazzetta=2011-02-14",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=2&atto.articolo.sottoArticolo=1&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=22G00114&atto.dataPubblicazioneGazzetta=2022-07-29",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=2&atto.articolo.sottoArticolo=1&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=22G00114&atto.dataPubblicazioneGazzetta=2022-07-29",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=2&atto.codiceRedazionale=086U0917&atto.dataPubblicazioneGazzetta=1986-12-31",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=2&atto.codiceRedazionale=086U0917&atto.dataPubblicazioneGazzetta=1986-12-31",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=28&atto.codiceRedazionale=008G0104&atto.dataPubblicazioneGazzetta=2008-04-30",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=28&atto.codiceRedazionale=008G0104&atto.dataPubblicazioneGazzetta=2008-04-30",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=3&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=15G00095&atto.dataPubblicazioneGazzetta=2015-06-24",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=3&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=15G00095&atto.dataPubblicazioneGazzetta=2015-06-24",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "ccnl-inquadramento-livello-superminimo.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=4&atto.articolo.sottoArticolo=1&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=22G00114&atto.dataPubblicazioneGazzetta=2022-07-29",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=4&atto.articolo.sottoArticolo=1&atto.articolo.tipoArticolo=0&atto.codiceRedazionale=22G00114&atto.dataPubblicazioneGazzetta=2022-07-29",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=4&atto.codiceRedazionale=25G00213&atto.dataPubblicazioneGazzetta=2025-12-31",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=4&atto.codiceRedazionale=25G00213&atto.dataPubblicazioneGazzetta=2025-12-31",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-03-cartella-errata.html",
         "debiti-guida-06-fermo-pignoramento.html"
@@ -14550,18 +14593,16 @@
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=003G0240&atto.dataPubblicazioneGazzetta=2003-08-13",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=003G0240&atto.dataPubblicazioneGazzetta=2003-08-13",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=003G0303&atto.dataPubblicazioneGazzetta=2003-10-02",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=003G0303&atto.dataPubblicazioneGazzetta=2003-10-02",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html"
@@ -14569,18 +14610,16 @@
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=008G0104&atto.dataPubblicazioneGazzetta=2008-04-30",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=008G0104&atto.dataPubblicazioneGazzetta=2008-04-30",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=084U0222&atto.dataPubblicazioneGazzetta=1984-06-16",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=084U0222&atto.dataPubblicazioneGazzetta=1984-06-16",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "aoi-invalidita-civile-differenze.html",
         "assegno-ordinario-invalidita-requisiti-conferma.html",
@@ -14589,36 +14628,32 @@
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=15G00160&atto.dataPubblicazioneGazzetta=2015-09-23",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=15G00160&atto.dataPubblicazioneGazzetta=2015-09-23",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "lavoro-guida-07-cigo-cigs-fis-solidarieta.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=19G00007&atto.dataPubblicazioneGazzetta=2019-02-14&tipoDettaglio=vigente",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=19G00007&atto.dataPubblicazioneGazzetta=2019-02-14&tipoDettaglio=vigente",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=21G00252&atto.dataPubblicazioneGazzetta=2021-12-30&tipoDettaglio=vigente",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=21G00252&atto.dataPubblicazioneGazzetta=2021-12-30&tipoDettaglio=vigente",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-08-assegno-unico-aiuti-famiglie-2026.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/id/1953/01/27/053U0004/CONSOLIDATED",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/eli/id/1953/01/27/053U0004/CONSOLIDATED",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "ccnl-inquadramento-livello-superminimo.html",
         "controllare-cedolino-cassa-integrazione-solidarieta.html",
@@ -14628,9 +14663,8 @@
     },
     {
       "url": "https://www.normattiva.it/eli/id/1953/01/27/053U0004/CONSOLIDATED/20260628",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/eli/id/1953/01/27/053U0004/CONSOLIDATED/20260628",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "come-leggere-busta-paga.html",
         "stipendio-diminuito-cosa-controllare.html"
@@ -14638,18 +14672,16 @@
     },
     {
       "url": "https://www.normattiva.it/eli/id/1973/10/16/073U0602/CONSOLIDATED",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/eli/id/1973/10/16/073U0602/CONSOLIDATED",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/id/1982/05/31/082U0297/CONSOLIDATED",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/eli/id/1982/05/31/082U0297/CONSOLIDATED",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "lavoro-guida-09-ferie-tredicesima-tfr-cassa-integrazione.html",
         "lavoro-guida-12-tfr-pagamento-fondo-garanzia.html"
@@ -14657,36 +14689,32 @@
     },
     {
       "url": "https://www.normattiva.it/eli/id/1986/12/31/086U0917/CONSOLIDATED",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/eli/id/1986/12/31/086U0917/CONSOLIDATED",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "dal-lordo-al-netto.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/id/1988/11/07/088G0533/CONSOLIDATED/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/eli/id/1988/11/07/088G0533/CONSOLIDATED/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/id/1998/12/15/098G0483/CONSOLIDATED/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/eli/id/1998/12/15/098G0483/CONSOLIDATED/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-09-locazioni-abitative.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/id/2003/04/14/003G0091/CONSOLIDATED",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/eli/id/2003/04/14/003G0091/CONSOLIDATED",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "ore-ferie-permessi-malattia-straordinari.html",
         "stipendio-diminuito-cosa-controllare.html"
@@ -14694,18 +14722,16 @@
     },
     {
       "url": "https://www.normattiva.it/eli/id/2010/03/19/010G0056/CONSOLIDATED",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/eli/id/2010/03/19/010G0056/CONSOLIDATED",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-guida-09-dolore-cronico-terapia.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/id/2012/12/29/012G0252/CONSOLIDATED",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/eli/id/2012/12/29/012G0252/CONSOLIDATED",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-03-cartella-errata.html",
         "debiti-guida-03-cartella-errata.html"
@@ -14713,45 +14739,40 @@
     },
     {
       "url": "https://www.normattiva.it/eli/id/2025/12/30/25G00212/ORIGINAL",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/eli/id/2025/12/30/25G00212/ORIGINAL",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "dal-lordo-al-netto.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/id/2026/07/03/26G00131/CONSOLIDATED",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/eli/id/2026/07/03/26G00131/CONSOLIDATED",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/id/2026/10/07/26G00191/ORIGINAL",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/eli/id/2026/10/07/26G00191/ORIGINAL",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "acquisti-garanzia-prodotto-difettoso.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/stato/DECRETO_LEGISLATIVO/2024/05/03/62/CONSOLIDATED",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/eli/stato/DECRETO_LEGISLATIVO/2024/05/03/62/CONSOLIDATED",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "verbale-invalidita-civile-legge-104-come-leggerlo.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/eli/stato/LEGGE/1992/02/05/104/CONSOLIDATED",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/eli/stato/LEGGE/1992/02/05/104/CONSOLIDATED",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "caregiver-familiari-anziani-disabilita-legge-104.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html"
@@ -14759,72 +14780,64 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2002-05-30;115~art76",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2002-05-30;115~art76",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-07-patrocinio-spese-stato.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-06-07;73~art3",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-06-07;73~art3",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-guida-07-cup-prenotazioni-liste-attesa.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art119",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art119",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-guida-08-patente-malattie-croniche-certificati.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art126",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art126",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-guida-08-patente-malattie-croniche-certificati.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art10",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art10",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "lavoro-guida-09-ferie-tredicesima-tfr-cassa-integrazione.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206!vig=",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206!vig=",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "viaggi-costo-soggiorno-breve.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-09-14;148~art7",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-09-14;148~art7",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "lavoro-guida-08-pagamento-cassa-integrazione-inps-ritardi.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html",
@@ -14833,9 +14846,8 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art283",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art283",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html"
@@ -14843,9 +14855,8 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art67",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art67",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html",
@@ -14854,9 +14865,8 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art69",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art69",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html"
@@ -14864,18 +14874,16 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art70",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art70",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art74",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art74",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-08-sovraindebitamento.html",
         "debiti-guida-08-sovraindebitamento.html"
@@ -14883,18 +14891,16 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1966-07-15;604~art6",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1966-07-15;604~art6",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "lavoro-guida-10-fine-rapporto-documenti-tutele.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990;241",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990;241",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html",
         "agevolazioni-guida-05-comune-servizi-sociali-italia.html"
@@ -14902,9 +14908,8 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art545",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art545",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html",
         "debiti-guida-06-fermo-pignoramento.html"
@@ -14912,18 +14917,16 @@
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art546",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art546",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html"
       ]
     },
     {
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art617",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443:1~art617",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "debiti-guida-06-fermo-pignoramento.html",
         "debiti-guida-06-fermo-pignoramento.html"
@@ -14976,9 +14979,8 @@
     },
     {
       "url": "https://www.pariopportunita.gov.it/it/numeri-utili/1522-numero-antiviolenza-e-antistalking/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.pariopportunita.gov.it/it/numeri-utili/1522-numero-antiviolenza-e-antistalking/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "donne-che-fanno-rete.html",
         "donne-che-fanno-rete.html",
@@ -16498,6 +16500,14 @@
       ]
     },
     {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0023643824010405",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "7-proporzioni-in-cucina.html"
+      ]
+    },
+    {
       "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/womens-vigilantism-india-case-study-pink-sari-gang.html",
       "status": "raggiungibile",
       "http": 200,
@@ -16593,18 +16603,16 @@
     },
     {
       "url": "https://www.statoregioni.it/it/conferenza-stato-regioni/sedute-2020/seduta-del-27072020/atti/repertorio-atto-n-119csr/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.statoregioni.it/it/conferenza-stato-regioni/sedute-2020/seduta-del-27072020/atti/repertorio-atto-n-119csr/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-guida-09-dolore-cronico-terapia.html"
       ]
     },
     {
       "url": "https://www.statoregioni.it/it/conferenza-unificata/sedute-2022/seduta-del-14092022/atti/repertorio-atto-n-146cu/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.statoregioni.it/it/conferenza-unificata/sedute-2022/seduta-del-14092022/atti/repertorio-atto-n-146cu/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "donne-che-fanno-rete.html"
       ]
@@ -16682,9 +16690,8 @@
     },
     {
       "url": "https://www.trentinosalute.net/Argomenti/INNOVAZIONE-E-SANITA-DIGITALE/Ecosistema-sanita-digitale-TreC/Servizi-e-funzioni-di-TreC/TreC-guida-agli-utenti-edizione-2026-2",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.trentinosalute.net/Argomenti/INNOVAZIONE-E-SANITA-DIGITALE/Ecosistema-sanita-digitale-TreC/Servizi-e-funzioni-di-TreC/TreC-guida-agli-utenti-edizione-2026-2",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html",
         "salute-guida-05-fascicolo-sanitario-elettronico-privacy-referti.html"
@@ -16702,8 +16709,8 @@
     },
     {
       "url": "https://www.tribunale.torino.giustizia.it/it/Content/Index/44274",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html",
         "agevolazioni-guida-06-affitto-sfratto-aiuti-italia.html"
@@ -16742,6 +16749,16 @@
       "error": "Remote end closed connection without response",
       "pages": [
         "tutor-ai.html"
+      ]
+    },
+    {
+      "url": "https://www.usarice.com/thinkrice/how-to/how-to-cook-rice",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.usarice.com/thinkrice/how-to/how-to-cook-rice",
+      "pages": [
+        "7-proporzioni-in-cucina.html",
+        "7-proporzioni-in-cucina.html"
       ]
     },
     {
