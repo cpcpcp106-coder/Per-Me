@@ -26,7 +26,7 @@ assert.ok(rubric.includes('id="guide"'),'Indice guide con destinazione #guide');
 assert.match(rubric,/<meta name="robots" content="index,follow">/,'Rubrica Agevolazioni aperta all’indicizzazione');
 assert.ok(!guide.includes('noindex,nofollow'),'Guida autonoma indicizzabile');
 const must=[
- '31 dicembre 2024','31 dicembre 2025','31 dicembre 2026','superiore al 25%',
+ '31 dicembre 2025','31 dicembre 2026','31 dicembre 2027','superiore al 25%',
  'superiore al 20%','dal 1° aprile','ultimi 2 mesi','ultimi 12 mesi',
  '6 mesi','entro due mesi','documenti','modello MS',
  '120 giorni','12 mesi continuativi','ragione della condizione di disabilità',
@@ -46,6 +46,8 @@ for(const tag of guide.matchAll(/<\/?p\b[^>]*>/gi)){
   paragraphOpen=!closing;
 }
 assert.ok(!paragraphOpen,'Ultimo paragrafo rimasto aperto');
-console.log('PASS: Guida 01 ISEE 2026, navigazione, fonti, contenuti chiave, indicizzazione e scoperta dalla PWA.');
+console.log('PASS: Guida 01 ISEE 2027, navigazione, fonti, contenuti chiave, indicizzazione e scoperta dalla PWA.');
 console.log('Limiti: il test non misura accuratezza dei link remoti, resa visiva o memorizzazione reale offline su Android.');
-assert.ok(guide.includes('Decreto-Dip-3-del-02032026-ISEE.pdf'),'Testo normativo integrale mancante');
+assert.ok(guide.includes('Decreto-Dip-3-del-02032026-ISEE.pdf'),'Fonte storica 2026 mancante');
+assert.ok(guide.includes('18156_Messaggio-numero-4399-del-30-12-2026.pdf'),'Fonte primaria modulistica 2027 mancante');
+assert.ok(guide.includes('dopo il 1° gennaio 2025'),'Annualità eventi 2027 non aggiornata');
