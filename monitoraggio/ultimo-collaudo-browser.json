@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T09:47:34.380Z",
+  "checked_at_utc": "2027-01-01T10:10:52.438Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -279,11 +279,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "228 pagine salvate per la lettura offline · controllo online 1 gen, 09:49.",
+        "status": "228 pagine salvate per la lettura offline · controllo online 1 gen, 10:12.",
         "stored": {
           "guides": 228,
-          "updated": "2027-01-01T09:49:05.791Z",
-          "bytes": 4221699,
+          "updated": "2027-01-01T10:12:53.834Z",
+          "bytes": 4229335,
           "includesNew09": true
         }
       }
@@ -8068,7 +8068,7 @@
     {
       "page": "licoli-da-zero.html",
       "violations": [],
-      "passes": 28,
+      "passes": 31,
       "incomplete": 1,
       "incompleteDetails": [
         {
@@ -8136,7 +8136,49 @@
             },
             {
               "target": [
-                "ol:nth-child(14) > li:nth-child(1) > strong:nth-child(1)"
+                "text[x=\"80\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                "text[x=\"280\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                "text[x=\"180\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": []
+            },
+            {
+              "target": [
+                "ol:nth-child(15) > li:nth-child(1) > strong:nth-child(1)"
               ],
               "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
               "any": [
@@ -8164,7 +8206,7 @@
             },
             {
               "target": [
-                "ol:nth-child(14) > li:nth-child(2) > strong:nth-child(1)"
+                "ol:nth-child(15) > li:nth-child(2) > strong:nth-child(1)"
               ],
               "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
               "any": [
@@ -8192,7 +8234,7 @@
             },
             {
               "target": [
-                "ol:nth-child(19) > li:nth-child(1) > strong:nth-child(1)"
+                "ol:nth-child(20) > li:nth-child(1) > strong:nth-child(1)"
               ],
               "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
               "any": [
@@ -8206,7 +8248,7 @@
             },
             {
               "target": [
-                "ol:nth-child(19) > li:nth-child(1) > strong:nth-child(2)"
+                "ol:nth-child(20) > li:nth-child(1) > strong:nth-child(2)"
               ],
               "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
               "any": [
@@ -8220,7 +8262,7 @@
             },
             {
               "target": [
-                "ol:nth-child(19) > li:nth-child(2) > strong"
+                "ol:nth-child(20) > li:nth-child(2) > strong"
               ],
               "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
               "any": [
@@ -26736,7 +26778,100 @@
             },
             {
               "target": [
-                "ol:nth-child(14) > li:nth-child(1) > strong:nth-child(1)"
+                "text[x=\"80\"]"
+              ],
+              "reason": "Element's background color could not be determined because element contains an image node",
+              "status": "REVIEW",
+              "matchedTargets": 1,
+              "matches": [
+                {
+                  "matchesTextElements": 1,
+                  "measurements": [
+                    {
+                      "element": "text",
+                      "status": "CSS_CONTRAST_CONFIRMED",
+                      "threshold": 3,
+                      "lowerBound": 12.807,
+                      "upperBound": 12.807,
+                      "fontSizePx": 21,
+                      "fontWeight": 700,
+                      "foreground": "57,47,42",
+                      "backgroundRgbBounds": [
+                        "255,253,249",
+                        "255,253,249"
+                      ],
+                      "gradients": []
+                    }
+                  ]
+                }
+              ],
+              "note": "La causa axe richiede verifica ulteriore; nessun PASS inferito dai soli colori CSS"
+            },
+            {
+              "target": [
+                "text[x=\"280\"]"
+              ],
+              "reason": "Element's background color could not be determined because element contains an image node",
+              "status": "REVIEW",
+              "matchedTargets": 1,
+              "matches": [
+                {
+                  "matchesTextElements": 1,
+                  "measurements": [
+                    {
+                      "element": "text",
+                      "status": "CSS_CONTRAST_CONFIRMED",
+                      "threshold": 3,
+                      "lowerBound": 12.807,
+                      "upperBound": 12.807,
+                      "fontSizePx": 21,
+                      "fontWeight": 700,
+                      "foreground": "57,47,42",
+                      "backgroundRgbBounds": [
+                        "255,253,249",
+                        "255,253,249"
+                      ],
+                      "gradients": []
+                    }
+                  ]
+                }
+              ],
+              "note": "La causa axe richiede verifica ulteriore; nessun PASS inferito dai soli colori CSS"
+            },
+            {
+              "target": [
+                "text[x=\"180\"]"
+              ],
+              "reason": "Element content contains only non-text characters",
+              "status": "REVIEW",
+              "matchedTargets": 1,
+              "matches": [
+                {
+                  "matchesTextElements": 1,
+                  "measurements": [
+                    {
+                      "element": "text",
+                      "status": "CSS_CONTRAST_CONFIRMED",
+                      "threshold": 3,
+                      "lowerBound": 12.807,
+                      "upperBound": 12.807,
+                      "fontSizePx": 21,
+                      "fontWeight": 700,
+                      "foreground": "57,47,42",
+                      "backgroundRgbBounds": [
+                        "255,253,249",
+                        "255,253,249"
+                      ],
+                      "gradients": []
+                    }
+                  ]
+                }
+              ],
+              "note": "La causa axe richiede verifica ulteriore; nessun PASS inferito dai soli colori CSS"
+            },
+            {
+              "target": [
+                "ol:nth-child(15) > li:nth-child(1) > strong:nth-child(1)"
               ],
               "reason": "Element's background color could not be determined due to a pseudo element",
               "status": "REVIEW",
@@ -26778,7 +26913,7 @@
             },
             {
               "target": [
-                "ol:nth-child(14) > li:nth-child(2) > strong:nth-child(1)"
+                "ol:nth-child(15) > li:nth-child(2) > strong:nth-child(1)"
               ],
               "reason": "Element's background color could not be determined due to a pseudo element",
               "status": "REVIEW",
@@ -26820,7 +26955,7 @@
             },
             {
               "target": [
-                "ol:nth-child(19) > li:nth-child(1) > strong:nth-child(1)"
+                "ol:nth-child(20) > li:nth-child(1) > strong:nth-child(1)"
               ],
               "reason": "Element's background color could not be determined due to a pseudo element",
               "status": "REVIEW",
@@ -26841,7 +26976,7 @@
             },
             {
               "target": [
-                "ol:nth-child(19) > li:nth-child(1) > strong:nth-child(2)"
+                "ol:nth-child(20) > li:nth-child(1) > strong:nth-child(2)"
               ],
               "reason": "Element's background color could not be determined due to a pseudo element",
               "status": "REVIEW",
@@ -26862,7 +26997,7 @@
             },
             {
               "target": [
-                "ol:nth-child(19) > li:nth-child(2) > strong"
+                "ol:nth-child(20) > li:nth-child(2) > strong"
               ],
               "reason": "Element's background color could not be determined due to a pseudo element",
               "status": "REVIEW",
@@ -36560,7 +36695,7 @@
       "nodes": [
         {
           "target": [
-            "ol:nth-child(14) > li:nth-child(1) > strong:nth-child(1)"
+            "ol:nth-child(15) > li:nth-child(1) > strong:nth-child(1)"
           ],
           "reason": "Element's background color could not be determined due to a pseudo element",
           "matches": [
@@ -36569,8 +36704,8 @@
                 {
                   "left": 260.71875,
                   "right": 306.859375,
-                  "top": 4654.578125,
-                  "bottom": 4677.578125
+                  "top": 13378.265625,
+                  "bottom": 13401.265625
                 }
               ],
               "colors": [
@@ -36604,8 +36739,8 @@
                       "box": {
                         "left": 51,
                         "right": 81,
-                        "top": 4615.375,
-                        "bottom": 4645.375
+                        "top": 13339.0625,
+                        "bottom": 13369.0625
                       },
                       "minDistancePx": 179.95423476908823
                     }
@@ -36627,8 +36762,8 @@
                 {
                   "left": 95,
                   "right": 245.671875,
-                  "top": 4757.1875,
-                  "bottom": 4780.1875
+                  "top": 13480.875,
+                  "bottom": 13503.875
                 }
               ],
               "colors": [
@@ -36662,8 +36797,8 @@
                       "box": {
                         "left": 51,
                         "right": 81,
-                        "top": 4615.375,
-                        "bottom": 4645.375
+                        "top": 13339.0625,
+                        "bottom": 13369.0625
                       },
                       "minDistancePx": 112.68555877418365
                     }
@@ -36676,7 +36811,7 @@
         },
         {
           "target": [
-            "ol:nth-child(14) > li:nth-child(2) > strong:nth-child(1)"
+            "ol:nth-child(15) > li:nth-child(2) > strong:nth-child(1)"
           ],
           "reason": "Element's background color could not be determined due to a pseudo element",
           "matches": [
@@ -36685,8 +36820,8 @@
                 {
                   "left": 134.34375,
                   "right": 251,
-                  "top": 4865.59375,
-                  "bottom": 4888.59375
+                  "top": 13589.28125,
+                  "bottom": 13612.28125
                 }
               ],
               "colors": [
@@ -36720,8 +36855,8 @@
                       "box": {
                         "left": 51,
                         "right": 81,
-                        "top": 4826.390625,
-                        "bottom": 4856.390625
+                        "top": 13550.078125,
+                        "bottom": 13580.078125
                       },
                       "minDistancePx": 54.131812955304994
                     }
@@ -36743,8 +36878,8 @@
                 {
                   "left": 95,
                   "right": 238.203125,
-                  "top": 5002.40625,
-                  "bottom": 5025.40625
+                  "top": 13726.09375,
+                  "bottom": 13749.09375
                 }
               ],
               "colors": [
@@ -36778,8 +36913,8 @@
                       "box": {
                         "left": 51,
                         "right": 81,
-                        "top": 4826.390625,
-                        "bottom": 4856.390625
+                        "top": 13550.078125,
+                        "bottom": 13580.078125
                       },
                       "minDistancePx": 146.6852506018946
                     }
@@ -36792,7 +36927,7 @@
         },
         {
           "target": [
-            "ol:nth-child(19) > li:nth-child(1) > strong:nth-child(1)"
+            "ol:nth-child(20) > li:nth-child(1) > strong:nth-child(1)"
           ],
           "reason": "Element's background color could not be determined due to a pseudo element",
           "matches": [
@@ -36801,8 +36936,8 @@
                 {
                   "left": 199.546875,
                   "right": 248.359375,
-                  "top": 6792.71875,
-                  "bottom": 6815.71875
+                  "top": 15516.40625,
+                  "bottom": 15539.40625
                 }
               ],
               "colors": [
@@ -36836,8 +36971,8 @@
                       "box": {
                         "left": 51,
                         "right": 81,
-                        "top": 6616.703125,
-                        "bottom": 6646.703125
+                        "top": 15340.390625,
+                        "bottom": 15370.390625
                       },
                       "minDistancePx": 188.07956910947624
                     }
@@ -36850,7 +36985,7 @@
         },
         {
           "target": [
-            "ol:nth-child(19) > li:nth-child(1) > strong:nth-child(2)"
+            "ol:nth-child(20) > li:nth-child(1) > strong:nth-child(2)"
           ],
           "reason": "Element's background color could not be determined due to a pseudo element",
           "matches": [
@@ -36859,8 +36994,8 @@
                 {
                   "left": 240.671875,
                   "right": 289.484375,
-                  "top": 6861.125,
-                  "bottom": 6884.125
+                  "top": 15584.8125,
+                  "bottom": 15607.8125
                 }
               ],
               "colors": [
@@ -36894,8 +37029,8 @@
                       "box": {
                         "left": 51,
                         "right": 81,
-                        "top": 6616.703125,
-                        "bottom": 6646.703125
+                        "top": 15340.390625,
+                        "bottom": 15370.390625
                       },
                       "minDistancePx": 267.3421929747178
                     }
@@ -36908,7 +37043,7 @@
         },
         {
           "target": [
-            "ol:nth-child(19) > li:nth-child(2) > strong"
+            "ol:nth-child(20) > li:nth-child(2) > strong"
           ],
           "reason": "Element's background color could not be determined due to a pseudo element",
           "matches": [
@@ -36917,8 +37052,8 @@
                 {
                   "left": 156.3125,
                   "right": 299.34375,
-                  "top": 7037.9375,
-                  "bottom": 7060.9375
+                  "top": 15761.625,
+                  "bottom": 15784.625
                 }
               ],
               "colors": [
@@ -36952,8 +37087,8 @@
                       "box": {
                         "left": 51,
                         "right": 81,
-                        "top": 7032.9375,
-                        "bottom": 7062.9375
+                        "top": 15756.625,
+                        "bottom": 15786.625
                       },
                       "minDistancePx": 75.3125
                     }
@@ -36975,8 +37110,8 @@
                 {
                   "left": 225.40625,
                   "right": 288.046875,
-                  "top": 7494.171875,
-                  "bottom": 7517.171875
+                  "top": 16217.859375,
+                  "bottom": 16240.859375
                 }
               ],
               "colors": [
@@ -37010,8 +37145,8 @@
                       "box": {
                         "left": 51,
                         "right": 81,
-                        "top": 7489.171875,
-                        "bottom": 7519.171875
+                        "top": 16212.859375,
+                        "bottom": 16242.859375
                       },
                       "minDistancePx": 144.40625
                     }
@@ -38812,13 +38947,13 @@
   "assistiveSummary": {
     "pages": 223,
     "pairs": 225,
-    "nodes": 580,
+    "nodes": 583,
     "pairsByStatus": {
       "REVIEW": 45,
       "CSS_CONTRAST_CONFIRMED": 180
     },
     "nodesByStatus": {
-      "REVIEW": 346,
+      "REVIEW": 349,
       "CSS_CONTRAST_CONFIRMED": 234
     },
     "errors": 0

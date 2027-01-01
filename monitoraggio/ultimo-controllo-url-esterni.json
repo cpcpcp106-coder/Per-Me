@@ -1,15 +1,15 @@
 {
-  "date_utc": "2027-01-01T09:52:59.623850+00:00",
+  "date_utc": "2027-01-01T10:17:16.852475+00:00",
   "scope": {
     "pages": 255,
-    "unique_external_urls": 1580,
-    "occurrences": 4604
+    "unique_external_urls": 1586,
+    "occurrences": 4610
   },
   "counts": {
-    "raggiungibile": 1295,
+    "raggiungibile": 1298,
     "bloccato_o_riservato": 208,
-    "non_verificato_trasporto": 71,
-    "errore_http": 6
+    "non_verificato_trasporto": 73,
+    "errore_http": 7
   },
   "results": [
     {
@@ -1664,7 +1664,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
@@ -1682,7 +1682,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
@@ -1691,9 +1691,8 @@
     },
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "dieta-mediterranea-scientifica.html"
       ]
@@ -2030,6 +2029,15 @@
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html",
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
+      ]
+    },
+    {
+      "url": "https://foodsmartcolorado.colostate.edu/wp-content/uploads/2020/12/Sourdough-Starter-Best-Practices_Food-Smart-Colorado-handout.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://foodsmartcolorado.colostate.edu/wp-content/uploads/2020/12/Sourdough-Starter-Best-Practices_Food-Smart-Colorado-handout.pdf",
+      "pages": [
+        "licoli-da-zero.html"
       ]
     },
     {
@@ -3373,7 +3381,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=b97cae75-4685-491e-a707-a266a66452b1",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=c20e2f9a-01ed-491c-882b-072c607564d2",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3382,7 +3390,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=bd521f87-45b7-45b9-85f6-7b09eb9ce510",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=85dd90fb-eec2-46af-8a80-208944cdbebb",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3445,7 +3453,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1076025178:1798797074002890",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1557085770:1798798524475977",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3607,8 +3615,9 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/frozen-shoulder/",
-      "status": "errore_http",
-      "http": 520,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.orthoinfo.org/bodypart/shoulder/frozen-shoulder/",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -3974,6 +3983,15 @@
       ]
     },
     {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29113045/",
+      "status": "raggiungibile",
+      "http": 203,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/29113045/",
+      "pages": [
+        "licoli-da-zero.html"
+      ]
+    },
+    {
       "url": "https://pubmed.ncbi.nlm.nih.gov/31856971/",
       "status": "raggiungibile",
       "http": 203,
@@ -4002,6 +4020,15 @@
       ]
     },
     {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35943419/",
+      "status": "raggiungibile",
+      "http": 203,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/35943419/",
+      "pages": [
+        "licoli-da-zero.html"
+      ]
+    },
+    {
       "url": "https://pubmed.ncbi.nlm.nih.gov/37737818/",
       "status": "raggiungibile",
       "http": 203,
@@ -4009,6 +4036,15 @@
       "pages": [
         "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html",
         "diabete-guida-21-pancreas-pancreatite-insufficienza-esocrina.html"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37810791/",
+      "status": "raggiungibile",
+      "http": 203,
+      "final_url": "https://pubmed.ncbi.nlm.nih.gov/37810791/",
+      "pages": [
+        "licoli-da-zero.html"
       ]
     },
     {
@@ -7967,6 +8003,15 @@
       ]
     },
     {
+      "url": "https://www.celiachia.it/dieta-senza-glutine/labc-della-dieta-del-celiaco/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.celiachia.it/dieta-senza-glutine/labc-della-dieta-del-celiaco/",
+      "pages": [
+        "licoli-da-zero.html"
+      ]
+    },
+    {
       "url": "https://www.celiachia.it/faq/sono-celiaco-posso-consumare-avena/",
       "status": "raggiungibile",
       "http": 200,
@@ -8328,7 +8373,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=9553e01a-29e3-4f74-8bf6-7bc0d6d2afe0&ssb=76877270775&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=95439b95-ch6v-4774-9dea-bef93e4f78b2&ssk=botmanager_support@radware.com&ssm=83913200055712436103181100479032&ssn=dea5a8b71b53d517dce2967d1b0fa02b23860a6c3118-fd84-49aa-bc46f0&sso=000a76ef-5580ed066fc1831615b16cc10b44708a454607483086ebdd&ssp=67634047441798754689179870871027564&ssq=44217489714806090455197148956715730478499&ssr=NTcuMTUxLjgzLjE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwYTZjMzExOC1mZDg0LTQ5YWEtYjZlZi01NTgwZWQwNjZmYzExLTE3OTg3OTcxNDgwNDkwLTAwNjRiZGI2NjEyMjI4ZjFiNGUxMCIsInV6bXgiOiI3ZmMwMDBmNjUzYWNlNC1lZjhiLTRkYjgtYTlmZC00OTg0NjhkZWVjMTIxLTE3OTg3OTcxNDgwNDkwLTAxNGQ5MjA0YWYwYWY1NzgyNzUxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=ec62b2b5-6ff7-46dc-be49-8a4635f10d82&ssb=24205226694&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=adba3d85-ch6v-4cd8-a051-26baee8fc69a&ssk=botmanager_support@radware.com&ssm=20275608573875399100761378504016&ssn=66e1ac7fdc386f36801c72d15d2fc46edc1225f65ffc-514d-4c4c-b72eeb&sso=f383a040-dcba972dd9478fddbcf0d87495b723849e4850aed14f1218&ssp=57827113111798755592179873559403811&ssq=45899199860571189761798605051468551348124&ssr=NTIuMTYwLjIwMC4yMDQ=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyNWY2NWZmYy01MTRkLTRjNGMtYjA0MC1kY2JhOTcyZGQ5NDcxLTE3OTg3OTg2MDUwMzcwLTAwNjVlOTc2MmY4ZmQyYWUzMDQxMCIsInV6bXgiOiI3ZmMwMDA2MDA3Zjk3OC1kMjU2LTQwNDUtYTYyZi00ODk1MDRmMTM5NDUxLTE3OTg3OTg2MDUwMzcwLTAxNGRlNzc1MzUyZmQ1NmNiYTIxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8975,7 +9020,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=86555bf3-10bc-43fd-bf69-44794d1d553c&ssb=47750291309&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=5bf45ff4-dcxq-4c9d-ae56-fc82688f2689&ssk=botmanager_support@radware.com&ssm=32537813106582080102669222337769&ssn=a89f19a3340d94de699a6f4e7f174abb66338169ceeb-e122-4c99-94a824&sso=cafc6cb4-a0c655de8f8a2309506ee3fbeada8061893cf1f307e81e4d&ssp=59192584661798728325179876523185516&ssq=84533299710425439124697104210943383489118&ssr=NTcuMTUxLjgzLjE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDgxNjljZWViLWUxMjItNGM5OS05Y2I0LWEwYzY1NWRlOGY4YTEtMTc5ODc5NzEwNDk1OTAtMDA1ZjgzZjFiM2UxOWE4ZWMxNzEwIiwidXpteCI6IjdmYzAwMDgxMGRmOTQxLWU1NDMtNDdkNy05ZDRjLTE0YTkyMTNhZWY4NDEtMTc5ODc5NzEwNDk1OTAtMDE0OGI3YjdkY2IzZjkyNTExNTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=9b6fc78a-1d0a-47f7-9427-898814196a44&ssb=99081232871&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=79dafe4d-dcxq-4635-9dbc-c598e2cd5043&ssk=botmanager_support@radware.com&ssm=29207097069951148104968102372705&ssn=c13feb311c4979d660831cf0a8fb8d873b7920627d94-703d-4d0d-9493ac&sso=13357d77-0c274f52baea6a985ec22430b25242be0a6aa72af6278526&ssp=46253405351798738810179879263871989&ssq=99282289855984543626398559947530530851141&ssr=NTIuMTYwLjIwMC4yMDQ=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyMDYyN2Q5NC03MDNkLTRkMGQtOWQ3Ny0wYzI3NGY1MmJhZWExLTE3OTg3OTg1NTk0NzgwLTAwNTI1ZjZiNWRhZWZmMWU4MmYxMCIsInV6bXgiOiI3ZmMwMDA2MWNiNzdhMy02ZmE0LTRjZGUtODBhNS0xNTBmZGQyNmJlZmMxLTE3OTg3OTg1NTk0NzgwLTAxNGFiNWFhMGFlMTViZDcyN2IxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9002,7 +9047,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=187ba4f5-bcee-4809-8f95-560e03162b50&ssb=59230286415&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=08f7c1b1-dcxq-4488-80c8-ee8a6d2ccd5c&ssk=botmanager_support@radware.com&ssm=34202090647080431103500717063280&ssn=0ab87eb484fc299b9ddc3b68c834715585cc0cf96ffe-bc44-4159-ac32ed&sso=87948fe0-b8eb315bd095a58f7052ceff7e935f7f2d79336ffe3cd5f4&ssp=02973651491798727874179879519658711&ssq=27507609710774452422497107690389052849505&ssr=NTcuMTUxLjgzLjE=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwY2Y5NmZmZS1iYzQ0LTQxNTktYWZlMC1iOGViMzE1YmQwOTUxLTE3OTg3OTcxMDc1NDUwLTAwNTI1YjViZTkwMzkyZmZiZDkxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGFjMTdiODI3LWJlMGItNDZmMi04NmRkLWM0YTEyNGM5M2JjZTEtMTc5ODc5NzEwNzU0NTAtMDE0M2EyZDMzZDA5Nzg4ZjdlNjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=79bd5247-973a-4ef7-80ff-efa22bd37f5b&ssb=58672205909&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=bd687ae7-dcxq-419d-8c38-b450dd8d5299&ssk=botmanager_support@radware.com&ssm=47099185475280581103078194889498&ssn=88d6eaee8802e3312674317aac8febcbb8bdab071db1-2d66-46e3-b97ce1&sso=0694b020-541950a7c36f345bc011fbaef3fdc07579f3413e88e7b3ef&ssp=26133033341798700219179877625587690&ssq=55348129856297546041298562939761126406505&ssr=NTIuMTYwLjIwMC4yMDQ=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDA1YzY2OTM0My04MjI0LTRiZjQtYjk5NC05NzVjODZhYmVlMjYxLTE3OTg3OTg1NjI2NzUwLTAxNDM1ZjI2ZWRhYTM5ODBkNzcxMCIsIl9fdXptZiI6IjdmOTAwMGFiMDcxZGIxLTJkNjYtNDZlMy1iMDIwLTU0MTk1MGE3YzM2ZjEtMTc5ODc5ODU2MjY3NTAtMDA1MzBlYTVlZTNkZDE3OGZiMjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -13160,8 +13205,8 @@
     },
     {
       "url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
-      "status": "errore_http",
-      "http": 502,
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13201,6 +13246,15 @@
       "final_url": "https://www.kingarthurbaking.com/blog/2017/09/29/using-the-autolyse-method",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
+      ]
+    },
+    {
+      "url": "https://www.kingarthurbaking.com/blog/2018/03/09/sourdough-starter-troubleshooting-2",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.kingarthurbaking.com/blog/2018/03/09/sourdough-starter-troubleshooting-2",
+      "pages": [
+        "licoli-da-zero.html"
       ]
     },
     {
@@ -13677,7 +13731,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=864ba1f1-7985-4c91-9b3b-1550e19fd3f5",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=f35ad6cb-692d-4740-a898-5861968de582",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13686,7 +13740,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=ef689e4e-804b-45e5-9f8f-6286e493f39d",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=02fd5064-2e50-4210-92c6-3dd464b626f3",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13695,7 +13749,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=396d9fef-bd78-436f-aed9-a8aeda82ad31",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=2f9417bd-b601-4040-9dfb-27185a4a6bf6",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -16280,9 +16334,8 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.spid.gov.it/cos-e-spid/come-attivare-spid/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html"
@@ -16290,18 +16343,16 @@
     },
     {
       "url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.spid.gov.it/cos-e-spid/come-scegliere-tra-gli-idp/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "digitale-spid-cie-accesso-recupero.html"
       ]
     },
     {
       "url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.spid.gov.it/ottieni-assistenza-dagli-identity-provider/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-spid-cie-accesso-recupero.html",
