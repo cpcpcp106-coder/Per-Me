@@ -111,6 +111,10 @@ extras = {
  "cuba-enrico.html": [
   "Opinioni di Enrico",
   "Cuba, prima o poi"
+ ],
+ "ricetta-spaghetti-aglio-olio-peperoncino.html": [
+  "Dieta mediterranea scientifica",
+  "Spaghetti aglio, olio e peperoncino per una persona"
  ]
 }
 labels = {v["path"]: (v["category"], v["title"]) for v in json.loads(Path("gradimento-articoli.json").read_text(encoding="utf-8"))}
