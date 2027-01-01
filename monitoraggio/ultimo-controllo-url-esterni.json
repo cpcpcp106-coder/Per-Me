@@ -1,15 +1,15 @@
 {
-  "date_utc": "2026-12-31T10:03:18.554376+00:00",
+  "date_utc": "2027-01-01T07:56:28.931785+00:00",
   "scope": {
     "pages": 254,
     "unique_external_urls": 1570,
     "occurrences": 4592
   },
   "counts": {
-    "raggiungibile": 1289,
-    "bloccato_o_riservato": 208,
-    "non_verificato_trasporto": 69,
-    "errore_http": 4
+    "raggiungibile": 1288,
+    "bloccato_o_riservato": 204,
+    "non_verificato_trasporto": 73,
+    "errore_http": 5
   },
   "results": [
     {
@@ -105,9 +105,8 @@
     },
     {
       "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -764,18 +763,16 @@
     },
     {
       "url": "https://cultura.gov.it/comunicato/26541",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/comunicato/26541",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/domenicalmuseo",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -3373,7 +3370,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=058bf7d9-d928-4a6e-9ec5-0af7c76dceda",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=6c1ac589-a3e8-4aee-a2da-92ef3d97fcb1",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3382,7 +3379,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=5d9a3028-f281-44b1-8b9a-77ca3a199fa7",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=ce60c490-7042-41d4-8df3-a873bd300a09",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3436,7 +3433,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1697350059:1798711285513233",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S506875357:1798790083041616",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3618,9 +3615,8 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/treatment/cortisone-shot-steroid-injection/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.orthoinfo.org/treatment/nonsurgical-treatments/cortisone-shot-steroid-injection/",
+      "status": "errore_http",
+      "http": 520,
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -4242,8 +4238,9 @@
     },
     {
       "url": "https://salute.regione.emilia-romagna.it/farmaci/sicurezza-della-terapia-farmacologica/sicurezza-terapia-farmacologica",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://salute.regione.emilia-romagna.it/farmaci/sicurezza-della-terapia-farmacologica/sicurezza-terapia-farmacologica",
       "pages": [
         "salute-autonomia.html"
       ]
@@ -8215,8 +8212,9 @@
     },
     {
       "url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html"
       ]
@@ -8299,7 +8297,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=80eb268f-04f4-44e1-8e19-35d57afa57d3&ssb=89143274937&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=c6abf93c-ch6v-491f-841f-f9c105aed205&ssk=botmanager_support@radware.com&ssm=77230289814036208109289764803571&ssn=9c27351ba85d52e3c51ba57e5302e603e9ed3d87db25-fcb5-422f-a47d8c&sso=5a3a62cf-3f6ef81c5e7318c5987576eb91618c0476e071493e477c23&ssp=77959231251798719208179878112250731&ssq=68789641136477050641011364720583817820390&ssr=NDguMjAwLjk5LjQy&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzZDg3ZGIyNS1mY2I1LTQyMmYtYTJjZi0zZjZlZjgxYzVlNzMxLTE3OTg3MTEzNjQ0NTkwLTAwNjBiYTBjNWYzZTg3OGVlMWIxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMGQyMTE5ZTI3LTE5YzMtNGZjYy04NmExLTQ0ODgzMjEyZTNjYTEtMTc5ODcxMTM2NDQ1OTAtMDE0ZDU3MzkzNTJmMWU4ZDkwMzEwIn0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=645be127-830c-4e14-baf8-bcc4ec3063ee&ssb=66261224616&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=6e9a4b2f-ch6v-42bc-8d60-0792883ff2c9&ssk=botmanager_support@radware.com&ssm=30617965283824707101094226566042&ssn=7b47d35353bec334b08437d4c38b36b405392e0409f3-aefd-49b2-aa5176&sso=f2ab1842-5f64885b5da9ac6e39094c76c1f9f5212863075d255ab4f7&ssp=29439050751798761945179873562555186&ssq=24500159015783067677290157214417389042707&ssr=MjAuNTcuMjMuMTAz&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyZTA0MDlmMy1hZWZkLTQ5YjItYTg0Mi01ZjY0ODg1YjVkYTkxLTE3OTg3OTAxNTczMDcwLTAwNmU2MTkxNjJiYmQ5YWVhOTgxMCIsInV6bXgiOiI3ZmMwMDA3M2MwZmE5YS04N2ZjLTQzMTgtYWRhYS04YjZhNjNhNTZiNDExLTE3OTg3OTAxNTczMDcwLTAxNDliNmRlNGZiZjFlOTBmOWYxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -8937,7 +8935,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=e8298505-aab7-4cce-9fd4-0e18e8ba560a&ssb=76738219795&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=97f9011c-dcxq-4bbd-8292-4941349c97b4&ssk=botmanager_support@radware.com&ssm=57517888709226605109739990881294&ssn=a1edb577c03cf50b75cc46df6a23c8cc5bd761e7443d-9889-48d0-82e0a0&sso=29f6b396-37c8a1fad32464ed2f117599c18e8f391e92306a7cf19219&ssp=36607841491798713573179876080067026&ssq=83143971131958515696811319658092126123306&ssr=NDguMjAwLjk5LjQy&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA2MWU3NDQzZC05ODg5LTQ4ZDAtODM5Ni0zN2M4YTFmYWQzMjQxLTE3OTg3MTEzMTk5NjkwLTAwNWQzYWVlOGJiZGI5ZDc2NWUxMCIsInV6bXgiOiI3ZmMwMDA5YjE1YTE0Ny1iNjJiLTRlMTgtOTAxYi1kZmJmNmVkOGYxNmMxLTE3OTg3MTEzMTk5NjkwLTAxNDU3MzJkYzhhMzlkNDIyZWUxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=38c68489-97ab-4960-8063-c82eae094ce0&ssb=01088241307&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=87989d01-dcxq-4bb8-b989-510f3949a40d&ssk=botmanager_support@radware.com&ssm=82020849673704228102274360330773&ssn=3b3fb65f9fecfa9ae814941634c9c4e9718af447880c-befc-4651-937d8e&sso=689e8a03-561f784686fe78dab2791dc30fbbfae743b557a9d6e70bec&ssp=36744955251798741441179871422981071&ssq=28687439011397487085090113579615150147035&ssr=MjAuNTcuMjMuMTAz&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGY0NDc4ODBjLWJlZmMtNDY1MS05YTAzLTU2MWY3ODQ2ODZmZTEtMTc5ODc5MDExMzM2NzAtMDA1MWE4MmU3MDJkYTcwYWQzNzEwIiwidXpteCI6IjdmYzAwMDE5M2NlMTczLTExODAtNGZlYy1hYjY2LWYyMjFiZTE1NjMwNjEtMTc5ODc5MDExMzM2NjAtMDE0MTVkYzM3ZGUxZWFjMGJkODEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -8955,7 +8953,7 @@
       "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/interviste/2026/12/tajani-ora-si-tratti-per-la-transizione-a-cuba-ma-linvasione-russa-non-e-paragonabile-la-stampa/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=6a2a35f7-0e70-45c6-a3ae-307ded5b2f54&ssb=03649285734&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fsala_stampa%2Farchivionotizie%2Finterviste%2F2026%2F12%2Ftajani-ora-si-tratti-per-la-transizione-a-cuba-ma-linvasione-russa-non-e-paragonabile-la-stampa%2F&ssi=6f017119-dcxq-41d7-9ab4-f32c3087a2ad&ssk=botmanager_support@radware.com&ssm=70510097718289215101823572616316&ssn=2fd95c0b2bdd21a34ff2661bffba7b7313644760d1f4-59aa-4cb3-a6ed26&sso=6a9e71fb-1261e1837e0ef0febf022c802d5a7036d341811007295c81&ssp=35688835671798728223179872312923622&ssq=74682541123104558861111231488536891310882&ssr=NDguMjAwLjk5LjQy&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsInV6bXgiOiI3ZmMwMDBlMWRlNGVlOC0yODRjLTRhZmUtYmQ3ZC04NTI1MWM3ZGQ4NTYxLTE3OTg3MTEyMzExODAwLTAxNGZmYmVjZTUwNTRkY2YzMDUxMCIsIl9fdXptZiI6IjdmOTAwMDQ3NjBkMWY0LTU5YWEtNGNiMy1hMWZiLTEyNjFlMTgzN2UwZTEtMTc5ODcxMTIzMTE4MDAtMDA1NzJkYzE4NGZjZmM5OWRlOTEwIn0=",
+      "final_url": "https://www.esteri.it/it/sala_stampa/archivionotizie/interviste/2026/12/tajani-ora-si-tratti-per-la-transizione-a-cuba-ma-linvasione-russa-non-e-paragonabile-la-stampa/",
       "pages": [
         "cuba-nostro-di-chi.html"
       ]
@@ -8964,7 +8962,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=1a6b2e9a-0cf5-492e-bff6-564a32b8ddf2&ssb=01130211439&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=04467aeb-dcxq-4465-ac51-5d00f8c610ef&ssk=botmanager_support@radware.com&ssm=64003007550048604100359939104073&ssn=0daf958194ccd67d4bb103161fe1867e7a4bb154aa85-b3bd-477e-bf1506&sso=ddba0ab0-21a1e2b83b97a1f1635c9abb0ce24af843bf782982f20f47&ssp=49374350251798704707179871181279279&ssq=18532881132203217994411322069053293968391&ssr=NDguMjAwLjk5LjQy&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwN2RhNmYxOWEtNTE3My00ZjUxLTk3OGMtNjEwOGViYjJjYTZhMS0xNzk4NzExMzIyNzczMC0wMTQzODliZWVhNGY0YjFhNzJiMTAiLCJfX3V6bWYiOiI3ZjkwMDBiMTU0YWE4NS1iM2JkLTQ3N2UtYmFiMC0yMWExZTJiODNiOTcxLTE3OTg3MTEzMjI3NzMwLTAwNTRhYmFiNzRkYjUwNTg4Y2QxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=a03c6523-ede5-45be-ae2a-cfec372bf182&ssb=38585231560&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=9790803a-dcxq-48b2-ad31-1f44df02f108&ssk=botmanager_support@radware.com&ssm=29209863907160864106643116293881&ssn=b698db0a98bda31b69e5ae6ba40a10bf64ac1c931306-7991-4df8-85dece&sso=8555a55a-0fd287944884a80763b485f28f6af55582d0701a73945ae7&ssp=70377826681798710851179874363488847&ssq=85105859011657566493890116330894679974204&ssr=MjAuNTcuMjMuMTAz&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZDFlNzRlMjAtNDA1ZS00YTQxLTk4YWQtZWQ1OWVlZTc2ZTFkMS0xNzk4NzkwMTE2Nzk1MC0wMTQ3MmNmY2MyODUzMzI4ZTFmMTAiLCJfX3V6bWYiOiI3ZjkwMDAxYzkzMTMwNi03OTkxLTRkZjgtODU1YS0wZmQyODc5NDQ4ODQxLTE3OTg3OTAxMTY3OTUwLTAwNWJhNWJmOGNjN2E4OWM2NTUxMCIsInJkIjoiZXN0ZXJpLml0In0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9701,9 +9699,8 @@
     },
     {
       "url": "https://www.finances.gov.tn/fr/apercu-general-sur-la-fiscalite",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.finances.gov.tn/fr/apercu-general-sur-la-fiscalite",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -13106,8 +13103,9 @@
     },
     {
       "url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13559,16 +13557,18 @@
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
       "pages": [
         "farine-quale-scegliere.html"
       ]
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -13614,7 +13614,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=8273fb00-3bcc-4ed3-88b7-9c458f12925d",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=9c07525c-20cb-466b-98d1-fb296e3118a9",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13623,7 +13623,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=6834d528-0989-4162-8c62-aad5cec19239",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=a1d59779-73b7-4530-aa72-ea62fefd804c",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -13632,7 +13632,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=04a8428f-bac2-4902-bd5c-2a86a6ef5142",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=791b1b46-98f5-4387-9189-3dfb1a0a2517",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -15355,8 +15355,8 @@
     },
     {
       "url": "https://www.regione.toscana.it/-/domande-frequenti-sull-esenzione-dal-ticket-per-reddito",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "agevolazioni-guida-04-esenzioni-ticket-italia.html"
       ]
@@ -16428,9 +16428,8 @@
     },
     {
       "url": "https://www.visittuscany.com/it/ricette/ribollita-di-juls-kitchen/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.visittuscany.com/it/ricette/ribollita-di-juls-kitchen/",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "ricetta-ribollita-toscana.html"
       ]
