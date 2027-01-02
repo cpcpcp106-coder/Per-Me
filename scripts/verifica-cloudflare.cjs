@@ -22,7 +22,7 @@ pages.push('strumenti/costo-spesa-settimanale.html');
 const calculator = 'calcolatore-pensione-italia-estero.html';
 // La rubrica su violenza di genere offre contatti di aiuto; gli editoriali esprimono opinioni politiche personali.
 // Nessun contatore in queste sole pagine sensibili; tutte le altre continuano ad essere obbligatorie.
-const sensitive = new Set(['donne-che-fanno-rete.html', 'cuba-enrico.html', 'cuba-nostro-di-chi.html']);
+const sensitive = new Set(['donne-che-fanno-rete.html','donne-che-fanno-rete-lorena-fornasir.html', 'cuba-enrico.html', 'cuba-nostro-di-chi.html']);
 // Anche una copia HTML obsoleta con analytics deve rimanere esclusa prima di inizializzare il beacon.
 const earlyGuard = analytics.match(/\[([^\]]+)\]\.some\(path\s*=>\s*location\.pathname\s*===\s*ROOT\s*\+\s*path\)\)\s*return;/);
 for (const name of sensitive) {
