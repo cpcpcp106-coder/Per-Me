@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-02T08:54:06.927Z",
+  "checked_at_utc": "2027-01-02T10:54:41.358Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -79,7 +79,7 @@
       "name": "published_html_http_local",
       "result": "PASS",
       "details": {
-        "count": 250,
+        "count": 251,
         "failures": []
       }
     },
@@ -220,7 +220,7 @@
       "name": "all_root_html_mobile_reflow",
       "result": "PASS",
       "details": {
-        "checked": 250,
+        "checked": 251,
         "violations": []
       }
     },
@@ -240,7 +240,7 @@
       "name": "all_root_html_axe_wcag_auto",
       "result": "PASS",
       "details": {
-        "checked": 250,
+        "checked": 251,
         "failed": [],
         "errors": []
       }
@@ -279,11 +279,11 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "234 pagine salvate per la lettura offline · controllo online 2 gen, 08:55.",
+        "status": "234 pagine salvate per la lettura offline · controllo online 2 gen, 10:56. Alcune pagine non raggiunte: le copie conservate sono segnalate come da verificare.",
         "stored": {
           "guides": 234,
-          "updated": "2027-01-02T08:55:32.830Z",
-          "bytes": 4301484,
+          "updated": "2027-01-02T10:56:42.978Z",
+          "bytes": 4301652,
           "includesNew09": true
         }
       }
@@ -692,7 +692,7 @@
       "name": "donne_rete_not_saved_automatically_in_app",
       "result": "PASS",
       "details": {
-        "catalogPages": 234,
+        "catalogPages": 235,
         "sensitivePageIncluded": false,
         "appChanged": false
       }
@@ -12958,6 +12958,13 @@
           ]
         }
       ]
+    },
+    {
+      "page": "vaccini-su-misura.html",
+      "violations": [],
+      "passes": 19,
+      "incomplete": 0,
+      "incompleteDetails": []
     },
     {
       "page": "verbale-invalidita-civile-legge-104-come-leggerlo.html",
@@ -35545,6 +35552,10 @@
       ]
     },
     {
+      "page": "vaccini-su-misura.html",
+      "checks": []
+    },
+    {
       "page": "verbale-invalidita-civile-legge-104-come-leggerlo.html",
       "viewport": {
         "width": 390,
@@ -39449,6 +39460,10 @@
     },
     {
       "page": "una-domanda-una-soluzione.html",
+      "nodes": []
+    },
+    {
+      "page": "vaccini-su-misura.html",
       "nodes": []
     },
     {
