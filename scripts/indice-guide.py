@@ -115,7 +115,13 @@ extras = {
  "ricetta-spaghetti-aglio-olio-peperoncino.html": [
   "Dieta mediterranea scientifica",
   "Spaghetti aglio, olio e peperoncino per una persona"
- ]
+ ],
+ "donne-che-fanno-rete-lorena-fornasir.html": ["Agevolazioni e diritti","Lorena Fornasir e la sedia di piazza Libertà"],
+ "13-consigli-in-cucina.html": ["Dieta mediterranea scientifica","13 consigli in cucina"],
+ "umami-senza-sale-aggiunto.html": ["Dieta mediterranea scientifica","Umami senza alghe e senza sale aggiunto"],
+ "prefermenti.html": ["Pane, pizza e lievito madre","Biga e poolish: prefermenti per pane e pizza"],
+ "7-proporzioni-in-cucina.html": ["Dieta mediterranea scientifica","7 proporzioni in cucina"],
+ "inps-disabilita-progetto-di-vita.html": ["Pensione e invalidità","Disabilità: come chiedere il progetto di vita individuale"]
 }
 labels = {v["path"]: (v["category"], v["title"]) for v in json.loads(Path("gradimento-articoli.json").read_text(encoding="utf-8"))}
 labels.update(extras)

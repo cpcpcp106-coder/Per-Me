@@ -1,6 +1,6 @@
 {
   "scope": "Per Me",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-02",
   "rule": "Per Me usa immagini create o elaborate con ChatGPT per il progetto (origini dichiarate dall'autore) e fotografie stock Pexels/Unsplash con licenza gratuita. Nessun abbonamento o acquisto immagini. Le nuove immagini devono avere fonte documentata prima della pubblicazione.",
   "stock": [
     {
@@ -2428,6 +2428,78 @@
       "provenance_evidence": "https://github.com/cpcpcp106-coder/Per-Me/commit/c5a32b8dd1fe222aa67bbd377cef2abfa209d6e9",
       "license_or_ownership": "Illustrazione del progetto Per Me. Uso nella guida e nel Reel autorizzato dal curatore il 1 gennaio 2027.",
       "used_in": "7-proporzioni-in-cucina.html"
+    },
+    {
+      "file": "Per-Me-13-Consigli.jpg",
+      "git_blob_sha": "7f15e98c7e0acbfe8c776d5ba07ad076105e7649",
+      "licensing": "PROVENIENZA_DOCUMENTATA",
+      "origin": "Prezzemolo e carote, foto illustrativa dichiarata generata con IA nella guida.",
+      "provenance_evidence": "https://github.com/cpcpcp106-coder/Per-Me/blob/3c6ff226d2a77c83803b89a72060d4d64bfc4b20/13-consigli-in-cucina.html#L25",
+      "license_or_ownership": "Uso editoriale per Per Me autorizzato dal curatore. La dichiarazione editoriale non certifica la titolarità esclusiva né i diritti su eventuali materiali di terzi.",
+      "used_in": "13-consigli-in-cucina.html"
+    },
+    {
+      "file": "lorena-copertina.jpg",
+      "git_blob_sha": "560f9991013abcbfd72243b576b6e01153e0db08",
+      "licensing": "PROVENIENZA_DOCUMENTATA",
+      "origin": "Copertina del video con ritaglio di lorena-sedia.jpg e dicitura sulle foto ricostruite con IA.",
+      "provenance_evidence": "https://github.com/cpcpcp106-coder/Per-Me/blob/3c6ff226d2a77c83803b89a72060d4d64bfc4b20/donne-che-fanno-rete-lorena-fornasir.html#L25-L51",
+      "license_or_ownership": "Uso editoriale per Per Me autorizzato dal curatore. La dichiarazione editoriale non certifica la titolarità esclusiva né i diritti su eventuali materiali di terzi.",
+      "used_in": "donne-che-fanno-rete-lorena-fornasir.html"
+    },
+    {
+      "file": "lorena-cura.jpg",
+      "git_blob_sha": "89c82c3c41ae0daaa4924a9669c26600ae8bfd82",
+      "licensing": "PROVENIENZA_DOCUMENTATA",
+      "origin": "Anteprima social con medicazione, inclusa nella dichiarazione della puntata sulle ricostruzioni con IA.",
+      "provenance_evidence": "https://github.com/cpcpcp106-coder/Per-Me/blob/3c6ff226d2a77c83803b89a72060d4d64bfc4b20/donne-che-fanno-rete-lorena-fornasir.html#L2-L25",
+      "license_or_ownership": "Uso editoriale per Per Me autorizzato dal curatore. La dichiarazione editoriale non certifica la titolarità esclusiva né i diritti su eventuali materiali di terzi.",
+      "used_in": "donne-che-fanno-rete-lorena-fornasir.html"
+    },
+    {
+      "file": "lorena-piazza.jpg",
+      "git_blob_sha": "55e7285ade8911c07c30caf9816132f1db367bf3",
+      "licensing": "PROVENIENZA_DOCUMENTATA",
+      "origin": "Scena in piazza, ricostruzione con IA dichiarata nella puntata. Persone di fantasia.",
+      "provenance_evidence": "https://github.com/cpcpcp106-coder/Per-Me/blob/3c6ff226d2a77c83803b89a72060d4d64bfc4b20/donne-che-fanno-rete-lorena-fornasir.html#L25-L33",
+      "license_or_ownership": "Uso editoriale per Per Me autorizzato dal curatore. La dichiarazione editoriale non certifica la titolarità esclusiva né i diritti su eventuali materiali di terzi.",
+      "used_in": "donne-che-fanno-rete-lorena-fornasir.html"
+    },
+    {
+      "file": "lorena-sedia.jpg",
+      "git_blob_sha": "84cd8a1674782b32fc750dc48bb5f05183caf5aa",
+      "licensing": "PROVENIENZA_DOCUMENTATA",
+      "origin": "Sedia con garze, ricostruzione con IA dichiarata nella didascalia.",
+      "provenance_evidence": "https://github.com/cpcpcp106-coder/Per-Me/blob/3c6ff226d2a77c83803b89a72060d4d64bfc4b20/donne-che-fanno-rete-lorena-fornasir.html#L25",
+      "license_or_ownership": "Uso editoriale per Per Me autorizzato dal curatore. La dichiarazione editoriale non certifica la titolarità esclusiva né i diritti su eventuali materiali di terzi.",
+      "used_in": "donne-che-fanno-rete-lorena-fornasir.html"
+    },
+    {
+      "file": "prefermenti.jpg",
+      "git_blob_sha": "528e17f19ba10d52dd7a62b3166bb55807f0c458",
+      "licensing": "PROVENIENZA_DOCUMENTATA",
+      "origin": "Biga e poolish, illustrazione dichiarata generata con IA nella didascalia.",
+      "provenance_evidence": "https://github.com/cpcpcp106-coder/Per-Me/blob/3c6ff226d2a77c83803b89a72060d4d64bfc4b20/prefermenti.html#L24",
+      "license_or_ownership": "Uso editoriale per Per Me autorizzato dal curatore. La dichiarazione editoriale non certifica la titolarità esclusiva né i diritti su eventuali materiali di terzi.",
+      "used_in": "prefermenti.html"
+    },
+    {
+      "file": "umami.jpg",
+      "git_blob_sha": "1126066fdb452e5a5554384901cc79231534ebd7",
+      "licensing": "PROVENIENZA_DOCUMENTATA",
+      "origin": "Champignon e pomodoro, illustrazione dichiarata generata con IA per Per Me nella didascalia.",
+      "provenance_evidence": "https://github.com/cpcpcp106-coder/Per-Me/blob/3c6ff226d2a77c83803b89a72060d4d64bfc4b20/umami-senza-sale-aggiunto.html#L24",
+      "license_or_ownership": "Uso editoriale per Per Me autorizzato dal curatore. La dichiarazione editoriale non certifica la titolarità esclusiva né i diritti su eventuali materiali di terzi.",
+      "used_in": "umami-senza-sale-aggiunto.html"
+    },
+    {
+      "file": "assets/cuoco-13-consigli.jpg",
+      "git_blob_sha": "ecc170f84c893fdf6ecd4e1871e5696108942f7c",
+      "licensing": "PROVENIENZA_DOCUMENTATA",
+      "origin": "Il cuoco di Per Me. JPEG estratto senza modifiche dalla guida originale, incorporato come data URI.",
+      "provenance_evidence": "https://github.com/cpcpcp106-coder/Per-Me/blob/3c6ff226d2a77c83803b89a72060d4d64bfc4b20/13-consigli-in-cucina.html",
+      "license_or_ownership": "Uso editoriale per Per Me autorizzato dal curatore. La dichiarazione editoriale non certifica la titolarità esclusiva né i diritti su eventuali materiali di terzi.",
+      "used_in": "13-consigli-in-cucina.html"
     }
   ],
   "notes": [
