@@ -1,7 +1,7 @@
-const CACHE='perme-reader-v55-20261227-castello';
-const SHELL=['./','./index.html','./app.css?v=15','./catalogo-guide.js?v=14','./main.js?v=26','../analytics.js?v=d1-20261213-v1','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
+const CACHE='perme-reader-v56-20270102-guide';
+const SHELL=['./','./index.html','./app.css?v=15','./catalogo-guide.js?v=15','./main.js?v=26','../analytics.js?v=d1-20261213-v1','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
 const MENU='./menu-mediterraneo.html';
-const MENU_ASSETS=['./menu-mediterraneo.css?v=1','./menu-mediterraneo.js?v=1','./ricette-mediterranee.js?v=1','../assets/logo-per-me.png','../assets/dieta-menu-spesa-originale.webp'];
+const MENU_ASSETS=['./menu-mediterraneo.css?v=2','./menu-mediterraneo.js?v=1','./ricette-mediterranee.js?v=1','../assets/logo-per-me.png','../assets/dieta-menu-spesa-originale.webp'];
 const GUIDE_ASSETS=['../gradimento.js?v=d1-20261213-v2','../gradimento.css?v=5-20261210-canale','../lettura-guide.js?v=2','../instagram.js?v=1-20261212'];
 self.addEventListener('install',event=>{
  // La nuova cache deve contenere le risorse pubblicate, anche se il browser ha una copia HTTP precedente.

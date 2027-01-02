@@ -1,0 +1,12 @@
+# Revisione del 2 gennaio 2027
+
+Base di lavoro dopo l’integrazione della [proposta 135](https://github.com/cpcpcp106-coder/Per-Me/pull/135). Tutti i 20 controlli del ramo 20d9cbe risultavano riusciti.
+
+## Interventi e prove prima del rilascio
+
+- Verificati 256 URL pubblici. In Chromium locale a 320 pixel, carattere radice al 200% e dettagli aperti, gli sforamenti del documento passano da sette a zero. Il test non certifica un Samsung fisico né la conformità completa.
+- Ricerca in home verificata per umami, prefermenti, 13 consigli, 7 proporzioni, Lorena Fornasir, ipoglicemia e bonus mamme. Catalogo condiviso con l’app. Nella prova offline sono state salvate 234 pagine e riaperta una guida dopo la disconnessione.
+- Revisioni documentali su Bonus mamme, invalidità, cartelle, calendario, ipoglicemia, menù, truffe e prezzi europei. Le fonti sono nelle singole pagine. Nessuna certificazione clinica indipendente.
+- Ripristinati collegamenti al ricettario, anteprime social e collegamenti Facebook. Documentati gli interventi sulle immagini nella proposta 135.
+- [Servizio statistiche](https://per-me-letture-guide.cpcpcp106.chatgpt.site/stato) aggiornato. Cataloghi di 245 percorsi. Aggiunte al server le guide sulle proporzioni, i consigli di cucina, l’umami, i prefermenti e il progetto di vita. Restano esclusi Donne che fanno rete e gli strumenti privi di contatore. Il test riservato su prova-lettori ha confermato inserimento, lettura e cancellazione nello stesso batch, con origine Facebook e 17 secondi. Nessun dato di prova mantenuto.
+- [Sitemap alternativa](https://per-me-letture-guide.cpcpcp106.chatgpt.site/mappe/sitemap.xml) con riserva di 256 URL, test di validazione riuscito. L’ultima elaborazione Google confermata il 1° gennaio riguarda 252 indirizzi rilevati, distinti dall’indicizzazione. Il recupero diretto su GitHub resta da confermare in Search Console.

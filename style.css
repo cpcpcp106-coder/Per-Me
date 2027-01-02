@@ -648,3 +648,11 @@ header[data-shared="per-me"] a.perme-social-link:focus-visible{outline:3px solid
   .segui-links a{width:100%}
   .hero-copy h1{font-size:clamp(2rem,7vw,3.3rem)}
 }
+
+/* Conservare testo e controlli leggibili anche con i caratteri ingranditi. */
+@media(max-width: 640px) {
+  main, footer, header, main :is(p, li, a, strong, label, legend, summary, h1, h2, h3, button) { overflow-wrap: anywhere; }
+  main fieldset, main legend { min-inline-size: 0; max-inline-size: 100%; box-sizing: border-box; }
+  main :is(input, select, textarea) { min-width: 0; max-width: 100%; box-sizing: border-box; }
+  .rubrica-debiti :is(.guide02-amounts,.g03-terms)>div { min-width:0; overflow-wrap:anywhere; }
+}
