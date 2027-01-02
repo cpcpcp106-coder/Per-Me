@@ -69,5 +69,5 @@
   .lievito-page .button-lievito{width:100%;box-sizing:border-box}
   .lievito-home{padding:17px 15px}
   .lievito-home-links{flex-direction:column}
-  .lievito-hub .guide-cards{grid-template-columns:1fr}
+  .lievito-hub .guide-cards{grid-template-columns:minmax(0,1fr)}
 }
