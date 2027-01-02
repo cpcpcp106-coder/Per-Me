@@ -1,15 +1,14 @@
 {
-  "date_utc": "2027-01-02T08:53:08.458375+00:00",
+  "date_utc": "2027-01-02T08:59:46.316425+00:00",
   "scope": {
     "pages": 260,
     "unique_external_urls": 1646,
     "occurrences": 4747
   },
   "counts": {
-    "raggiungibile": 1362,
-    "bloccato_o_riservato": 208,
-    "non_verificato_trasporto": 75,
-    "errore_http": 1
+    "raggiungibile": 1358,
+    "bloccato_o_riservato": 207,
+    "non_verificato_trasporto": 81
   },
   "results": [
     {
@@ -1612,7 +1611,7 @@
       ]
     },
     {
-      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/come-proteggerti-dalla-truffa-sentimentale-sugli-investimenti/",
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/come-proteggerti-dalla-truffa-sentimentale-sugli-investimenti",
       "status": "non_verificato_trasporto",
       "error": "<urlopen error timed out>",
       "pages": [
@@ -1620,7 +1619,7 @@
       ]
     },
     {
-      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/cos-la-truffa-dell-emergenza-familiare-e-come-difenderci/",
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/cos-la-truffa-dell-emergenza-familiare-e-come-difenderci",
       "status": "non_verificato_trasporto",
       "error": "<urlopen error timed out>",
       "pages": [
@@ -1628,7 +1627,7 @@
       ]
     },
     {
-      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/entrano-in-vigore-nuove-regole-sui-bonifici-per-aiutarci-contro-le-truffe/",
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/entrano-in-vigore-nuove-regole-sui-bonifici-per-aiutarci-contro-le-truffe",
       "status": "non_verificato_trasporto",
       "error": "<urlopen error timed out>",
       "pages": [
@@ -1636,7 +1635,7 @@
       ]
     },
     {
-      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/i-consigli-della-polizia-di-stato-per-evitare-le-truffe-online-sulle-case-vacanza/",
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/i-consigli-della-polizia-di-stato-per-evitare-le-truffe-online-sulle-case-vacanza",
       "status": "non_verificato_trasporto",
       "error": "<urlopen error timed out>",
       "pages": [
@@ -1644,7 +1643,7 @@
       ]
     },
     {
-      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/operazioni-di-pagamento-non-autorizzate/",
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/operazioni-di-pagamento-non-autorizzate",
       "status": "non_verificato_trasporto",
       "error": "<urlopen error timed out>",
       "pages": [
@@ -1652,7 +1651,7 @@
       ]
     },
     {
-      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/prestiti-dalla-banca-d-italia-come-funziona-la-nuova-truffa-e-come-proteggerti/",
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/prestiti-dalla-banca-d-italia-come-funziona-la-nuova-truffa-e-come-proteggerti",
       "status": "non_verificato_trasporto",
       "error": "<urlopen error timed out>",
       "pages": [
@@ -1660,7 +1659,7 @@
       ]
     },
     {
-      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/sicurezza-dei-pagamenti-elettronici-in-italia-cosa-ci-dicono-i-dati/",
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/sicurezza-dei-pagamenti-elettronici-in-italia-cosa-ci-dicono-i-dati",
       "status": "non_verificato_trasporto",
       "error": "<urlopen error timed out>",
       "pages": [
@@ -1668,7 +1667,7 @@
       ]
     },
     {
-      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/truffe-attenzione-ai-deepfake/",
+      "url": "https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/truffe-attenzione-ai-deepfake",
       "status": "non_verificato_trasporto",
       "error": "<urlopen error timed out>",
       "pages": [
@@ -1711,9 +1710,8 @@
     },
     {
       "url": "https://enasc.it/wp-content/uploads/2026/12/18117_Circolare-numero-127-del-21-12-2026.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://enasc.it/wp-content/uploads/2026/12/18117_Circolare-numero-127-del-21-12-2026.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'enasc.it'. (_ssl.c:1011)>",
       "pages": [
         "inps-debiti-contributivi-dilazione-sanzioni.html"
       ]
@@ -1740,7 +1738,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1768,7 +1766,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1777,7 +1775,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -1786,7 +1784,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32010R0097",
       "pages": [
         "pizza-napoletana-con-licoli.html",
@@ -1796,7 +1794,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2313",
       "pages": [
         "pizza-napoletana-con-licoli.html"
@@ -2076,16 +2074,18 @@
     },
     {
       "url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://feelingdigital.substack.com/p/apparently-this-is-how-a-book-happens",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
     },
     {
       "url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://feelingdigital.substack.com/p/the-internet-is-inventing-new-feelings",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3482,7 +3482,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=1968bcd8-2a61-4130-b997-b750cccf846d",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=5af21061-a143-48ea-b0ed-536e800a1f9c",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3491,7 +3491,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=1c7d6f07-fa4a-4859-8113-4ba122b313b1",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=7b5a8ee6-328a-4c81-a3cf-4e7130b6853e",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3554,7 +3554,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S689339917:1798879886831076",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S858123296:1798880273583625",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -7847,9 +7847,10 @@
       ]
     },
     {
-      "url": "https://www.bancaditalia.it/media/notizia/avviso-falsi-contratti-di-prestito-con-utilizzo-fraudolento-del-nome-della-banca-d-italia-e-di-suoi-esponenti/",
-      "status": "errore_http",
-      "http": 404,
+      "url": "https://www.bancaditalia.it/media/notizia/avviso-falsi-contratti-di-prestito-con-utilizzo-fraudolento-del-nome-della-banca-d-italia-e-di-suoi-esponenti",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.bancaditalia.it/media/notizia/avviso-falsi-contratti-di-prestito-con-utilizzo-fraudolento-del-nome-della-banca-d-italia-e-di-suoi-esponenti",
       "pages": [
         "truffe-prestiti-inesistenti.html"
       ]
@@ -7916,9 +7917,8 @@
     },
     {
       "url": "https://www.benjamins.com/catalog/ip.00129.dai",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.benjamins.com/catalog/ip.00129.dai",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -8322,7 +8322,7 @@
       "url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-intere-gr-500.html",
+      "final_url": "https://www.cicalia.com/it/legumi-mais-e-cereali/81361-la-conserviera-lenticchie-rosse-gr-500.html",
       "pages": [
         "dieta-guida-08-ricette-mediterranee-economiche-valori.html"
       ]
@@ -8599,7 +8599,7 @@
       "url": "https://www.consob.it/documents/11981/11481387/Brochure_Truffe%2Be%2Babusivismi%2Bfinanziari.pdf/628651b5-2d12-a92b-307f-e110c65f9b9a",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=65f3950b-0ae7-4e8f-ad04-c5e88075c220&ssb=66371210588&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=cb92a0ae-ch6v-4ccb-b1ec-b83af82c1fb5&ssk=botmanager_support@radware.com&ssm=79961012366440547108293858174840&ssn=e9a82c131fd249e9499c6b76a5764acaec08234ef4bc-d20e-4380-ba609a&sso=efe0995d-995943225832fe381b828a6c7fbf2e97a51c2409f1e9b2e4&ssp=33627229221798888133179888991101836&ssq=39006467995396157083779953771893472468163&ssr=MTcyLjIwMC4xNzUuNDM=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyMzRlZjRiYy1kMjBlLTQzODAtYjk1ZC05OTU5NDMyMjU4MzIxLTE3OTg4Nzk5NTM3OTEwLTAwNjdkYzUxMjIxNWFhNTJmMWYxMCIsInV6bXgiOiI3ZmMwMDAzZDkxMmQwZS0yOTNlLTQwZDEtYTRlYy04NGExZjk5OWIwYjIxLTE3OTg4Nzk5NTM3OTEwLTAxNGQxZWUzNzA4MWI1ZjQ0NTcxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=5da7808d-0dee-4b3f-a303-79e73b7060fb&ssb=95844201191&ssc=https%3A%2F%2Fwww.consob.it%2Fdocuments%2F11981%2F11481387%2FBrochure_Truffe%252Be%252Babusivismi%252Bfinanziari.pdf%2F628651b5-2d12-a92b-307f-e110c65f9b9a&ssi=92bd2841-ch6v-4eb9-8bf9-e71c8fcf27d6&ssk=botmanager_support@radware.com&ssm=01473341246928240104181205442696&ssn=71d0b76804ec3fb07ee6ccdd521be964d48a21d5a1a2-35ce-492e-aaeb25&sso=6f3590ab-4f38a727e7bad6005424fbf3acf3ccf623219dac90a53514&ssp=03461076191798833889179880306972682&ssq=94441568035282726005880352126361074101490&ssr=My40Mi4xNTcuNDc=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAyMWQ1YTFhMi0zNWNlLTQ5MmUtYTBhYi00ZjM4YTcyN2U3YmExLTE3OTg4ODAzNTI0OTgwLTAwNmMxZjNkMTJjZDdmYmZiNDMxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMGZmN2Q0NTQ2LWE5YjQtNDcxYS05OTc3LTQ1YjljMGE3YjVkODEtMTc5ODg4MDM1MjQ5ODAtMDE0MDU1NzlhMDE4NTljYmFkZjEwIn0=",
       "pages": [
         "truffe-falsi-investimenti.html"
       ]
@@ -8618,7 +8618,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=9c7c1490-8451-4963-9439-750357db8ba6&ssb=71964280119&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=68f58438-ch6v-4ac4-84ff-9949b9374452&ssk=botmanager_support@radware.com&ssm=23912452011136740108579727149804&ssn=3641152b4e012832e19de1c3275f53f4192c0eccb23b-10cb-4377-a4d8ad&sso=507fd20e-af008566a303cb74865f9e183fbf9faff4f4a10a312b9f04&ssp=59756349331798831115179888114420088&ssq=42890967995774495180479957000923899435446&ssr=MTcyLjIwMC4xNzUuNDM=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwZWNjYjIzYi0xMGNiLTQzNzctYTIwZS1hZjAwODU2NmEzMDMxLTE3OTg4Nzk5NTcxMTcwLTAwNjc4YTYyZjM0NTM4OWQzZDcxMCIsInV6bXgiOiI3ZmMwMDA1OTYxZGY4ZC1jNWRiLTRjMzgtYmU1NS0wNDQyYWRhNWQ2MTgxLTE3OTg4Nzk5NTcxMTcwLTAxNDI0YjRlMzM2YzgzYTQ4NTkxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=e37b0b36-8c64-43b1-8240-c7c5aab02867&ssb=35593269835&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=96999bdf-ch6v-416b-8414-fbeeb2fc528c&ssk=botmanager_support@radware.com&ssm=78540043754990744106543610518362&ssn=01e364ef722b3ed9b439b870c9fb94774507c5ff945c-face-4ea4-acdc5e&sso=ebba5021-83702e1ab2c64ff3a5f8fac17509bd9bf18e0e1f4137664f&ssp=30431126791798825665179882899104837&ssq=00552498035597546951580355593477564424012&ssr=My40Mi4xNTcuNDc=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjNWZmOTQ1Yy1mYWNlLTRlYTQtYTAyMS04MzcwMmUxYWIyYzYxLTE3OTg4ODAzNTUxMDcwLTAwNjRiYTU1ZTI1ZDcwZDMxNmMxMCIsInJkIjoiY29uc29iLml0IiwidXpteCI6IjdmYzAwMGFkZmVmZTlmLWM0YzctNDczMS05YmZhLTk1MTkxZjg1YmY0YTEtMTc5ODg4MDM1NTEwNzAtMDE0MDIyMDI2MmE5ODU3ZjYyNDEwIn0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -9292,7 +9292,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=8acdc304-4d0d-4f89-9ecb-234f12d2364c&ssb=66927203366&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=e698ca3e-dcxq-48c4-b505-aed6b0dc3a16&ssk=botmanager_support@radware.com&ssm=76224788163247842107417795369701&ssn=b3e6f0340a4c6fa505b6e37711f6377a299ea902f636-743e-441f-a7879d&sso=30e9fdc6-b65ad8caa8d878e1182e0f83191f27513f8e5896b9b8b33c&ssp=52700785491798814783179884636884671&ssq=32152937991578386274879915729119165679083&ssr=MTcyLjIwMC4xNzUuNDM=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZWYwOTVmY2QtMTI3OC00MTQzLTg5MmEtNmE1YjQxNTE1OGY0MS0xNzk4ODc5OTE1NTM1MC0wMTRlMTE0N2ViMGI5MDEzN2VmMTAiLCJfX3V6bWYiOiI3ZjkwMDBhOTAyZjYzNi03NDNlLTQ0MWYtYWRjNi1iNjVhZDhjYWE4ZDgxLTE3OTg4Nzk5MTU1MzUwLTAwNTEwN2NlZmY1MDcxZWQyOGIxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=856c9d20-9263-4ab9-86d2-f9df1f367e73&ssb=88054243620&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=8be32c78-dcxq-4ac7-afff-32be2c78569d&ssk=botmanager_support@radware.com&ssm=19766532773634313103095672451088&ssn=536af16412075c9caaa4e05244791c135b84591dc1e8-c1b2-43da-a0a5fa&sso=b234d886-273491239d10aed5d15542aecfd4736d9a5fec437a03ae05&ssp=35570550111798855737179880103235215&ssq=53833028031085367424380310591792673131436&ssr=My40Mi4xNTcuNDc=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1OTFkYzFlOC1jMWIyLTQzZGEtYTg4Ni0yNzM0OTEyMzlkMTAxLTE3OTg4ODAzMTAxMzIwLTAwNTU5MjRmN2ZmMjA5NTgyYzgxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGFjNmUwMTJiLTMwMzktNGEzZC1hNzY2LTEyZmQzZjE5OGY3YjEtMTc5ODg4MDMxMDEzMjAtMDE0MTMwNzMwZDlhOTFhYzdlYTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9319,7 +9319,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=1ac9a7f9-39df-4c42-9238-57b996b77e73&ssb=68493232174&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=b59e9011-dcxq-4943-8d14-bc613151090c&ssk=botmanager_support@radware.com&ssm=30335915172901613102885402162584&ssn=b3c69f41270b77f3bc97005bd04970812092f6999d7e-0b09-4a10-865fca&sso=0987e9e9-ff0e5a47ef90a0218eaf68c5106cfc9e49a79e72cf5bdcb4&ssp=65377898661798847587179886578181651&ssq=36551217991736114272979917931825034237151&ssr=MTcyLjIwMC4xNzUuNDM=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBmNjk5OWQ3ZS0wYjA5LTRhMTAtODllOS1mZjBlNWE0N2VmOTAxLTE3OTg4Nzk5MTc4MDQwLTAwNTllZDAwZmFlZjlmNTcwZTMxMCIsInV6bXgiOiI3ZmMwMDBlZDI5M2Q4NC1kMDQzLTQ0ZmItYjJlZS05MGRlZWNiYWI0ZjYxLTE3OTg4Nzk5MTc4MDQwLTAxNGUxODQ1NTFiMmZkZTJhNzQxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=923c09b2-7d44-465a-b137-28d147067857&ssb=93128253903&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=8c59ccfa-dcxq-4d4d-8e71-7a2387a74e34&ssk=botmanager_support@radware.com&ssm=54897092170803452100675305414519&ssn=c4d08c7567dbcda54f37330f45b7bced5730fcd8a91b-91d7-4016-aca908&sso=a26f7f1a-12266bfbb92944c6bd85d6fa88d2149e486c7c467234d36f&ssp=72879878591798886814179883505708962&ssq=93359658031366734766880313131264777076407&ssr=My40Mi4xNTcuNDc=&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBmY2Q4YTkxYi05MWQ3LTQwMTYtYWYxYS0xMjI2NmJmYmI5MjkxLTE3OTg4ODAzMTMxMTkwLTAwNTNkNTlhZjk1YmZjYmY1YTMxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDdiZTE1ZGViLTYxYjMtNDE1Yi05MTc4LTUxNWU2MGVkZmVjOTEtMTc5ODg4MDMxMzExOTAtMDE0ZjA1ZmU2OTRiMjA4MjNmNzEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9337,7 +9337,7 @@
     {
       "url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/762355/EPRS_ATA%282024%29762355_IT.pdf",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/762355/EPRS_ATA%282024%29762355_IT.pdf",
       "pages": [
         "legge-di-brandolini.html"
@@ -10921,9 +10921,8 @@
     },
     {
       "url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.imotesa.bg/en/statistics/rent/apartment/plovdiv",
+      "status": "bloccato_o_riservato",
+      "http": 403,
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -13743,27 +13742,24 @@
     },
     {
       "url": "https://www.jstage.jst.go.jp/article/jhej1951/27/7/27_7_472/_article/-char/en",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.jstage.jst.go.jp/article/jhej1951/27/7/27_7_472/_article/-char/en",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "7-proporzioni-in-cucina.html"
       ]
     },
     {
       "url": "https://www.jstage.jst.go.jp/article/nskkk/58/10/58_10_506/_article/-char/en",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.jstage.jst.go.jp/article/nskkk/58/10/58_10_506/_article/-char/en",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "7-proporzioni-in-cucina.html"
       ]
     },
     {
       "url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14298,7 +14294,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=417fb5a0-f1e8-4400-bcac-5029d7fe67cd",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=04390964-c7b8-4388-8ad3-79a3d94b99fe",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14307,7 +14303,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=424f2595-1121-4214-9b71-cdfd8efdcf1c",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=05e0c742-0db5-401d-b5b1-21cf18b3786d",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14316,7 +14312,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=a7bdfae7-10ce-4746-af09-ca275a91ef1f",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=e772b052-98a0-4adb-b122-3a0bc369780a",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -17094,9 +17090,8 @@
     },
     {
       "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
+      "status": "non_verificato_trasporto",
+      "error": "Remote end closed connection without response",
       "pages": [
         "tutor-ai.html"
       ]
