@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T18:00:57.652Z",
+  "checked_at_utc": "2027-01-02T08:23:44.164Z",
   "engine": "Playwright Chromium Linux, viewport 390x844, touch emulated; NOT real Android",
   "status": "COMPLETED",
   "tests": [
@@ -238,20 +238,10 @@
     },
     {
       "name": "all_root_html_axe_wcag_auto",
-      "result": "FAIL",
+      "result": "PASS",
       "details": {
         "checked": 250,
-        "failed": [
-          {
-            "page": "agevolazioni-guida-01-isee-corrente.html",
-            "violations": [
-              {
-                "id": "color-contrast",
-                "nodes": 2
-              }
-            ]
-          }
-        ],
+        "failed": [],
         "errors": []
       }
     },
@@ -289,10 +279,10 @@
       "name": "sync_and_persist_localStorage",
       "result": "PASS",
       "details": {
-        "status": "229 pagine salvate per la lettura offline · controllo online 1 gen, 18:02.",
+        "status": "229 pagine salvate per la lettura offline · controllo online 2 gen, 08:24.",
         "stored": {
           "guides": 229,
-          "updated": "2027-01-01T18:02:52.958Z",
+          "updated": "2027-01-02T08:24:55.404Z",
           "bytes": 4253370,
           "includesNew09": true
         }
@@ -910,7 +900,7 @@
     {
       "page": "13-consigli-in-cucina.html",
       "violations": [],
-      "passes": 17,
+      "passes": 19,
       "incomplete": 1,
       "incompleteDetails": [
         {
@@ -1157,23 +1147,7 @@
     },
     {
       "page": "agevolazioni-guida-01-isee-corrente.html",
-      "violations": [
-        {
-          "id": "color-contrast",
-          "impact": "serious",
-          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
-          "help": "Elements must meet minimum color contrast ratio thresholds",
-          "affected": [
-            [
-              "p:nth-child(6) > a[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(1)"
-            ],
-            [
-              "p:nth-child(6) > a[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(2)"
-            ]
-          ],
-          "total": 2
-        }
-      ],
+      "violations": [],
       "passes": 26,
       "incomplete": 1,
       "incompleteDetails": [
@@ -7240,7 +7214,7 @@
     {
       "page": "donne-che-fanno-rete-lorena-fornasir.html",
       "violations": [],
-      "passes": 18,
+      "passes": 19,
       "incomplete": 1,
       "incompleteDetails": [
         {
@@ -9462,7 +9436,7 @@
     {
       "page": "prefermenti.html",
       "violations": [],
-      "passes": 20,
+      "passes": 22,
       "incomplete": 1,
       "incompleteDetails": [
         {
@@ -12839,7 +12813,7 @@
     {
       "page": "umami-senza-sale-aggiunto.html",
       "violations": [],
-      "passes": 19,
+      "passes": 21,
       "incomplete": 1,
       "incompleteDetails": [
         {

@@ -1,15 +1,15 @@
 {
-  "date_utc": "2027-01-01T17:44:39.381637+00:00",
+  "date_utc": "2027-01-02T08:29:22.038886+00:00",
   "scope": {
-    "pages": 259,
-    "unique_external_urls": 1631,
-    "occurrences": 4680
+    "pages": 260,
+    "unique_external_urls": 1640,
+    "occurrences": 4724
   },
   "counts": {
-    "raggiungibile": 1337,
-    "errore_http": 5,
-    "bloccato_o_riservato": 210,
-    "non_verificato_trasporto": 79
+    "raggiungibile": 1346,
+    "bloccato_o_riservato": 208,
+    "errore_http": 8,
+    "non_verificato_trasporto": 78
   },
   "results": [
     {
@@ -105,9 +105,8 @@
     },
     {
       "url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/Entr%C3%A9e%20et%20au%20s%C3%A9jour%20des%20%C3%A9trangers%20au%20Maroc-1714463632505.pdf",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "pensionati-estero-mete.html"
       ]
@@ -816,27 +815,24 @@
     },
     {
       "url": "https://cultura.gov.it/agevolazioni/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/agevolazioni/",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
     },
     {
       "url": "https://cultura.gov.it/comunicato/26541",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/comunicato/26541",
+      "status": "errore_http",
+      "http": 500,
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
     },
     {
       "url": "https://cultura.gov.it/domenicalmuseo",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://cultura.gov.it/domenicalmuseo",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "cultura-museo-gratis-accessibilita.html",
         "cultura-museo-gratis-accessibilita.html",
@@ -1734,7 +1730,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/ita",
       "pages": [
         "dieta-guida-07-etichette-sale-zuccheri-allergeni.html"
@@ -1743,7 +1739,7 @@
     {
       "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=it",
       "pages": [
         "farine-quale-scegliere.html"
@@ -1752,7 +1748,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
@@ -1762,7 +1758,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
       "pages": [
         "dieta-mediterranea-scientifica.html"
@@ -1771,7 +1767,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "status": "raggiungibile",
-      "http": 202,
+      "http": 200,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32014R0828",
       "pages": [
         "farine-quale-scegliere.html"
@@ -3019,6 +3015,7 @@
       "http": 200,
       "final_url": "https://it.pinterest.com/permeguide/",
       "pages": [
+        "13-consigli-in-cucina.html",
         "7-proporzioni-in-cucina.html",
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -3131,6 +3128,7 @@
         "digitale-sicurezza-messaggi-accessi.html",
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-telefono-leggibile.html",
+        "donne-che-fanno-rete-lorena-fornasir.html",
         "donne-che-fanno-rete.html",
         "dove-chiedere-aiuto.html",
         "farine-quale-scegliere.html",
@@ -3143,6 +3141,7 @@
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
         "inps-debiti-contributivi-dilazione-sanzioni.html",
+        "inps-disabilita-progetto-di-vita.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
@@ -3188,6 +3187,7 @@
         "per-me-da-ascoltare.html",
         "per-me-guide-offline-cerca-preferiti.html",
         "pizza-napoletana-con-licoli.html",
+        "prefermenti.html",
         "prova-lettori.html",
         "redditi-red-comunicazioni-obbligatorie-inps.html",
         "relazioni-cultura-tempo-libero.html",
@@ -3256,6 +3256,7 @@
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html",
         "tutorial-smartphone.html",
+        "umami-senza-sale-aggiunto.html",
         "un-passo-alla-volta.html",
         "una-domanda-una-soluzione.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
@@ -3480,7 +3481,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=540e9131-c378-4a68-85ef-c87a3846c153",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=c0828d63-f5c0-496a-8e2b-89c95b5ef612",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3489,7 +3490,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=b6f7fec5-9eb6-4635-8fb5-dae480ccdbf4",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=dbe39937-8742-41df-97ab-a3a70dfacda9",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3552,7 +3553,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1557085770:1798825359746763",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S2098419967:1798878441116413",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -3582,7 +3583,8 @@
       "final_url": "https://notifichedigitali.it/cittadini",
       "pages": [
         "ho-ricevuto-una-lettera.html",
-        "inps-send-indebiti-notifiche-2027.html"
+        "inps-send-indebiti-notifiche-2027.html",
+        "verbale-invalidita-civile-legge-104-come-leggerlo.html"
       ]
     },
     {
@@ -3725,8 +3727,9 @@
     },
     {
       "url": "https://orthoinfo.aaos.org/en/diseases--conditions/frozen-shoulder/",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.orthoinfo.org/bodypart/shoulder/frozen-shoulder/",
       "pages": [
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html",
         "diabete-guida-22-mani-spalle-dito-scatto-dupuytren-tunnel-carpale.html"
@@ -4084,8 +4087,9 @@
     },
     {
       "url": "https://psybeh.tjnu.edu.cn/CN/10.12139/j.1672-0628.2023.03.011",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error [Errno 101] Network is unreachable>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://psybeh.tjnu.edu.cn/CN/10.12139/j.1672-0628.2023.03.011",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -4467,9 +4471,8 @@
     },
     {
       "url": "https://salute.regione.emilia-romagna.it/farmaci/sicurezza-della-terapia-farmacologica/sicurezza-terapia-farmacologica",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://salute.regione.emilia-romagna.it/farmaci/sicurezza-della-terapia-farmacologica/sicurezza-terapia-farmacologica",
+      "status": "non_verificato_trasporto",
+      "error": "<urlopen error timed out>",
       "pages": [
         "salute-autonomia.html"
       ]
@@ -4651,6 +4654,9 @@
       "http": 200,
       "final_url": "https://servizi2.inps.it/servizi/ISEEPrecompilato/WfInfoModulistica.aspx/Home.aspx",
       "pages": [
+        "agevolazioni-guida-01-isee-corrente.html",
+        "agevolazioni-guida-01-isee-corrente.html",
+        "agevolazioni-guida-01-isee-corrente.html",
         "agevolazioni-guida-01-isee-corrente.html",
         "agevolazioni-guida-01-isee-corrente.html"
       ]
@@ -5317,6 +5323,7 @@
       "http": 200,
       "final_url": "https://www.whatsapp.com/channel/0029VbDxWTg4dTnMxrqamP3J",
       "pages": [
+        "13-consigli-in-cucina.html",
         "7-proporzioni-in-cucina.html",
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -5429,6 +5436,7 @@
         "digitale-sicurezza-messaggi-accessi.html",
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-telefono-leggibile.html",
+        "donne-che-fanno-rete-lorena-fornasir.html",
         "donne-che-fanno-rete.html",
         "dove-chiedere-aiuto.html",
         "farine-quale-scegliere.html",
@@ -5442,6 +5450,7 @@
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
         "inps-debiti-contributivi-dilazione-sanzioni.html",
+        "inps-disabilita-progetto-di-vita.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
@@ -5487,6 +5496,7 @@
         "per-me-da-ascoltare.html",
         "per-me-guide-offline-cerca-preferiti.html",
         "pizza-napoletana-con-licoli.html",
+        "prefermenti.html",
         "prova-lettori.html",
         "redditi-red-comunicazioni-obbligatorie-inps.html",
         "relazioni-cultura-tempo-libero.html",
@@ -5555,6 +5565,7 @@
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html",
         "tutorial-smartphone.html",
+        "umami-senza-sale-aggiunto.html",
         "un-passo-alla-volta.html",
         "una-domanda-una-soluzione.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
@@ -7816,9 +7827,8 @@
     },
     {
       "url": "https://www.bancaditalia.it/media/notizia/avviso-falsi-contratti-di-prestito-con-utilizzo-fraudolento-del-nome-della-banca-d-italia-e-di-suoi-esponenti/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.bancaditalia.it/media/notizia/avviso-falsi-contratti-di-prestito-con-utilizzo-fraudolento-del-nome-della-banca-d-italia-e-di-suoi-esponenti/",
+      "status": "errore_http",
+      "http": 404,
       "pages": [
         "truffe-prestiti-inesistenti.html"
       ]
@@ -8498,8 +8508,9 @@
     },
     {
       "url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.colavita.it/products/olio-extra-vergine-di-oliva-non-filtrato",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html"
       ]
@@ -8582,7 +8593,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=e7f6038d-a9cd-43cd-83b5-eb08df5ef8fe&ssb=15557204622&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=e75d3164-ch6v-4786-b25e-d5212a2d9d54&ssk=botmanager_support@radware.com&ssm=24229401477613969106634298027638&ssn=5cc6a794d817d351d1bc6bc0cc62c9a0975210174191-eac8-44a2-a51814&sso=dd495798-306df3ced8f74a814b6e948cfb56ba92a86344578eb250eb&ssp=38082249811798841071179881643796551&ssq=64821172544479199100025444836895043482684&ssr=NC4xNDkuMjQ2LjE5Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwOTdhMzU2NTEtOWI1Ny00NzU5LTk4MDctZjU4ODQzNTdmOGU2MS0xNzk4ODI1NDQ0MzgyMC0wMTQ5NWY3ZjRhYjk5YTYxZjg2MTAiLCJfX3V6bWYiOiI3ZjkwMDAxMDE3NDE5MS1lYWM4LTQ0YTItYTc5OC0zMDZkZjNjZWQ4ZjcxLTE3OTg4MjU0NDQzODIwLTAwNjE2OGFlNDgzYjY2MGVlNzAxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=f961ecdc-220a-4ae1-98f6-d921753bc3ba&ssb=51320254871&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=25613f49-ch6v-4106-a643-5b9021ea253a&ssk=botmanager_support@radware.com&ssm=37969093925583365106914210366576&ssn=c08a493d7368156ed72a6767fcb745a5b15243fc9586-d170-48fc-bf39a2&sso=a04c09d5-9ac8108836df6bdd81ce3633ac33b1f0bd0809a159b411b4&ssp=49678105181798898093179887771554000&ssq=33718777852742054728978527216170636150793&ssr=MTcyLjIxMi4yMDcuMTk2&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA0M2ZjOTU4Ni1kMTcwLTQ4ZmMtYjlkNS05YWM4MTA4ODM2ZGYxLTE3OTg4Nzg1Mjc0OTEwLTAwNjYxMTkyNTk5MmZkMjJiYWIxMCIsInV6bXgiOiI3ZmMwMDAzMTZkMDc4NC1jMTFkLTQ0Y2QtOWVhNC1jODkzY2NlNDBlNTUxLTE3OTg4Nzg1Mjc0OTEwLTAxNGZkZjMwODAyMjk4NTE0NzcxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -9247,7 +9258,7 @@
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=27cb3d55-3172-4541-b44a-67fb95170069&ssb=28816201586&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=f78c00ee-dcxq-4ddc-850b-53908b207c3b&ssk=botmanager_support@radware.com&ssm=37922097456491110109969259404076&ssn=a250032b312b52a93f96a6d07af3b85a84149f632a8e-82df-4c26-94b841&sso=78825090-fc49cb5fdb970f11feacd467e0ea58f5888875aa4bb6564d&ssp=53832089371798885169179885530553155&ssq=36506832539759929777425397141763979106819&ssr=NC4xNDkuMjQ2LjE5Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA5ZjYzMmE4ZS04MmRmLTRjMjYtOTA5MC1mYzQ5Y2I1ZmRiOTcxLTE3OTg4MjUzOTczNTIwLTAwNTVkNWVlYzVlYmM2ZTI0ODcxMCIsInV6bXgiOiI3ZmMwMDA4NzMxM2FlMy0xNTY2LTQwNzYtYTkwNi04ZTFkNDhlNmNhMzcxLTE3OTg4MjUzOTczNTIwLTAxNGQ1OWZiOGVlNmRiMDhkMTcxMCIsInJkIjoiZXN0ZXJpLml0In0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=0422b948-e476-448a-bba3-cdd878eba286&ssb=40196237399&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=c189d707-dcxq-4c16-978c-b575efd8f931&ssk=botmanager_support@radware.com&ssm=00160256374595660102913253828078&ssn=acaec3545db8bf4ce143705ce62f887d02131b503878-8662-4255-933898&sso=4934316e-43a8f1fe80ba1e651b1dbb205d7f53b8aaf2a0a562c86555&ssp=40716806371798886602179889178997922&ssq=83388657847900820851678479761749533974080&ssr=MTcyLjIxMi4yMDcuMTk2&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDFiNTAzODc4LTg2NjItNDI1NS05MTZlLTQzYThmMWZlODBiYTEtMTc5ODg3ODQ3OTQ1MDAtMDA1NTA0MTdlOTcwMDgzZDZkNzEwIiwidXpteCI6IjdmYzAwMGMzNDZmMzVjLWUyNTItNDllMC1iNzljLTE4ZDU0MzY4ZDI5MDEtMTc5ODg3ODQ3OTQ1MDAtMDE0YjVkMjc1M2RiOWRhOTY5MDEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9274,7 +9285,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=16ad73de-f0c8-4a02-a7e3-bfd3f4193b78&ssb=20580211319&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=ca013c01-dcxq-4990-9fd8-fd54846008b1&ssk=botmanager_support@radware.com&ssm=01614586585297627108254724301456&ssn=92a4ecdb5683f051822dea96bf42ba3a06838d00c4ba-c322-41fe-add641&sso=41b3c378-5121cd9057ae55033cf9e60396f497ea7efe553da708df94&ssp=04513329301798852336179886080985116&ssq=81216442540088301743525400386728823681036&ssr=NC4xNDkuMjQ2LjE5Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA4ZDAwYzRiYS1jMzIyLTQxZmUtYTM3OC01MTIxY2Q5MDU3YWUxLTE3OTg4MjU0MDA4MjkwLTAwNTY3MTcwZmY2OWZiOTBlYTExMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMDFjNDBkNWIxLWVkY2EtNDFkZC1hM2NjLTU5YWVkZmZhYzUzMDEtMTc5ODgyNTQwMDgyOTAtMDE0ZGE2NGNkMGE4ODdkYzMwZTEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=6f0a302c-7f3d-4b20-b248-950b23ba37a8&ssb=78501244865&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=cc49c13f-dcxq-487b-b2dc-72ec65c4360f&ssk=botmanager_support@radware.com&ssm=78086666449236457103735880360856&ssn=21da9ad7c9fdf7f820d06fe1d14c270b73d83259b09d-2219-43c5-afca98&sso=cc7abccc-035257376360e129800e8a4d382e0abf8d151a96f30b190b&ssp=40372409361798836220179886493819971&ssq=71530437848208956986678482466430389099327&ssr=MTcyLjIxMi4yMDcuMTk2&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwODQ1YjIyMDUtYWMyNy00MWVkLTljZDEtMDJiNWIyNTM0ZDFkMS0xNzk4ODc4NDgyODQyMC0wMTRhN2UwOTNiNDFhODdlZTE2MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDMyNTliMDlkLTIyMTktNDNjNS1hY2NjLTAzNTI1NzM3NjM2MDEtMTc5ODg3ODQ4Mjg0MjAtMDA1ZTk0Mjc0NDNlMWI5YzI1NjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9339,6 +9350,8 @@
       "http": 200,
       "final_url": "https://www.facebook.com/PerMeGuide/",
       "pages": [
+        "13-consigli-in-cucina.html",
+        "13-consigli-in-cucina.html",
         "13-consigli-in-cucina.html",
         "7-proporzioni-in-cucina.html",
         "7-proporzioni-in-cucina.html",
@@ -9600,6 +9613,8 @@
         "digitale-telefono-leggibile.html",
         "digitale-telefono-leggibile.html",
         "digitale-telefono-leggibile.html",
+        "donne-che-fanno-rete-lorena-fornasir.html",
+        "donne-che-fanno-rete-lorena-fornasir.html",
         "donne-che-fanno-rete.html",
         "donne-che-fanno-rete.html",
         "dove-chiedere-aiuto.html",
@@ -9632,6 +9647,8 @@
         "inps-debiti-contributivi-dilazione-sanzioni.html",
         "inps-debiti-contributivi-dilazione-sanzioni.html",
         "inps-debiti-contributivi-dilazione-sanzioni.html",
+        "inps-disabilita-progetto-di-vita.html",
+        "inps-disabilita-progetto-di-vita.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-malattia-pagamento-diretto-sr212.html",
@@ -9762,6 +9779,8 @@
         "pizza-napoletana-con-licoli.html",
         "pizza-napoletana-con-licoli.html",
         "pizza-napoletana-con-licoli.html",
+        "prefermenti.html",
+        "prefermenti.html",
         "prefermenti.html",
         "prova-lettori.html",
         "prova-lettori.html",
@@ -9927,6 +9946,8 @@
         "tutorial-smartphone.html",
         "tutorial-smartphone.html",
         "tutorial-smartphone.html",
+        "umami-senza-sale-aggiunto.html",
+        "umami-senza-sale-aggiunto.html",
         "umami-senza-sale-aggiunto.html",
         "un-passo-alla-volta.html",
         "un-passo-alla-volta.html",
@@ -10582,6 +10603,15 @@
       ]
     },
     {
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26G00255/sg",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26G00255/sg",
+      "pages": [
+        "caregiver-familiari-anziani-disabilita-legge-104.html"
+      ]
+    },
+    {
       "url": "https://www.gdf.gov.it/it/gdf-comunica/notizie-ed-eventi/comunicati-stampa/anno-2026/maggio/truffe-online-e-carte-di-credito-clonate",
       "status": "raggiungibile",
       "http": 200,
@@ -10921,6 +10951,7 @@
         "debiti-guida-03-cartella-errata.html",
         "debiti-guida-04-rateizzazione.html",
         "gestione-separata-rimborso-contributi-massimale.html",
+        "inps-disabilita-progetto-di-vita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "lavoro-guida-11-naspi-domanda-scadenze.html",
@@ -11146,6 +11177,25 @@
       "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18147_Circolare-numero-134-del-30-12-2026.pdf#page=4",
       "pages": [
         "cedolino-pensione-obism-arretrati-verificare-importi.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16464/Allegati/18156_Messaggio-numero-4399-del-30-12-2026.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16464/Allegati/18156_Messaggio-numero-4399-del-30-12-2026.pdf",
+      "pages": [
+        "agevolazioni-guida-01-isee-corrente.html",
+        "agevolazioni-guida-01-isee-corrente.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16465/Allegati/18157_Circolare-numero-135-del-31-12-2026.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16465/Allegati/18157_Circolare-numero-135-del-31-12-2026.pdf",
+      "pages": [
+        "caregiver-familiari-anziani-disabilita-legge-104.html"
       ]
     },
     {
@@ -12312,6 +12362,15 @@
       ]
     },
     {
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4115-del-09-12-2026_16436.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4115-del-09-12-2026_16436.html",
+      "pages": [
+        "verbale-invalidita-civile-legge-104-come-leggerlo.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4258-del-18-12-2026_16444.html",
       "status": "raggiungibile",
       "http": 200,
@@ -12327,6 +12386,15 @@
       "final_url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4341-del-28-12-2026_16454.html",
       "pages": [
         "assegno-ordinario-invalidita-requisiti-conferma.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4371-del-29-12-2026_16457.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4371-del-29-12-2026_16457.html",
+      "pages": [
+        "inps-disabilita-progetto-di-vita.html"
       ]
     },
     {
@@ -12891,6 +12959,15 @@
       ]
     },
     {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.caregiver-familiari-da-luned-4-gennaio-al-via-le-domande.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.caregiver-familiari-da-luned-4-gennaio-al-via-le-domande.html",
+      "pages": [
+        "caregiver-familiari-anziani-disabilita-legge-104.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.contact-center-variazioni-di-orario-per-le-festivit-natalizie.html",
       "status": "raggiungibile",
       "http": 200,
@@ -12952,6 +13029,33 @@
       "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensioni-2027-i-nuovi-importi.html",
       "pages": [
         "cedolino-pensione-obism-arretrati-verificare-importi.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.riforma-della-disabilit-novit-per-i-medici-certificatori.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.riforma-della-disabilit-novit-per-i-medici-certificatori.html",
+      "pages": [
+        "verbale-invalidita-civile-legge-104-come-leggerlo.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.send-recupero-delle-somme-non-dovute-nuove-modalit-di-comunicazione.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.send-recupero-delle-somme-non-dovute-nuove-modalit-di-comunicazione.html",
+      "pages": [
+        "inps-send-indebiti-notifiche-2027.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.sisda-dal-1-gennaio-2027-procedure-valide-in-tutta-italia.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.sisda-dal-1-gennaio-2027-procedure-valide-in-tutta-italia.html",
+      "pages": [
+        "inps-disabilita-progetto-di-vita.html"
       ]
     },
     {
@@ -13101,10 +13205,10 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
+      "status": "bloccato_o_riservato",
+      "http": 429,
       "pages": [
+        "13-consigli-in-cucina.html",
         "7-proporzioni-in-cucina.html",
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -13217,6 +13321,7 @@
         "digitale-sicurezza-messaggi-accessi.html",
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-telefono-leggibile.html",
+        "donne-che-fanno-rete-lorena-fornasir.html",
         "donne-che-fanno-rete.html",
         "dove-chiedere-aiuto.html",
         "farine-quale-scegliere.html",
@@ -13229,6 +13334,7 @@
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
         "inps-debiti-contributivi-dilazione-sanzioni.html",
+        "inps-disabilita-progetto-di-vita.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
@@ -13274,6 +13380,7 @@
         "per-me-da-ascoltare.html",
         "per-me-guide-offline-cerca-preferiti.html",
         "pizza-napoletana-con-licoli.html",
+        "prefermenti.html",
         "prova-lettori.html",
         "redditi-red-comunicazioni-obbligatorie-inps.html",
         "relazioni-cultura-tempo-libero.html",
@@ -13342,6 +13449,7 @@
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html",
         "tutorial-smartphone.html",
+        "umami-senza-sale-aggiunto.html",
         "un-passo-alla-volta.html",
         "una-domanda-una-soluzione.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
@@ -13555,16 +13663,18 @@
     },
     {
       "url": "https://www.jstage.jst.go.jp/article/jhej1951/27/7/27_7_472/_article/-char/en",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.jstage.jst.go.jp/article/jhej1951/27/7/27_7_472/_article/-char/en",
       "pages": [
         "7-proporzioni-in-cucina.html"
       ]
     },
     {
       "url": "https://www.jstage.jst.go.jp/article/nskkk/58/10/58_10_506/_article/-char/en",
-      "status": "non_verificato_trasporto",
-      "error": "The read operation timed out",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.jstage.jst.go.jp/article/nskkk/58/10/58_10_506/_article/-char/en",
       "pages": [
         "7-proporzioni-in-cucina.html"
       ]
@@ -13856,9 +13966,7 @@
       "status": "bloccato_o_riservato",
       "http": 403,
       "pages": [
-        "agevolazioni-diritti.html",
-        "agevolazioni-guida-01-isee-corrente.html",
-        "agevolazioni-guida-01-isee-corrente.html"
+        "agevolazioni-diritti.html"
       ]
     },
     {
@@ -14052,16 +14160,18 @@
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/la-forza-della-farina",
       "pages": [
         "farine-quale-scegliere.html"
       ]
     },
     {
       "url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
-      "status": "bloccato_o_riservato",
-      "http": 403,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.molinomoras.it/blogs/consigli-e-benessere/metodo-impasti-diretti-indiretti",
       "pages": [
         "tangzhong-autolisi-biga-poolish.html"
       ]
@@ -14107,7 +14217,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=0fa2b613-03ed-429a-9408-1ab275b08351",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=8bb317fe-7d71-4d63-92f0-6bfeca35494d",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14116,7 +14226,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=5fb5bae9-6c42-4114-9404-0f77a067f8b4",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=42421cc4-bdd2-48f5-8981-de5101cec8b2",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14125,7 +14235,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=f239b92c-cd58-4357-85b5-7df36d5bcf91",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=93f84c13-9d7b-4b24-8191-c3d04a37f69b",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14900,6 +15010,7 @@
       "http": 200,
       "final_url": "https://www.normattiva.it/eli/stato/DECRETO_LEGISLATIVO/2024/05/03/62/CONSOLIDATED",
       "pages": [
+        "inps-disabilita-progetto-di-vita.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html"
       ]
     },
@@ -17136,6 +17247,7 @@
       "http": 200,
       "final_url": "https://www.youtube.com/channel/UCGFgsGZim9m740jTrlQeanw",
       "pages": [
+        "13-consigli-in-cucina.html",
         "7-proporzioni-in-cucina.html",
         "acquisti-contratti.html",
         "acquisti-garanzia-prodotto-difettoso.html",
@@ -17248,6 +17360,7 @@
         "digitale-sicurezza-messaggi-accessi.html",
         "digitale-spid-cie-accesso-recupero.html",
         "digitale-telefono-leggibile.html",
+        "donne-che-fanno-rete-lorena-fornasir.html",
         "donne-che-fanno-rete.html",
         "dove-chiedere-aiuto.html",
         "farine-quale-scegliere.html",
@@ -17260,6 +17373,7 @@
         "index.html",
         "inps-contatti-telefono-richieste-appuntamenti.html",
         "inps-debiti-contributivi-dilazione-sanzioni.html",
+        "inps-disabilita-progetto-di-vita.html",
         "inps-malattia-pagamento-diretto-sr212.html",
         "inps-mobile-5-novita.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
@@ -17305,6 +17419,7 @@
         "per-me-da-ascoltare.html",
         "per-me-guide-offline-cerca-preferiti.html",
         "pizza-napoletana-con-licoli.html",
+        "prefermenti.html",
         "prova-lettori.html",
         "redditi-red-comunicazioni-obbligatorie-inps.html",
         "relazioni-cultura-tempo-libero.html",
@@ -17373,6 +17488,7 @@
         "tutor-ai-verifica-fonti-date.html",
         "tutor-ai.html",
         "tutorial-smartphone.html",
+        "umami-senza-sale-aggiunto.html",
         "un-passo-alla-volta.html",
         "una-domanda-una-soluzione.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html",
