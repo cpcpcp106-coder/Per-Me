@@ -7,6 +7,9 @@
     .trim().toLowerCase();
   const medium = allowedMedia.has(incomingMedium) ? incomingMedium : 'profile';
   const destinations = Object.freeze({
+    prefermenti: 'prefermenti.html',
+    umami: 'umami-senza-sale-aggiunto.html',
+    screening: 'inps-screening-2027.html',
     epifania: 'menu-epifania-2027.html',
     carburanti_fvg: 'sconto-carburanti-fvg.html',
     brandolini: 'legge-di-brandolini.html',
@@ -26,6 +29,9 @@
     tutte_le_guide: './'
   });
   const campaigns = Object.freeze({
+    prefermenti: 'prefermenti',
+    umami: 'umami',
+    screening: 'screening2027',
     epifania: 'epifania2027',
     carburanti_fvg: 'carburanti_fvg',
     brandolini: 'brandolini',

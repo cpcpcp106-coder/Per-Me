@@ -130,3 +130,8 @@ summary { min-height: 56px; padding: .75rem .22rem; cursor: pointer; font-weight
   .riga-spesa p { display: inline; }
   .reparto h3 { break-after: avoid; }
 }
+
+@media(max-width:640px) {
+  body, h1, h2, h3, label, button, a { overflow-wrap:anywhere; }
+  fieldset, input, select { min-width:0; max-width:100%; }
+}

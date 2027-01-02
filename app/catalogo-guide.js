@@ -95,6 +95,42 @@ window.PerMeCatalogo = (() => {
         errori.push(ricette);
       }
     }
+    // Anche le guide segnalate solo nella home o in un indice secondario.
+    const altreGuide = [
+  [
+    "7-proporzioni-in-cucina.html",
+    "7 proporzioni in cucina",
+    "Dieta mediterranea scientifica"
+  ],
+  [
+    "13-consigli-in-cucina.html",
+    "13 consigli in cucina",
+    "Dieta mediterranea scientifica"
+  ],
+  [
+    "umami-senza-sale-aggiunto.html",
+    "Umami senza alghe e senza sale aggiunto",
+    "Dieta mediterranea scientifica"
+  ],
+  [
+    "prefermenti.html",
+    "Biga e poolish, prefermenti per pane e pizza",
+    "Pane, pizza e lievito madre"
+  ],
+  [
+    "inps-disabilita-progetto-di-vita.html",
+    "Disabilità, come chiedere il progetto di vita individuale",
+    "Pensioni, invalidità e servizi INPS"
+  ],
+  [
+    "donne-che-fanno-rete-lorena-fornasir.html",
+    "Lorena Fornasir e la sedia di piazza Libertà",
+    "Donne che fanno rete"
+  ]
+];
+    for (const [nome, titolo, categoria] of altreGuide) {
+      pagine.set(nome, { ...pagine.get(nome), titolo, categoria });
+    }
     return { pagine, errori };
   }
 
