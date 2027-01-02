@@ -1,15 +1,15 @@
 {
-  "date_utc": "2027-01-02T08:29:22.038886+00:00",
+  "date_utc": "2027-01-02T08:47:04.201286+00:00",
   "scope": {
     "pages": 260,
-    "unique_external_urls": 1640,
-    "occurrences": 4724
+    "unique_external_urls": 1646,
+    "occurrences": 4747
   },
   "counts": {
-    "raggiungibile": 1346,
-    "bloccato_o_riservato": 208,
-    "errore_http": 8,
-    "non_verificato_trasporto": 78
+    "raggiungibile": 1360,
+    "bloccato_o_riservato": 207,
+    "non_verificato_trasporto": 78,
+    "errore_http": 1
   },
   "results": [
     {
@@ -815,16 +815,18 @@
     },
     {
       "url": "https://cultura.gov.it/agevolazioni/",
-      "status": "errore_http",
-      "http": 500,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/agevolazioni/",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
     },
     {
       "url": "https://cultura.gov.it/comunicato/26541",
-      "status": "errore_http",
-      "http": 500,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://cultura.gov.it/comunicato/26541",
       "pages": [
         "cultura-museo-gratis-accessibilita.html"
       ]
@@ -940,15 +942,8 @@
       "status": "bloccato_o_riservato",
       "http": 403,
       "pages": [
-        "dieta-mediterranea-scientifica.html"
-      ]
-    },
-    {
-      "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S277/163928/13-Older-Adults-Standards-of-Care-in-Diabetes-2026",
-      "status": "bloccato_o_riservato",
-      "http": 403,
-      "pages": [
         "diabete-tipo-2.html",
+        "dieta-mediterranea-scientifica.html",
         "salute-autonomia.html"
       ]
     },
@@ -968,6 +963,17 @@
       "pages": [
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html",
         "diabete-guida-25-salute-mentale-depressione-distress-demenza.html"
+      ]
+    },
+    {
+      "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic",
+      "status": "bloccato_o_riservato",
+      "http": 403,
+      "pages": [
+        "diabete-fuori-casa.html",
+        "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
+        "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html",
+        "diabete-tipo-2.html"
       ]
     },
     {
@@ -1521,27 +1527,30 @@
       ]
     },
     {
-      "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/145512.pdf#page=4",
-      "status": "errore_http",
-      "http": 404,
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table?lang=en",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table?lang=en",
       "pages": [
         "tutor-ai.html"
       ]
     },
     {
-      "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/2376.pdf",
-      "status": "errore_http",
-      "http": 404,
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind_1/default/table?lang=en",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind_1/default/table?lang=en",
       "pages": [
-        "pensionati-estero-mete.html"
+        "pensionati-estero-budget.html"
       ]
     },
     {
-      "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/50524.pdf?v=7589952890783019",
-      "status": "errore_http",
-      "http": 404,
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/tec00120/default/table",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://ec.europa.eu/eurostat/databrowser/view/tec00120/default/table",
       "pages": [
-        "pensionati-estero-budget.html"
+        "pensionati-estero-mete.html"
       ]
     },
     {
@@ -1600,14 +1609,6 @@
       "pages": [
         "debiti-guida-07-banche-bollette.html",
         "debiti-guida-07-banche-bollette.html"
-      ]
-    },
-    {
-      "url": "https://economiapertutti.bancaditalia.it/media-eventi/audio-video-gallery/video/occhio-alle-truffe/video-1715790218148/",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
-      "pages": [
-        "occhio-alle-truffe.html"
       ]
     },
     {
@@ -1683,7 +1684,7 @@
       ]
     },
     {
-      "url": "https://economiapertutti.bancaditalia.it/strumenti/calcolatori/calcolatore-del-budget/",
+      "url": "https://economiapertutti.bancaditalia.it/strumenti/calcolatori/calcolatore-del-budget",
       "status": "non_verificato_trasporto",
       "error": "<urlopen error timed out>",
       "pages": [
@@ -1747,9 +1748,8 @@
     },
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A02022R2104-20240610",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html",
         "dieta-guida-05-grassi-olio-evo-origine-etichette-costi.html"
@@ -1757,9 +1757,8 @@
     },
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
-      "status": "raggiungibile",
-      "http": 200,
-      "final_url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX%3A32022R2104",
+      "status": "non_verificato_trasporto",
+      "error": "The read operation timed out",
       "pages": [
         "dieta-mediterranea-scientifica.html"
       ]
@@ -1776,7 +1775,7 @@
     {
       "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "status": "raggiungibile",
-      "http": 200,
+      "http": 202,
       "final_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2104",
       "pages": [
         "strumenti/costo-spesa-settimanale.html"
@@ -3481,7 +3480,7 @@
       "url": "https://link.springer.com/article/10.1007/s12144-025-07976-9",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=c0828d63-f5c0-496a-8e2b-89c95b5ef612",
+      "final_url": "https://link.springer.com/article/10.1007/s12144-025-07976-9?error=cookies_not_supported&code=2fa557c6-cbaa-416b-a82b-31553e7f6cf7",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3490,7 +3489,7 @@
       "url": "https://link.springer.com/article/10.1007/s42761-023-00185-2",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=dbe39937-8742-41df-97ab-a3a70dfacda9",
+      "final_url": "https://link.springer.com/article/10.1007/s42761-023-00185-2?error=cookies_not_supported&code=cbdf17fd-3d58-40b2-88f6-5d4343dbd219",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -3553,7 +3552,7 @@
       "url": "https://myaccount.google.com/security",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S2098419967:1798878441116413",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://myaccount.google.com/general-light&followup=https://myaccount.google.com/general-light&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1628865784:1798879516884879",
       "pages": [
         "digitale-sicurezza-messaggi-accessi.html"
       ]
@@ -4471,8 +4470,9 @@
     },
     {
       "url": "https://salute.regione.emilia-romagna.it/farmaci/sicurezza-della-terapia-farmacologica/sicurezza-terapia-farmacologica",
-      "status": "non_verificato_trasporto",
-      "error": "<urlopen error timed out>",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://salute.regione.emilia-romagna.it/farmaci/sicurezza-della-terapia-farmacologica/sicurezza-terapia-farmacologica",
       "pages": [
         "salute-autonomia.html"
       ]
@@ -5726,14 +5726,6 @@
       ]
     },
     {
-      "url": "https://www.acf.consob.it/-/attenzione-a-false-telefonate-e-e-mail-a-nome-acf-",
-      "status": "errore_http",
-      "http": 404,
-      "pages": [
-        "truffe-falso-recupero-fondi.html"
-      ]
-    },
-    {
       "url": "https://www.acque.net/come-fare-per/faq-page/",
       "status": "raggiungibile",
       "http": 200,
@@ -5810,6 +5802,15 @@
       "pages": [
         "risparmio-telefono-internet.html",
         "spendere-meno-vivere-meglio.html"
+      ]
+    },
+    {
+      "url": "https://www.agcom.it/competenze/consumatori/interventi-regolamentari-tutela-degli-utenti-finali-attuazione-del-nuovo/codice-condotta-teleselling-telemarketing",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agcom.it/competenze/consumatori/interventi-regolamentari-tutela-degli-utenti-finali-attuazione-del-nuovo/codice-condotta-teleselling-telemarketing",
+      "pages": [
+        "occhio-alle-truffe.html"
       ]
     },
     {
@@ -6292,6 +6293,15 @@
       ]
     },
     {
+      "url": "https://www.agenziaentrateriscossione.gov.it/it/modulistica/Rateizzazione/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/modulistica/Rateizzazione/",
+      "pages": [
+        "debiti-guida-04-rateizzazione.html"
+      ]
+    },
+    {
       "url": "https://www.agenziaentrateriscossione.gov.it/it/modulistica/Sospensione-00002/",
       "status": "raggiungibile",
       "http": 200,
@@ -6348,6 +6358,15 @@
         "debiti-guida-04-rateizzazione.html",
         "debiti-guida-06-fermo-pignoramento.html",
         "debiti-guida-06-fermo-pignoramento.html"
+      ]
+    },
+    {
+      "url": "https://www.agenziaentrateriscossione.gov.it/it/rateizzazione-delle-cartelle-di-pagamento/rateizzazione-su-semplice-richiesta/",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.agenziaentrateriscossione.gov.it/it/rateizzazione-delle-cartelle-di-pagamento/rateizzazione-su-semplice-richiesta/",
+      "pages": [
+        "debiti-guida-04-rateizzazione.html"
       ]
     },
     {
@@ -8189,7 +8208,11 @@
       "final_url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
       "pages": [
         "diabete-fuori-casa.html",
+        "diabete-fuori-casa.html",
         "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
+        "diabete-guida-02-glicemia-hba1c-sensori-ipoglicemia.html",
+        "diabete-guida-27-urgenze-metaboliche-ipoglicemia-chetoacidosi-stato-iperosmolare.html",
+        "diabete-tipo-2.html",
         "diabete-tipo-2.html"
       ]
     },
@@ -8593,7 +8616,7 @@
       "url": "https://www.consob.it/web/consob-and-its-activities/-/consob-warning-2025-02-21",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/?ssa=f961ecdc-220a-4ae1-98f6-d921753bc3ba&ssb=51320254871&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=25613f49-ch6v-4106-a643-5b9021ea253a&ssk=botmanager_support@radware.com&ssm=37969093925583365106914210366576&ssn=c08a493d7368156ed72a6767fcb745a5b15243fc9586-d170-48fc-bf39a2&sso=a04c09d5-9ac8108836df6bdd81ce3633ac33b1f0bd0809a159b411b4&ssp=49678105181798898093179887771554000&ssq=33718777852742054728978527216170636150793&ssr=MTcyLjIxMi4yMDcuMTk2&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA0M2ZjOTU4Ni1kMTcwLTQ4ZmMtYjlkNS05YWM4MTA4ODM2ZGYxLTE3OTg4Nzg1Mjc0OTEwLTAwNjYxMTkyNTk5MmZkMjJiYWIxMCIsInV6bXgiOiI3ZmMwMDAzMTZkMDc4NC1jMTFkLTQ0Y2QtOWVhNC1jODkzY2NlNDBlNTUxLTE3OTg4Nzg1Mjc0OTEwLTAxNGZkZjMwODAyMjk4NTE0NzcxMCIsInJkIjoiY29uc29iLml0In0=",
+      "final_url": "https://validate.perfdrive.com/?ssa=635f77f8-1894-4dd6-9647-414934c0e9a6&ssb=65303244440&ssc=https%3A%2F%2Fwww.consob.it%2Fweb%2Fconsob-and-its-activities%2F-%2Fconsob-warning-2025-02-21&ssi=8ba11cd0-ch6v-4ef5-b010-db2b1a57d288&ssk=botmanager_support@radware.com&ssm=13996371557881022103899323432561&ssn=b20a3c73e8e502d7f6c7890432ccadc04cfb7dc679e1-02dc-4fbd-85dde5&sso=7ac7fd81-63978a932cb2583db7bef29fb80e51d7d7192133aaba7246&ssp=63513931061798857311179880428331819&ssq=02363297959226470965179592142534724191693&ssr=NDguMjE3LjI2LjE0Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA3ZGM2NzllMS0wMmRjLTRmYmQtOGQ4MS02Mzk3OGE5MzJjYjIxLTE3OTg4Nzk1OTI0NDkwLTAwNjFiYTQ4NmU3MmFmYzIxMDMxMCIsInV6bXgiOiI3ZmMwMDBlOTVkMmQzOS1kMGQ0LTQwNWUtODgzZC0zOTEwMmI0ODgxODAxLTE3OTg4Nzk1OTI0NDkwLTAxNDhlNDY3MjhiMjkwZGZlOGYxMCIsInJkIjoiY29uc29iLml0In0=",
       "pages": [
         "truffe-falso-recupero-fondi.html"
       ]
@@ -9255,10 +9278,19 @@
       ]
     },
     {
+      "url": "https://www.esma.europa.eu/investor-corner/frauds-and-scams",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.esma.europa.eu/investor-corner/frauds-and-scams",
+      "pages": [
+        "truffe-falso-recupero-fondi.html"
+      ]
+    },
+    {
       "url": "https://www.esteri.it/it/ministero/sportello_info/domandefrequenti/sezione_trasferirsi/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=0422b948-e476-448a-bba3-cdd878eba286&ssb=40196237399&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=c189d707-dcxq-4c16-978c-b575efd8f931&ssk=botmanager_support@radware.com&ssm=00160256374595660102913253828078&ssn=acaec3545db8bf4ce143705ce62f887d02131b503878-8662-4255-933898&sso=4934316e-43a8f1fe80ba1e651b1dbb205d7f53b8aaf2a0a562c86555&ssp=40716806371798886602179889178997922&ssq=83388657847900820851678479761749533974080&ssr=MTcyLjIxMi4yMDcuMTk2&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDFiNTAzODc4LTg2NjItNDI1NS05MTZlLTQzYThmMWZlODBiYTEtMTc5ODg3ODQ3OTQ1MDAtMDA1NTA0MTdlOTcwMDgzZDZkNzEwIiwidXpteCI6IjdmYzAwMGMzNDZmMzVjLWUyNTItNDllMC1iNzljLTE4ZDU0MzY4ZDI5MDEtMTc5ODg3ODQ3OTQ1MDAtMDE0YjVkMjc1M2RiOWRhOTY5MDEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=82f56717-0f2f-4f0c-9e65-c210780ff988&ssb=69112219135&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fministero%2Fsportello_info%2Fdomandefrequenti%2Fsezione_trasferirsi%2F&ssi=8b1f3e32-dcxq-410d-836f-7bbd0184078a&ssk=botmanager_support@radware.com&ssm=13243651537262026104143275056247&ssn=55cf2ddf5397e2c748a331f8c9375684d059b31aa0dc-d734-4f02-86ba24&sso=090b6661-5005d6d06562949213b25b13ac0525f88b30303285208ef1&ssp=50868675011798874500179889321538953&ssq=41551457954743108294779547999618433980989&ssr=NDguMjE3LjI2LjE0Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMGIzMWFhMGRjLWQ3MzQtNGYwMi04NjYxLTUwMDVkNmQwNjU2MjEtMTc5ODg3OTU0NzUwMDAtMDA1YWE0ZmQ4Mjk5YWFjNGIyNzEwIiwidXpteCI6IjdmYzAwMDlkODlkYTM0LTJhY2EtNDE2OS1iNGU3LTI0Y2E3MTY4YzczNTEtMTc5ODg3OTU0NzUwMDAtMDE0YWJlYWNmOTliYzk0YTBkNjEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9285,7 +9317,7 @@
       "url": "https://www.esteri.it/it/servizi-opportunita/italiani-all-estero/aire_0/",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=6f0a302c-7f3d-4b20-b248-950b23ba37a8&ssb=78501244865&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=cc49c13f-dcxq-487b-b2dc-72ec65c4360f&ssk=botmanager_support@radware.com&ssm=78086666449236457103735880360856&ssn=21da9ad7c9fdf7f820d06fe1d14c270b73d83259b09d-2219-43c5-afca98&sso=cc7abccc-035257376360e129800e8a4d382e0abf8d151a96f30b190b&ssp=40372409361798836220179886493819971&ssq=71530437848208956986678482466430389099327&ssr=MTcyLjIxMi4yMDcuMTk2&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwODQ1YjIyMDUtYWMyNy00MWVkLTljZDEtMDJiNWIyNTM0ZDFkMS0xNzk4ODc4NDgyODQyMC0wMTRhN2UwOTNiNDFhODdlZTE2MTAiLCJyZCI6ImVzdGVyaS5pdCIsIl9fdXptZiI6IjdmOTAwMDMyNTliMDlkLTIyMTktNDNjNS1hY2NjLTAzNTI1NzM3NjM2MDEtMTc5ODg3ODQ4Mjg0MjAtMDA1ZTk0Mjc0NDNlMWI5YzI1NjEwIn0=",
+      "final_url": "https://validate.perfdrive.com/598f5c6688135c248ef609dffe2f094b/?ssa=8586c3f4-6eba-42a5-bfac-c0270b35b2d7&ssb=55373236137&ssc=https%3A%2F%2Fwww.esteri.it%2Fit%2Fservizi-opportunita%2Fitaliani-all-estero%2Faire_0%2F&ssi=e05e5669-dcxq-4ec5-b5a2-7195fe6ffb9a&ssk=botmanager_support@radware.com&ssm=10498553715021072105777140015846&ssn=b7d91f49995f24eaad2963702109e2e8acd20891f00e-7114-485d-9a61e5&sso=dfa35a59-db430cf12607f2b4ededc0a34bd457f94c2da2d62de2e79f&ssp=08778759771798840050179883170103363&ssq=58562887954967406943979549107510372935664&ssr=NDguMjE3LjI2LjE0Mw==&sst=Mozilla/5.0%20(compatible;%20PerMe-audit/2026-10-15)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwODkxZjAwZS03MTE0LTQ4NWQtOWE1OS1kYjQzMGNmMTI2MDcxLTE3OTg4Nzk1NDk3ODQwLTAwNTkxZDNmMjQxYjVmZTFmNGYxMCIsInJkIjoiZXN0ZXJpLml0IiwidXpteCI6IjdmYzAwMGU1ODBhYjE0LWZiOTItNDNmOS1hMDBiLTE2ZTM5NTNlNGUzNDEtMTc5ODg3OTU0OTc4NDAtMDE0NTRiMmRjMTRlZGY4Mzg1OTEwIn0=",
       "pages": [
         "pensionati-estero-trasferimento.html"
       ]
@@ -9403,6 +9435,8 @@
         "aoi-invalidita-civile-differenze.html",
         "aoi-invalidita-civile-differenze.html",
         "aoi-invalidita-civile-differenze.html",
+        "app/index.html",
+        "app/menu-mediterraneo.html",
         "assegno-ordinario-invalidita-requisiti-conferma.html",
         "assegno-ordinario-invalidita-requisiti-conferma.html",
         "assegno-ordinario-invalidita-requisiti-conferma.html",
@@ -9872,6 +9906,7 @@
         "strumenti/costo-pasto-mediterraneo.html",
         "strumenti/costo-spesa-settimanale.html",
         "strumenti/orientamento-benefici.html",
+        "strumenti/verbale-riconsegna-locazione.html",
         "tangzhong-autolisi-biga-poolish.html",
         "tangzhong-autolisi-biga-poolish.html",
         "tangzhong-autolisi-biga-poolish.html",
@@ -10087,14 +10122,6 @@
       ]
     },
     {
-      "url": "https://www.food.gov.uk/sites/default/files/media/document/fsa-sfbb-chinese-cuisine-cross-contamination-physical%20and%20chemical%20contamination_2.pdf",
-      "status": "errore_http",
-      "http": 404,
-      "pages": [
-        "13-consigli-in-cucina.html"
-      ]
-    },
-    {
       "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
       "status": "raggiungibile",
       "http": 200,
@@ -10105,6 +10132,7 @@
         "7-proporzioni-in-cucina.html",
         "dieta-ricette-pesce.html",
         "dieta-ricette-uova-carne-bianca.html",
+        "menu-epifania-2027.html",
         "ricetta-frittata-zucca-spinaci-pane-integrale.html",
         "ricetta-merluzzo-patate-finocchio-limone.html",
         "ricetta-riso-integrale-pollo-radicchio-noci.html"
@@ -11171,12 +11199,39 @@
       ]
     },
     {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18147_Circolare-numero-134-del-30-12-2026.pdf#page=16",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18147_Circolare-numero-134-del-30-12-2026.pdf#page=16",
+      "pages": [
+        "aoi-invalidita-civile-differenze.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18147_Circolare-numero-134-del-30-12-2026.pdf#page=4",
       "status": "raggiungibile",
       "http": 200,
       "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18147_Circolare-numero-134-del-30-12-2026.pdf#page=4",
       "pages": [
         "cedolino-pensione-obism-arretrati-verificare-importi.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf",
+      "pages": [
+        "debiti-guida-06-fermo-pignoramento.html"
+      ]
+    },
+    {
+      "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf#page=42",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/12/Circolare_16459/Allegati/18149_Circolare-numero-134-del-30-12-2026_Allegato-n-2.pdf#page=42",
+      "pages": [
+        "aoi-invalidita-civile-differenze.html"
       ]
     },
     {
@@ -12057,6 +12112,7 @@
       "pages": [
         "bonus-mamme-2026-domanda-requisiti.html",
         "bonus-mamme-2026-domanda-requisiti.html",
+        "bonus-mamme-2026-domanda-requisiti.html",
         "scadenze-del-mese.html",
         "scadenze-del-mese.html"
       ]
@@ -12398,6 +12454,17 @@
       ]
     },
     {
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4374-del-29-12-2026_16458.html",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4374-del-29-12-2026_16458.html",
+      "pages": [
+        "aoi-invalidita-civile-differenze.html",
+        "inps-prestazione-sospesa-respinta-cosa-fare.html",
+        "riesame-ricorso-inps-termini.html"
+      ]
+    },
+    {
       "url": "https://www.inps.it/it/it/inps-comunica/diritti-e-obblighi-in-materia-di-sicurezza-sociale-nell-unione-e/aliquote-contributive.html",
       "status": "raggiungibile",
       "http": 200,
@@ -12640,7 +12707,6 @@
         "aoi-invalidita-civile-differenze.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
         "riesame-ricorso-inps-termini.html",
-        "riesame-ricorso-inps-termini.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html"
       ]
     },
@@ -12746,8 +12812,11 @@
       "final_url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.05.disabilit-over-70-le-novit-dal-1-giugno.html",
       "pages": [
         "aoi-invalidita-civile-differenze.html",
+        "aoi-invalidita-civile-differenze.html",
         "caregiver-familiari-anziani-disabilita-legge-104.html",
         "inps-prestazione-sospesa-respinta-cosa-fare.html",
+        "inps-prestazione-sospesa-respinta-cosa-fare.html",
+        "riesame-ricorso-inps-termini.html",
         "verbale-invalidita-civile-legge-104-come-leggerlo.html"
       ]
     },
@@ -13205,8 +13274,9 @@
     },
     {
       "url": "https://www.instagram.com/permeguide/",
-      "status": "bloccato_o_riservato",
-      "http": 429,
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fpermeguide%2F&is_from_rle",
       "pages": [
         "13-consigli-in-cucina.html",
         "7-proporzioni-in-cucina.html",
@@ -13646,6 +13716,15 @@
       ]
     },
     {
+      "url": "https://www.izsvenezie.it/documenti/comunicazione/materiale-editoriale/1-comunicazione-scientifica/appunti-scienza/moca.pdf#page=10",
+      "status": "raggiungibile",
+      "http": 200,
+      "final_url": "https://www.izsvenezie.it/documenti/comunicazione/materiale-editoriale/1-comunicazione-scientifica/appunti-scienza/moca.pdf#page=10",
+      "pages": [
+        "13-consigli-in-cucina.html"
+      ]
+    },
+    {
       "url": "https://www.jacc.org/doi/10.1016/j.jacc.2023.04.003",
       "status": "bloccato_o_riservato",
       "http": 403,
@@ -13682,7 +13761,7 @@
     {
       "url": "https://www.jstage.jst.go.jp/article/oushinken/47/2/47_130/_article/-char/ja",
       "status": "non_verificato_trasporto",
-      "error": "Remote end closed connection without response",
+      "error": "The read operation timed out",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14217,7 +14296,7 @@
       "url": "https://www.nature.com/articles/s41591-024-02864-4",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=8bb317fe-7d71-4d63-92f0-6bfeca35494d",
+      "final_url": "https://www.nature.com/articles/s41591-024-02864-4?error=cookies_not_supported&code=f71bd9da-1cb7-40dc-a6c0-3e4b6c1c0023",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14226,7 +14305,7 @@
       "url": "https://www.nature.com/articles/s41598-025-90984-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=42421cc4-bdd2-48f5-8981-de5101cec8b2",
+      "final_url": "https://www.nature.com/articles/s41598-025-90984-3?error=cookies_not_supported&code=7163d25a-abb6-4ee3-ac87-1c259bc01b38",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
@@ -14235,7 +14314,7 @@
       "url": "https://www.nature.com/articles/s41598-026-40371-3",
       "status": "raggiungibile",
       "http": 200,
-      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=93f84c13-9d7b-4b24-8191-c3d04a37f69b",
+      "final_url": "https://www.nature.com/articles/s41598-026-40371-3?error=cookies_not_supported&code=70027e04-d955-45c7-84e2-71cc6fecdf6a",
       "pages": [
         "digitale-emozioni-messaggi-social.html"
       ]
