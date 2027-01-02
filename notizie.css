@@ -10,6 +10,6 @@
 .notizia-inps .article{overflow-wrap:anywhere}
 .notizia-inps h3{font-size:1.28rem;line-height:1.35;margin-top:1.6rem}
 .notizia-inps .passo-primo h2{margin-top:0}
-.notizia-rubrica{padding:1rem 1.1rem;margin:1.4rem 0;border:1px solid #9ebaae;border-left:5px solid #234438;border-radius:9px;background:#edf4ef}
+.notizia-rubrica{overflow-wrap:anywhere;padding:1rem 1.1rem;margin:1.4rem 0;border:1px solid #9ebaae;border-left:5px solid #234438;border-radius:9px;background:#edf4ef}
 .notizia-rubrica h2{margin-top:0}
 @media(max-width:650px){.notizia-home{grid-template-columns:minmax(0,1fr);gap:.8rem;padding:1rem}.notizia-home h2{font-size:1.55rem}.notizia-home a.notizia-button{width:100%}}
